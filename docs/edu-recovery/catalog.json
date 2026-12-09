@@ -1703,9 +1703,26 @@
       ],
       "pageStart": 50,
       "pageEnd": 50,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-5-1"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r17/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          50
+        ],
+        "imagesInspected": [
+          50,
+          51
+        ],
+        "nextHeadingPage": 51,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "2.5.2: two common steps, seven optical and six contact steps, manufacturer's manual note. Figure 2.17 inspected, not reproduced. Safety gates, fixed two-window criterion, five numerical scenarios, independent memory and diagnosis records are supplemental. No actual speed numbers in source. 2.6 remains independent."
+      }
     },
     {
       "id": "edu9-tee-2-6",
@@ -2059,6 +2076,7 @@
     "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED.",
     "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed.",
     "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment.",
-    "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent."
+    "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent.",
+    "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused."
   ]
 }

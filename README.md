@@ -34,3 +34,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R16 — Dijital Takometrenin Yapısı ve Çalışması
 [Takometre laboratuvarı](app/r16/lesson.html) · [Kanıt](docs/edu-recovery/R16_EVIDENCE.json). 3D motor, optik/temaslı sensör, fiziksel zaman ve darbe grafiği, RPM, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R17 — Dijital Takometreyle Devir Ölçümleri
+[Ölçüm atölyesi](app/r17/lesson.html) · [Kanıt](docs/edu-recovery/R17_EVIDENCE.json). R16 CGI/model yeniden kullanımı, güvenli sanal iş akışı, iki pencere, beş senaryo, ayrı hafıza/kayıt, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.

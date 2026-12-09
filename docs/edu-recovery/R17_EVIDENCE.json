@@ -1,0 +1,133 @@
+{
+  "baseHead": "9fe226f304d72a839f33bdec1b4ad538f62b4f64",
+  "baseTree": "b466b96d1c4d5111462e9c8903b89fc235fa5b27",
+  "paths": {
+    "app/r17/content.js": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18",
+    "app/r17/model.js": "96ea3dd7816cfc943a5413188889cb267f228771",
+    "app/r17/runtime.js": "fa9baf878611bf4ca1bc533092779f111e74ff26",
+    "app/r17/lesson.html": "19ebd2787069a0bbcaa6260cee8224de5b1bc4e9",
+    "docs/edu-recovery/catalog.json": "86cf0ae814788b0e6245d79cf40f3b06a3cdd46d",
+    "app/catalog-data.js": "c13a5212208543f8213a20d9f4436f8238a601b7",
+    "index.html": "d69d67839f84318c95e9740fdb0013ca45932076"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      50
+    ],
+    "imagesInspected": [
+      50,
+      51
+    ],
+    "figure": "2.17",
+    "commonSteps": 2,
+    "opticalSteps": 7,
+    "contactSteps": 6,
+    "manufacturerManualNote": true,
+    "nextHeading": "2.6 p51",
+    "editionHash": "NOT_VERIFIED",
+    "originalImagesRepublished": false,
+    "scope": "2.5.2 measurement procedure; supplemental safety gates, ideal two-window criterion, five scenarios and comparison. No numerical speed values in source."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 15,
+    "unitAssessments": 1,
+    "teacherSegments": 176,
+    "lessonQuestions": 156,
+    "newTeacherSegments": 14,
+    "newQuestions": 16,
+    "writtenSections": 8,
+    "newPracticeOpenEnded": 3,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "reusedR16ModelBlob": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "scenarios": [
+      [
+        "opt",
+        1200
+      ],
+      [
+        "con",
+        1200
+      ],
+      [
+        "wrong",
+        2400
+      ],
+      [
+        "slip",
+        1080
+      ],
+      [
+        "loss",
+        null
+      ]
+    ],
+    "referenceRpm": 1200,
+    "windowSeconds": [
+      1,
+      1
+    ],
+    "stabilityCriterion": "difference <= one count step, illustrative",
+    "memory": "immutable snapshot separate from live result",
+    "records": "unique measurement id, method, physical marks and ppr, pulse counts, rpm and reference, difference and percent, diagnosis, origin"
+  },
+  "pedagogy22": {
+    "contextBridge": "R16 pulse model > R17 measurement workflow > R18 sound pressure",
+    "sourceVsSupplement": true,
+    "formulaSymbolsUnitsAssumptions": true,
+    "predictObserveExplain": true,
+    "studentAcceptance": "NOT_RUN"
+  },
+  "checks": {
+    "initialModelPredicates": 23,
+    "initialMeshStates": 15,
+    "finalModelPredicates": 32,
+    "finalMeshStates": 5,
+    "mockDomPredicates": {
+      "initial": true,
+      "animation": true,
+      "pause": true,
+      "step": true,
+      "opt": true,
+      "memory": true,
+      "isolation": true,
+      "close": true,
+      "contact": true,
+      "wrong": true,
+      "slip": true,
+      "loss": true,
+      "interrupt": true,
+      "clear": true,
+      "cue": true,
+      "ids": true
+    },
+    "catalogIntegration": 8,
+    "uniqueHtmlIds": 67,
+    "scope": "V8 workflow and finite mesh arrays, limited mocked DOM, stub renderer/canvas and RAF. Initial record selector prioritized old memory; final repair explicit separate live and memory sources, duplicate id rejection, battery and screen negative gates. Actual browser/GPU/audio not run."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "All numeric examples are original illustrative, not book measurements. No actual motor, laser, friction, calibration, manufacturer-specific distance, safety authorization or physical guard design; safety state is virtual.",
+    "Fixed speed, R16 ideal pulse train, two one-second windows; stability threshold illustrative, not accuracy. Signal loss scenario completely blocked, interruption invalidates result. 3D scene is a sampled window, not continuously turning outside measurement; ideal graph is preview, not captured signal.",
+    "Records and memory exist only in current page; no native student, speech or photorealism acceptance. PDF redistribution rights and original hash not established."
+  ]
+}
