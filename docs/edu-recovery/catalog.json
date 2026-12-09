@@ -1583,9 +1583,34 @@
       ],
       "pageStart": 42,
       "pageEnd": 46,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-3-1"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r14/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "imagesInspected": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "nextHeadingPage": 47,
+        "page47Image": "NOT_AVAILABLE",
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Figures 2.10–2.13; examples 0.56 and 9.57 mm; nine measurement stages; application 2.3 40 min 12 steps, table 2.3 and two open-ended questions. p43 stray eighth line contrasted with sixth line calculation; p46 laser meter header explicitly adapted to coated/bare micrometer. Three sample dimensions, concentric coating thickness, copper area, zero correction and rollover are labeled supplements. QR rubric not retrieved."
+      }
     },
     {
       "id": "edu9-tee-2-4",
@@ -1992,6 +2017,7 @@
     "R10: unit 1 assessment separate from eight topics, s.30–31; A tree, B grid, C case and Ç multiple choice.",
     "R11: s.9 TOC unit 2 index, s.32–39 text/images. 2.1 candidate, remaining eight leaf topics TOC-only (2.3 and 2.5 parent headers retained in sectionTitle). Page33 desimetre and page35 wording discrepancy noted. No book identity change.",
     "R12: 2.2 s.38–41 inspected including all figures and practice. Candidate linked; all other topics unchanged.",
-    "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED."
+    "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED.",
+    "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed."
   ]
 }
