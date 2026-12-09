@@ -31,3 +31,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R15 — Lüksmetre Ölçümleri
 [Lüksmetre laboratuvarı](app/r15/lesson.html) · [Kanıt](docs/edu-recovery/R15_EVIDENCE.json). 3D lamba ve sensör, ideal fotometri, HOLD ve birim, beş ölçüm ve grafik, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R16 — Dijital Takometrenin Yapısı ve Çalışması
+[Takometre laboratuvarı](app/r16/lesson.html) · [Kanıt](docs/edu-recovery/R16_EVIDENCE.json). 3D motor, optik/temaslı sensör, fiziksel zaman ve darbe grafiği, RPM, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.

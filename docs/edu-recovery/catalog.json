@@ -1667,9 +1667,26 @@
       ],
       "pageStart": 50,
       "pageEnd": 50,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-4"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r16/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          50
+        ],
+        "imagesInspected": [
+          50,
+          51
+        ],
+        "nextHeadingPage": 50,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "2.5 introduction and 2.5.1, figure 2.17: digital display, contact and noncontact, speed of rotating machines. 2.5.2 same-page measurement procedure remains NOT_STARTED. p51 2.6 next. Fixed-window pulse-count model, phase, PPR, slip, optical blockage and safety notes are original supplemental education; NI and Line Seiki references. No source figure republished."
+      }
     },
     {
       "id": "edu9-tee-2-5-2",
@@ -2041,6 +2058,7 @@
     "R12: 2.2 s.38–41 inspected including all figures and practice. Candidate linked; all other topics unchanged.",
     "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED.",
     "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed.",
-    "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment."
+    "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment.",
+    "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent."
   ]
 }

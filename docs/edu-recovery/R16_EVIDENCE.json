@@ -1,0 +1,147 @@
+{
+  "baseHead": "05853095b9989c66ee02e628d6f73e2d2e81c006",
+  "baseTree": "4436e884266367527a58e272a93e03d8e3b2ff40",
+  "paths": {
+    "app/r16/content.js": "918fd3037e58f4326f37e4994d69afcbba7a3c49",
+    "app/r16/model.js": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "app/r16/runtime.js": "ad7c2a6b2c0bcff761aaf22bffe8c8b7da14d9a8",
+    "app/r16/lesson.html": "2e420cc6e3f0d4fbbaadbb483446e631fdd7aaca",
+    "docs/edu-recovery/catalog.json": "9225c43493ecd006592ca91b51b403f7d43ab8a5",
+    "app/catalog-data.js": "7f76a929a3dcba6e911d6fef3af827ce3383021c",
+    "index.html": "79e4f90c5392ae7af2cc2b060f7ebeb61a3dbb08"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      50
+    ],
+    "imagesInspected": [
+      50,
+      51
+    ],
+    "figure": "2.17",
+    "nextHeading": "2.5.2 on p50, 2.6 on p51",
+    "editionHash": "NOT_VERIFIED",
+    "originalImagesRepublished": false,
+    "technicalSupplements": [
+      "https://forums.ni.com/t5/Example-Code/Decoding-Tachometer-Signals-Using-CompactRIO-and-LabVIEW-FPGA/ta-p/3996131",
+      "https://www.lineseiki.com/wp-content/uploads/2023/03/TM5000manualE.pdf"
+    ],
+    "scope": "Book introduction and 2.5.1; fixed-window counting, phase and slippage are supplemental. R17 procedure not implemented."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 14,
+    "unitAssessments": 1,
+    "teacherSegments": 162,
+    "lessonQuestions": 140,
+    "newTeacherSegments": 14,
+    "newQuestions": 16,
+    "writtenSections": 8,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "newPracticeOpenEnded": 3,
+    "modes": [
+      "optical",
+      "contact"
+    ],
+    "rpmRange": [
+      0,
+      3000
+    ],
+    "marks": [
+      1,
+      2,
+      4
+    ],
+    "pprSettings": [
+      1,
+      2,
+      4
+    ],
+    "windowSeconds": [
+      0.5,
+      1,
+      2
+    ],
+    "slipPercent": [
+      0,
+      30
+    ],
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "meshStates": 24,
+    "controls": [
+      "run",
+      "pause",
+      "step 5ms",
+      "seek",
+      "reset",
+      "slow motion",
+      "phase",
+      "optical blockage",
+      "contact slip",
+      "device cutaway"
+    ]
+  },
+  "pedagogy22": {
+    "contextBridge": "R15 photodetector > R16 pulse and speed > R17 actual measurement sequence > R18 sound measurement",
+    "sourceVsSupplement": true,
+    "formulaSymbolsUnitsAssumptions": true,
+    "predictObserveExplain": true,
+    "workedExamples": [
+      "1200 RPM, 1 marker, 0.5 s, 10 pulses",
+      "two markers with incorrect p=1 gives 2400 RPM",
+      "137 RPM phase-dependent 120/240 RPM in 0.5 s"
+    ],
+    "studentAcceptance": "NOT_RUN"
+  },
+  "checks": {
+    "countCases": 189,
+    "modelPredicates": 8,
+    "finalMeshStates": 24,
+    "mockDomPredicates": {
+      "initial": true,
+      "animation": true,
+      "pause": true,
+      "step": true,
+      "example": true,
+      "double": true,
+      "resetOnConfig": true,
+      "correct": true,
+      "loss": true,
+      "contact": true,
+      "scenePreserve": true,
+      "cue": true,
+      "slow": true,
+      "phase": true,
+      "reset": true,
+      "zero": true,
+      "ids": true
+    },
+    "catalogIntegration": 8,
+    "uniqueHtmlIds": 60,
+    "scope": "V8 arithmetic/mesh and limited mocked DOM with stub renderer, canvas and deterministic RAF; not real native browser, GPU, display performance or audio."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal uniform constant-speed fixed-window pulse train, 18% pulse width, rising edges in (0,T]; no actual optical reflectivity, signal noise, electrical threshold dynamics, motor torque, variable speed, actual friction or transient loss. Config changes restart window, invalid optical path produces no valid RPM.",
+    "Contact slip is an illustrative ratio, not a measured or correctable real value. Contact sensor geometry and motor are representative, not manufacturer's design. Slow motion only changes display-time mapping; analytic count independent of frames. High-frequency pulses may not be visible at every frame.",
+    "No measured accuracy, actual calibration, photorealism, audio or student performance. Responses remain in page memory; no actual operation of laser or motor. No original book redistribution."
+  ]
+}
