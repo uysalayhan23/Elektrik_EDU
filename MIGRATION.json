@@ -1,0 +1,26 @@
+{
+  "sourceRepo": "uysalayhan23/DevreTasarimStudyo",
+  "sourceCommit": "b117bb5a51b082128948c4fc309065cac3db27a6",
+  "sourceTree": "eed44a39fe0d943429870309ce5a1aac7b10a4c2",
+  "targetRepo": "uysalayhan23/Elektrik_EDU",
+  "baseHead": "57b6ec616822edb565a0b67756defd73eb2c3620",
+  "baseTree": "e8e014cd43746906320f4b5bf2190a2890a15958",
+  "originalFiles": {
+    "docs/EDU_MANIFESTO_LOCKED.md": "5848c1029c1d7b8cd02d61fa4d3169257456fd84",
+    "docs/edu-recovery/NEXT_TASK.md": "924c7b86ebd4bb57296b3ce1fb37b7983018744c",
+    "docs/edu-recovery/R0_EVIDENCE.json": "7a76eb31fe2d31c6a3067e37a6ec1ff625411081",
+    "docs/edu-recovery/R1_EVIDENCE.json": "1c79efc697a9e26ec89ebd61e95c64d5b13f13aa",
+    "docs/edu-recovery/catalog.json": "34a2897d7881a7ff6f7967e93ccc59108adb910e",
+    "docs/edu-recovery/curriculum.cjs": "cabbf72fea2b3197de66eeb91eb7fa3cc5b01d1b",
+    "docs/edu-recovery/curriculum.test.cjs": "6936c2ecc04a54bba5295e80560fac57e3d3422d",
+    "docs/edu-recovery/lessons/edu9-tee-1-1-1.html": "d866db2bc94a0b0b257e01039933e3ef22cf5522"
+  },
+  "identicalBlobCount": 8,
+  "voiceDraftBlob": "8000b7b42c4d050336e6a5da46b5924d3e15a383",
+  "catalogBooks": 44,
+  "pdfBytesArchivedToTarget": 0,
+  "pdfStatus": "ARCHIVE_BLOCKED",
+  "coverStatus": "RIGHTS_BLOCKED",
+  "runtimeAcceptance": "NOT_RUN",
+  "note": "Source commit preserved. Existing R0/R1 evidence is historical, not new runtime acceptance."
+}

@@ -1,0 +1,2 @@
+# Elektrik EDU
+9–12. sınıf mesleki eğitim, gerçek 3D CGI ve doğal Türkçe sesli öğretmen. Bağımsız uygulama geliştirme deposu. [Bağlayıcı manifesto](PROJECT_MANIFESTO.md), [Devam](NEXT_TASK.md), [Aktarım kaydı](MIGRATION.json). [İlk ders kaynağı](docs/edu-recovery/lessons/edu9-tee-1-1-1.html). Henüz dashboard, tarayıcı ve ses kabulü yapılmadı. Özgün PDF ve kapaklar yeniden dağıtım hakkı doğrulanıncaya kadar public repoya aktarılmamıştır.
