@@ -1,0 +1,93 @@
+{
+  "baseHead": "17f817c1dce22364d7bd7b58e0efe45e2705b93f",
+  "baseTree": "6540aafc7a9d2ca625ea1bb6e77641e32e420be8",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "nextHeadingPage": 30,
+    "renderedImagesThisRound": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "page26ImagePriorR8": true,
+    "figures": [
+      "1.8",
+      "1.9",
+      "1.10"
+    ],
+    "application": "1.1",
+    "minutes": 40,
+    "table": "1.4",
+    "originalQrRubric": "NOT_RETRIEVED",
+    "editionHash": "NOT_VERIFIED",
+    "figuresRepublished": false
+  },
+  "supplements": [
+    "https://www.hse.gov.uk/ppe/managing-risk-using-ppe.htm",
+    "https://www.hse.gov.uk/ppe/using-the-right-type-of-ppe.htm",
+    "https://www.hse.gov.uk/respiratory-protective-equipment/basics-overview.htm",
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.137"
+  ],
+  "product": {
+    "paths": {
+      "app/r9/content.js": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b",
+      "app/r9/scene.js": "65532fcabcd055b1596dcab57740a4b31319777a",
+      "app/r9/runtime.js": "57b8cfc78721ee4eeb826a18671c48e27c9d9d3a",
+      "app/r9/lesson.html": "54df212df8f2e82d0e9abed92211695fd4ccc0ba",
+      "docs/edu-recovery/catalog.json": "c6417e1a8f85ecb4061f368f4cff1f242d18e3be",
+      "app/catalog-data.js": "97b07733ffd09f11edbb263594de6e9912810da9",
+      "index.html": "ef450ab598124a97997ab9eb9167eac5fd0f35cb"
+    },
+    "books": 46,
+    "knownPages": 12870,
+    "knownPdfBytes": 1359447833,
+    "lessonCandidates": 8,
+    "teacherSegments": 78,
+    "quizQuestions": 54,
+    "newTeacherSegments": 14,
+    "newQuestions": 12,
+    "ppeGroupMeshes": 8,
+    "meshTrianglesWithMarker": [
+      3556,
+      4288,
+      4888,
+      2920,
+      2236,
+      928,
+      17632,
+      10252
+    ],
+    "matchingScenarios": 8,
+    "planningRows": 4,
+    "planningFields": 12,
+    "reflectionQuestions": 3,
+    "practiceSteps": 8
+  },
+  "checks": {
+    "pass": 21,
+    "scope": "4 content predicates, 4 geometry predicates, 9 runtime predicates, 4 integration predicates; final prompt clarification reparsed separately",
+    "repair": "First geometry validation rejected missing body exploded-view change; corrected part separation, all eight mesh changes passed."
+  },
+  "acceptance": {
+    "fileUrlBrowser": "NOT_RUN",
+    "webglVisual": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "topic": "IN_PROGRESS",
+    "pdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "limitations": [
+    "One representative stylized model per PPE group, not every product subtype; no certification or real protective performance simulation.",
+    "Planning responses exist in page memory only; original QR rubric pending. No automatic real safety approval.",
+    "HSE and OSHA technical supplements are not Turkish legal advice.",
+    "Unit assessment pages 30–31 not implemented in R9."
+  ]
+}
