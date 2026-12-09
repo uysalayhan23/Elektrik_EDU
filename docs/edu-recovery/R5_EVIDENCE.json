@@ -1,0 +1,60 @@
+{
+  "baseHead": "33db68cf28fc09f858632429c4c6073d0f5df131",
+  "baseTree": "92ee9d3d078086721e26c04e4716618d949ba0d9",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "topicBoundary": [
+      21,
+      23
+    ],
+    "nextHeading": 24,
+    "imagesInspected": true,
+    "editionHash": "NOT_VERIFIED",
+    "figuresRepublished": false
+  },
+  "product": {
+    "paths": {
+      "app/r5/risk-content.js": "5691dd4393ea685bff52921a99943bf70aead7d6",
+      "app/r5/risk-scene.js": "3448625152144319c8f71eb5f6a23a3d878fa759",
+      "app/r5/risk-runtime.js": "5fdadac7317974f9eb7d639bb5f3a2b20290efa0",
+      "app/r5/lesson.html": "9583b686a63ac9c491070ab63442516db7a98519",
+      "docs/edu-recovery/catalog.json": "185090e184b068b0b4109f7d2ab1307389f88667",
+      "app/catalog-data.js": "f2bfe72c99c07634c0ae069c1cbd8bd3a23bff8f",
+      "index.html": "0299642d365b642e4caf27653a8a2eeb8a3de262"
+    },
+    "books": 46,
+    "knownPages": 12870,
+    "knownPdfBytes": 1359447833,
+    "lessonCandidates": 4,
+    "teacherSegments": 35,
+    "quizQuestions": 19,
+    "newRiskDecisions": 10,
+    "newRiskMeshes": 10,
+    "additionalDirectionMesh": 1
+  },
+  "checks": {
+    "pass": 14,
+    "scope": "3 geometry checks, 7 model/parse/DOM ID checks, 4 integration checks; no real browser execution"
+  },
+  "acceptance": {
+    "fileUrlBrowser": "NOT_RUN",
+    "webgl": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "topic": "IN_PROGRESS",
+    "pdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "limitations": [
+    "Qualitative safety education only; no injury prediction or live current, explosion, fire or arc simulation.",
+    "AC/DC direction is illustrative and slowed, not a physical waveform measurement.",
+    "Approximate textbook tables are not reproduced as safe exposure thresholds.",
+    "R4 source files and launcher remain unchanged."
+  ]
+}
