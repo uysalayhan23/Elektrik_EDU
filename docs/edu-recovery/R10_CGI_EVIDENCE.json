@@ -1,0 +1,104 @@
+{
+  "baseHead": "88be75f21efa35717109e6afad326a2cb0038f9e",
+  "baseTree": "87e901630e46feab1e3715acba3beeaf7e64a953",
+  "userDecision": "İlk üretimde 4/4 bütünsel kalite; aynı yere tekrar dönme",
+  "paths": {
+    "app/cgi/renderer.js": "4443f875f0815a7897660344ea62def74cec7048",
+    "app/r4/workshop.js": "4e7f0578438f2e16573dfcac819972be20de61fc",
+    "app/r5/risk-scene.js": "b106881071aa9782d86e142c3319add20cfe3f3f",
+    "app/r6/aid-scene.js": "47080985189aae621b623fd08b0fc49a10eb769f",
+    "app/r7/scene.js": "f7ae58ffa4eaff4c0497ee5a7a887345c3310250",
+    "app/r8/scene.js": "366a0dc7c8f276132f7a7a643feb425caaaeab5e",
+    "app/r9/scene.js": "05829647219cbb08844527e57c62060e995b7eda",
+    "app/r4/lesson.html": "6e58ebd88065242c3aea18700bb6685254285d54",
+    "app/r5/lesson.html": "a8d579bb0eacdef83f9a99a17abc55fe1a6e93c3",
+    "app/r6/lesson.html": "ec61aec0650523c5e4dfd06cc77a95fa0a2c4e9b",
+    "app/r7/lesson.html": "1220ec6462aae8321c639120c043889785d2c228",
+    "app/r8/lesson.html": "5947b92a56b5909d80dbdb053d9b1160a218b936",
+    "app/r9/lesson.html": "a7c3a36554abe2a0ee38b0bc1dcdf152c3eb728f",
+    "app/r10/lesson.html": "c78f2a489081c11b9313742def102431787f9b2d",
+    "PROJECT_MANIFESTO.md": "4e12af8a511b8cffbdc4486b56f32df4de2d769f"
+  },
+  "activeLessons": 8,
+  "unitAssessment": 1,
+  "sceneFamilies": 6,
+  "meshStates": 49,
+  "triangleRanges": {
+    "r4": [
+      12392,
+      14912
+    ],
+    "r5": [
+      2160,
+      4148
+    ],
+    "r6": [
+      11232,
+      11988
+    ],
+    "r7": [
+      4892,
+      8392
+    ],
+    "r8": [
+      40092,
+      41244
+    ],
+    "r9": [
+      2336,
+      30272
+    ]
+  },
+  "geometryFeatures": [
+    "rounded edges",
+    "smooth ellipsoids",
+    "beveled cylinders",
+    "continuous hose",
+    "hollow helmet shell",
+    "harness",
+    "face and clothing details",
+    "workbench/cabinet details"
+  ],
+  "rendererFeatures": [
+    "normal-driven lighting",
+    "view-dependent specular approximation",
+    "gamma conversion",
+    "procedural grain",
+    "stencil-limited planar shadow",
+    "24Hz geometry cache",
+    "camera target per scene"
+  ],
+  "checks": {
+    "states49": "finite coordinates and unit normals, packed vertex contract",
+    "r7Independent": true,
+    "r7Motion": true,
+    "r8Distinct": true,
+    "r9Exploded": true,
+    "htmlMinimal": 7,
+    "manifestAppendOnly": true
+  },
+  "acceptance": {
+    "fileUrlBrowser": "BLOCKED_ERR_BLOCKED_BY_ADMINISTRATOR",
+    "webglShaderCompilation": "NOT_RUN",
+    "visualQuality": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "photorealism": "NOT_VERIFIED",
+    "performance": "NOT_RUN"
+  },
+  "limitations": [
+    "All source meshes remain stylized; no measured photorealism, PBR, actual protection performance or full visual acceptance.",
+    "Chromium administrator blocked local page before shader execution; not bypassed.",
+    "Historical R1/R3 candidates preserved but not active dashboard links.",
+    "No changes to course content, question data, existing runtime state or catalog."
+  ],
+  "preserved": {
+    "books": 46,
+    "topics": 8,
+    "assessments": 1,
+    "teacherSegments": 84,
+    "lessonQuestions": 54,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4
+  }
+}
