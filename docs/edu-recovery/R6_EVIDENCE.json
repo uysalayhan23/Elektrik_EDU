@@ -1,0 +1,67 @@
+{
+  "baseHead": "b6cfdf542a239eb0c996b5d8c27e1a8d31f91689",
+  "baseTree": "0c7b13484b308265edbd69b51644fe4ec03e7dd7",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      24,
+      25
+    ],
+    "topicBoundary": [
+      24,
+      24
+    ],
+    "nextHeading": 25,
+    "imagesInspected": true,
+    "editionHash": "NOT_VERIFIED",
+    "figuresRepublished": false
+  },
+  "supplement": {
+    "reviewDate": "2026-12-09",
+    "urls": [
+      "https://canakkaleiasb.saglik.gov.tr/TR-346895/elektrik-carpmasi-algoritmasi.html",
+      "https://adiyamaniasb.saglik.gov.tr/TR-252264/112-ne-zaman-aranir.html",
+      "https://goynukdh.saglik.gov.tr/TR-740951/isi-dengesi-bozukluklari---yaniklar-donmalar-ve-sicak-carpmasi.html"
+    ],
+    "scope": "Student safety, early emergency call, electrical vs thermal burns; no improvised rescue technique or practical medical procedure."
+  },
+  "product": {
+    "paths": {
+      "app/r6/aid-content.js": "9a8ea2b7d5a33118c9af300a1a3fe6fc8f239e2f",
+      "app/r6/aid-scene.js": "9ee95915ad56cc13125c32e54e45ce11c1300de0",
+      "app/r6/aid-runtime.js": "a3199f70e13eb93029681c37d2325f7aba90fa78",
+      "app/r6/lesson.html": "3b396bc4befb29f8b9f8c8fd1fe54a0719d42221",
+      "docs/edu-recovery/catalog.json": "def21f61b2de0887ce0456f26ed9fa532de2585f",
+      "app/catalog-data.js": "003676958f0b1ba75800bfd967d622a937d060ee",
+      "index.html": "dfe9bd595c0799b2ef9e4260f0c30f633d1fc3eb"
+    },
+    "books": 46,
+    "knownPages": 12870,
+    "knownPdfBytes": 1359447833,
+    "lessonCandidates": 5,
+    "teacherSegments": 41,
+    "quizQuestions": 25,
+    "newAidMeshes": 6,
+    "newAidDecisions": 6,
+    "mockCallInformationFields": 5
+  },
+  "checks": {
+    "pass": 19,
+    "scope": "4 geometry + 9 decision, voice, parse and source-contract + 6 content and integration checks",
+    "repair": "Initial secure/power mesh uniqueness FAIL; differentiated power warning geometry; rerun 4/4 PASS."
+  },
+  "acceptance": {
+    "fileUrlBrowser": "NOT_RUN",
+    "webgl": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "topic": "IN_PROGRESS",
+    "pdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "limitations": [
+    "Source textbook sequence is teaching order, not a gate delaying emergency call.",
+    "Six symbolic meshes; no medical manipulation, live voltage or real emergency call.",
+    "Native browser and speech acceptance pending."
+  ]
+}
