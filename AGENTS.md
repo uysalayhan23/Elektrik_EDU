@@ -1,0 +1,5 @@
+# Elektrik EDU — ajan çalışma sözleşmesi
+Yetkili tek geliştirme deposu: uysalayhan23/Elektrik_EDU, main. DTS (DevreTasarimStudyo) salt okunur tarihsel kaynak; oraya EDU adına yazma. Kullanıcının 2026-12-09 repo seçimi bağlayıcıdır.
+Her oturum önce canlı HEAD/tree/parent ve repo izinlerini doğrula; PROJECT_MANIFESTO.md, NEXT_TASK.md ve ilgili kabul/kanıtları oku. Tarihsel kayıtlar güncel yetki değildir.
+TESPİT ET → ÜRET → GELİŞTİR → DOĞRULA → REPOYA TESLİM ET. Kitap sırası, 9–12 kademeli öğretim, gerçek 3D CGI, doğal Türkiye Türkçesi sesli öğretmen, çevrimdışı kullanım ve kalıcı konu bazlı teslim zorunlu. Gereksiz tekrar yok; kaynaklar/kanıtlar korunur. İlk commit yalnız güvenli bootstrap; manifesto ve devir henüz yoksa ürün yayını yapma.
+Work, Codex, Actions, PR, yeni dal, force-push, izinsiz silme, ücretli servis, otomasyon değişikliği ve kullanıcı kurulumu yasak. Mevcut main üzerine expected-HEAD force:false, [skip ci], minimal delta ve uzak readback ile teslim et. Kamuya yayın hakkı doğrulanmamış kitap/kapak/ses baytlarını public repoya yükleme. Gerçek kabul olmadan tamamlandı deme.
