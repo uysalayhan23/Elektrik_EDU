@@ -28,3 +28,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R14 — Mikrometreyle Çap Ölçümleri
 [Çap ölçüm laboratuvarı](app/r14/lesson.html) · [Kanıt](docs/edu-recovery/R14_EVIDENCE.json). §22 bağlamsal öğretim, iki kaynak örneği, üç tel/altı ölçüm, radyal emaye kalınlığı, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R15 — Lüksmetre Ölçümleri
+[Lüksmetre laboratuvarı](app/r15/lesson.html) · [Kanıt](docs/edu-recovery/R15_EVIDENCE.json). 3D lamba ve sensör, ideal fotometri, HOLD ve birim, beş ölçüm ve grafik, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.

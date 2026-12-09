@@ -1626,9 +1626,31 @@
       ],
       "pageStart": 47,
       "pageEnd": 49,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-3-2"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r15/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          47,
+          48,
+          49
+        ],
+        "imagesInspected": [
+          47,
+          48,
+          49,
+          50
+        ],
+        "page47ImageLabel": "47/306; printed page and text match; edition/hash not verified",
+        "nextHeadingPage": 50,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Figures 2.14–2.16, ten measurement steps, 3 cautions; application 2.4, 40 min, 11 steps, 10 W LED and five distances, table 2.4 and graph, one source open question. Wrong micrometer table caption noted. No actual source lux values. Ideal I=40 cd is supplemental, not inferred from electrical power; CIE/NIST technical sources. QR rubric not retrieved."
+      }
     },
     {
       "id": "edu9-tee-2-5-1",
@@ -2018,6 +2040,7 @@
     "R11: s.9 TOC unit 2 index, s.32–39 text/images. 2.1 candidate, remaining eight leaf topics TOC-only (2.3 and 2.5 parent headers retained in sectionTitle). Page33 desimetre and page35 wording discrepancy noted. No book identity change.",
     "R12: 2.2 s.38–41 inspected including all figures and practice. Candidate linked; all other topics unchanged.",
     "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED.",
-    "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed."
+    "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed.",
+    "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment."
   ]
 }

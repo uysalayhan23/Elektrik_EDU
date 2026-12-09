@@ -1,0 +1,175 @@
+{
+  "baseHead": "efaeac9ffee2ecc62ce06ff9fa68e0d8d9357ee1",
+  "baseTree": "a4eeb802018e8b61224bf6b9f02e76d58b1e3b64",
+  "paths": {
+    "app/r15/content.js": "2fc11d50c9a176accda8306367a17b742bf1c4f7",
+    "app/r15/model.js": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+    "app/r15/runtime.js": "f24f63a1af9387d39b93d11b9dc532a1fca3c1a1",
+    "app/r15/lesson.html": "ed146bfd341c3dc68b35112347af4c7e089ede75",
+    "docs/edu-recovery/catalog.json": "591c02872991181a727a317aab517d9a9571e7bc",
+    "app/catalog-data.js": "cabc0200d7126e2b1a53d91e59bce3c40d4eb23b",
+    "index.html": "8a092dd7c6c2b25bef28675fcabb0d7dbfe84dad"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      47,
+      48,
+      49
+    ],
+    "imagesInspected": [
+      47,
+      48,
+      49,
+      50
+    ],
+    "page47ImageLabel": "47/306 (single page access; matching printed page and text); parsed text 47/308",
+    "nextHeadingPage": 50,
+    "editionHash": "NOT_VERIFIED",
+    "figures": [
+      "2.14",
+      "2.15",
+      "2.16"
+    ],
+    "measurementSteps": 10,
+    "cautions": 3,
+    "practice": "2.4",
+    "minutes": 40,
+    "steps": 11,
+    "table": "2.4",
+    "sourceOpenQuestions": 1,
+    "qrRubric": "NOT_RETRIEVED",
+    "sourceDiscrepancies": [
+      "p49 table caption says micrometer though task and columns concern illuminance",
+      "book uses light/illumination intensity; technical lux quantity is illuminance"
+    ],
+    "originalImagesRepublished": false,
+    "technicalSupplements": [
+      "https://cie.co.at/eilvterm/17-25-104",
+      "https://www.nist.gov/glossary-term/26871",
+      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+    ]
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 13,
+    "unitAssessments": 1,
+    "teacherSegments": 148,
+    "lessonQuestions": 124,
+    "newTeacherSegments": 14,
+    "newQuestions": 16,
+    "writtenSections": 8,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "newPracticeOpenEnded": 3,
+    "distancesCm": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "sourcePowerW": 10,
+    "modelIntensityCd": 40,
+    "modelDisplayLux": [
+      4000,
+      1000,
+      444.4,
+      250,
+      160
+    ],
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "finalMeshStates": 36,
+    "sceneModes": [
+      "lamp and sensor fixture",
+      "enlarged meter"
+    ],
+    "controls": [
+      "power",
+      "battery check",
+      "lx/fc",
+      "hold",
+      "backlight",
+      "angle",
+      "distance",
+      "intensity",
+      "ambient",
+      "occlusion",
+      "analog",
+      "cutaway",
+      "animation"
+    ]
+  },
+  "pedagogy22": {
+    "contextBridge": "R14 diameter > R15 illuminance > R16 optical sensing of rotation",
+    "layers": [
+      "everyday lighting",
+      "class-level measurement",
+      "supplemental ideal photometry"
+    ],
+    "sourceVsSupplement": true,
+    "formulaSymbolsUnitsAssumptions": true,
+    "predictObserveExplain": true,
+    "misconceptions": [
+      "watts versus lux",
+      "candela versus lux",
+      "distance linearity",
+      "surface angle",
+      "HOLD versus physical light",
+      "display multiplier",
+      "point source near field"
+    ],
+    "studentAcceptance": "NOT_RUN"
+  },
+  "checks": {
+    "initialModelPredicates": 8,
+    "initialFiveRecordedValues": 5,
+    "finalMeshStates": 36,
+    "mockDomPredicates": {
+      "initial": true,
+      "pending": true,
+      "stable": true,
+      "hold": true,
+      "holdFrozen": true,
+      "release": true,
+      "records": true,
+      "values": true,
+      "angle": true,
+      "shadow": true,
+      "fc": true,
+      "bl": true,
+      "controlled": true,
+      "cue": true,
+      "cueReturn": true,
+      "battery": true,
+      "clear": true,
+      "ids": true
+    },
+    "catalogIntegration": 8,
+    "uniqueHtmlIds": 71,
+    "scope": "V8 arithmetic, meshes, limited mock DOM and stub timer/renderer/2D drawing. No actual browser/GPU/audio. Initial exact floating-point comparison corrected to tolerance; no physical model defect."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal point source I=40 cd independent of book 10 W electrical rating; close-range real source may not satisfy distance law. Complete shadow and constant ambient plane term, no ray tracing, reflections, real spectral/angular response, sensor calibration or actual lighting compliance.",
+    "Lamp stabilization and display delay are illustrative 1.3 s and 0.7 s, not measured hardware behavior; automatic display range, analog scale and circuit schematic appearance are representative.",
+    "Shared CGI shader lighting does not calculate photometry; paths and animated marker are explanatory, not real light speed; actual native image/animation quality not measured.",
+    "Records in page memory only. QR rubric, original 309-page hash and redistribution rights not established."
+  ]
+}
