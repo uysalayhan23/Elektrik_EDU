@@ -49,6 +49,35 @@
       "truncatedEntry": null
     }
   ],
+  "publisherReferences": [
+    {
+      "title": "Soğutucular ve Klimalar 11",
+      "grades": [
+        11
+      ],
+      "isbn": "978-975-11-6907-5",
+      "publisher": "Millî Eğitim Bakanlığı",
+      "url": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/EET2024SK1117.pdf",
+      "archiveEntry": "SOĞUTUCULAR VE KLİMALAR-11",
+      "archiveStatus": "TRUNCATED_ORIGINAL_NOT_VERIFIED",
+      "repositoryCopy": false,
+      "rights": "REDISTRIBUTION_NOT_VERIFIED"
+    },
+    {
+      "title": "Aydınlatmada Güvenlik ve Verim 11–12",
+      "grades": [
+        11,
+        12
+      ],
+      "isbn": "978-975-11-8803-8",
+      "publisher": "Millî Eğitim Bakanlığı",
+      "url": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/AYDINLATMADA%20G%C3%9CVENL%C4%B0K%20VE%20VER%C4%B0M%2011-12%20%28Elektrik%20Elektronik%20Teknolojisi%29.pdf",
+      "archiveEntry": "AYDINLATMADA GÜVENLİK VE VERİM 11-12",
+      "archiveStatus": "TRUNCATED_ORIGINAL_NOT_VERIFIED",
+      "repositoryCopy": false,
+      "rights": "RESTRICTIVE_NOTICE"
+    }
+  ],
   "books": [
     {
       "id": "book-adca0efbc247",
