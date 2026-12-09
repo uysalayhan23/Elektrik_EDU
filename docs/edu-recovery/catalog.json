@@ -1536,9 +1536,37 @@
       ],
       "pageStart": 42,
       "pageEnd": 42,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-2"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r13/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          42
+        ],
+        "imagesInspected": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "contextPages": [
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "page47Image": "NOT_AVAILABLE",
+        "nextHeadingPage": 42,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "2.3.1 and figure 2.9; 0.5 mm screw pitch and 50 divisions bridge to 2.3.2, not separate topic completion. p43 stray 8th line versus worked 6th line, p46 laser column versus enamel comparison retained for R14 source note. p47 heading confirmed from text. No figures republished."
+      }
     },
     {
       "id": "edu9-tee-2-3-2",
@@ -1963,6 +1991,7 @@
     "R9: 1.2.2 s.26–29, eight PPE groups and application 1.1. Page 30 begins unit assessment. R9 candidate linked; original scoring rubric pending.",
     "R10: unit 1 assessment separate from eight topics, s.30–31; A tree, B grid, C case and Ç multiple choice.",
     "R11: s.9 TOC unit 2 index, s.32–39 text/images. 2.1 candidate, remaining eight leaf topics TOC-only (2.3 and 2.5 parent headers retained in sectionTitle). Page33 desimetre and page35 wording discrepancy noted. No book identity change.",
-    "R12: 2.2 s.38–41 inspected including all figures and practice. Candidate linked; all other topics unchanged."
+    "R12: 2.2 s.38–41 inspected including all figures and practice. Candidate linked; all other topics unchanged.",
+    "R13: micrometer structure p42, contextual inspection p43–47. R14 diameter measurements and application 2.3 remain NOT_STARTED."
   ]
 }

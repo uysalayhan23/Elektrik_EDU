@@ -1,0 +1,121 @@
+{
+  "baseHead": "2eac9a1b0e90a92262e308c8a4d9e971bcc715e9",
+  "baseTree": "9011a05ae38ac71d853e420df490eec707091a48",
+  "paths": {
+    "app/r13/content.js": "ba44a699f4c80c5923afc29a35daf9528df73294",
+    "app/r13/model.js": "44febe73f5895111605a4f18d7a8a99fceb91f0d",
+    "app/r13/runtime.js": "56c211488b0f991c435c180f3f65cd154607c48a",
+    "app/r13/lesson.html": "fa6434697e47858590030b0a2d082a8174bb528c",
+    "docs/edu-recovery/catalog.json": "ac78b94a7606cc55b37bfb12e404bf79ab9b2b4c",
+    "app/catalog-data.js": "4c041f5d461b97c146c5bb2aae9fc42100c5c411",
+    "index.html": "9d463f36d532672389a6942f1afd3e868a08d0a0"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      42
+    ],
+    "contextPages": [
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "imagesInspected": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "page47Image": "NOT_AVAILABLE",
+    "editionHash": "NOT_VERIFIED",
+    "figure": "2.9",
+    "bridge": "2.3.2 same page, pitch 0.5mm and 50 divisions",
+    "originalImagesRepublished": false,
+    "nextTopicNotes": [
+      "p43 text includes stray eighth line but worked example uses sixth line 0.56mm",
+      "p46 table third heading says laser meter though practice concerns enamelled and bare wire",
+      "p45–46 application 2.3 40min 12 steps; not implemented R13"
+    ]
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 11,
+    "unitAssessments": 1,
+    "teacherSegments": 120,
+    "lessonQuestions": 92,
+    "newTeacherSegments": 12,
+    "newQuestions": 12,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "parts": 9,
+    "views": 3,
+    "types": 2,
+    "mechanicalRangeMm": [
+      0,
+      25
+    ],
+    "pitchMm": 0.5,
+    "divisions": 50,
+    "resolutionMm": 0.01,
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "meshStates": 24,
+    "triangleRange": [
+      12236,
+      30246
+    ]
+  },
+  "checks": {
+    "kinematicsPositions": 2501,
+    "initialMechanismPredicates": 6,
+    "finalMeshStates": 24,
+    "geometryPredicates": {
+      "ratchetMarker": true,
+      "views": true,
+      "highlight": true
+    },
+    "mockDomPredicates": {
+      "initial": true,
+      "turn": true,
+      "division": true,
+      "contact": true,
+      "ratchet": true,
+      "lock": true,
+      "close": true,
+      "offset": true,
+      "zero": true,
+      "cut": true,
+      "cue": true,
+      "screw": true,
+      "ids": true
+    },
+    "catalogIntegrationPredicates": 8,
+    "uniqueHtmlIds": 57,
+    "scope": "V8 geometry, model and limited mocked DOM with stub renderer; not real browser/GPU/audio"
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Representative 0–25 mm external micrometer model, not manufacturer dimensions, photorealism or measured accuracy.",
+    "Helical thread scaled to pitch; simplified profile, no real force, clutch torque, wear, calibration or collision simulation. Contact limit ideal; click count represents extra commanded divisions, not physical ratchet sounds.",
+    "Digital offset only, analog helper ideal; no true calibration. R14 diameter exercises and enamel practice not implemented.",
+    "Actual WebGL and natural speech acceptance pending; page 47 image unavailable, text heading verified."
+  ]
+}
