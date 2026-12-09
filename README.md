@@ -19,3 +19,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R11 — Metre Ölçümleri
 [Metre ölçümleri](app/r11/lesson.html) · [Kanıt](docs/edu-recovery/R11_EVIDENCE.json). Dört 3D eğitim aracı, ortak CGI, Uygulama 2.1, 12 yeni anlatım ve 12 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R12 — Kumpasla Ölçümler
+[Kumpas laboratuvarı](app/r12/lesson.html) · [Kanıt](docs/edu-recovery/R12_EVIDENCE.json). 4 ölçüm türü, 4 analog çözünürlük, dijital sıfır, 17 numune, 12 öğretmen anlatımı ve 14 soru. Gerçek görsel ve ses kabulü bekliyor.

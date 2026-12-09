@@ -1,0 +1,138 @@
+{
+  "baseHead": "1f7f89f4410ed2b31e283606583789d177a8ce90",
+  "baseTree": "a0a148f8977d51b66cb43f3b7b4d4343e4fdad41",
+  "paths": {
+    "app/r12/content.js": "f002940bbef8ee9a06baa3cdd3bee043a8eec66e",
+    "app/r12/model.js": "ca34b8023ad5546e0f54166bcd55616799bd135d",
+    "app/r12/runtime.js": "26ab7cac60c49abd7bd731f14dac951f4783875b",
+    "app/r12/lesson.html": "d8a1a6b98e0ae3d462b62cd01393949908f1c61e",
+    "docs/edu-recovery/catalog.json": "d2c9512990cced3fdeab93dc99bdcc6325a83df1",
+    "app/catalog-data.js": "346c93e527432f8284c6ce5790a95a813f5a33bd",
+    "index.html": "3d4604c88398c371cbf7794ba216b6317bf8bee6"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "imagesInspected": [
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "nextHeadingPage": 42,
+    "editionHash": "NOT_VERIFIED",
+    "figures": [
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8"
+    ],
+    "example": {
+      "main": 17,
+      "k": 8,
+      "q": 0.01,
+      "result": 17.08
+    },
+    "practice": "2.2",
+    "minutes": 40,
+    "steps": 9,
+    "table": "2.2",
+    "qrRubric": "NOT_RETRIEVED",
+    "originalImagesRepublished": false
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 10,
+    "unitAssessments": 1,
+    "teacherSegments": 108,
+    "lessonQuestions": 80,
+    "newTeacherSegments": 12,
+    "newQuestions": 14,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "measurementModes": [
+      "outer",
+      "inner",
+      "length",
+      "depth"
+    ],
+    "analogResolutions": [
+      0.1,
+      0.05,
+      0.02,
+      0.01
+    ],
+    "digitalResolution": 0.01,
+    "samples": 17,
+    "bookCategorySamples": 15,
+    "supplementalInnerSamples": 2,
+    "maxRecordsPerSample": 3,
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "finalMeshStates": 16,
+    "finalTriangleRange": [
+      6340,
+      7254
+    ]
+  },
+  "checks": {
+    "vernierFractionPositions": 180,
+    "initialMathPredicates": 5,
+    "finalMeshStates": 16,
+    "uniqueHtmlIds": 69,
+    "initialRuntimePredicates": 9,
+    "catalogIntegrationPredicates": 8,
+    "mockDomPredicates": {
+      "example": true,
+      "uniqueIds": true,
+      "zeroCorrection": true,
+      "closed": true,
+      "digitalTare": true,
+      "digitalContact": true,
+      "lock": true,
+      "record": true,
+      "invalidContact": true,
+      "depth": true,
+      "hide": true,
+      "guess": true,
+      "clear": true
+    },
+    "scope": "V8 source/geometry/math and limited mocked DOM with stub renderer; actual browser, GPU and audio not exercised",
+    "repairs": [
+      "Separate duplicate pitch ID before delivery",
+      "Replace bulky tick boxes with planar etched mesh marks",
+      "Add geometry-bound seven-segment digital display",
+      "Cancel motion on mechanical interaction and throttle animation rendering"
+    ]
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Representative caliper and specimens; not verified photorealistic or calibrated. Educational 200 mm beam and 0–100 mm movement with direct long vernier for 0.01 mm; commercial scale designs vary.",
+    "Ideal contact, fixed zero offset and quantization only; no actual uncertainty, force, wear, thermal or collision physics. Miscontact is indicated and disallowed for recording.",
+    "17 specimen dimensions invented for labeled practice, not manufacturer data. Repetition spread is modeled, not empirical.",
+    "Local Turkish speech fallback only; actual listening and word timing absent. Records in page memory only.",
+    "QR rubric unavailable; no automatic real-world grade."
+  ]
+}
