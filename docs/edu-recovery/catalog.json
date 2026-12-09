@@ -6,7 +6,7 @@
     11,
     12
   ],
-  "sourceState": "PARTIAL_INDEX_RIGHTS_BLOCKED",
+  "sourceState": "46_IDENTIFIED_PDF_RIGHTS_BLOCKED_PARTIAL_INDEX",
   "archives": [
     {
       "name": "10 (Elektrik Elektronik Teknolojisi).zip",
@@ -22,7 +22,9 @@
       "sha256": "7f258a63cd6a4facb2618da23b5dc116107209f3a26c735e44cf7b4de0e181c6",
       "recovered": 15,
       "complete": false,
-      "truncatedEntry": "SOĞUTUCULAR VE KLİMALAR-11"
+      "truncatedEntry": "SOĞUTUCULAR VE KLİMALAR-11",
+      "replacementBookId": "book-7e5532d85d37",
+      "replacementStatus": "SEPARATE_PDF_VERIFIED"
     },
     {
       "name": "11-12 (Elektrik Elektronik Teknolojisi).zip",
@@ -30,7 +32,9 @@
       "sha256": "53d3b4da6738f6063182821507fb70243c095fd560d27b95c2137491958feae8",
       "recovered": 16,
       "complete": false,
-      "truncatedEntry": "AYDINLATMADA GÜVENLİK VE VERİM 11-12"
+      "truncatedEntry": "AYDINLATMADA GÜVENLİK VE VERİM 11-12",
+      "replacementBookId": "book-7717fc426c65",
+      "replacementStatus": "SEPARATE_PDF_VERIFIED"
     },
     {
       "name": "12 (Elektrik Elektronik Teknolojisi).zip",
@@ -59,9 +63,12 @@
       "publisher": "Millî Eğitim Bakanlığı",
       "url": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/EET2024SK1117.pdf",
       "archiveEntry": "SOĞUTUCULAR VE KLİMALAR-11",
-      "archiveStatus": "TRUNCATED_ORIGINAL_NOT_VERIFIED",
+      "archiveStatus": "SEPARATE_UPLOAD_VERIFIED",
       "repositoryCopy": false,
-      "rights": "REDISTRIBUTION_NOT_VERIFIED"
+      "rights": "RESTRICTIVE_NOTICE",
+      "bookId": "book-7e5532d85d37",
+      "sha256": "7e5532d85d37cc3e51310482654d28e9f03ec8674fb2c7cb67414ea5130127e5",
+      "pages": 150
     },
     {
       "title": "Aydınlatmada Güvenlik ve Verim 11–12",
@@ -73,9 +80,12 @@
       "publisher": "Millî Eğitim Bakanlığı",
       "url": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/AYDINLATMADA%20G%C3%9CVENL%C4%B0K%20VE%20VER%C4%B0M%2011-12%20%28Elektrik%20Elektronik%20Teknolojisi%29.pdf",
       "archiveEntry": "AYDINLATMADA GÜVENLİK VE VERİM 11-12",
-      "archiveStatus": "TRUNCATED_ORIGINAL_NOT_VERIFIED",
+      "archiveStatus": "SEPARATE_UPLOAD_VERIFIED",
       "repositoryCopy": false,
-      "rights": "RESTRICTIVE_NOTICE"
+      "rights": "RESTRICTIVE_NOTICE",
+      "bookId": "book-7717fc426c65",
+      "sha256": "7717fc426c65738d08843586e0bacfe919cbf5f26173483784755cc53671c4a7",
+      "pages": 178
     }
   ],
   "books": [
@@ -1106,6 +1116,65 @@
       },
       "indexStatus": "NOT_STARTED",
       "gradePlacementStatus": "PROVISIONAL_SOURCE_GROUP"
+    },
+    {
+      "id": "book-7e5532d85d37",
+      "title": "Soğutucular ve Klimalar",
+      "grade": 11,
+      "applicableGrades": [
+        11
+      ],
+      "sourceGroup": "11",
+      "isbn": "978-975-11-6907-5",
+      "publisher": "Millî Eğitim Bakanlığı",
+      "pages": 150,
+      "bytes": 16040666,
+      "sha256": "7e5532d85d37cc3e51310482654d28e9f03ec8674fb2c7cb67414ea5130127e5",
+      "originalFilename": "SOĞUTUCULAR VE KLİMALAR-11 (Elektrik Elektronik Teknolojisi).pdf",
+      "sourceAccess": "USER_UPLOAD_BYTES_VERIFIED_2026-12-09",
+      "familyId": "sogutucular-ve-klimalar",
+      "familyMapping": "PROVISIONAL_PER_BOOK",
+      "archiveStatus": "ARCHIVE_BLOCKED",
+      "rights": "RESTRICTIVE_NOTICE",
+      "rightsPdfPage": 4,
+      "publisherReference": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/EET2024SK1117.pdf",
+      "cover": {
+        "pdfPage": 1,
+        "status": "RIGHTS_BLOCKED",
+        "layout": "WRAPAROUND_FRONT_RIGHT"
+      },
+      "indexStatus": "UNIT_AND_MAIN_SECTION_INDEXED",
+      "gradePlacementStatus": "COVER_AND_TITLE_CONFIRMED"
+    },
+    {
+      "id": "book-7717fc426c65",
+      "title": "Aydınlatmada Güvenlik ve Verim",
+      "grade": 11,
+      "applicableGrades": [
+        11,
+        12
+      ],
+      "sourceGroup": "11-12",
+      "isbn": "978-975-11-8803-8",
+      "publisher": "Millî Eğitim Bakanlığı",
+      "pages": 178,
+      "bytes": 27660065,
+      "sha256": "7717fc426c65738d08843586e0bacfe919cbf5f26173483784755cc53671c4a7",
+      "originalFilename": "AYDINLATMADA GÜVENLİK VE VERİM 11-12 (Elektrik Elektronik Teknolojisi).pdf",
+      "sourceAccess": "USER_UPLOAD_BYTES_VERIFIED_2026-12-09",
+      "familyId": "aydinlatmada-guvenlik-ve-verim",
+      "familyMapping": "PROVISIONAL_PER_BOOK",
+      "archiveStatus": "ARCHIVE_BLOCKED",
+      "rights": "RESTRICTIVE_NOTICE",
+      "rightsPdfPage": 4,
+      "publisherReference": "https://meslek.meb.gov.tr/upload/dersmateryali/pdf/AYDINLATMADA%20G%C3%9CVENL%C4%B0K%20VE%20VER%C4%B0M%2011-12%20%28Elektrik%20Elektronik%20Teknolojisi%29.pdf",
+      "cover": {
+        "pdfPage": 1,
+        "status": "RIGHTS_BLOCKED",
+        "layout": "WRAPAROUND_FRONT_RIGHT"
+      },
+      "indexStatus": "UNIT_AND_MAIN_SECTION_INDEXED",
+      "gradePlacementStatus": "COVER_AND_TITLE_CONFIRMED"
     }
   ],
   "topics": [
@@ -1318,12 +1387,216 @@
         "title": "Lehimleme ve Baskı Devre Uygulamaları",
         "page": 274
       }
+    ],
+    "book-7e5532d85d37": [
+      {
+        "order": 1,
+        "title": "Elektrik Kumanda Devreleri",
+        "page": 16,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Kumanda Devre Elemanları",
+            "page": 18
+          },
+          {
+            "order": 2,
+            "title": "Asenkron Motor Kumanda Devreleri",
+            "page": 49
+          },
+          {
+            "order": 3,
+            "title": "İnvertörler",
+            "page": 74
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "title": "Soğutucu Cihazlar",
+        "page": 84,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Soğutma Kavramı, Soğutma Sistemi ve Soğutucuların Kurulumu",
+            "page": 86
+          },
+          {
+            "order": 2,
+            "title": "Soğutucuların Kurulum Sonrası Testleri",
+            "page": 102
+          },
+          {
+            "order": 3,
+            "title": "Soğutucuların Bakım ve Onarımı",
+            "page": 105
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "title": "Klimalar",
+        "page": 116,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Klima Tanımı ve Kapasite Seçimi",
+            "page": 118
+          },
+          {
+            "order": 2,
+            "title": "Klima Çeşitleri ve Klimaların Montajı",
+            "page": 121
+          },
+          {
+            "order": 3,
+            "title": "Klimaların Yapıları, Çalışması ve Kullanılan Parçalar",
+            "page": 129
+          },
+          {
+            "order": 4,
+            "title": "Klimaların Kurulum Sonrası Testleri",
+            "page": 134
+          },
+          {
+            "order": 5,
+            "title": "Klimaların Bakım ve Onarımı",
+            "page": 137
+          }
+        ]
+      }
+    ],
+    "book-7717fc426c65": [
+      {
+        "order": 1,
+        "title": "Aydınlatma Donanımında Standartlar ve Yönetmelikler",
+        "page": 16,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Elektromanyetik Uyumluluk Yönergesi (EMC)",
+            "page": 18
+          },
+          {
+            "order": 2,
+            "title": "Alçak Gerilim Yönergesi (LVD)",
+            "page": 34
+          },
+          {
+            "order": 3,
+            "title": "Eko Tasarım ve Enerji Etiketlemesi Yönergesi",
+            "page": 42
+          },
+          {
+            "order": 4,
+            "title": "Aydınlatma Donanımında CE İşaretlemesi",
+            "page": 46
+          },
+          {
+            "order": 5,
+            "title": "TSE İşaretlemesi",
+            "page": 50
+          },
+          {
+            "order": 6,
+            "title": "Akredite Laboratuvar",
+            "page": 54
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "title": "Aydınlatma Uygulamalarında Verimlilik",
+        "page": 60,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Aydınlatma Sistemlerinde Enerji Verimliliği",
+            "page": 62
+          },
+          {
+            "order": 2,
+            "title": "Aydınlatma Donanımında Enerji Etiketlemesi",
+            "page": 78
+          },
+          {
+            "order": 3,
+            "title": "Aydınlatma Verimliliği İçin Gün Işığının Kullanımı",
+            "page": 82
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "title": "Aydınlatma Ürünlerinde Güvenlik ve Bakım",
+        "page": 90,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Bakım Çeşitleri",
+            "page": 92
+          },
+          {
+            "order": 2,
+            "title": "Aydınlatma Ürünlerine Ait Montaj ve Kullanım Kılavuzu",
+            "page": 95
+          },
+          {
+            "order": 3,
+            "title": "Armatürün Bağlantı Kontrolleri",
+            "page": 107
+          },
+          {
+            "order": 4,
+            "title": "Kablolarda Güvenlik",
+            "page": 114
+          },
+          {
+            "order": 5,
+            "title": "Armatürlerin Topraklama Bağlantıları",
+            "page": 117
+          },
+          {
+            "order": 6,
+            "title": "Gerilim ve Akım Kontrolü",
+            "page": 123
+          },
+          {
+            "order": 7,
+            "title": "Aydınlatma Sistemlerinde Bakım ve Onarım",
+            "page": 143
+          },
+          {
+            "order": 8,
+            "title": "Kayıt Saklama Planı",
+            "page": 154
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "title": "Aydınlatma Donanımının Atık Yönetimi",
+        "page": 158,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Aydınlatmada Atık Yönetiminin Önemi",
+            "page": 160
+          },
+          {
+            "order": 2,
+            "title": "Atık Yönetim Süreci",
+            "page": 170
+          }
+        ]
+      }
     ]
   },
   "notes": [
     "44 unique CRC/size-verified PDF streams; two archives lack central directory. Later entries unknown.",
     "Restrictive rights notices in front matter of all 44 PDFs; public repo contains identity metadata only, not PDF or cover bytes.",
     "Provisional family IDs are not confirmed curriculum equivalence. 12 folder books have 11–12 cover labels; placement review remains.",
-    "Only unit 1 subheading index and eight unit starts of first book are recorded here. Other book contents not indexed."
+    "Only unit 1 subheading index and eight unit starts of first book are recorded here. Other book contents not indexed.",
+    "2026-12-09: two separately uploaded PDFs verified by direct byte SHA256 and PDF parser (not repaired, not encrypted); both original archive entries identified. Original ZIPs remain truncated; later entries unknown. 46 known books, 12870 pages, 1359447833 bytes. Seven units and 30 main sections indexed from source pages; no redistribution right established on PDF page 4. Publisher links are preserved, no public PDF/cover bytes uploaded."
   ]
 }

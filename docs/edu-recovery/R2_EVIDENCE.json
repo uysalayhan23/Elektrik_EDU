@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "baseHead": "4f300615f80e01ab718619dfa09603c9c5d8c9cc",
+  "baseTree": "215b5302f8cb3bad9d4778382ea4ed33711a401b",
+  "sourceCatalogBlob": "d8dc16638ee1ce5fbe7bd14d160951f18adb6bc2",
+  "books": 46,
+  "knownPages": 12870,
+  "knownBytes": 1359447833,
+  "separatePdfChecks": [
+    {
+      "id": "book-7e5532d85d37",
+      "pages": 150,
+      "bytes": 16040666,
+      "sha256": "7e5532d85d37cc3e51310482654d28e9f03ec8674fb2c7cb67414ea5130127e5",
+      "parser": "OPEN_NOT_REPAIRED",
+      "publicArchive": "ARCHIVE_BLOCKED"
+    },
+    {
+      "id": "book-7717fc426c65",
+      "pages": 178,
+      "bytes": 27660065,
+      "sha256": "7717fc426c65738d08843586e0bacfe919cbf5f26173483784755cc53671c4a7",
+      "parser": "OPEN_NOT_REPAIRED",
+      "publicArchive": "ARCHIVE_BLOCKED"
+    }
+  ],
+  "unitCountAdded": 7,
+  "mainSectionCountAdded": 30,
+  "productFiles": {
+    "index.html": "bcc5ed11c09e240f7ad021fe9ba701c5fcea09a1",
+    "app/catalog-data.js": "19caa5802fa37f0d6be347608dab3bc04f543140",
+    "app/lessons/edu9-tee-1-1-1.html": "a1883f459940334856609728351c1f7d6f6d695d"
+  },
+  "checks": [
+    {
+      "name": "46 unique book identities",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "shared lighting both grades",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "cooling only 11",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "Turkish query",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "local Turkish selection",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "no remote voice fallback",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "cue rewind restores initial",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "cue final safe state",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    },
+    {
+      "name": "original model preserved",
+      "status": "PASS",
+      "scope": "V8 data/function/source check"
+    }
+  ],
+  "acceptance": {
+    "browser": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "nativeSpeech": "NOT_RUN",
+    "offlineDevice": "NOT_RUN",
+    "audioFiles": 0,
+    "topic": "IN_PROGRESS"
+  },
+  "notes": "R1 original sources and records untouched. Local SpeechSynthesis implementation is not a verified native audio delivery."
+}
