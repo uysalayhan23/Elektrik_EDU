@@ -1440,7 +1440,30 @@
       {
         "order": 1,
         "title": "Atölye ve İş Güvenliği Kuralları",
-        "page": 16
+        "page": 16,
+        "assessment": {
+          "id": "edu9-tee-u1-assessment",
+          "title": "Ölçme ve Değerlendirme",
+          "pageStart": 30,
+          "pageEnd": 31,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/r10/lesson.html",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              30,
+              31
+            ],
+            "nextUnitPage": 32,
+            "imagesInspected": [
+              30,
+              31,
+              32
+            ],
+            "editionHash": "NOT_VERIFIED",
+            "note": "Page 31 direct backing render returned 306 pages, text index 308; original catalog 309 pages, no identity assertion. Original questions/figures not republished."
+          }
+        }
       },
       {
         "order": 2,
@@ -1694,6 +1717,7 @@
     "R6: 1.1.5 s.24 verified; next heading s.25. Six first aid stages and mock 112 information exercise. No original figures republished.",
     "R7: 1.1.6 page 25 verified; next heading 1.2 and 1.2.1 on page 26 text. Ten safety conditions, four ordered dry-mock extinguisher stages, friendly Turkish narration. Candidate linked.",
     "R8: page 26 text and rendered image obtained; 1.2 introductory section and 1.2.1 covered, 1.2.2 reserved. Original seven Table 1.3 values retained, chart and arithmetic are derived teaching aids.",
-    "R9: 1.2.2 s.26–29, eight PPE groups and application 1.1. Page 30 begins unit assessment. R9 candidate linked; original scoring rubric pending."
+    "R9: 1.2.2 s.26–29, eight PPE groups and application 1.1. Page 30 begins unit assessment. R9 candidate linked; original scoring rubric pending.",
+    "R10: unit 1 assessment separate from eight topics, s.30–31; A tree, B grid, C case and Ç multiple choice."
   ]
 }

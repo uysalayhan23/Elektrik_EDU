@@ -1,0 +1,75 @@
+{
+  "baseHead": "1a50de4949cd16c45d2aef29829a8cfa30cb3153",
+  "baseTree": "edb45b840d8f02680e128d6482ef9b2ec7067feb",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      30,
+      31
+    ],
+    "nextUnitPage": 32,
+    "imagesInspected": [
+      30,
+      31,
+      32
+    ],
+    "sourcePageCounts": {
+      "textIndex": 308,
+      "directRender": 306,
+      "catalogOriginal": 309
+    },
+    "editionHash": "NOT_VERIFIED",
+    "originalQuestionsOrFiguresRepublished": false,
+    "originalQrRubric": "NOT_RETRIEVED"
+  },
+  "product": {
+    "paths": {
+      "app/r10/content.js": "5f666d97708c965ea489c956570ec788128e3046",
+      "app/r10/runtime.js": "a4b1bdcacb75f88e3c50db781bd3e05fdf575975",
+      "app/r10/lesson.html": "6bbbfec57e0dc9615a6e06e86a7dc91e77a5e7ae",
+      "docs/edu-recovery/catalog.json": "c3474fb5a359623b2b4785c8ddfd5fe7ad476847",
+      "app/catalog-data.js": "6d8e2a06d5edf797929f93ad680c3ce60e8868b3",
+      "index.html": "76b3f594044e5e22f0c6d4a639d4b62b4a5314e3"
+    },
+    "books": 46,
+    "knownPages": 12870,
+    "knownPdfBytes": 1359447833,
+    "lessonCandidates": 8,
+    "unitAssessmentCandidates": 1,
+    "teacherSegments": 84,
+    "newTeacherSegments": 6,
+    "priorLessonQuestions": 54,
+    "newObjectiveBankItems": 18,
+    "newOpenEndedQuestions": 4,
+    "treeNodes": 7,
+    "treeExits": 8,
+    "gridCards": 12,
+    "gridQuestions": 5,
+    "caseQuestions": 4,
+    "mcQuestions": 6,
+    "scoredTasksPerAttempt": 14,
+    "reused3D": "app/r7/scene.js",
+    "caseGeometryConditions": 4
+  },
+  "checks": {
+    "pass": 21,
+    "scope": "11 initial logic/source predicates and 10 final integration/parse/geometry predicates, including 8 reachable exits, exact grid set comparison and all four geometry changes. Content cardinality gate separately passed.",
+    "repair": "Grid selection retained per question on revisit; score invalidated on edit; voice preference and previous/next controls added."
+  },
+  "acceptance": {
+    "fileUrlBrowser": "NOT_RUN",
+    "webglVisual": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "assessment": "IN_PROGRESS",
+    "pdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "limitations": [
+    "Assessment responses in current page memory only; no persistent student record.",
+    "Open-ended self-comparison, not automatic grading.",
+    "No actual browser or visual execution; geometry reuse tested in V8 only.",
+    "Unit assessment count is separate from eight topic candidates.",
+    "Original QR rubric remains unavailable; not recreated."
+  ]
+}
