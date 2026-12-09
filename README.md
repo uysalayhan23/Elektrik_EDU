@@ -37,3 +37,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R17 — Dijital Takometreyle Devir Ölçümleri
 [Ölçüm atölyesi](app/r17/lesson.html) · [Kanıt](docs/edu-recovery/R17_EVIDENCE.json). R16 CGI/model yeniden kullanımı, güvenli sanal iş akışı, iki pencere, beş senaryo, ayrı hafıza/kayıt, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R18 — Desibelmetre Ölçümleri
+[Desibelmetre laboratuvarı](app/r18/lesson.html) · [Kanıt](docs/edu-recovery/R18_EVIDENCE.json). 3D cihaz, mikrofon diyaframı, ideal A/Z ve FAST/SLOW, üç ölçüm noktası, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.

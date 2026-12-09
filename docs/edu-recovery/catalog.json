@@ -1738,9 +1738,26 @@
       ],
       "pageStart": 51,
       "pageEnd": 51,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-5-2"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r18/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          51
+        ],
+        "imagesInspected": [
+          51,
+          52
+        ],
+        "nextHeadingPage": 52,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "2.6, figure 2.18, eleven steps and Sıra Sizde. Sound pressure, RMS, A/Z, analytic envelope F/S and distance are supplemental. No source numerical measurements. Next 2.7 p52. Original figures not republished."
+      }
     },
     {
       "id": "edu9-tee-2-7",
@@ -2077,6 +2094,7 @@
     "R14: actual p42–46 inspected, §22 contextual enrichment, 2.3.2 candidate linked; no other topic changed.",
     "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment.",
     "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent.",
-    "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused."
+    "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused.",
+    "R18: actual s.51–52 inspected; 2.6 linked; silent acoustic model, 3D meter and microphone, F/S graph and measurement records."
   ]
 }

@@ -1,0 +1,124 @@
+{
+  "baseHead": "b015c7f18c7617a3312b0713134893a26d3d2ba2",
+  "baseTree": "f8216d0dce05a7df2cd41b7941af4b199265afe0",
+  "paths": {
+    "app/r18/content.js": "06e634f430f88e7cce846248f9676fe4cb5670ef",
+    "app/r18/model.js": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+    "app/r18/runtime.js": "2d8246366a0d8c2607b90f4eafed8ec79ed9a10c",
+    "app/r18/lesson.html": "738c1869dee1ca4aa576406616bfb966cc19da8a",
+    "docs/edu-recovery/catalog.json": "474afc867daca736539228b895a7ba90511959da",
+    "app/catalog-data.js": "f61f4d4226c564371b87622ca7490a6e6caad70f",
+    "index.html": "8b4ed3a6c38ca72eef5e07fdc88cb397ccfd294a"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      51
+    ],
+    "imagesInspected": [
+      51,
+      52
+    ],
+    "figure": "2.18",
+    "steps": 11,
+    "practice": "Sıra Sizde",
+    "nextHeading": "2.7 p52",
+    "editionHash": "NOT_VERIFIED",
+    "originalImagesRepublished": false,
+    "technicalSupplements": [
+      "https://www.osha.gov/otm/section-3-health-hazards/chapter-5",
+      "https://www.sciencedirect.com/science/article/pii/S0263226825020792"
+    ],
+    "scope": "Source device, controls, procedure and practice; RMS, pressure level, A/Z, F/S exponential envelope and free field distance are original supplemental teaching."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 16,
+    "unitAssessments": 1,
+    "teacherSegments": 190,
+    "lessonQuestions": 172,
+    "newTeacherSegments": 14,
+    "newQuestions": 16,
+    "writtenSections": 8,
+    "newPracticeOpenEnded": 3,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "scenes": [
+      "meter and separated cover",
+      "microphone diaphragm",
+      "source and distance"
+    ],
+    "referencePa": 0.00002,
+    "frequenciesHz": [
+      100,
+      250,
+      1000,
+      4000
+    ],
+    "distancesM": [
+      1,
+      2,
+      4
+    ],
+    "weightings": [
+      "A",
+      "ideal Z"
+    ],
+    "tauSeconds": {
+      "F": 0.125,
+      "S": 1
+    },
+    "burst": {
+      "start": 1,
+      "end": 1.25,
+      "incrementDb": 20
+    },
+    "record": "session only; keyed by distance, frequency, level and weightings",
+    "peakExample": {
+      "baselineDb": 60,
+      "frequencyHz": 1000,
+      "fast": 79.37541106500294,
+      "slow": 73.59825406413734
+    }
+  },
+  "pedagogy22": {
+    "contextBridge": "R17 RPM > acoustic pressure > R19 temperature",
+    "sourceVsSupplement": true,
+    "formulaSymbolsUnitsAssumptions": true,
+    "predictObserveExplain": true,
+    "studentAcceptance": "NOT_RUN"
+  },
+  "checks": {
+    "initialModelPredicates": 10,
+    "initialMeshStates": 12,
+    "finalModelCases": 576,
+    "finalMeshStates": 36,
+    "mockDomPredicates": 19,
+    "catalogIntegration": 8,
+    "uniqueHtmlIds": 63,
+    "scope": "V8 arithmetic and finite mesh/normal checks; limited mocked DOM, canvas/renderer and RAF. No native GPU or speech acceptance."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Single tone and ideal free-field 1/r, no reverberation, noise floor, source direction response, calibration, real device dynamic range or acoustic field solver. A formula applied to single-tone RMS; F/S cycle-averaged power envelope, not sampled waveform filter, Leq or instantaneous peak.",
+    "Diaphragm displacement exaggerated and frequency visually slowed by 1000; rings illustrative not physical wavelength or propagation phase. No real sound stimulus or microphone access; optional teacher speech separate.",
+    "Initial prehistory steady, time seek recomputes model extrema, no actual measurement. Records in page memory. No exposure compliance conclusion or legal limit. No actual audio/visual/student acceptance."
+  ]
+}
