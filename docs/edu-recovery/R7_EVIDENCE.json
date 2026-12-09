@@ -1,0 +1,66 @@
+{
+  "baseHead": "2383f9b6626c8779218fffadeff91840dbfe5f24",
+  "baseTree": "cca2c04ae8c0789806a92879b43080abf2703764",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      25
+    ],
+    "nextHeading": 26,
+    "figuresInspected": [
+      "1.6",
+      "1.7"
+    ],
+    "nextPageTextInspected": true,
+    "nextPageImage": "UNAVAILABLE",
+    "accessiblePdfPages": 308,
+    "catalogOriginalPages": 309,
+    "editionHash": "NOT_VERIFIED",
+    "figuresRepublished": false
+  },
+  "supplement": {
+    "url": "https://hazirim.gov.tr/tr/afetler/yangin",
+    "scope": "AFAD fire preparedness, evacuation and trained extinguisher use; separately labeled from textbook",
+    "reviewDate": "2026-12-09"
+  },
+  "product": {
+    "paths": {
+      "app/r7/content.js": "4041bfecaadb0cc426a0d1442c5c3caab3850d20",
+      "app/r7/scene.js": "adea608114de68f335f7bda052593e4a24f56e61",
+      "app/r7/runtime.js": "04f180f4ce0ed0d78ad4a4323d2681370f796b4b",
+      "app/r7/lesson.html": "104ae75b6bab783a250e54e067c032c4e05101c0",
+      "docs/edu-recovery/catalog.json": "848288e272db54513f806a38caaf1f4443c43a25",
+      "app/catalog-data.js": "80e7df4164b95c2923c165e6f634d48079048393",
+      "index.html": "ad86f7ef47c99902c18b52e258c43784859d4a3e"
+    },
+    "books": 46,
+    "knownPages": 12870,
+    "knownPdfBytes": 1359447833,
+    "lessonCandidates": 6,
+    "teacherSegments": 52,
+    "quizQuestions": 33,
+    "newTeacherSegments": 11,
+    "newQuestions": 8,
+    "independentRoomConditions": 10,
+    "animatedDryMockStages": 4,
+    "sequenceExercise": 1
+  },
+  "checks": {
+    "pass": 19,
+    "scope": "4 geometry checks (including all ten independent mesh changes), 11 runtime function/parse/source-contract checks, 4 catalog/dashboard integration checks; no native browser run"
+  },
+  "acceptance": {
+    "fileUrlBrowser": "NOT_RUN",
+    "webglVisual": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "topic": "IN_PROGRESS",
+    "pdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "limitations": [
+    "Dry educational geometry, no pressure, substance discharge, fire or actual safety assessment.",
+    "The four textbook stages are preserved for recognition; actual training remains under qualified supervision.",
+    "Segment-level scene association only; word timing and actual listening pending."
+  ]
+}

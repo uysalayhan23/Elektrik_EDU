@@ -1353,8 +1353,19 @@
       "prerequisites": [
         "edu9-tee-1-1-5"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional"
+      "status": "IN_PROGRESS",
+      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
+      "candidatePath": "app/r7/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          25
+        ],
+        "nextHeadingPage": 26,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Page 25 text and figures 1.6/1.7 inspected; page 26 text confirms next heading, image unavailable. Original 309-page identity retained. Original images not republished; AFAD supplement distinguished."
+      }
     },
     {
       "id": "edu9-tee-1-2-1",
@@ -1655,6 +1666,7 @@
     "R3: s.18–19 text and page illustrations directly inspected in accessible 308-page edition; original 309-page catalog identity unchanged. Two candidate lessons; native browser and audio acceptance pending.",
     "R4: page 20 continues 1.1.2; page 21 begins with continuation of 1.1.3. Corrected overlapping source ranges; added R4 candidate links, retained all 46 book identities.",
     "R5: 1.1.4 source boundary confirmed s.21–23, next heading 1.1.5 s.24. Ten risk categories, qualitative AC/DC and safe decisions; candidate linked. No original PDF/cover bytes republished.",
-    "R6: 1.1.5 s.24 verified; next heading s.25. Six first aid stages and mock 112 information exercise. No original figures republished."
+    "R6: 1.1.5 s.24 verified; next heading s.25. Six first aid stages and mock 112 information exercise. No original figures republished.",
+    "R7: 1.1.6 page 25 verified; next heading 1.2 and 1.2.1 on page 26 text. Ten safety conditions, four ordered dry-mock extinguisher stages, friendly Turkish narration. Candidate linked."
   ]
 }
