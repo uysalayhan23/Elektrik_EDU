@@ -1196,7 +1196,7 @@
       "prerequisites": [],
       "status": "IN_PROGRESS",
       "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
-      "candidatePath": "app/r3/lesson.html?lesson=1",
+      "candidatePath": "app/r4/lesson.html?lesson=1",
       "sourceReview": {
         "fileId": "file_00000000742c8210a55159b8fd1008b2",
         "accessedPdfPages": 308,
@@ -1219,19 +1219,22 @@
         2
       ],
       "pageStart": 19,
-      "pageEnd": 19,
+      "pageEnd": 20,
       "prerequisites": [
         "edu9-tee-1-1-1"
       ],
       "status": "IN_PROGRESS",
       "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
-      "candidatePath": "app/r3/lesson.html?lesson=2",
+      "candidatePath": "app/r4/lesson.html?lesson=2",
       "sourceReview": {
         "fileId": "file_00000000742c8210a55159b8fd1008b2",
         "accessedPdfPages": 308,
-        "printedPage": 19,
+        "printedPages": [
+          19,
+          20
+        ],
         "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
-        "note": "Catalog original 309 pages; accessible PDF has 308 pages. No claim of byte identity. Original teaching paraphrase, figure not reproduced."
+        "note": "Accessible edition page content inspected; catalog original 309 pages not byte-matched. Page 20 and page 21 overlap adjacent topics."
       }
     },
     {
@@ -1248,12 +1251,23 @@
         3
       ],
       "pageStart": 20,
-      "pageEnd": 20,
+      "pageEnd": 21,
       "prerequisites": [
         "edu9-tee-1-1-2"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional"
+      "status": "IN_PROGRESS",
+      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
+      "candidatePath": "app/r4/lesson.html?lesson=3",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          20,
+          21
+        ],
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Accessible edition page content inspected; catalog original 309 pages not byte-matched. Page 20 and page 21 overlap adjacent topics."
+      }
     },
     {
       "id": "edu9-tee-1-1-4",
@@ -1614,6 +1628,7 @@
     "Provisional family IDs are not confirmed curriculum equivalence. 12 folder books have 11–12 cover labels; placement review remains.",
     "Only unit 1 subheading index and eight unit starts of first book are recorded here. Other book contents not indexed.",
     "2026-12-09: two separately uploaded PDFs verified by direct byte SHA256 and PDF parser (not repaired, not encrypted); both original archive entries identified. Original ZIPs remain truncated; later entries unknown. 46 known books, 12870 pages, 1359447833 bytes. Seven units and 30 main sections indexed from source pages; no redistribution right established on PDF page 4. Publisher links are preserved, no public PDF/cover bytes uploaded.",
-    "R3: s.18–19 text and page illustrations directly inspected in accessible 308-page edition; original 309-page catalog identity unchanged. Two candidate lessons; native browser and audio acceptance pending."
+    "R3: s.18–19 text and page illustrations directly inspected in accessible 308-page edition; original 309-page catalog identity unchanged. Two candidate lessons; native browser and audio acceptance pending.",
+    "R4: page 20 continues 1.1.2; page 21 begins with continuation of 1.1.3. Corrected overlapping source ranges; added R4 candidate links, retained all 46 book identities."
   ]
 }
