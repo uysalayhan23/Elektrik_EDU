@@ -1,0 +1,122 @@
+{
+  "baseHead": "f5aecbddb99351db4b21769c9e8849d1e247d420",
+  "baseTree": "66a9dc2d9ba82356e3c06c23d8838ba0e76be414",
+  "paths": {
+    "app/r11/content.js": "e893261f7c804e850d459834e2c57ddeadc8d43b",
+    "app/r11/model.js": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "app/r11/runtime.js": "4b8ecbaf9f11b282cb445138488039f16326ad5f",
+    "app/r11/lesson.html": "63c4c5881f6a939a9c8b3ef684009a2fd41feaa0",
+    "docs/edu-recovery/catalog.json": "053c13db03d70e6f751296d30a45bda488e57a89",
+    "app/catalog-data.js": "362eec44a0615176050e340b47abfd0743d0a3b4",
+    "index.html": "323695cbeb40ae3fe9326f3fb47a02a0927f3bf6"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "tocPage": 9,
+    "printedPages": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "nextHeadingPage": 38,
+    "imagesInspected": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "editionHash": "NOT_VERIFIED",
+    "sourceDiscrepancies": [
+      "p33 desimetre versus p32/p9 desibelmetre",
+      "p35 contactless sentence says şerit metre in laser paragraph"
+    ],
+    "practice": "2.1",
+    "minutes": 40,
+    "steps": 19,
+    "table": "2.1",
+    "qrRubric": "NOT_RETRIEVED",
+    "originalImagesRepublished": false
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 9,
+    "unitAssessments": 1,
+    "teacherSegments": 96,
+    "priorLessonQuestions": 54,
+    "lessonQuestions": 66,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "newTeacherSegments": 12,
+    "newQuestions": 12,
+    "preparationOpenEnded": 4,
+    "comparisonOpenEnded": 1,
+    "models": [
+      "30cm steel ruler",
+      "spring tape measure",
+      "laser distance meter",
+      "square"
+    ],
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "meshStates": 16,
+    "triangleRange": [
+      2156,
+      38700
+    ],
+    "practiceTableCells": 6
+  },
+  "checks": {
+    "finalNamed": {
+      "sourceCardinality": true,
+      "offset": true,
+      "alignedTape": true,
+      "alignedLaser": true,
+      "frontReference": true,
+      "angledReference": true,
+      "angledTape": true,
+      "angledRuler": true,
+      "tapeTravel": true,
+      "laserPulse": true,
+      "mesh16": true,
+      "parse": true,
+      "domIds": true,
+      "localScripts": true,
+      "noRequiredNetwork": true,
+      "catalog": true
+    },
+    "finalNamedPass": 16,
+    "meshStates": 16,
+    "priorIntegrationPredicates": 8,
+    "scope": "V8 geometry and math, syntax and source contracts; not real DOM, WebGL shader or browser acceptance"
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_LOCAL_SOURCE_CONTRACT_PASS_BROWSER_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Stylized educational instrument geometry, not certified product or calibration, actual visual quality not verified.",
+    "Ideal light travel, projected ruler reading, angle and reference model; real instrument accuracy and spring force not simulated. Tape housing/scene dimensions are representative.",
+    "Only local voice fallback, no audio files; answers page memory only.",
+    "Unit 2 other topic page ends inferred from TOC, pending actual source inspection.",
+    "Original QR rubric not retrieved; no fabricated grade."
+  ]
+}

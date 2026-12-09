@@ -16,3 +16,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R10 — Birinci öğrenme birimi değerlendirme adayı
 [Ölçme ve Değerlendirme](app/r10/lesson.html) · [Kanıt](docs/edu-recovery/R10_EVIDENCE.json). Sekiz konu adayı, bir ayrı ünite değerlendirmesi, 84 öğretmen anlatımı; 54 önceki konu sorusu ve 18 yeni nesnel banka öğesi + 4 açık uçlu soru. R7 WebGL sahnesi yeniden kullanılır. Gerçek tarayıcı ve ses kabulü bekliyor.
+
+## R11 — Metre Ölçümleri
+[Metre ölçümleri](app/r11/lesson.html) · [Kanıt](docs/edu-recovery/R11_EVIDENCE.json). Dört 3D eğitim aracı, ortak CGI, Uygulama 2.1, 12 yeni anlatım ve 12 soru. Gerçek görsel ve ses kabulü bekliyor.
