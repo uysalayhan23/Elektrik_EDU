@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "baseHead": "fe91616abfe7faeeb812648d12324cbe243e2069",
+  "baseTree": "890611e96da7bd4e4741994c9394bfe1494b64f6",
+  "booksPreserved": 46,
+  "knownPages": 12870,
+  "knownBytes": 1359447833,
+  "sourceReview": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "title": "Temel Elektrik-Elektronik",
+    "pages": [
+      18,
+      19
+    ],
+    "accessiblePdfPages": 308,
+    "catalogOriginalPages": 309,
+    "byteEquality": "NOT_VERIFIED",
+    "illustrationsInspected": true,
+    "sourceFiguresRepublished": false
+  },
+  "product": {
+    "candidatePath": "app/r3/lesson.html",
+    "lessons": [
+      "edu9-tee-1-1-1",
+      "edu9-tee-1-1-2"
+    ],
+    "teacherSegments": [
+      5,
+      6
+    ],
+    "quizQuestions": [
+      2,
+      4
+    ],
+    "rulesScenarios": 4,
+    "renderer": "WebGL triangle meshes, perspective camera, depth test, procedural material shading, animated fan and student",
+    "sourcePaths": {
+      "app/r3/workshop.js": "a93130d37dc15e2aa5f34d86ebfab80a580b72eb",
+      "app/r3/lessons.js": "cebc74c7ea975a7ad5cfc7f12cf73f5e81185ca9",
+      "app/r3/runtime.js": "46ea0d1c284d9cf83703b1a8689741d2b178cfc9",
+      "app/r3/lesson.html": "fccc4b0bed820d28cdb3a0b0a207e551a1438e18",
+      "docs/edu-recovery/catalog.json": "51298d068ce0ef6354ad6ad1340e626351c2a5b1",
+      "app/catalog-data.js": "52d6d27c9137a273ec0f1ad5945dc50ff468adf9",
+      "index.html": "7a1b52fa574d562b6d99cd5fa3105d8bb119b068"
+    }
+  },
+  "checks": {
+    "geometry": [
+      "mesh has complete triangles",
+      "geometry finite",
+      "geometry changes with air/time (combined check, not isolated fan proof)",
+      "hazard geometry increases",
+      "cylinder triangle count",
+      "same-time geometry differs when ventilation toggled"
+    ],
+    "runtime": [
+      "first lesson clear state",
+      "second lesson clear state",
+      "second lesson combined faults",
+      "no teacher blocks preparation",
+      "blocked exit flagged",
+      "local Turkish only",
+      "remote Turkish rejected",
+      "empty voice list",
+      "cue bounds",
+      "quiz answer identity"
+    ],
+    "integration": [
+      "46 books retained",
+      "two R3 candidate links",
+      "original R2 link retained",
+      "snapshot exact catalog identity",
+      "no delivered false claims"
+    ],
+    "sourceContract": [
+      "literal runtime DOM ids resolved",
+      "both lessons have valid cue scenes",
+      "one correct choice per question",
+      "all three scripts referenced"
+    ],
+    "syntax": [
+      "workshop.js",
+      "lessons.js",
+      "runtime.js"
+    ],
+    "scope": "V8 functions, source contracts and JS parse; not actual WebGL execution or DOM events",
+    "pass": 28
+  },
+  "acceptance": {
+    "browser": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "webglRuntime": "NOT_RUN",
+    "nativeSpeech": "NOT_RUN",
+    "audioFiles": 0,
+    "wordCueTiming": "NOT_RUN",
+    "offlineDevice": "NOT_RUN",
+    "topics": "IN_PROGRESS",
+    "publicPdfArchive": "ARCHIVE_BLOCKED"
+  },
+  "notes": "First R2 candidate preserved. Shared renderer and new lessons are linked as explicitly labeled development candidates; no release or completion claim."
+}

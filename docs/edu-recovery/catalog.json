@@ -1195,7 +1195,15 @@
       "pageEnd": 18,
       "prerequisites": [],
       "status": "IN_PROGRESS",
-      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional"
+      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
+      "candidatePath": "app/r3/lesson.html?lesson=1",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPage": 18,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Catalog original 309 pages; accessible PDF has 308 pages. No claim of byte identity. Original teaching paraphrase, figure not reproduced."
+      }
     },
     {
       "id": "edu9-tee-1-1-2",
@@ -1215,8 +1223,16 @@
       "prerequisites": [
         "edu9-tee-1-1-1"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional"
+      "status": "IN_PROGRESS",
+      "sourceIndex": "PDF TOC pages 9–13; unit 1 page 16–31; overlapping page 26 is intentional",
+      "candidatePath": "app/r3/lesson.html?lesson=2",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPage": 19,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Catalog original 309 pages; accessible PDF has 308 pages. No claim of byte identity. Original teaching paraphrase, figure not reproduced."
+      }
     },
     {
       "id": "edu9-tee-1-1-3",
@@ -1597,6 +1613,7 @@
     "Restrictive rights notices in front matter of all 44 PDFs; public repo contains identity metadata only, not PDF or cover bytes.",
     "Provisional family IDs are not confirmed curriculum equivalence. 12 folder books have 11–12 cover labels; placement review remains.",
     "Only unit 1 subheading index and eight unit starts of first book are recorded here. Other book contents not indexed.",
-    "2026-12-09: two separately uploaded PDFs verified by direct byte SHA256 and PDF parser (not repaired, not encrypted); both original archive entries identified. Original ZIPs remain truncated; later entries unknown. 46 known books, 12870 pages, 1359447833 bytes. Seven units and 30 main sections indexed from source pages; no redistribution right established on PDF page 4. Publisher links are preserved, no public PDF/cover bytes uploaded."
+    "2026-12-09: two separately uploaded PDFs verified by direct byte SHA256 and PDF parser (not repaired, not encrypted); both original archive entries identified. Original ZIPs remain truncated; later entries unknown. 46 known books, 12870 pages, 1359447833 bytes. Seven units and 30 main sections indexed from source pages; no redistribution right established on PDF page 4. Publisher links are preserved, no public PDF/cover bytes uploaded.",
+    "R3: s.18–19 text and page illustrations directly inspected in accessible 308-page edition; original 309-page catalog identity unchanged. Two candidate lessons; native browser and audio acceptance pending."
   ]
 }
