@@ -1,0 +1,30 @@
+{
+  "baseHead": "dfe51f6ff8184c264f82c5e3a2f93b019f7fef04",
+  "baseTree": "8f9e785fccb9eb1db36ba7f27a1cc3e1ca3c14f7",
+  "userDecision": "2026-12-09 natural, warm, conversational Turkish; avoid chains of imperatives",
+  "scope": {
+    "lessons": 5,
+    "teacherSegmentsRewritten": 41,
+    "writtenSectionsRewritten": 15,
+    "questionsPreserved": 25,
+    "booksPreserved": 46,
+    "lessonCount": 5
+  },
+  "before": {
+    "app/r4/lessons.js": "0f8cfcf7ef974da26c241a2d093b763f6cfc4c7e",
+    "app/r5/risk-content.js": "5691dd4393ea685bff52921a99943bf70aead7d6",
+    "app/r6/aid-content.js": "9a8ea2b7d5a33118c9af300a1a3fe6fc8f239e2f"
+  },
+  "after": {
+    "app/r4/lessons.js": "9b218b9329c4c6b616834a6dc3281ac8b0ca0c7d",
+    "app/r5/risk-content.js": "7ebb1c1a22148ae04a9c338cafb5b559f87f9d40",
+    "app/r6/aid-content.js": "ed8e726dc28ad911710a7d0cc3f15b06089bbd21"
+  },
+  "checks": {
+    "all41Rewritten": true,
+    "nonTextStructurePreserved": true,
+    "riskCueConsistency": true,
+    "threeScriptsParse": true
+  },
+  "limitations": "Editorial rewrite of teacher cues and selected explanatory sections. Questions, feedback, scene geometry, runtime and source identities not changed. Native speech listening and actual browser acceptance NOT_RUN. No audio files generated."
+}

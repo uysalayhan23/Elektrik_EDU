@@ -13,7 +13,7 @@ window.EDU_R6_LESSON={
     {
       "id": "secure",
       "title": "Güvenliği sağla — dokunma",
-      "script": "Bir arkadaşının elektrik kazası geçirdiğini düşün. İlk düşüncen ona doğru koşmak olabilir. Fakat elektrik tehlikesi sürüyorsa sen de yaralanabilirsin. Güvenli yerde kal, çevredekileri uyar ve hemen yardım iste.",
+      "script": "Bir arkadaşının elektrik kazası geçirdiğini hayal et. Ona hemen yardım etmek istemen çok doğal. Ama elektrik tehlikesi devam ediyorsa sen de yaralanabilirsin. Bu yüzden önce güvenli yerde kalıp çevredekileri uyararak hemen yardım istemek en doğru başlangıç.",
       "why": "İlk yardımın amacı yaşamı korumak ve durumun ağırlaşmasını önlemektir. Kurtarıcının güvenliği de buna dahildir.",
       "question": "Elektrik kaynağının durumu bilinmiyor. Ne yaparsın?",
       "choices": [
@@ -31,7 +31,7 @@ window.EDU_R6_LESSON={
     {
       "id": "power",
       "title": "Gücü güvenli biçimde kesme",
-      "script": "Şimdi panodaki sarı işarete bak. Bu, enerjinin kesildiğinin doğrulanmadığını anlatır. Öğrenci panoya müdahale etmez. Yetkili yetişkin güvenli enerji kesme işlemini yönetir. Yardım çağrısını geciktirme.",
+      "script": "Panodaki sarı işareti fark ettin mi? Enerjinin kesildiğinin henüz doğrulanmadığını gösteriyor. Öğrencinin görevi panoya müdahale etmek değil; güvenli enerji kesme işlemini yetkili yetişkin yönetir. Bu sırada acil yardım çağrısı geciktirilmez.",
       "why": "Elektriğin kesildiği doğrulanmadan yaklaşmak güvenli değildir. Kitap enerji kesmeyi anlatır; öğrenci için yetkisiz ayırma veya doğaçlama yalıtkan araç kullanımı öğretilmez.",
       "question": "Enerji kesildi mi, emin değilsin. Doğru davranış hangisi?",
       "choices": [
@@ -49,7 +49,7 @@ window.EDU_R6_LESSON={
     {
       "id": "call",
       "title": "Acil yardım — 112",
-      "script": "Güvenli yerden yüz on ikiyi ara veya birinden aramasını iste. Olayın elektrik kazası olduğunu, açık adresi, yaralı sayısını ve bildiğin durumu anlat. Bilmediğin şeyi uydurma. Görevlinin sorularını yanıtla ve talimatlarını izle.",
+      "script": "Yüz on iki görevlisiyle konuşurken ne söyleyeceğini düşünelim. Güvenli bir yerden hemen arayabilir ya da birinden aramasını isteyebilirsin. Açık adres, elektrik kazası olduğu, yaralı sayısı ve bildiğin durum önemli bilgiler. Bilmediğin bir şeyi tahmin etmek yerine bilmediğini söylemen daha doğru. Görevlinin soruları ve talimatları sana yol gösterecek.",
       "why": "Doğru konum ve olay bilgisi ekiplerin uygun yardımı yönlendirmesini sağlar. Öğretmene haber vermek de önemlidir; gerçek acilde yalnızca öğretmeni bekleme.",
       "question": "112 görevlisine hangi bilgileri vermelisin?",
       "choices": [
@@ -67,7 +67,7 @@ window.EDU_R6_LESSON={
     {
       "id": "check",
       "title": "Bilinç ve solunum kontrolü",
-      "script": "Artık olay yerinin güvenliği yetkili kişi tarafından değerlendiriliyor. Bilinç ve normal solunum, acil yardım için önemli bilgilerdir. Güvenli ortamda, görevlinin yönlendirmesine uy. Yanıt vermeyen veya normal solumayan kişi acil değerlendirme gerektirir.",
+      "script": "Olay yerinin güvenliği yetkili kişi tarafından değerlendirildikten sonra bilinç ve normal solunumla ilgili bilgiler önem kazanıyor. Bir kişi yanıt vermiyor ya da normal solumuyorsa acil değerlendirme gerekiyor. Güvenli koşullarda yüz on iki görevlisinin yönlendirmesi izlenir.",
       "why": "Enerji tehlikesi ortadan kalkmadan yaklaşılmaz. Bilinç ve solunum değerlendirmesi eğitim ve 112 yönlendirmesiyle yapılır.",
       "question": "Kişi yanıt vermiyor ve normal solumuyor. Ne yaparsın?",
       "choices": [
@@ -85,7 +85,7 @@ window.EDU_R6_LESSON={
     {
       "id": "support",
       "title": "Gerekirse temel yaşam desteği",
-      "script": "Temel yaşam desteği, yaşamı sürdürmeye yönelik ilk yardım uygulamalarını ifade eder. Bu ders, uygulamalı ilk yardım eğitiminin yerine geçmez. Eğitimli kişiler ve yüz on iki görevlisinin yönlendirmesi belirleyicidir. Gerçek kişi üzerinde deneme yapma.",
+      "script": "Temel yaşam desteği adını duyduğunda, yaşamı sürdürmeye yardımcı olan ilk yardım uygulamalarını düşünebilirsin. Bunları öğrenmek için gözetimli uygulamalı eğitim gerekir; bu ders onun yerine geçmez. Eğitimli kişilerin ve yüz on iki görevlisinin yönlendirmesi önemlidir. Gerçek kişi üzerinde deneme yapma.",
       "why": "Kitap eğitimli ilk yardımcı rolünü vurgular. Öğrenci, acil çağrı ve güvenlik kararını öğrenir; uygulama tekniği için gözetimli eğitim gerekir.",
       "question": "Bu sanal dersi tamamlamak seni yetkili ilk yardımcı yapar mı?",
       "choices": [
@@ -103,7 +103,7 @@ window.EDU_R6_LESSON={
     {
       "id": "burn",
       "title": "Yanıkları koruma",
-      "script": "Elektrik yanığı dışarıdan küçük görünse de ciddi olabilir. Elektrik tehlikesi sürerken su kullanma. Elektrik yanığı için acil sağlık yardımı iste. Isı yanığı ile elektrik yanığının yaklaşımı aynı değildir. Yanığa krem sürme ve yapışmış giysiyi zorla çıkarma.",
+      "script": "Elektrik yanığı dışarıdan küçük görünse de ciddi olabilir. Isı yanığıyla elektrik yanığının yaklaşımı aynı değildir. Elektrik yanığında acil sağlık yardımı gerekiyor. Elektrik tehlikesi sürerken su kullanma. Yanığa krem sürülmez, yapışmış giysi zorla çıkarılmaz. Böyle bir durumda yüz on iki yönlendirmesi en güvenli rehberimiz.",
       "why": "Kitap s.24 elektrik ve ısı yanıklarını birlikte soğutma ve örtme başlığında anlatır. Ek güvenlik açıklaması: Sağlık Bakanlığının rehberi bunları ayrı ele alır. Isı yanığında güvenli ortamda serin akan suyla en az 20 dakika soğutma önerilir; elektrik kazasında enerji güvenliği, tıbbi yardım ve temiz örtü önceliklidir. Elektrik kazasında suyla müdahale edilmez; 112 yönlendirmesi izlenir.",
       "question": "Elektrik yanığı olabileceğini görüyorsun. Hangisi uygun?",
       "choices": [

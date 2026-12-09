@@ -17,7 +17,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Ders düzeyi",
-        "İşe uygun masa, güvenli elektrik tesisatı, ölçüm araçları, yeterli ışık ve havalandırma bir arada düşünülür. Uyarı işaretleri, acil çıkışlar, yangın söndürme ve ilk yardım donanımı önceden tanınır. İş öncesi kontroller, çalışma saatleri ve öğretmen denetimi çalışma düzenini oluşturur."
+        "Bir çalışma masasında yalnızca aletlerin bulunması yeterli değil. İşe uygun masa, güvenli elektrik tesisatı, ölçüm araçları, yeterli ışık ve havalandırma birlikte düşünülüyor. Acil çıkış, uyarı işaretleri, söndürücü ve ilk yardım donanımının yerini önceden bilmek de önemli. İş öncesi kontrol, çalışma saatleri ve öğretmen denetimi sayesinde düzenli bir ortam oluşuyor."
       ],
       [
         "Teknik derinleşme",
@@ -27,7 +27,7 @@ window.EDU_R4_LESSONS={
     "cues": [
       [
         "İki farklı öğrenme ortamı",
-        "Atölyede bir işi yaparak öğrenirsin. Laboratuvarda ise bir olayı ölçerek araştırırsın. Aynı ortam iki amaca da hizmet edebilir.",
+        "Bir şey üretmekle bir şeyin nasıl çalıştığını araştırmak arasında güzel bir fark var. Atölyede bir işi yaparak öğreniyoruz; laboratuvarda ise deney ve ölçümle merak ettiğimiz sorulara cevap arıyoruz. Bazen aynı oda iki iş için de kullanılabilir.",
         {
           "blocked": true,
           "light": false,
@@ -44,7 +44,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Çalışma ortamı",
-        "Önce tezgâha bakalım. Işık ve havalandırma, işine uygun araçlar ve güvenli tesisat birlikte önemlidir. Aydınlatmayı ve havalandırmayı açıyoruz.",
+        "Şu tezgâhı birlikte düşünelim. Işık azsa küçük bir parçanın üzerindeki yazıyı okumak bile zorlaşır. Havalandırma, işe uygun araçlar ve güvenli tesisat da en az ışık kadar önemli. Modelimizde ışığı ve havalandırmayı açtığımızda ortamın nasıl değiştiğini görebiliyoruz.",
         {
           "blocked": true,
           "light": true,
@@ -61,7 +61,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Acil durum donanımı",
-        "Yeşil çerçeveli çıkışın önü boş kalmalı. Kırmızı silindir söndürücüyü, üzerindeki kırmızı artı bulunan dolap ilk yardım malzemelerini temsil ediyor. Yerlerini öğretmeninle öğren.",
+        "Yeşil çerçeveli kapıyı fark ettin mi? Orası acil çıkışımız. Kırmızı silindir yangın söndürücüyü, kırmızı artılı dolap da ilk yardım malzemelerini temsil ediyor. Gerçek atölyede bunların yerini öğretmeninle önceden öğrenmek çok işe yarar; çıkışın önü her zaman boş kalmalı.",
         {
           "blocked": false,
           "light": true,
@@ -78,7 +78,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Düzen ve denetim",
-        "Araçları yerlerine koyduğumuzda zemindeki takılma riskini azaltıyoruz. Öğretmen geldi. Ancak bu model, gerçek bir elektrik deneyine başlama izni vermez.",
+        "Bir tornavida yerde kaldığında ne olabilir? Biri fark etmeden üzerine basabilir. Araçlar yerlerine konunca bu risk azalıyor. Şimdi öğretmenimiz de sahnede. Yine de modelde her şey düzenli görünse bile gerçek elektrik deneyine başlama iznini yalnızca öğretmenin verebilir.",
         {
           "blocked": false,
           "light": true,
@@ -95,7 +95,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Kendin dene",
-        "Bir güvenlik önlemi eksildiğinde neler değişir? Çıkışın önüne kutuyu tekrar koy ve sanal kontrol sonucunu incele.",
+        "Bir de tersinden düşünelim. Çıkışın önüne kutu koyduğumuzda ne değişir acaba? Sanal sahnede bunu deneyebilir, kontrol sonucuyla kendi tahminini karşılaştırabilirsin. Böylece bir önlemin neden diğerinin yerine geçemediğini daha iyi anlayacağız.",
         {
           "blocked": false,
           "light": true,
@@ -159,49 +159,49 @@ window.EDU_R4_LESSONS={
     "sections": [
       [
         "a) Genel düzen ve çalışma",
-        "Atölyeye belirlenen zamanda ve öğretmen izin verdiğinde gir. Çalışma boyunca talimatları izle; koşup şakalaşmak yerine dikkatini işine ver. Masayı temiz tut. İş bitince aletleri yerlerine koy ve öğretmenin dağıttığı temizlik görevini yerine getir."
+        "Atölyeye belirlenen zamanda ve öğretmenin izniyle girdiğimizde kimin hangi işi yapacağı belli olur. Koşuşturma ve şakalaşma dikkatimizi dağıtabilir. Temiz bir masa, iş sonunda yerlerine konan aletler ve öğretmenin verdiği temizlik görevleri hepimizin güvenli çalışmasına yardım eder."
       ],
       [
         "b) Araç ve donanım kullanımı",
-        "Pense, tornavida ve ölçü aleti farklı işler içindir. Bir cihazın veya kablosunun hasarlı olduğunu görürsen kullanmayı bırak ve öğretmene bildir. Kablo ve donanımı geçiş yollarına veya tezgâha gelişigüzel bırakma."
+        "Pense, tornavida ve ölçü aleti farklı işlerde bize yardımcı olur. Peki bir kablonun hasarlı olduğunu fark edersek? Onu kullanmadan öğretmene haber vermek gerekir. Kabloları ve araçları geçiş yollarından uzak, düzenli biçimde bırakmak takılma riskini de azaltır."
       ],
       [
         "c) Güvenlik ve acil durum",
-        "Söndürücü ve ilk yardım malzemesinin yerini öğren; çıkış yollarını açık tut. Kaza ya da elektrik çarpması olduğunda öğretmene hemen haber ver. Enerjili olabilecek bir kişiye veya donanıma dokunma. Gerçek müdahale eğitimli yetişkinler ve acil durum prosedürlerine aittir."
+        "Bir kaza anında çıkışı, söndürücüyü veya ilk yardım dolabını aramakla zaman kaybetmek istemeyiz. Bunların yerini önceden bilmek ve çıkışları açık tutmak önemli. Kaza ya da elektrik çarpmasında öğretmene hemen haber verilir. Enerjili olabilecek kişiye veya donanıma dokunma. Gerçek müdahale eğitimli yetişkinler ve acil durum prosedürlerine aittir."
       ],
       [
         "ç) Elektrik güvenliği",
-        "Bağlantı yapılırken devrenin enerjisi kapalı olmalı; çalıştırma öncesi öğretmen kontrolü gerekir. Islak elle elektrikli cihazlara dokunma, hasarlı yalıtımlı kablo kullanma, pano üzerinde yetkisiz işlem yapma. Takıların iletken veya takılabilir olması da risk yaratır."
+        "Devreyi kurarken enerji kapalı olmalı, çalıştırmadan önce bağlantılar öğretmen tarafından kontrol edilmeli. Islak elle elektrikli cihazlara dokunmak, hasarlı yalıtımlı kablo kullanmak veya panoya yetkisiz müdahale etmek tehlikelidir. Takılar da iletken olduklarında ya da bir yere takıldıklarında risk yaratabilir."
       ],
       [
         "d) Elektronik devre ve donanım",
-        "Elemanın değerini ve özelliğini devreye uygun seç. Ölçü cihazının ölçüm türü ve kademesi öğretmenle belirlenir. Hassas parçaları koru; sıcak havya ucuna dokunma. Gerçek lehimleme öğretmen gözetimindedir."
+        "Elektronik devrede doğru eleman değerini seçmek, bir yapbozun doğru parçasını bulmaya benzer. Ölçüm türü ve kademe öğretmenle belirlenir; hassas parçalar korunur. Sıcak havya ucuna dokunulmaz. Gerçek lehimleme öğretmen gözetiminde yapılır."
       ],
       [
         "e) Mekanik çalışma",
-        "İş parçasının uygun şekilde sabitlenmesi, hareketli bölümlerden uzak durulması, kesici ve delici araçların kurallara uygun kullanılması gerekir. Parçaları ve araçları düzenli tut."
+        "Bir iş parçası hareket ediyorsa onu işlerken kontrolü kaybetmek kolaylaşabilir. Uygun sabitleme, kesici ve delici araçların kurallara uygun kullanımı ve hareketli parçalardan uzak durmak bu yüzden önemlidir. Düzenli araçlar da güvenli çalışmaya katkı sağlar."
       ],
       [
         "f) Bilgisayar laboratuvarı",
-        "Donanımı koru; bağlantıları, yazılımları ve ayarları izinsiz değiştirme. Bilgisayarı ders amacıyla kullan ve çevre birimlerini düzenli bırak."
+        "Bilgisayar laboratuvarını ortak kullandığımızı düşün. İzinsiz yazılım, ayar veya bağlantı değişikliği bir sonraki dersin çalışmasını bozabilir. Donanımı korumak, bilgisayarı ders için kullanmak ve çevre birimlerini düzenli bırakmak herkesin işini kolaylaştırır."
       ],
       [
         "g) Çalışma sonu",
-        "Öğretmen talimatıyla enerji kaynakları kapatılır, araçlar yerlerine konur ve çalışma alanı temiz bırakılır."
+        "İşin sonu da başlangıcı kadar önemli. Enerji kaynakları öğretmen talimatıyla kapatıldığında, araçlar yerlerine konduğunda ve alan temiz bırakıldığında sonraki çalışma için daha iyi bir ortam oluşur."
       ],
       [
         "Kitaptaki öğrenci görevi — s.20",
-        "Bir atölye türü seç. O ortama uygun yirmi güvenlik ve çalışma kuralını kendi cümlelerinle yaz. Her kuralın önlediği bir sorunu düşün. Öğretmeninle değerlendir."
+        "Kitabımızdaki görevde bir atölye türü seçip ona uygun yirmi güvenlik ve çalışma kuralı yazıyoruz. Her kuralın hangi sorunu önleyebileceğini düşünmek listeyi daha anlamlı hale getirir. Sonuçları öğretmeninle değerlendirebilirsin."
       ],
       [
         "Destekleyici örnek — mesleki düşünme",
-        "Aynı kural farklı ortamlarda farklı nesneleri korur: elektronik tezgâhında ölçüm kabloları, mekanik atölyede el aletleri, bilgisayar laboratuvarında bağlantı kabloları. Ortak amaç düzenli ve dikkatli çalışmaktır."
+        "Aynı düzen fikri farklı ortamlarda farklı araçları koruyor: elektronik tezgâhında ölçüm kabloları, mekanik atölyede el aletleri, bilgisayar laboratuvarında bağlantı kabloları. Hepsinin ortak noktası dikkatli ve düzenli çalışmak."
       ]
     ],
     "cues": [
       [
         "İzin ve zaman",
-        "Kapıdan içeri girmeden önce öğretmenin iznini bekleriz. Atölyenin çalışma saatleri ve görevleri önceden bellidir. Böylece herkes hangi işi yapacağını bilir.",
+        "Atölyenin kapısı açık olabilir ama bu, çalışmaya başlayabileceğimiz anlamına gelmez. Öğretmenin iznini beklediğimizde herkes ne zaman, nerede ve hangi işi yapacağını bilir. Çalışma saatlerinin ve görevlerin önceden belli olması bu yüzden önemli.",
         {
           "blocked": false,
           "light": true,
@@ -218,7 +218,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Dikkat ve düzen",
-        "Bir öğrenci koşarken yerdeki kabloyu fark etmeyebilir. Şimdi hareketi ve kablo engelini gör. Şakalaşmak, acele etmek ve gelişigüzel bırakılan malzemeler kaza ihtimalini artırır.",
+        "Sahnemizde bir öğrenci koşuyor; yerde de bir kablo var. Sence acele ederken o kabloyu fark edebilir mi? Şakalaşma, dağınıklık ve acele bir araya gelince küçük bir dikkatsizlik kazaya dönüşebilir.",
         {
           "blocked": false,
           "light": true,
@@ -235,7 +235,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Doğru araç",
-        "Tezgâhtaki kırmızı işaret hasarlı cihazı temsil ediyor. Cihazı kullanmak yerine öğretmene haber ver. Ölçü aletini ya da el aletini sadece amacına uygun kullan.",
+        "Tezgâhtaki kırmızı işaret hasarlı bir cihazı gösteriyor. Bir aletin bize yardımcı olabilmesi için hem sağlam hem de yapacağımız işe uygun olması gerekiyor. Hasar gördüğümüzde cihazı kullanmadan öğretmene haber vermek en güvenli seçim.",
         {
           "blocked": false,
           "light": true,
@@ -252,7 +252,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Acil durum",
-        "Söndürücü, ilk yardım dolabı ve çıkışın yerini önceden öğren. Kutuyla kapanan çıkış geçişi zorlaştırır. Bir kaza olursa öğretmene hemen haber ver. Tehlikeli ekipmana dokunma.",
+        "Acil bir durumda dolabın veya çıkışın yerini ilk kez aramak zorunda kalmak istemeyiz. Bu yüzden söndürücü, ilk yardım dolabı ve çıkışları önceden tanıyoruz. Kutunun geçişi nasıl daralttığına dikkat edebilirsin. Kaza olduğunda öğretmene hemen haber verilir. Enerjili olabilecek donanıma dokunma.",
         {
           "blocked": true,
           "light": true,
@@ -269,7 +269,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "İşin sonu",
-        "Görev bittiğinde aletleri yerlerine koy. Temizlik görevini öğretmenin belirler. Düzenli bir ortam bir sonraki grubun güvenli başlamasına yardımcı olur.",
+        "Bir sonraki grup senin bıraktığın tezgâhta çalışacak. Aletler yerinde ve masa temiz olduğunda onlar da rahatça hazırlanabilir. Öğretmenin belirlediği temizlik görevi, aslında birbirimize gösterdiğimiz özenin bir parçası.",
         {
           "blocked": false,
           "light": true,
@@ -286,7 +286,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Uygulama zamanı",
-        "Şimdi üç sanal olayda doğru davranışı seç. Yanlış kararın neden riskli olduğunu açıklamadan bir sonraki olaya geçme.",
+        "Şimdi öğrendiklerimizi birkaç sanal olay üzerinden düşünelim. Bir karar vermeden önce, o davranışın hangi riski azaltacağını kendine sorabilirsin. Yanıtın nedenini anlamak, doğru seçeneği ezberlemekten daha değerli.",
         {
           "blocked": false,
           "light": true,
@@ -303,7 +303,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Enerji ve bağlantı",
-        "Elektrik devresini kurarken enerji kapalı olmalıdır. Öğretmen bağlantıları kontrol etmeden devreyi çalıştırma. Kırmızı pano işareti yalnızca sanal tehlike göstergesidir.",
+        "Elektrik devresinde bağlantı yaparken enerjinin kapalı olması neden önemli dersin? Çünkü yanlış bir temas bile ciddi sonuç doğurabilir. Öğretmen bağlantıları kontrol etmeden devre çalıştırılmaz. Panodaki kırmızı işaret de bu tehlikeyi hatırlatan sanal bir göstergeden ibaret.",
         {
           "blocked": false,
           "light": true,
@@ -325,7 +325,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Elektronik ve mekanik araçlar",
-        "Ölçüm kademesi, eleman değeri ve güvenli havya kullanımı elektronik işlerinde önemlidir. Mekanik çalışmada parçalar sabitlenir ve hareketli bölümlere dokunulmaz. Araçları amaçlarına göre kullan.",
+        "Bir ölçü aletiyle bir havya aynı işi yapmaz, değil mi? Elektronikte ölçüm kademesi ve elemanın değeri önemlidir; sıcak havya ucu tehlike oluşturur. Mekanikte ise iş parçasının sabitlenmesi ve hareketli bölümlere dokunulmaması gerekir. Her aracın kendi amacı var.",
         {
           "blocked": false,
           "light": true,
@@ -347,7 +347,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Bilgisayar ve kapanış",
-        "Bilgisayarda izinsiz yazılım veya kablo değişikliği yapma. Ders bitince öğretmen talimatıyla enerji kaynakları kapatılır, donanım ve tezgâh düzenli bırakılır.",
+        "Bilgisayardaki bir ayarı değiştirmek bile sonraki öğrencinin çalışmasını etkileyebilir. O yüzden yazılım ve kablo değişiklikleri öğretmenin izniyle yapılır. Dersin sonunda enerji kaynakları öğretmen talimatıyla kapatılır; donanım ve tezgâhı düzenli bırakmak da işimizin bir parçası.",
         {
           "blocked": false,
           "light": true,
@@ -498,11 +498,11 @@ window.EDU_R4_LESSONS={
       ],
       [
         "İşten önce riskleri tanı",
-        "İşe uygun alanı incele. Elektrik panosunun güvenli durumda olması, temiz ortam, görünür uyarılar, söndürücü, ilk yardım dolabı ve engelsiz çıkışlar önemlidir. Pano içini açıp incelemek öğrenci görevi değildir; uygunsuzluğu öğretmene bildir."
+        "İşe başlamadan çevremize bir göz attığımızı düşün. Pano güvenli durumda mı, ortam temiz mi, uyarılar görülüyor mu, çıkışlar açık mı? Söndürücü ve ilk yardım dolabının yeri de önemli. Pano içini açıp incelemek öğrenci görevi değildir; bir uygunsuzluk fark ettiğimizde öğretmene haber veririz."
       ],
       [
         "Düzenli bakım ve kontrol",
-        "Periyodik kontrol, ekipmanın belirli aralıklarla yetkili kişilerce değerlendirilmesidir. Öğrencinin iş öncesi gözlemi bu kontrolün yerine geçmez. Hasarlı alet kullanılmaz. Kontrol kaydı eksikse öğretmen değerlendirmeden işe başlama."
+        "Periyodik kontrolü bir cihazın belirli aralıklarla yetkili kişilerce sağlık kontrolünden geçirilmesi gibi düşünebilirsin. Bizim iş öncesi gözlemimiz bunun yerine geçmez. Hasarlı alet kullanılmaz; kontrol kaydı eksikse öğretmenin değerlendirmesini beklemek gerekir."
       ],
       [
         "Kişisel koruyucu donanım",
@@ -516,7 +516,7 @@ window.EDU_R4_LESSONS={
     "cues": [
       [
         "Önce düşün",
-        "İş sağlığı ve güvenliği, kısaca İSG, çalışma sırasında sağlığımızı korumayı amaçlar. Bir işin hızlı bitmesi kadar güvenli bitmesi de önemlidir.",
+        "Bir işi hızlı bitirmek güzel ama sağlığımızı koruyarak bitirmek daha önemli. İş sağlığı ve güvenliği dediğimiz, kısaca İSG olarak duyacağın kavram tam da bununla ilgili: tehlikeleri önceden düşünüp kazaları önlemeye çalışıyoruz.",
         {
           "blocked": false,
           "light": true,
@@ -538,7 +538,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Riskleri önceden belirle",
-        "Sahnedeki pano işareti ve yerdeki kabloyu incele. Bunlar sanal risk örnekleridir. Öğretmenine bildir, kendi başına panoya müdahale etme.",
+        "Panodaki işareti ve yerdeki kabloyu birlikte düşünelim. Birisi elektrik güvenliğiyle, diğeri geçiş yoluyla ilgili iki farklı risk. Böyle bir durumla karşılaştığında öğretmenine haber vermek doğru seçimdir. Panoya kendi başına müdahale etme.",
         {
           "blocked": false,
           "light": true,
@@ -560,7 +560,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Acil durum hazırlığı",
-        "Çıkış, ilk yardım dolabı ve söndürücüyü tanı. Uyarı işaretinin eksik olması bir kontrol nedenidir. Acil durum hazırlığı işe başlamadan yapılır.",
+        "Bir acil durum yaşandığında çıkışın nerede olduğunu zaten biliyor olmak büyük fark yaratır. İlk yardım dolabı, söndürücü ve uyarı işaretleri de bunun parçası. Eksik bir işaret varsa öğretmeninle değerlendirmek iyi olur; hazırlık kaza olmadan önce yapılır.",
         {
           "blocked": true,
           "light": true,
@@ -582,7 +582,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Periyodik kontrol",
-        "Bir alet dışarıdan sağlam görünse bile kontrol kaydı eksik olabilir. Yetkili kontrolü ve öğretmenin iş öncesi değerlendirmesi farklı şeylerdir. Kırmızı cihaz işareti hasarı, sarı kayıt simgesi eksik kontrolü temsil eder.",
+        "Bir alet dışarıdan yepyeni görünebilir. Ama bu, periyodik kontrolünün yapıldığını kanıtlamaz. Sahnedeki kırmızı işaret hasarı, sarı kayıt işareti ise eksik kontrolü anlatıyor. Öğretmenin iş öncesi değerlendirmesiyle yetkili kişinin düzenli kontrolü birbirini tamamlar.",
         {
           "blocked": false,
           "light": true,
@@ -604,7 +604,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Koruyucu donanım",
-        "Öğretmenin belirlediği uygun kişisel koruyucu donanımı kullan. Modelde gözlük görünümü değişir. Bu örnek, her iş için yalnızca gözlüğün yeterli olduğu anlamına gelmez.",
+        "Gözlüğün sahnede nasıl değiştiğini görebiliyorsun. Kişisel koruyucu donanım, yani KKD, işe uygun seçildiğinde belirli risklere karşı bizi korur. Ama gözlük takmak her işin güvenli olduğu anlamına gelmez. Hangi donanımın gerektiğine öğretmeninle karar verilir.",
         {
           "blocked": false,
           "light": true,
@@ -626,7 +626,7 @@ window.EDU_R4_LESSONS={
       ],
       [
         "Ahilik ve meslek ahlakı",
-        "Arkadaşının güvenliğini gözetmek, ustanın talimatına uymak ve hasarı gizlememek mesleki sorumluluktur. Şimdi sanal koşulları değiştirip hangi riskleri fark ettiğini anlat.",
+        "Bir arkadaşının güvenliğini düşünmek, mesleğini ciddiye aldığını gösterir. Ahilik kültüründe de ustaya, arkadaşına ve mesleğe saygı önemli. Sanal koşulları değiştirerek hangi riskleri fark ettiğini kendi sözlerinle anlatmayı deneyebilirsin.",
         {
           "blocked": false,
           "light": true,

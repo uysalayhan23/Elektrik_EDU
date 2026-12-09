@@ -7,7 +7,7 @@ window.EDU_R5_RISKS=[
     "effect": "Isı ve duman insanları, cihazları ve çevreyi etkileyebilir.",
     "action": "Uzak dur, öğretmene haber ver ve tahliye talimatlarını izle.",
     "wrong": "Cihazı kullanmaya devam etmek",
-    "cue": "Kapalı cihaz üzerindeki turuncu uyarıya bak. Isınma bir tehlike belirtisi olabilir. Cihazı kullanmaya devam etme; öğretmenine haber ver."
+    "cue": "Kapalı cihazın üzerinde turuncu bir uyarı var. Bu işaret bize aşırı ısınmanın bir tehlike belirtisi olabileceğini hatırlatıyor. Böyle bir durumda cihazı kullanmadan öğretmene haber vermek en güvenli seçim."
   },
   {
     "id": "shock",
@@ -17,7 +17,7 @@ window.EDU_R5_RISKS=[
     "effect": "Akım vücuttan geçerse kaslar, solunum, kalp ve dokular etkilenebilir.",
     "action": "Dokunma; uzak dur ve öğretmene hemen bildir.",
     "wrong": "Kabloyu elle kontrol etmek",
-    "cue": "Kablo üzerindeki sarı bölüm yalıtım kusurunun temsilidir. Gerçekte hasarlı kabloya dokunma. Akımın etkisi yalnız gerilim değerinden anlaşılamaz."
+    "cue": "Kablonun sarı bölümünü görüyor musun? Yalıtımın zarar gördüğü yeri temsil ediyor. Yalıtım bizi elektrikle temastan koruyan katmandır. Gerçekte hasarlı kabloya dokunma. Elektrik çarpmasının etkisini yalnız gerilim değerinden anlayamayız."
   },
   {
     "id": "explosion",
@@ -27,7 +27,7 @@ window.EDU_R5_RISKS=[
     "effect": "Basınç, ısı ve savrulan parçalar ağır yaralanmalara neden olabilir.",
     "action": "Yaklaşma veya kabı açma; öğretmenin güvenlik talimatını izle.",
     "wrong": "Kabı açıp içini incelemek",
-    "cue": "Sahnedeki kap bir risk tanıma maketidir. Patlama oluşturmuyoruz. Şüpheli bir kap veya ortam görüldüğünde güvenli mesafede kal ve öğretmene haber ver."
+    "cue": "Bu kap yalnızca bir risk tanıma maketi; burada patlama oluşturmuyoruz. Şüpheli bir kap gördüğümüzde merak edip açmak yerine güvenli mesafede kalmak ve öğretmene haber vermek gerekir."
   },
   {
     "id": "mechanical",
@@ -37,7 +37,7 @@ window.EDU_R5_RISKS=[
     "effect": "Kesilme, sıkışma ve darbe nedeniyle yaralanma oluşabilir.",
     "action": "Hareketli kısımlara yaklaşma; koruyucuları çıkarmadan öğretmen talimatına uy.",
     "wrong": "Hareketli parçayı el ile durdurmak",
-    "cue": "Şeffaflık yerine çerçeveyle işaretlenen koruyucu bölgeyi ve dönen mil maketini izle. Hareketli bölüme dokunma. Makinenin koruyucusu çıkarılmaz."
+    "cue": "Dönen milin çevresindeki çerçeve koruyucu bölgeyi temsil ediyor. Bir mil yavaş dönüyor gibi görünse bile el veya giysi için tehlike yaratabilir. Hareketli bölüme dokunma ve koruyucuyu çıkarma."
   },
   {
     "id": "fumes",
@@ -47,7 +47,7 @@ window.EDU_R5_RISKS=[
     "effect": "Solunum yolları etkilenebilir; tekrarlanan maruziyet sağlık sorunlarına yol açabilir.",
     "action": "İşi durdur, öğretmene bildir ve uygun havalandırma kontrolünü bekle.",
     "wrong": "Dumanı solumaya devam etmek",
-    "cue": "Yukarı hareket eden gri noktalar dumanın yalnızca temsili görüntüsüdür. Bu bir akışkanlar modeli değildir. Havalandırma uygun değilse öğretmen değerlendirmeden çalışmaya başlama."
+    "cue": "Yukarı çıkan gri noktalar dumanı temsil ediyor. Gerçek hava akışını hesaplamıyoruz. Lehimleme sırasında uygun havalandırma yoksa soluduğumuz hava sağlığımızı etkileyebilir. Bu durumda çalışmaya başlamadan öğretmenin değerlendirmesini beklemek gerekir."
   },
   {
     "id": "chemical",
@@ -57,7 +57,7 @@ window.EDU_R5_RISKS=[
     "effect": "Cilt, göz veya solunum yolları zarar görebilir.",
     "action": "Maddeye dokunma; öğretmene bildir ve alanı güvenli bırak.",
     "wrong": "Bilinmeyen maddeyi koklayarak tanımak",
-    "cue": "Kap ve zemindeki uyarı kimyasal risk örneğidir. Maddenin ne olduğunu tahmin etmek için koklama veya dokunma. Öğretmene haber ver."
+    "cue": "Sahnedeki kap ve zemindeki işaret bize bir kimyasal madde riskini anlatıyor. Maddenin ne olduğunu merak edebiliriz ama koklayarak veya dokunarak öğrenmeye çalışmak güvenli değildir. Öğretmene haber vermek doğru yaklaşım."
   },
   {
     "id": "fall",
@@ -67,7 +67,7 @@ window.EDU_R5_RISKS=[
     "effect": "Düşme, çarpma veya burkulma oluşabilir.",
     "action": "Engelli bölgeye girme; öğretmene bildir ve güvenli geçişi kullan.",
     "wrong": "Engelin üzerinden koşarak geçmek",
-    "cue": "Mavi zemin parçası ıslaklığı, kırmızı şerit kablo engelini gösteriyor. Yere dikkat et ve engeli öğretmene bildir. Acele etmek riski artırır."
+    "cue": "Mavi zemin parçası ıslaklığı, kırmızı şerit yerdeki kabloyu temsil ediyor. İkisi bir araya gelince geçmek daha zor olabilir. Acele etmeden güvenli yerde kalıp engeli öğretmene bildirmek kazayı önlemeye yardım eder."
   },
   {
     "id": "fault",
@@ -77,7 +77,7 @@ window.EDU_R5_RISKS=[
     "effect": "Elektrik, mekanik ve ısıl riskler birlikte ortaya çıkabilir.",
     "action": "Cihazı kullanma; yetkili bakım ve öğretmen kontrolünü bekle.",
     "wrong": "Enerji kesilmeden onarım yapmak",
-    "cue": "Hasarlı cihaz ve sarı kontrol kaydı işaretini görüyorsun. Dışarıdan sağlam görünmesi yeterli değildir. Bakım, onarım ve topraklama değerlendirmesi yetkili kişilere aittir."
+    "cue": "Bir cihaz sağlam gibi görünebilir ama içindeki arızayı gözümüzle fark edemeyebiliriz. Kırmızı işaret hasarı, sarı kayıt işareti kontrol eksiğini anlatıyor. Bakım, onarım ve topraklama değerlendirmesi yetkili kişilere ait."
   },
   {
     "id": "disaster",
@@ -87,7 +87,7 @@ window.EDU_R5_RISKS=[
     "effect": "Devrilme, düşen nesneler ve kapanan geçişler tehlike yaratabilir.",
     "action": "Öğretmenin ve okulun afet planındaki talimatları izle.",
     "wrong": "Sarsıntıda ağır rafı elle tutmaya çalışmak",
-    "cue": "Raf çevresindeki sarı işaretler afet riskini hatırlatır; gerçek deprem modeli değildir. Okulun önceden belirlediği afet planı ve öğretmen talimatı önemlidir."
+    "cue": "Rafın çevresindeki sarı işaretler afet riskini hatırlatıyor; bu gerçek deprem simülasyonu değil. Böyle bir durumda ne yapacağımızı önceden bilmek çok önemli. Okulun afet planı ve öğretmenin talimatları bize yol gösterir."
   },
   {
     "id": "arc",
@@ -97,7 +97,7 @@ window.EDU_R5_RISKS=[
     "effect": "Yoğun ısı, ışık ve diğer etkiler ağır yaralanmaya yol açabilir.",
     "action": "Panoya yaklaşma, kapağını açma veya müdahale etme; yetkili kişiye bildir.",
     "wrong": "Panoyu açarak arızayı aramak",
-    "cue": "Kapalı panonun önündeki renkli işaret yalnızca ark tehlikesi uyarısıdır. Ark meydana getirmiyoruz. Yetkisiz kişi panoya yaklaşmaz veya müdahale etmez."
+    "cue": "Kapalı panonun önündeki renkli uyarı, elektrik arkının tehlikesini hatırlatıyor. Burada gerçek ark oluşturmuyoruz. Ark ciddi ısı ve yaralanma riski taşır; yetkisiz kişi panoya yaklaşmaz veya müdahale etmez."
   }
 ];
 window.EDU_R5_LESSON={
@@ -121,7 +121,7 @@ window.EDU_R5_LESSON={
     ],
     [
       "Yaralanmaların nedenleri (s.22)",
-      "İş öncesi önlem almama; dikkatsizlik, acele ve disiplinsizlik; düzensiz ortam; KKD eksikliği; işe uygun olmayan araçlar; makine koruyucularını kaldırma ve talimatlara uymama; bozulmuş yalıtım ve yetersiz topraklama; arızalı veya bakımsız ekipman; enerji kesilmeden bakım; hasarlı kablolar. Bu koşullar elektrik çarpması, kesilme, yanık, düşme ve kimyasal temasa bağlı yaralanmalara yol açabilir."
+      "Kazalar bazen küçük eksiklerin bir araya gelmesiyle oluşur. Önlem almamak, acele etmek, dikkatsizlik, disiplinsizlik, dağınıklık, kişisel koruyucu donanım eksikliği ve yanlış araç seçimi bunlardan bazıları. Makine koruyucularının kaldırılması, talimatlara uyulmaması, bozulmuş yalıtım, yetersiz topraklama, arızalı veya bakımsız cihazlar, hasarlı kablolar ve enerji kesilmeden yapılan bakım da tehlike oluşturur. Bunlar elektrik çarpması, kesilme, yanık, düşme ve kimyasal temasa bağlı yaralanmalarla sonuçlanabilir."
     ],
     [
       "Elektrik kazasının şiddeti (s.22–23)",
@@ -137,83 +137,83 @@ window.EDU_R5_LESSON={
     ],
     [
       "Bağımsız öğrenci görevi",
-      "On risk türünden üç tane seç. Her biri için tehlikeyi, olası sonucu ve güvenli davranışı kendi cümlelerinle açıkla. Gerçek bir tehlike oluşturma veya cihaz üzerinde deneme yapma."
+      "On risk türünden ilgini çeken üç tanesini seçebilirsin. Her biri için tehlikenin ne olduğunu, olası sonucu ve güvenli davranışın neden işe yaradığını kendi sözlerinle anlatmak güzel bir alıştırma olur. Bunun için gerçek tehlike oluşturmak veya bir cihaz üzerinde deneme yapmak gerekmez."
     ]
   ],
   "cues": [
     [
       "Tehlike ve risk",
-      "Bir tehlikeyi fark etmek, kazayı önlemenin ilk adımıdır. Şimdi atölyedeki farklı risk maketlerini inceleyeceğiz. Bunlar gerçek tehlike oluşturmaz.",
+      "Atölyede bir tehlikeyi erkenden fark etmek bazen bütün kazayı önleyebilir. Bu derste farklı risk maketlerine bakıp neden tehlike oluşturduklarını anlamaya çalışacağız. Hepsi güvenli sanal gösterim.",
       null
     ],
     [
       "Yangın",
-      "Kapalı cihaz üzerindeki turuncu uyarıya bak. Isınma bir tehlike belirtisi olabilir. Cihazı kullanmaya devam etme; öğretmenine haber ver.",
+      "Kapalı cihazın üzerinde turuncu bir uyarı var. Bu işaret bize aşırı ısınmanın bir tehlike belirtisi olabileceğini hatırlatıyor. Böyle bir durumda cihazı kullanmadan öğretmene haber vermek en güvenli seçim.",
       "fire"
     ],
     [
       "Elektrik çarpması",
-      "Kablo üzerindeki sarı bölüm yalıtım kusurunun temsilidir. Gerçekte hasarlı kabloya dokunma. Akımın etkisi yalnız gerilim değerinden anlaşılamaz.",
+      "Kablonun sarı bölümünü görüyor musun? Yalıtımın zarar gördüğü yeri temsil ediyor. Yalıtım bizi elektrikle temastan koruyan katmandır. Gerçekte hasarlı kabloya dokunma. Elektrik çarpmasının etkisini yalnız gerilim değerinden anlayamayız.",
       "shock"
     ],
     [
       "Patlama",
-      "Sahnedeki kap bir risk tanıma maketidir. Patlama oluşturmuyoruz. Şüpheli bir kap veya ortam görüldüğünde güvenli mesafede kal ve öğretmene haber ver.",
+      "Bu kap yalnızca bir risk tanıma maketi; burada patlama oluşturmuyoruz. Şüpheli bir kap gördüğümüzde merak edip açmak yerine güvenli mesafede kalmak ve öğretmene haber vermek gerekir.",
       "explosion"
     ],
     [
       "Mekanik yaralanmalar",
-      "Şeffaflık yerine çerçeveyle işaretlenen koruyucu bölgeyi ve dönen mil maketini izle. Hareketli bölüme dokunma. Makinenin koruyucusu çıkarılmaz.",
+      "Dönen milin çevresindeki çerçeve koruyucu bölgeyi temsil ediyor. Bir mil yavaş dönüyor gibi görünse bile el veya giysi için tehlike yaratabilir. Hareketli bölüme dokunma ve koruyucuyu çıkarma.",
       "mechanical"
     ],
     [
       "Gaz ve duman tehlikeleri",
-      "Yukarı hareket eden gri noktalar dumanın yalnızca temsili görüntüsüdür. Bu bir akışkanlar modeli değildir. Havalandırma uygun değilse öğretmen değerlendirmeden çalışmaya başlama.",
+      "Yukarı çıkan gri noktalar dumanı temsil ediyor. Gerçek hava akışını hesaplamıyoruz. Lehimleme sırasında uygun havalandırma yoksa soluduğumuz hava sağlığımızı etkileyebilir. Bu durumda çalışmaya başlamadan öğretmenin değerlendirmesini beklemek gerekir.",
       "fumes"
     ],
     [
       "Kimyasal madde tehlikeleri",
-      "Kap ve zemindeki uyarı kimyasal risk örneğidir. Maddenin ne olduğunu tahmin etmek için koklama veya dokunma. Öğretmene haber ver.",
+      "Sahnedeki kap ve zemindeki işaret bize bir kimyasal madde riskini anlatıyor. Maddenin ne olduğunu merak edebiliriz ama koklayarak veya dokunarak öğrenmeye çalışmak güvenli değildir. Öğretmene haber vermek doğru yaklaşım.",
       "chemical"
     ],
     [
       "Kayma ve düşme",
-      "Mavi zemin parçası ıslaklığı, kırmızı şerit kablo engelini gösteriyor. Yere dikkat et ve engeli öğretmene bildir. Acele etmek riski artırır.",
+      "Mavi zemin parçası ıslaklığı, kırmızı şerit yerdeki kabloyu temsil ediyor. İkisi bir araya gelince geçmek daha zor olabilir. Acele etmeden güvenli yerde kalıp engeli öğretmene bildirmek kazayı önlemeye yardım eder.",
       "fall"
     ],
     [
       "Ekipman arızaları",
-      "Hasarlı cihaz ve sarı kontrol kaydı işaretini görüyorsun. Dışarıdan sağlam görünmesi yeterli değildir. Bakım, onarım ve topraklama değerlendirmesi yetkili kişilere aittir.",
+      "Bir cihaz sağlam gibi görünebilir ama içindeki arızayı gözümüzle fark edemeyebiliriz. Kırmızı işaret hasarı, sarı kayıt işareti kontrol eksiğini anlatıyor. Bakım, onarım ve topraklama değerlendirmesi yetkili kişilere ait.",
       "fault"
     ],
     [
       "Doğal afetler",
-      "Raf çevresindeki sarı işaretler afet riskini hatırlatır; gerçek deprem modeli değildir. Okulun önceden belirlediği afet planı ve öğretmen talimatı önemlidir.",
+      "Rafın çevresindeki sarı işaretler afet riskini hatırlatıyor; bu gerçek deprem simülasyonu değil. Böyle bir durumda ne yapacağımızı önceden bilmek çok önemli. Okulun afet planı ve öğretmenin talimatları bize yol gösterir.",
       "disaster"
     ],
     [
       "Elektrik arkı",
-      "Kapalı panonun önündeki renkli işaret yalnızca ark tehlikesi uyarısıdır. Ark meydana getirmiyoruz. Yetkisiz kişi panoya yaklaşmaz veya müdahale etmez.",
+      "Kapalı panonun önündeki renkli uyarı, elektrik arkının tehlikesini hatırlatıyor. Burada gerçek ark oluşturmuyoruz. Ark ciddi ısı ve yaralanma riski taşır; yetkisiz kişi panoya yaklaşmaz veya müdahale etmez.",
       "arc"
     ],
     [
       "Yaralanma nedenleri",
-      "Bir kaza tek bir nedene bağlı olmayabilir. Dağınık çalışma alanı, hasarlı ekipman ve dikkatsizlik birlikte riski artırabilir. Koruyucuları çıkarma ve yetkisiz bakım yapma.",
+      "Bir kazanın arkasında her zaman tek bir neden olmayabilir. Yerdeki kablo, hasarlı cihaz ve acele aynı anda karşımıza çıkabilir. Makine koruyucularının yerinde kalması ve bakımın yetkili kişilere bırakılması bu yüzden önemli.",
       null
     ],
     [
       "Akım ve gerilim",
-      "Elektrik çarpmasının şiddeti yalnız bir sayıyla belirlenemez. Temas süresi, akım yolu, cilt ve ortam da önemlidir. Kitaptaki yaklaşık değerler güvenli temas sınırı değildir.",
+      "Sence elektrik kazasının şiddetini yalnızca gerilime bakarak anlayabilir miyiz? Akım, temas süresi, vücuttaki akım yolu, cilt ve ortam da sonucu etkiliyor. Kitaptaki yaklaşık değerler hiçbir zaman güvenli temas sınırı olarak düşünülmemeli.",
       "shock"
     ],
     [
       "AC ve DC",
-      "Alternatif akımda yön periyodik olarak değişir. Doğru akımda yön değişmez. Her ikisi de ciddi yaralanmalara neden olabilir. Burada sadece soyut yön modelini izle, gerçek devreye dokunma.",
+      "Mavi ve sarı işaretlerin yönlerine bakalım. Doğru akımın yönü değişmiyor; alternatif akımın yönü ise düzenli olarak değişiyor. İkisi de ciddi yaralanmalara neden olabilir. Bu yalnızca soyut bir yön gösterimi; gerçek devreye dokunma.",
       "direction"
     ],
     [
       "Özet",
-      "Riskleri tanı, güvenli mesafeyi koru ve öğretmene bildir. Şimdi karar alıştırmalarını tamamla ve nedenlerini kendi sözlerinle açıkla.",
+      "Gördüğün gibi riskler farklı olsa da ortak bir düşüncemiz var: tehlikeyi erken fark etmek, güvenli mesafeyi korumak ve öğretmene haber vermek. Karar alıştırmalarında bu düşünceyi kendi sözlerinle açıklayabilirsin.",
       null
     ]
   ],
