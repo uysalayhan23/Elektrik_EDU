@@ -1,0 +1,38 @@
+{
+  "baseHead": "5a56fad28f62c195c9e646651bf69abe1706d8d1",
+  "baseTree": "2c4bd558063bfbe49bc3df896a49be8371372738",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "source": "https://registry.khronos.org/webgl/specs/1.0/ ; GLSL ES 1.00 rev17 appendix resolution on matching uniform precision",
+  "red": {
+    "uniformMismatches": [
+      "axisB",
+      "ortho"
+    ],
+    "method": "static effective precision extraction, not native linker"
+  },
+  "checks": {
+    "uniformPrecision": 2,
+    "varyingInterface": 4,
+    "shaderMathUnchanged": 1,
+    "rendererLifecycleSourceUnchanged": 1
+  },
+  "quality": {
+    "Q1": "REVIEW_REPRESENTATIVE_GEOMETRY_UNCHANGED",
+    "Q2": "REVIEW_SHADER_INTERFACE_SOURCE_REPAIR",
+    "Q3": "REVIEW_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_STATIC_INTERFACE_ONLY",
+    "native": "NOT_RUN",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Static source checker reproduces different default precision for shared uniform axisB and ortho. Explicit matching mediump qualifiers in both stages; no native compile or link observed. Varying precision explicitly matched as conservative consistency, not claimed mandatory for GLSL ES 1.00.",
+    "No changes to lighting equations, projection, model, renderer lifecycle or other lessons. No new screens. Native acceptance cannot advance without new permitted environment; no repeated blocked test.",
+    "Physical source archive rights and edition hash remain unresolved. Exact PH/PZ CAD not verified."
+  ]
+}
