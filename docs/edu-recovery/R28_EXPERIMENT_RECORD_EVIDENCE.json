@@ -1,0 +1,46 @@
+{
+  "baseHead": "23ca36093897984def7860ba40a9fb0e3fd93f58",
+  "baseTree": "2998b25468e50b9fdd3b722aa6cf0e15ac1042f4",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md; Q1–Q4",
+  "defect": "After recording a completed experiment, a full reverse to zero permits pitch/target changes and a new experiment, but the recorded latch is cleared only by the explicit reset button. Second completed experiment cannot be recorded.",
+  "repair": "Reset only the per-cycle recorded latch at exact zero turns in update(). Do not clear session record array. Partial reverse/re-tighten retains latch. No physics, camera, renderer, geometry, voice or lesson content changes.",
+  "method": "Actual runtime, model, PBR presets and content executed with V8 mock DOM, renderer stub and deterministic 80ms RAF callback scheduler. Click preparation flags, complete with quarter steps, record, reject duplicates, partial reverse/pause/re-tighten, reject duplicate, full reverse to zero, select pitch2 and target3, complete and record, explicit reset and record. No native DOM, real browser RAF timing, native audio or GPU.",
+  "old": {
+    "duplicateBlocked": true,
+    "partialBlocked": true,
+    "secondEnabled": false,
+    "second": false,
+    "secondCount": 1,
+    "secondText": "bolt/hexsocket: 4.000 tur, 6.000 mm (oturum belleği)",
+    "afterReset": true,
+    "finalCount": 2,
+    "pass": false
+  },
+  "green": {
+    "duplicateBlocked": true,
+    "partialBlocked": true,
+    "secondEnabled": true,
+    "second": true,
+    "secondCount": 2,
+    "secondText": "bolt/hexsocket: 4.000 tur, 6.000 mm | bolt/hexsocket: 1.500 tur, 3.000 mm (oturum belleği)",
+    "afterReset": true,
+    "finalCount": 3,
+    "pass": true
+  },
+  "checks": {
+    "integratedScenario": 1,
+    "subchecksNotCounted": true
+  },
+  "historicalTotal": 46676,
+  "priorDiagnostic": "Previous 51 detached/mismatched wrench poses inspected without negative sampled head-tool clearance; no candidate adopted, no acceptance count change.",
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_TARGETED_REPEAT_EXPERIMENT_RECORD_PASS"
+  },
+  "limits": [
+    "One integrated V8 mock scenario RED/GREEN, not new native or full regression acceptance. CJS wrapper written, not run as separate Node process.",
+    "Session-only records remain session-only. No persistent storage, new features, visual changes or previous test repetitions."
+  ]
+}
