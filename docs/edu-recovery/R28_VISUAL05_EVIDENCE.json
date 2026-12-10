@@ -1,0 +1,60 @@
+{
+  "baseHead": "358071fe72fecce05cc1b3b17c8d8a7aa5ea960a",
+  "baseTree": "7a6ea6fe0703568532aa73cf4346d67520367df0",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "toolTopology": 48,
+    "cameraFraming": 288,
+    "cacheChecks": 4,
+    "meshGapChecks": 20,
+    "shadowCoverageChecks": 3,
+    "staticIntegration": 3
+  },
+  "gapExamples": [
+    {
+      "id": "ph",
+      "status": "MESH_SAMPLED",
+      "samples": 360,
+      "missing": 0,
+      "min": 0.11308147545195102,
+      "max": 0.1375707846397729
+    },
+    {
+      "id": "pz",
+      "status": "MESH_SAMPLED",
+      "samples": 360,
+      "missing": 0,
+      "min": 0.11929919800925504,
+      "max": 0.1375707846397729
+    },
+    {
+      "id": "torx",
+      "status": "MESH_SAMPLED",
+      "samples": 360,
+      "missing": 0,
+      "min": 0.05427049999999989,
+      "max": 0.320279030254778
+    }
+  ],
+  "priorEvidence": "All historical evidence and existing tests unchanged; no new manufacturer dimensions adopted.",
+  "quality": {
+    "Q1": "REVIEW_TOOL_TOPOLOGY_AND_MESH_RADIAL_SAMPLES",
+    "Q2": "REVIEW_AUTO_FRAME_AND_CONSERVATIVE_SHADOW_CPU_ONLY",
+    "Q3": "REVIEW_MEASUREMENT_EXPLANATION_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Existing tools passed edge incidence/orientation and positive volume in sampled matching poses; no self-intersection proof or CAD certification. No unnecessary geometry rewrite.",
+    "Camera centers selected bounds and fits corners at default zoom; full focus excludes receiver plane, detail focus intentionally may crop tools. Projection CPU checked at nominal aspect, actual browser not run.",
+    "Radial gap sampled from actual uncut tip and recess triangles at five interior heights and 72 directions, not Euclidean nearest clearance, forces or full collision; negative value means sampled model interference only. PH/PZ dimensions remain representative.",
+    "Wide grid conservative triangle-cell overlap retains tiny triangles but can expand silhouette by up to cell scale. Local unchanged. Coalesced RAF and single-entry mesh cache are source improvements, no measured performance.",
+    "Manual zoom above automatic fit can intentionally crop geometry; UI makes this explicit. Measurement readout invalidated synchronously when controls change."
+  ]
+}
