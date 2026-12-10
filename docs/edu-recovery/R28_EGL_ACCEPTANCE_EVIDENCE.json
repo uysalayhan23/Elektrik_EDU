@@ -1,0 +1,62 @@
+{
+  "baseHead": "b0d59f503ee8f532f7108817084a42630eaf0524",
+  "baseTree": "5eeaf15c72b52970b14debfc4f4102c6ef10a74f",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceBlob": "4491217d59db8f41f7717a1987e372b2a01d490e",
+  "sourcePath": "app/r28/pbr.js",
+  "method": "Independent already-installed EGL surfaceless software context, 64x64 pbuffer; no browser, installation, policy change, file:// retry, hardware GPU, draw or pixel inspection. Requested ES2 context, actual ES3.2 implementation; unmodified shader source (no #version, GLSL ES 1.00 default) provided to driver. Connector-extracted shader ASCII SHA256 independently calculated and matched local bytes after removing trailing newline.",
+  "environment": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "egl": "1.5"
+  },
+  "results": {
+    "vertex": {
+      "bytes": 526,
+      "sha256": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+      "compiled": true,
+      "log": ""
+    },
+    "fragment": {
+      "bytes": 1383,
+      "sha256": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd",
+      "compiled": true,
+      "log": ""
+    },
+    "link": {
+      "success": true,
+      "log": ""
+    }
+  },
+  "checks": {
+    "vertexCompile": 1,
+    "fragmentCompile": 1,
+    "programLink": 1
+  },
+  "priorHistoricalChecks": 46533,
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_SOFTWARE_GLES_COMPILE_LINK_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "softwareGlesShaderCompileLink": "PASS",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "reproduction": {
+    "script": "docs/edu-recovery/r28-egl-shader-check.py",
+    "inputs": "Copy the script into a temporary test directory, extract the two exact template literal strings P.vertex/P.fragment from app/r28/pbr.js into sibling vertex.glsl and fragment.glsl, verify SHA256 above; run using existing Python and EGL/Mesa only in a permitted test environment. No user installation or action requested."
+  },
+  "limitations": [
+    "This is actual native software driver compilation/linking, not native browser WebGL validation or shader rendering, visual quality or GPU performance. Hardware/Windows/file:// and listening gates unchanged.",
+    "No new profile dimensions, model changes or new features. All product sources preserved. No previous browser attempt repeated."
+  ]
+}
