@@ -1,0 +1,60 @@
+{
+  "baseHead": "b56c16a4bed515672a7f00d8a01a12c14f5e5783",
+  "baseTree": "e7ef59a66376a88a38afff9ced9c44dc0faa2d9b",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "accessedPdfPages": 308,
+    "printedPages": [
+      67
+    ],
+    "imagesInspected": [
+      67,
+      68
+    ],
+    "nextHeadingPage": 68,
+    "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+    "note": "Görsel 3.11–3.12; üç vida ailesi, altı baş tipi ve altı kural. Temsili geometri; kaynak görselleri çoğaltılmadı."
+  },
+  "checks": {
+    "gateCombinations": 20736,
+    "kinematicCases": 63,
+    "phaseChecks": 252,
+    "meshCases": 36,
+    "additionalChecks": 7,
+    "maxVerticesObserved": 90504
+  },
+  "counts": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 25,
+    "teacherSegments": 321,
+    "lessonQuestions": 316,
+    "unitAssessments": 2,
+    "objectiveUnitItems": 36,
+    "openUnitItems": 8,
+    "writtenSections": 9,
+    "newCues": 13,
+    "newQuestions": 16,
+    "newOpenEnded": 3
+  },
+  "quality": {
+    "Q1": "REVIEW_IDEAL_MODEL_ONLY",
+    "Q2": "REVIEW_MESH_PACK_PASS_PBR_NOT_IMPLEMENTED",
+    "Q3": "REVIEW_TEXT_READY_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_MODEL_TESTS_ONLY_NATIVE_NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Representative dimensions, not manufacturer CAD. Socket silhouettes approximate; matching bit moves with head, open-ended wrench jaws are geometric teaching model, no contact/fit/strength analysis. Material coupons are open bore demonstrations, not material thread formation. No actual friction, torque, collision proof or physical safety. Shared legacy shader not verified PBR; full orthographic modes and §23 features remain open.",
+    "Exact candidate model and shared renderer helper functions were loaded in V8; actual WebGL draw, DOM, audio, Windows and performance were not executed. The seat arithmetic checks the planned head/base coordinate, not physical contact or mesh intersection."
+  ],
+  "reproducibleTest": "app/r28/model.test.cjs (same function ran in V8; Node process itself NOT_RUN)"
+}
