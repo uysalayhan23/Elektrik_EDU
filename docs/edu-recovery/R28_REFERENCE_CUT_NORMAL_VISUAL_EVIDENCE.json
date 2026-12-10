@@ -1,0 +1,145 @@
+{
+  "baseHead": "683661ea41467db2fd4c5198212a02a8a22cd48a",
+  "baseTree": "07497935fc0d0faec10061912dbfddf512d907d2",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md 436 lines 19 sections; Q1–Q4",
+  "source": {
+    "oldReference": "8b76c5f1b3353bcc60924fdb45b50b2a946c3208",
+    "newReference": "2aa64709549949818e6692be3e725e5af972c751",
+    "bytesEach": 6366,
+    "identity": "2/2 exact Git blobs; new reconstructed from verified old by exact cut winding delta and checked against live blob",
+    "pbr": "493bd1e999a6039a4dfd98daf9c296cae06a2267",
+    "pbrExcerptSHA256": "30dea1f37a729b85317c1a6a80e0ae73d5354cbc27f9fe2ac5ac5ae96049cc85",
+    "baselinePackageSHA256": "8e9edbe7fa2009da8f6331142c003ea957badbd1b48a2e6c19ee3a9f54c1bb0a"
+  },
+  "environment": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "egl": "1.5",
+    "resolution": [
+      1000,
+      600
+    ]
+  },
+  "shader": {
+    "vertexSHA256": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragmentSHA256": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd",
+    "compileLink": "PASS prerequisite"
+  },
+  "frames": [
+    {
+      "name": "baseline-iso",
+      "vertices": 93120,
+      "packedSHA256": "d15ca9d843daacd0291c544eb3363f1f3343d1b1f6025d97a65b339f90a213ca",
+      "pixelSHA256": "0c67fe7b9e876b4bfaa9fd251b41803b8a3311ef2874b5f2d74fb6952d06e47c",
+      "pngSHA256": "39ddff967e92ae22355e5c6ffad995f8a7c4c39dfe235dfd84803af2c00ac248",
+      "foregroundPixels": 10242,
+      "bbox": [
+        428,
+        231,
+        552,
+        357
+      ],
+      "glError": 0,
+      "reused": true
+    },
+    {
+      "name": "new-iso",
+      "vertices": 93120,
+      "packedSHA256": "455d1fe8ae74384d868a1f0a7104ea73421c81e1ee9d98283cf21380267bbd05",
+      "pixelSHA256": "0c67fe7b9e876b4bfaa9fd251b41803b8a3311ef2874b5f2d74fb6952d06e47c",
+      "pngSHA256": "39ddff967e92ae22355e5c6ffad995f8a7c4c39dfe235dfd84803af2c00ac248",
+      "foregroundPixels": 10242,
+      "bbox": [
+        428,
+        231,
+        552,
+        357
+      ],
+      "glError": 0,
+      "reused": false
+    },
+    {
+      "name": "old-front",
+      "vertices": 93120,
+      "packedSHA256": "d15ca9d843daacd0291c544eb3363f1f3343d1b1f6025d97a65b339f90a213ca",
+      "pixelSHA256": "12814e22b16de1a8cf5b90c789e4c92f539718e001704ff1f8268ca6cf4f83b8",
+      "pngSHA256": "ddb95ee1431cfe2df65f5e3d5f85f1d7d1f3993a0b83a51e7d67d7488d6a1021",
+      "foregroundPixels": 90496,
+      "bbox": [
+        276,
+        199,
+        723,
+        400
+      ],
+      "glError": 0,
+      "reused": false
+    },
+    {
+      "name": "new-front",
+      "vertices": 93120,
+      "packedSHA256": "455d1fe8ae74384d868a1f0a7104ea73421c81e1ee9d98283cf21380267bbd05",
+      "pixelSHA256": "c211326393e07e17ca9187374d76f6cb6ab4b3d6eb705cf117795b8e71e2d637",
+      "pngSHA256": "68f57bcf3302d9d151b7d78ca03bc4ff4c23da3359c23fe2bb7546eb7ff4a88d",
+      "foregroundPixels": 90496,
+      "bbox": [
+        276,
+        199,
+        723,
+        400
+      ],
+      "glError": 0,
+      "reused": false
+    }
+  ],
+  "pairs": [
+    {
+      "view": "iso",
+      "distance": 6,
+      "changedPixels": 0,
+      "silhouetteExact": true
+    },
+    {
+      "view": "front",
+      "distance": 2,
+      "changedPixels": 47197,
+      "silhouetteExact": true,
+      "oldMeanRGBChangedPixels": 68,
+      "newMeanRGBChangedPixels": 70.33333333333333
+    }
+  ],
+  "prefixBytes": 4055040,
+  "prefixSHA256": "65080cee950c37d72e27f6b0e034c9bb980e7da17e6f0ac95b39c5c54cdcc765",
+  "checks": {
+    "newDraws": 3,
+    "currentModelAcceptances": 2,
+    "verifiedFrames": 4,
+    "pairSilhouetteExact": 2,
+    "comparativeOldDrawNotCounted": 1,
+    "historicalBaselineNotRerendered": true
+  },
+  "historicalTotal": 46699,
+  "package": {
+    "name": "R28-Somun-Kesit-Normal-Gercek-Kanit.zip",
+    "bytes": 2433657,
+    "sha256": "7e09a5f9da5c7c972008ddfbe62bc5d9290dafb499c4672943647aad612a3322",
+    "crc": 24,
+    "manifest": 23,
+    "manifestSHA256": "f1c4cbd142a20afe75059beccecb9bdb6b59ea033f2535528ea081b3442dd424",
+    "reportSHA256": "d8e4504685e3285674d7e092cc6f7d4d4c1c35ecf5495a2bfca29c9c3729caf1",
+    "comparisonSHA256": "752d1fe31e3ec46dc4a26f22d137fd4237bf85a9d7052f4987d032068dd20d2d",
+    "restore": "PASS",
+    "delivery": "Binary ZIP in conversation; scripts and evidence in repository."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_CUT_DRAW_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "Three actual software EGL draws, only two current model acceptances. Historical iso baseline reused, exact old packed identity verified. No native browser WebGL, Windows, hardware GPU, full renderer lifecycle, sustained animation, performance or real listening.",
+    "Iso pixels unchanged; front pixels changed with identical silhouette. No claim of universal visual improvement, precision manufacturer CAD or general photorealism.",
+    "Initial ZIP verification wrapper raised NameError due to missing json import after archive creation; corrected independent extraction/verification passed without rerendering. No product changes or prior normal/ray test repetitions."
+  ]
+}
