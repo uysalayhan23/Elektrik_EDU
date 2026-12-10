@@ -1,0 +1,170 @@
+{
+  "baseHead": "10d4cd060252148bbb82f448436ccc678e95defd",
+  "baseTree": "1503da2e4e7e22eb3e2e563f27cf02e98e54d925",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "contourCases": 60,
+    "rayAgreement": 4320,
+    "scaleCases": 4320,
+    "chartCases": 60,
+    "choiceCases": 60,
+    "invalid": 7,
+    "staticIntegration": 3
+  },
+  "examples": [
+    {
+      "id": "ph",
+      "sections": [
+        {
+          "y": 2.2899999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11308147545195107,
+          "max": 0.13757078463977268
+        },
+        {
+          "y": 2.67,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11308147545195102,
+          "max": 0.13757078463977268
+        },
+        {
+          "y": 3.05,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11308147545195102,
+          "max": 0.1375707846397729
+        },
+        {
+          "y": 3.4299999999999997,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11308147545195102,
+          "max": 0.13757078463977246
+        },
+        {
+          "y": 3.8099999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11308147545195102,
+          "max": 0.1375707846397729
+        }
+      ]
+    },
+    {
+      "id": "pz",
+      "sections": [
+        {
+          "y": 2.2899999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11929919800925526,
+          "max": 0.13757078463977268
+        },
+        {
+          "y": 2.67,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11929919800925537,
+          "max": 0.13757078463977268
+        },
+        {
+          "y": 3.05,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11929919800925515,
+          "max": 0.1375707846397729
+        },
+        {
+          "y": 3.4299999999999997,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11929919800925504,
+          "max": 0.13757078463977246
+        },
+        {
+          "y": 3.8099999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.11929919800925537,
+          "max": 0.1375707846397729
+        }
+      ]
+    },
+    {
+      "id": "torx",
+      "sections": [
+        {
+          "y": 2.2899999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.15527450000000043,
+          "max": 0.320279030254778
+        },
+        {
+          "y": 2.67,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.13002349999999963,
+          "max": 0.3026676640127397
+        },
+        {
+          "y": 3.05,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.10477249999999971,
+          "max": 0.2850562977707012
+        },
+        {
+          "y": 3.4299999999999997,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.07952150000000024,
+          "max": 0.2674449315286629
+        },
+        {
+          "y": 3.8099999999999996,
+          "outer": 288,
+          "socket": 288,
+          "bit": 288,
+          "min": 0.05427049999999989,
+          "max": 0.24983356528662504
+        }
+      ]
+    }
+  ],
+  "priorEvidence": "All historical evidence unchanged. Probe scan retains exact previous measurement and adds section edge data; no geometry changes.",
+  "quality": {
+    "Q1": "REVIEW_ACTUAL_MESH_CONTOUR_AND_SAMPLE_AGREEMENT",
+    "Q2": "REVIEW_SCALE_TECHNICAL_SVG_GPU_VISUAL_NOT_RUN",
+    "Q3": "REVIEW_EXPLANATORY_PANEL_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Auxiliary orthographic local X-Z SVG is not a new 3D render. Closed loop stitching uses 1e-7 mm quantization and rejects non-degree-two boundaries; no general self-intersection or CAD certification. Fixed 32 SVG units per mm, responsive screen size is not physical 1:1 print scale.",
+    "Chart uses 72 radial samples and repeats first at 360; gaps in missing samples not interpolated. Per-row extrema are distinct from global extrema. Missing selected angle falls back to first valid ray in selected row. Existing geometry unchanged and PH/PZ exact profiles unverified.",
+    "CPU checks on source functions and static integration only, real DOM/WebGL/visual/performance/audio/Windows NOT_RUN. No network dependency."
+  ]
+}
