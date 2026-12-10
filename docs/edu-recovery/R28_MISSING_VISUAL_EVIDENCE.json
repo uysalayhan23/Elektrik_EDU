@@ -1,0 +1,240 @@
+{
+  "baseHead": "d89634b12c9930c840869c85e7ef611c4330d2cd",
+  "baseTree": "e33e0fe24d1136d4114bd81ed35e1023a0815550",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceBlobs": {
+    "app/r28/drive.js": "848f00fb10da26cfcad76ff24e45bf500b8af852",
+    "app/r28/inspection.js": "6263c911af2a7c20eac9cd53010689ebb2c81c82",
+    "app/r28/pbr.js": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "app/r28/drive-ui.js": "d706f390a3db8fb388a8c02ac59007982e54af1a",
+    "app/r28/reference.js": "3927b26c8d9794e49a0705824effce1f4c71ad35",
+    "docs/edu-recovery/r28-render/scene-render.py": "7dc1e2eab738589886a2d7e64944828716793729",
+    "docs/edu-recovery/r28-render/object-check.py": "255fefd4228a2d11331a1e3e8f9b072640e0dbb4"
+  },
+  "previousArtifact": {
+    "filename": "R28-Kesit-Gorsel-Onarim-Kanit.zip",
+    "bytes": 247689,
+    "sha256": "deee42d3bc79636ceb10f7a3fd1d87c30c6ad020b380b18bab67bfea06ae6971",
+    "crc": "22/22 PASS",
+    "manifest": "21/21 PASS"
+  },
+  "method": "Verified previous ZIP and extracted exact current drive, inspection and PBR source. Local Node executes original I.prepare/I.fit and P.pack for 5 new scenes. Existing independent EGL harnesses draw and read pixels; object-only prefix removes only receiver for diagnostic; all foreground object pixels match full scene. Same ISO automatic camera zoom 1. No product source changes. No previously accepted render repeated. No new physical values. Compile/link prerequisite not counted again.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "shaderHashes": {
+    "vertex": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragment": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd"
+  },
+  "frames": [
+    {
+      "name": "drive-pz-start",
+      "vertices": 87264,
+      "objectVertices": 56160,
+      "objectVisiblePixels": 32174,
+      "objectPixelMatch": 32174,
+      "objectBBox": [
+        440,
+        76,
+        559,
+        531
+      ],
+      "packedSha256": "ef49b7308675c12019fd8c0b84a269cc82b02e5458dfa4aea751bb1c2a2f5e71",
+      "pixelSha256": "0cb085dff5197f8cf68044b89efd3bda48f61e90993e034d3ed5648f1d3203e9",
+      "pngSha256": "987f9d6992773e62109c6cb9633e96941a3317f9500bf290ecd1289599bf12e3",
+      "objectPixelSha256": "84645ee285ffe0008d9e40857c7bd317f95cd38d07a06061397c4e605042a3f8",
+      "objectPngSha256": "69af9d5e2ef193fb6036e7ca54f1af44342d141b7da1ab006333968aa734cc5b",
+      "glError": 0,
+      "head": "pz",
+      "tool": "pz",
+      "approach": 0,
+      "angle": 0,
+      "cut": false,
+      "cutMode": "longitudinal",
+      "cutAngle": 0,
+      "cutHeight": 3,
+      "focus": "full",
+      "camera": "iso",
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "drive-pz-end",
+      "vertices": 87264,
+      "objectVertices": 56160,
+      "objectVisiblePixels": 47880,
+      "objectPixelMatch": 47880,
+      "objectBBox": [
+        424,
+        82,
+        575,
+        527
+      ],
+      "packedSha256": "088fc61a6c1ec94af81245a7567e8c5692300cd131ab2b05a3c7f7ab23a9e985",
+      "pixelSha256": "48d0de80fb42fead020fb6a072a951f8bcd7dfecab81a0e836679dc43133a8a0",
+      "pngSha256": "d6e53c1da33042f590d733c97235801a833a43030120971cb8b5675bd5a07c2a",
+      "objectPixelSha256": "716db88054b0ac1768325dbd7222586b6941ada75f122586427c0ab9dc980b79",
+      "objectPngSha256": "6d11ff07cfb5ed2f782b4b54f9cb5724b4d82b3147ecbdf3dde956e0a963c4cb",
+      "glError": 0,
+      "head": "pz",
+      "tool": "pz",
+      "approach": 1,
+      "angle": 0,
+      "cut": false,
+      "cutMode": "longitudinal",
+      "cutAngle": 0,
+      "cutHeight": 3,
+      "focus": "full",
+      "camera": "iso",
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "drive-pz-long",
+      "vertices": 87510,
+      "objectVertices": 56406,
+      "objectVisiblePixels": 165514,
+      "objectPixelMatch": 165514,
+      "objectBBox": [
+        336,
+        0,
+        769,
+        545
+      ],
+      "packedSha256": "d10a7fa736e947a47fc77a22409cee199cabac12f5361ddee0ae3da78f831e72",
+      "pixelSha256": "c19bdd2cd8f06d82856f167908f287cd2c27662afc45be9e4541765b34e9a060",
+      "pngSha256": "05d6dbdc5e37378df65cdb456d00fa5a400a3f3e1d5540ae06d936c4b65d7652",
+      "objectPixelSha256": "04435a674c1693d4e97fbabd199268a75eb811c5c9251eab289fc0c18e729f8c",
+      "objectPngSha256": "fd00280668bf3c1ae1e487b77f96c7c9b8cabac5fbd3044bac5ba6522575bf0d",
+      "glError": 0,
+      "head": "pz",
+      "tool": "pz",
+      "approach": 1,
+      "angle": 0,
+      "cut": true,
+      "cutMode": "longitudinal",
+      "cutAngle": 3.141592653589793,
+      "cutHeight": 3,
+      "focus": "head",
+      "camera": "iso",
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "drive-pz-transverse",
+      "vertices": 78624,
+      "objectVertices": 47520,
+      "objectVisiblePixels": 173090,
+      "objectPixelMatch": 173090,
+      "objectBBox": [
+        273,
+        0,
+        726,
+        491
+      ],
+      "packedSha256": "1053638990455357c91d33608db75fa6932f6632342144c2bbadae398cd55021",
+      "pixelSha256": "4c7340cc6f57cd8da54a06d0fd7df965955195ee1a0b30bfa083e8e42bedd79a",
+      "pngSha256": "8b32df2d85e9fbc7e59c0ebcc806fc776da404584ade6e33710771c153a63fbb",
+      "objectPixelSha256": "32f08246e46ec197a90694ae59560f45ca4e589260ea7c54ab195785049fea1e",
+      "objectPngSha256": "9f2f59c073e8f6d268a34b609a5eda87b2a6b451080841f0e64b043ad3158716",
+      "glError": 0,
+      "head": "pz",
+      "tool": "pz",
+      "approach": 1,
+      "angle": 0,
+      "cut": true,
+      "cutMode": "transverse",
+      "cutAngle": 0,
+      "cutHeight": 3,
+      "focus": "head",
+      "camera": "iso",
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "drive-t25-transverse",
+      "vertices": 78624,
+      "objectVertices": 47520,
+      "objectVisiblePixels": 174265,
+      "objectPixelMatch": 174265,
+      "objectBBox": [
+        273,
+        0,
+        726,
+        491
+      ],
+      "packedSha256": "2c741c267ecd523ce1ae721c26dbe33bb25da2a04d99c9263cef2c21cc57ecf3",
+      "pixelSha256": "dfd08c04365d4cf35d5a3893e84e6cc62216027e814607763ed0d118c9872214",
+      "pngSha256": "6ea31f1e7a8a33c3c0b3c25775e639474af3be27111b39b5e8dde2175c3e7679",
+      "objectPixelSha256": "027a1d970e51dcefa83fc238837ba76ec26662e81b868fdfbf7442300cc3bbbc",
+      "objectPngSha256": "131d00c59a8b89b7a5d7f2f890623019b95c8ad635bfa3d04e556c09ddd959c7",
+      "glError": 0,
+      "head": "torx",
+      "tool": "torx",
+      "approach": 1,
+      "angle": 0,
+      "cut": true,
+      "cutMode": "transverse",
+      "cutAngle": 0,
+      "cutHeight": 3,
+      "focus": "head",
+      "camera": "iso",
+      "drawReadback": "PASS"
+    }
+  ],
+  "checks": {
+    "newDrawReadback": 5
+  },
+  "diagnostic": {
+    "objectPrefixDraws": 5,
+    "exactPixelMatch": 592923,
+    "objectPixels": 592923,
+    "fullFocusWithinFrame": 2,
+    "detailIntentionalCrop": 3,
+    "notCountedSeparately": true
+  },
+  "historicalTotal": 46563,
+  "visualReview": "PZ2 gold-toned representative TiN bit distinguishable from T25 steel. Longitudinal and transverse cut surfaces readable; PZ2 metal still dark/flat, shadows approximate. No separate quantified material defect established for modification. No claim of photorealism acceptance.",
+  "artifact": {
+    "filename": "R28-Eksik-Gorsel-Kabul-Kanit.zip",
+    "bytes": 259138,
+    "sha256": "02cd71d883b4fa7b0fbee8a45ac3b8f9ad475b5fb54f055f8b68525677ea9f0f",
+    "entries": 26,
+    "crc": "PASS",
+    "manifest": "25/25 PASS",
+    "contactSha256": "e0afedb51a7aee2221fd8d183798182399a0deac9ad10b36d50963338be214de",
+    "scope": "Conversation attachment; 5 full and 5 object-only images, contact sheet, exact JS and harnesses, logs, frame parameters and manifest. Packed buffers regenerated, not stored."
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/missing-pack.cjs",
+    "packBlob": "e2e941e70d7bb8472a4a92a865ea2e741002aee7",
+    "draw": "docs/edu-recovery/r28-render/scene-render.py",
+    "objectDiagnostic": "docs/edu-recovery/r28-render/object-check.py",
+    "instructions": "In a permitted temporary directory copy exact drive.js, inspection.js, pbr.js and all three scripts; run existing Node missing-pack.cjs then existing Python scene-render.py and object-check.py. Keep generated complete PNGs for diagnostic. No user action or installation."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_PZ_AND_TRANSVERSE_DRAW_PASS_GENERAL_METAL_OPEN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "softwareGlesDrawReadback": "PASS_5_NEW_STATIC_STATES",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "continuousAnimation": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Five new static poses, not continuous animation, native UI or all view combinations. No hardware or browser/Windows performance or audio test.",
+    "PH/PZ exact manufacturing profile and material measurements remain unverified; no new dimensions or geometry. Prior cross-runtime Float32 differences remain; current local packed SHA256 per frame, no cross-runtime identity assertion.",
+    "General photorealism, material finish, calibrated lighting and complete Q1–Q4 remain open. No product code changes. No repetition of prior successful cases."
+  ]
+}
