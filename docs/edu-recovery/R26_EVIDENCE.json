@@ -1,0 +1,133 @@
+{
+  "baseHead": "4a29fd91890c35e43683043f7c355cd21c50a451",
+  "baseTree": "d731e4b7649b7946916bcaa921e77199527412e2",
+  "paths": {
+    "app/r26/content.js": "81b63d60af5b917ada0141cfd58f0b11b9c9d333",
+    "app/r26/model.js": "71ccbc94b13e3f8e5348f001bdc739ada121cda3",
+    "app/r26/runtime.js": "6fc23d15c38e12a69ec9ca605c76b499534a2414",
+    "app/r26/lesson.html": "423f7821d76f7d9bfedcb951c31623c1ed321825",
+    "docs/edu-recovery/catalog.json": "3be292e9e184c730f59fe1dc6992e974599fed8a",
+    "app/catalog-data.js": "205239ca6b6b9c8fb17c99c6be1dfc8714f245d5",
+    "index.html": "d6edbcc150e8ee52752a123afdf6326602f9f463"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      65,
+      66
+    ],
+    "imagesInspected": [
+      65,
+      66
+    ],
+    "figures": [
+      "3.8a–ç",
+      "3.9"
+    ],
+    "editionHash": "NOT_VERIFIED",
+    "originalFiguresRepublished": false,
+    "next": "3.2.1.3 Pançlar p66, figure 3.10",
+    "scope": "Four drill-bit types, carbon steel/HSS, flute function, center punch three parts, six source safety rules and 100×20 mm bar Ø10 center marking. Source does not specify center coordinate. Midpoint and 0.5 mm tolerance are original task values."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 23,
+    "unitAssessments": 2,
+    "teacherSegments": 293,
+    "lessonQuestions": 282,
+    "newTeacherSegments": 15,
+    "newQuestions": 18,
+    "writtenSections": 11,
+    "newOpenEnded": 3,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "reusedR25": "06246b92eb550a7176a7bfa1359389b2778b949e",
+    "variants": [
+      "wood",
+      "concrete",
+      "metal",
+      "glass"
+    ],
+    "scenes": [
+      "bits",
+      "mark",
+      "machine"
+    ],
+    "inspectionDiameters": [
+      6,
+      10,
+      12
+    ],
+    "task": {
+      "bar": [
+        100,
+        20
+      ],
+      "diameter": 10,
+      "target": [
+        50,
+        10
+      ],
+      "tolerance": 0.5,
+      "coordinateStep": 0.5,
+      "centerError": "hypot(x-50,z-10)",
+      "margin": "min(x,100-x,z,20-z)-5",
+      "area": 78.53981633974483,
+      "example": {
+        "point": [
+          53,
+          6
+        ],
+        "error": 5,
+        "margin": 1
+      }
+    },
+    "stages": [
+      "setup",
+      "marking",
+      "marked",
+      "checked"
+    ],
+    "geometry": "recessed double helical radial surface; different cone/point/plate/spear heads; half-body cutaway; moving center punch with shank/head/tip and exaggerated recessed conical dimple in rectangular coupon; stationary R25 bench drill; brush icon geometry at checked state",
+    "record": "one final diagnostic record after stopped marking and virtual brush confirmation, session memory"
+  },
+  "checks": {
+    "coordinateCases": 8241,
+    "positiveMargin": 3401,
+    "nonpositiveMargin": 4840,
+    "taskAligned": 5,
+    "preparationCases": 12288,
+    "allowed": 2,
+    "blocked": 12286,
+    "meshNormal": 100,
+    "inputValidation": 7,
+    "mockDOMPredicates": 22,
+    "catalogIntegration": 12,
+    "uniqueHtmlIds": 59,
+    "scope": "V8 independent center/edge/area formulas, all half-mm grid positions; mask/type/diameter/representative coordinate gate combinations; finite mesh and unit normals; limited mock DOM/canvas/renderer/RAF. Native browser/GPU/audio not run."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Educational bit shapes, not manufacturing geometry or verified cutting edges. Rotation is inspection phase, not a cutting speed. Glass example has no helical flute; cutaway covers fluted body, not complete tool section. Punch motion shows contact and dimple but no hammer strike, material plasticity or force model; dimple depth exaggerated.",
+    "Six approvals are simulated; stationary R25 scene is not a live safety inspection. Brush control is a confirmation and static brush geometry, not a physical cleaning simulation. Positive margin and task tolerance are purely educational, not safety/strength/production criteria.",
+    "Native rendering/performance/Turkish listening and student acceptance remain open. Source PDF rights/hash unresolved. Records session-only."
+  ]
+}
