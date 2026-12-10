@@ -1,0 +1,67 @@
+{
+  "baseHead": "5153fc2d1ce5772a602c69ee1f2fb1804dbff283",
+  "baseTree": "4a3c0fbc32e3901e5bc6369efefb0c7bf7d8c3d6",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "datasets": 12,
+    "commonAxes": 60,
+    "mapCells": 4320,
+    "selection": 36,
+    "explanation": 12,
+    "invalid": 7,
+    "staticIntegration": 4,
+    "mockUiEvents": 11
+  },
+  "examples": [
+    {
+      "head": "ph",
+      "range": {
+        "low": 0,
+        "high": 0.15
+      },
+      "count": 360,
+      "first": 0.11308147545195107,
+      "last": 0.11308147545195102
+    },
+    {
+      "head": "pz",
+      "range": {
+        "low": 0,
+        "high": 0.15
+      },
+      "count": 360,
+      "first": 0.11929919800925526,
+      "last": 0.11929919800925537
+    },
+    {
+      "head": "torx",
+      "range": {
+        "low": 0,
+        "high": 0.35
+      },
+      "count": 360,
+      "first": 0.15527450000000043,
+      "last": 0.05427049999999989
+    }
+  ],
+  "priorEvidence": "All historical evidence preserved; contour chart default unchanged, optional common domain; probe and mesh unchanged.",
+  "quality": {
+    "Q1": "REVIEW_SHARED_DOMAIN_AND_EXACT_SAMPLE_MAPPING",
+    "Q2": "REVIEW_AUXILIARY_SVG_NATIVE_VISUAL_NOT_RUN",
+    "Q3": "REVIEW_ORIGINAL_TURKISH_MODEL_EXPLANATION_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_AND_LIMITED_MOCK_DOM_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Common scale across five rows of one physical scan, not a fixed cross-family scale; negative red, missing gray, positive blue gradient. 360 cells are discrete samples not interpolation, tolerance or force. Selected row bold, others dashed. SVG auxiliary technical display, not new CGI render.",
+    "Click delegates to same probe session; existing keyboard controls available. No native DOM/browser/GPU/Windows/performance/audio acceptance. PH/PZ exact profiles not verified and no geometry changed.",
+    "New explanation text does not add counted teacher segments or questions; no new voice recording.",
+    "11 limited mock DOM checks execute real drive-ui.js event handlers; renderer stubbed, no browser/layout/WebGL acceptance."
+  ]
+}
