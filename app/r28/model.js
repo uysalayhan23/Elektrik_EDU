@@ -7,8 +7,9 @@ window.EDU_R28_MODEL=(function factory(C){
  function physics(s){if(!valid(s))throw Error('Geçersiz durum');return {travel:s.pitch*s.turns,angle:tau*s.turns,limit:s.target/s.pitch,remaining:Math.max(0,s.target-s.pitch*s.turns),done:Math.abs(s.target-s.pitch*s.turns)<1e-8}}
  function tick(s,delta){if(gate(s).length||!Number.isFinite(delta))return s;return {...s,turns:Math.max(0,Math.min(s.target/s.pitch,s.turns+delta))}}
  function change(s,k,v){if(['cut','exploded','light'].includes(k))return typeof v==='boolean'?{...s,[k]:v}:s;if(!['type','material','head','tool','pitch','target','flags'].includes(k))return s;if(s.turns!==0&&k!=='flags')return s;const n={...s,[k]:v};return valid(n)?n:s}
- const wrap=x=>x-Math.floor(x),radial=(a,b,p)=>wrap(b/p-a/tau);
- // Single-start right-hand screw: rotation + axial displacement preserve the stationary helix phase.
+ const wrap=x=>x-Math.floor(x),radial=(a,b,p)=>wrap(b/p+a/tau);
+ // +azimuth is clockwise viewed from the head (+Y); downward travel adds to local axial y.
+ // Right-hand thread: local y/p + local azimuth/tau stays constant at fixed world points.
  function profile(q){return Math.max(0,Math.min(1,(.38-Math.abs(q-.5))/.26))}
  function socketRadius(h,a){const square=angle=>1/Math.max(Math.abs(Math.cos(angle)),Math.abs(Math.sin(angle)));const rect=(angle,x,y)=>1/Math.max(Math.abs(Math.cos(angle))/x,Math.abs(Math.sin(angle))/y);if(h==='slot')return rect(a,1,.22);if(h==='ph'||h==='pz'){const cross=Math.max(rect(a,1,.25),rect(a-Math.PI/2,1,.25));return h==='pz'?Math.max(cross,rect(a-Math.PI/4,.67,.11),rect(a+Math.PI/4,.67,.11)):cross}if(h==='torx')return .79+.20*Math.cos(6*a);if(h==='hexsocket'||h==='hex')return Math.cos(Math.PI/6)/Math.cos(((a+Math.PI/6)% (Math.PI/3)+Math.PI/3)%(Math.PI/3)-Math.PI/6);throw Error('head')}
  function geometry(s){const r=physics(s),out=[];out.normals=[];const scale=.14,N=120,ang=r.angle,offset=r.travel*scale,seat=2.44,startTop=seat+s.target*scale,top=startTop-offset,major=s.type==='bolt'?.42:s.type==='sheet'?.38:.40,minor=s.type==='bolt'?.33:s.type==='sheet'?.27:.24,pp=s.pitch*scale,len=3.0,headR=.69,headH=.40;
