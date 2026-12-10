@@ -1,0 +1,83 @@
+{
+  "baseHead": "c436f31ccdbb30afd693c8254a04e3b1564d3cb1",
+  "baseTree": "31d8b52508a9862f513380ba463d6a0c08dd86aa",
+  "standard": "§23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceReferences": {
+    "ph": {
+      "label": "PH2 — Wera 851/1 RH",
+      "length": 25,
+      "af": 6.35,
+      "shaft": 4.2,
+      "source": "https://www.wera.de/en/tools/851-1-rh-bits",
+      "known": "PH2, 25 mm, Ø4,2 mm gövde, ¼ inç altıgen",
+      "estimated": "Uç kanat geometrisi, boyuna geçişler, örnek baş yuvası ve boşluk",
+      "finish": "steel"
+    },
+    "pz": {
+      "label": "PZ2 — Wera 855/1 TiN",
+      "length": 25,
+      "af": 6.35,
+      "source": "https://www.wera.de/en/tools/855-1-tin-bits",
+      "known": "PZ2, 25 mm, ¼ inç altıgen, TiN kaplama",
+      "estimated": "Uç kanatları, ek çapraz kanatlar, geçişler, örnek yuva ve boşluk",
+      "finish": "tin"
+    },
+    "torx": {
+      "label": "T25 — Wiha 01719",
+      "length": 25,
+      "af": 6.35,
+      "source": "https://st.sw.erp.digicat.wiha.com/int/en/tools/bits/wiha-sb-bits/wiha-standard-bit/torx/bit-set-standard-25-mm/24748",
+      "known": "T25, 25 mm, ¼ inç C6,3",
+      "estimated": "Altı lobun radyüsü, uç çapı, geçişler ve örnek yuva; lisanslı hassas profil değil",
+      "finish": "steel"
+    },
+    "hex": {
+      "label": "ISO 4017 M6 + GEDORE 894 10",
+      "af": 10,
+      "headHeight": 4,
+      "headHeightMin": 3.85,
+      "headHeightMax": 4.15,
+      "afMin": 9.64,
+      "cornerMin": 10.89,
+      "pitch": 1,
+      "d": 6,
+      "wrenchLength": 105,
+      "jawAngle": 15,
+      "jawWidth": 22,
+      "jawThickness": 4.5,
+      "source": "https://eshop.boellhoff.de/out/media/pdf/ISO_4017_Stahl_8.8_zdpb1___en.pdf",
+      "toolSource": "https://shop.gedore.com/en-at/6574090/",
+      "known": "M6 baş: s=10 mm azami, k=4 mm nominal, P=1 mm; anahtar: 10 mm, 105 mm, 15°, baş 22×4,5 mm",
+      "estimated": "Baş pahı, çene eğrileri, sap konturu; kaynaklı nominal ölçü gerçek toleranslı uyum değildir",
+      "finish": "phosphate"
+    }
+  },
+  "checks": {
+    "meshCases": 64,
+    "dimensionChecks": 15,
+    "gateChecks": 16,
+    "profileChecks": 10,
+    "shadowChecks": 2,
+    "approachChecks": 44,
+    "staticIntegration": 3
+  },
+  "priorEvidence": "R28_EVIDENCE.json and R28_VISUAL01_EVIDENCE.json unchanged",
+  "quality": {
+    "Q1": "REVIEW_SOURCE_ENVELOPES_AND_EDUCATIONAL_PROFILE",
+    "Q2": "REVIEW_PBR_ATTRIBUTES_SHADOW_APPROXIMATION_GPU_NOT_RUN",
+    "Q3": "REVIEW_EXPLANATORY_PANEL_NATIVE_NOT_RUN",
+    "Q4": "REVIEW_V8_MODEL_STATIC_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "PH/PZ/T25 profile dimensions approximate; no manufacturer CAD or certification. Hex head only specimen. Wrench length is 105 mm projected local outline span, not a verified CAD overall length along handle; 15° handle direction, nominal jaw width and thickness; contour and join approximate. Nominal jaw contact not tolerance proof.",
+    "Ideal family-based movement; jaw approaches from mouth along rotating local axis; sampled ideal outline clearance only (not full collision/contact pressure/fit). Shadow uses head footprint and smooth distance-based darkening on a ground plane, not physical shadow map or ray tracing. Material parameters illustrative, not measured.",
+    "Real WebGL/DOM/native/Windows/listening/performance not tested. Previous PBR/geometry files preserved. Source facts and URLs only, no copied source images or tables."
+  ]
+}
