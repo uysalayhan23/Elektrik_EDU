@@ -1,0 +1,36 @@
+{
+  "baseHead": "c93c58589eae290539fc01dc28bfd14063334c25",
+  "baseTree": "a3eb368d022e5b2371361d2ec8c2dce680414557",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "rendererLifecycle": 10,
+    "syntax": 3,
+    "voiceLifecycle": 3,
+    "markerLifecycle": 6
+  },
+  "red": {
+    "renderer": "first frame contract",
+    "voice": "stale speech callback",
+    "restoration": "restore newest state"
+  },
+  "quality": {
+    "Q1": "REVIEW_REPRESENTATIVE_GEOMETRY_UNCHANGED",
+    "Q2": "REVIEW_CONTEXT_RECOVERY_SOURCE_ONLY",
+    "Q3": "REVIEW_VOICE_EVENT_GUARD_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_MOCK_WEBGL_AND_VOICE_EVENT_TESTS",
+    "native": "NOT_RUN",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Mock WebGL interface checks actual renderer JS, not shader compilation or native GPU. Context restore recreates resources and reuploads latest pose; x-ray markers require a successful draw result. No native browser tested.",
+    "Speech test invokes actual extracted event handlers with simulated local voice, not audio or pronunciation. No new voice or recording.",
+    "No new geometry, profile values or screens. Physical fit/forces, accurate CAD, calibrated rendering and native gates remain open. Previous evidence unchanged.",
+    "6 mock DOM marker/gate events; no rendered screen evidence."
+  ]
+}
