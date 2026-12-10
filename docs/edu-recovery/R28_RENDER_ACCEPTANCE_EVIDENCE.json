@@ -1,0 +1,203 @@
+{
+  "baseHead": "f1c3a00e9c1fb1ef5b4113755f8204f3671d1c9a",
+  "baseTree": "c0c32f2f97b667d486b362c1bdc561909a9c6e9f",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceBlobs": {
+    "app/r28/reference.js": "442d0e562a8659efd03dd08623e345b560510101",
+    "app/r28/pbr.js": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "app/r28/reference-ui.js": "1941061101b12bb6277b866e37531789c20fab85"
+  },
+  "method": "Exact local Git blob hashes of reference.js and pbr.js verified. Node v22.16.0 executes actual R.scene and P.pack/basis/presets and extracts original shader strings. Native EGL pbuffer uses application attributes, 44-byte stride, clear color, depth test and uniforms; no browser, policy change, or installation. Same default reference camera distance 6, angle 0, orthographic iso/top, target R.height*R.scale/2. Actual glDrawArrays and glReadPixels, empty-frame and bounds checks, GL error check. Compile/link only as prerequisite to render, not counted again.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "clearRGBA": [
+    222,
+    230,
+    237,
+    255
+  ],
+  "shaderHashes": {
+    "vertex": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragment": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd"
+  },
+  "frames": [
+    {
+      "name": "bolt-iso",
+      "vertices": 247680,
+      "foregroundPixels": 30400,
+      "bbox": [
+        435,
+        127,
+        564,
+        459
+      ],
+      "rgbUnique": 521,
+      "localFNV": "dccd8087",
+      "connectorFNV": "dc766487",
+      "pixelSha256": "020818223c51cc0c24183bcda5a7b1a410d78337daaf56db880fe726bdb32ea3",
+      "pngSha256": "6696933759c0c49d4aab8b7aa1b7e59c265e2ed86ca7b467b279792f85483dba",
+      "packedSha256": "30a54d9ffd1bb5d44ab586ccdb6e3f72ce5788d36eb63c43f091762458263d62",
+      "glError": 0,
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "nut-iso",
+      "vertices": 92160,
+      "foregroundPixels": 16300,
+      "bbox": [
+        428,
+        231,
+        571,
+        368
+      ],
+      "rgbUnique": 356,
+      "localFNV": "9bfc22df",
+      "connectorFNV": "14c158df",
+      "pixelSha256": "1af1b1d268308c66c4b766f90b9fc2a5d0c17eadc8196ee50c14ffb85c123cdc",
+      "pngSha256": "29640f1758df37e8691e0a2e236ff2547d90da18570b2df5e7a47ac182d54b0a",
+      "packedSha256": "725c8d0fc98f14d019ae11e5b754277ba287a4974c73536d87217038faba0539",
+      "glError": 0,
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "nut-cut-iso",
+      "vertices": 93120,
+      "foregroundPixels": 10235,
+      "bbox": [
+        428,
+        231,
+        552,
+        357
+      ],
+      "rgbUnique": 403,
+      "localFNV": "277f0e52",
+      "connectorFNV": "1a3c9c42",
+      "pixelSha256": "cca942feb5e696d2d19462bd335cc1f65380e1a0464ce1aef3280fef954e5a04",
+      "pngSha256": "a1dcc5ae4bc7de1adb0708803a1c8d1caef4c823304b67cc4b77041ffd47e337",
+      "packedSha256": "16660b7220332556f88d198b6ed00245a0c387f8794c2463f502f6f30ce4c8f9",
+      "glError": 0,
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "sheet-iso",
+      "vertices": 149184,
+      "foregroundPixels": 14227,
+      "bbox": [
+        447,
+        174,
+        552,
+        402
+      ],
+      "rgbUnique": 1239,
+      "localFNV": "d8404e8a",
+      "connectorFNV": "1f08026a",
+      "pixelSha256": "8305ea57017702b821979e5bc9431a2739e41705d46c01ef692dcbbefc5f2cc4",
+      "pngSha256": "4e28ae87461ff67e515e8145b4fa18e51dd216025816f61112c0b044d135f6c3",
+      "packedSha256": "6a07eb5d8f69ea0e46c3340b0acae5ade9b314fafe096b3638d93caa581e0405",
+      "glError": 0,
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "wood-iso",
+      "vertices": 121506,
+      "foregroundPixels": 18261,
+      "bbox": [
+        451,
+        113,
+        548,
+        459
+      ],
+      "rgbUnique": 530,
+      "localFNV": "ad579e02",
+      "connectorFNV": "ad579e02",
+      "pixelSha256": "da78fd2085c2fa484735a3820d0486daa4995cc8c2aefe2615dcacfd25985643",
+      "pngSha256": "29e7b15285e386d044eb77d59ed0e76a3c24ee58e815fd070a0c2e46b8219293",
+      "packedSha256": "3b9952b209fc4ab1b20942e258d17a0a85a236ba3d01f7cbdfa1efc9f6b08743",
+      "glError": 0,
+      "drawReadback": "PASS"
+    },
+    {
+      "name": "bolt-top",
+      "vertices": 247680,
+      "foregroundPixels": 13176,
+      "bbox": [
+        435,
+        235,
+        564,
+        364
+      ],
+      "rgbUnique": 27,
+      "localFNV": "dccd8087",
+      "connectorFNV": "dc766487",
+      "pixelSha256": "68116ddddbe3f62cedbda1298d5219126110e74640d69f0a02a78a221c8e5814",
+      "pngSha256": "84b9f10cac6176afdddc9cfb78c18e9365893bba51f879ae9bc5e2597b0c3d12",
+      "packedSha256": "30a54d9ffd1bb5d44ab586ccdb6e3f72ce5788d36eb63c43f091762458263d62",
+      "glError": 0,
+      "drawReadback": "PASS"
+    }
+  ],
+  "checks": {
+    "drawReadbackScenarios": 6
+  },
+  "historicalTotal": 46542,
+  "visualReview": {
+    "result": "REVIEW_DEFECT_FOUND",
+    "observations": [
+      "Four specimens visible, helical threads distinguishable; cut nut inner thread visible; five iso frames and one top frame observed. Materials look dark/flat in places, no claim of professional photorealism.",
+      "Bolt top view hex socket boundary effectively disappears: at (500,300) in the floor and (540,300) on rim both RGBA [85,87,90,255]. Other sampled points (500,260),(520,300),(530,300),(535,300) same. This is a visual legibility issue; geometry is not proven missing. Likely planar same material illumination and missing occlusion, not a demonstrated geometry error."
+    ],
+    "evidencePng": {
+      "path": "docs/edu-recovery/r28-render/bolt-top-lossless.png",
+      "gitBlob": "7343473aa44bce9420e483a3217594fe2f915566",
+      "bytes": 1495,
+      "sha256": "aa6252986c368556f31469202026b6cfcc027c71043f5aae4d274fa375cb3c76",
+      "note": "Full 1000x600 exact RGB palette conversion of bolt-top PNG verified pixel-by-pixel; original alpha uniformly 255. Same rendered pixels; different PNG encoding."
+    }
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/pack.cjs",
+    "draw": "docs/edu-recovery/r28-render/render.py",
+    "instructions": "In a permitted temporary Linux test directory copy exact app/r28/reference.js, pbr.js and these two scripts. Existing Node executes pack.cjs, then existing Python (NumPy/Pillow and EGL/Mesa) executes render.py. It produces all six PNGs, frames.json and render-results.json. No user action or installation requested.",
+    "packSha256": "1c85cca9b172fa66704f92030f9613fb3e80cf1d01a8e608e411f320748b1061",
+    "drawSha256": "ee6b39ecd950399e21b9dd1c4a9e50cfa9b34648deae8e3d1825dbb059274173"
+  },
+  "artifact": {
+    "filename": "R28-EGL-Render-Evidence.zip",
+    "bytes": 108662,
+    "sha256": "8798e80152b4d84fd6a9ad0b708f773767e938e2e6f6af64cadad81dbb91b731",
+    "entries": 17,
+    "crcAndManifest": "PASS",
+    "scope": "Conversation attachment, not repo blob; six original PNGs plus exact sources, scripts, logs and manifest."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_REAL_SOFTWARE_RENDER_DEFECT_FOUND",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "softwareGlesDrawReadback": "PASS_6_REFERENCE_FRAMES",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "mainAnimationRender": "NOT_RUN",
+    "driveSceneRender": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Reference specimen scene only, no native browser/layout, hardware GPU, animation, main model scene, drive scene or measured performance. Pbuffer not multisampled; no antialiasing acceptance.",
+    "Exact sources and counts verified; cross-environment Float32 FNV differs in four frame types, no assertion of bit-identical meshes between JS runtimes. Local packed bytes independently SHA256 recorded. No new geometry or product code modifications.",
+    "Physical manufacturer CAD, real fit, PDF archive/edition hash, natural tr-TR listening and Q1–Q4 remain open."
+  ]
+}
