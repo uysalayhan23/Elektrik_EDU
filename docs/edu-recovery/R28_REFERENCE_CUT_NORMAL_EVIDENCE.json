@@ -1,0 +1,172 @@
+{
+  "baseHead": "4c909337dceb24453d2b442fc52d2bb09d2865ec",
+  "baseTree": "d4162ec132e563b9524cce86a82e6deb55caac0a",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md 436 lines 19 sections; Q1–Q4",
+  "defect": "Reference nut cut retains z<=0; both cut faces at z=0 should face +Z. Both triangle windings instead generated -Z normals, giving incorrect PBR lighting.",
+  "repair": "Reverse only the two cut-face quad windings. Right-hand phase, actual triangle positions, all catalog dimensions, material parameters, renderer and other scenes unchanged.",
+  "method": "Actual original and candidate reference.js and PBR pack loaded in V8, sample angles 0, pi/7, pi/2. Compare normals and unordered per-triangle coordinates; non-section vertices/normals and packed prefixes exact, materials exact; 12 uncut neighbor states packed exactly equal. No repeated earlier handedness ray tests.",
+  "result": {
+    "rows": [
+      {
+        "angle": 0,
+        "triangles": 320,
+        "old": {
+          "inward": 320,
+          "outward": 0,
+          "other": 0
+        },
+        "new": {
+          "inward": 0,
+          "outward": 320,
+          "other": 0
+        },
+        "sameTriangleCoordinates": true,
+        "sameNonSectionVertices": true,
+        "sameNonSectionNormals": true,
+        "samePackedPrefix": true,
+        "packedPrefixBytes": 4055040,
+        "sameMaterial": true,
+        "allOnCutPlane": true
+      },
+      {
+        "angle": 0.4487989505128276,
+        "triangles": 320,
+        "old": {
+          "inward": 320,
+          "outward": 0,
+          "other": 0
+        },
+        "new": {
+          "inward": 0,
+          "outward": 320,
+          "other": 0
+        },
+        "sameTriangleCoordinates": true,
+        "sameNonSectionVertices": true,
+        "sameNonSectionNormals": true,
+        "samePackedPrefix": true,
+        "packedPrefixBytes": 4055040,
+        "sameMaterial": true,
+        "allOnCutPlane": true
+      },
+      {
+        "angle": 1.5707963267948966,
+        "triangles": 320,
+        "old": {
+          "inward": 320,
+          "outward": 0,
+          "other": 0
+        },
+        "new": {
+          "inward": 0,
+          "outward": 320,
+          "other": 0
+        },
+        "sameTriangleCoordinates": true,
+        "sameNonSectionVertices": true,
+        "sameNonSectionNormals": true,
+        "samePackedPrefix": true,
+        "packedPrefixBytes": 4055040,
+        "sameMaterial": true,
+        "allOnCutPlane": true
+      }
+    ],
+    "neighbors": [
+      {
+        "id": "bolt",
+        "angle": 0,
+        "packedBytes": 10897920,
+        "exact": true
+      },
+      {
+        "id": "bolt",
+        "angle": 0.4487989505128276,
+        "packedBytes": 10897920,
+        "exact": true
+      },
+      {
+        "id": "bolt",
+        "angle": 1.5707963267948966,
+        "packedBytes": 10897920,
+        "exact": true
+      },
+      {
+        "id": "nut",
+        "angle": 0,
+        "packedBytes": 4055040,
+        "exact": true
+      },
+      {
+        "id": "nut",
+        "angle": 0.4487989505128276,
+        "packedBytes": 4055040,
+        "exact": true
+      },
+      {
+        "id": "nut",
+        "angle": 1.5707963267948966,
+        "packedBytes": 4055040,
+        "exact": true
+      },
+      {
+        "id": "sheet",
+        "angle": 0,
+        "packedBytes": 6564096,
+        "exact": true
+      },
+      {
+        "id": "sheet",
+        "angle": 0.4487989505128276,
+        "packedBytes": 6564096,
+        "exact": true
+      },
+      {
+        "id": "sheet",
+        "angle": 1.5707963267948966,
+        "packedBytes": 6564096,
+        "exact": true
+      },
+      {
+        "id": "wood",
+        "angle": 0,
+        "packedBytes": 5346264,
+        "exact": true
+      },
+      {
+        "id": "wood",
+        "angle": 0.4487989505128276,
+        "packedBytes": 5346528,
+        "exact": true
+      },
+      {
+        "id": "wood",
+        "angle": 1.5707963267948966,
+        "packedBytes": 5346264,
+        "exact": true
+      }
+    ],
+    "recordsExact": true,
+    "pass": true
+  },
+  "diagnosticZoom": {
+    "distance": 2,
+    "maxNdcUncut": 0.8123929376578651,
+    "maxNdcCut": 0.7476685986005654,
+    "scope": "4 angles x 9 camera presets, 5:3 aspect; actual vertex projection. Existing manual zoom sufficient for sampled nut cases; no camera changes, no acceptance count added."
+  },
+  "checks": {
+    "newCutPoses": 3,
+    "neighborProtectionGroup": 1
+  },
+  "historicalTotal": 46697,
+  "limitations": [
+    "Targeted V8 mesh and packing acceptance only. No fresh real EGL drawing, native WebGL, Windows, GPU, performance, continuous animation, natural Turkish listening or exact manufacturer CAD verification.",
+    "Old cut nut image/packed proof historical where normals changed; 12 uncut neighbors exact. Previous 12 RED/12 GREEN handedness and 15 preservation states not repeated. Node CJS wrapper not executed as separate process."
+  ],
+  "quality": {
+    "Q1": "REVIEW_TARGETED_REFERENCE_CUT_NORMAL_PASS",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  }
+}
