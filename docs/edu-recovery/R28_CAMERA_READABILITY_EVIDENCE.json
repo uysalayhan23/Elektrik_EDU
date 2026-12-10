@@ -1,0 +1,198 @@
+{
+  "baseHead": "2ce77fd3227e40952604848ca802d6d97cd61f45",
+  "baseTree": "d7674ad05bd8c56197ce3cd0864c3add6cd1f97c",
+  "standard": "PROJECT_MANIFESTO.md §7,§18–23; docs/VISUAL_STANDARD_V1.0.md; Q1–Q4",
+  "defect": "Previous real frames used only 24048–33981 foreground pixels in 1000×600 canvas. Default camera was distant and not vertically centered for all assembly poses; smaller model reduces detail legibility.",
+  "repair": {
+    "old": {
+      "distance": 9,
+      "target": 1.9
+    },
+    "new": {
+      "distance": 7.4,
+      "target": 2.3
+    },
+    "scope": "Two initial/reset distance literals and one main scene target. User zoom slider limits unchanged, all other runtime logic and all geometry/PBR/other scenes unchanged."
+  },
+  "source": {
+    "model": "4809c41a43cf3273d1febdbdbd162460f0e433e4",
+    "pbr": "493bd1e999a6039a4dfd98daf9c296cae06a2267",
+    "cgi": "4443f875f0815a7897660344ea62def74cec7048",
+    "oldRuntime": "c10daa01648859d4254738d910ed3cd780608d17"
+  },
+  "fit": {
+    "method": "Exact model geometry, used extracted renderer basis. For each vertex derive minimum distance from perspective or orthographic NDC inequalities and positive depth. Sampled 108 poses, 10 views, 5:3 aspect, 1.5 mm pitch; 3 target travel values, hex/hexsocket, matching/exploded/mismatched tools, start/quarter/final, cut/uncut.",
+    "ndcLimit": 0.9,
+    "requiredDistanceAtTarget23": 7.200344741123616,
+    "selectedDistance": 7.4,
+    "selectedTarget": 2.3,
+    "subcases": 1080,
+    "fitScriptExpectedGitBlob": "f405250294d5802694a7026ff065ba09b4eb9e81",
+    "limitingState": {
+      "target": 9,
+      "head": "hexsocket",
+      "tool": "hexsocket",
+      "exploded": false,
+      "turns": 0,
+      "cut": true,
+      "mode": "default"
+    }
+  },
+  "render": {
+    "environment": "Mesa llvmpipe GLES3.2 EGL1.5; 1000×600",
+    "baselineZIP": "c492f2c43bd95d1810392c9902a17bb8eddd14f82fa67ee3549c6fe81dba3215",
+    "baselineManifest": "PASS",
+    "samePackedBuffers": 5,
+    "shaderUnchanged": true,
+    "glErrors": 0,
+    "independentPixelChecks": 5,
+    "frames": [
+      {
+        "name": "start",
+        "oldPixels": 26271,
+        "newPixels": 38049,
+        "increasePct": 44.83270526435994,
+        "oldBBox": [
+          372,
+          96,
+          591,
+          399
+        ],
+        "newBBox": [
+          349,
+          81,
+          608,
+          445
+        ],
+        "packedSHA256": "3e18dbbdce0d134318b760cd7ebb19c16098ba5e7f7d1d60d96cb0501a72ddc8",
+        "pixelSHA256": "5a17b53815af533d656196a2329cea9e586e846c36e14bea0e2bd4cac59f9d7f",
+        "pngSHA256": "18ce2c5d1490edd32f02567986f49aa980d9ce779a31acdf43ce831a5d9c4853"
+      },
+      {
+        "name": "quarter",
+        "oldPixels": 26135,
+        "newPixels": 37769,
+        "increasePct": 44.5150181748613,
+        "oldBBox": [
+          372,
+          99,
+          591,
+          400
+        ],
+        "newBBox": [
+          349,
+          86,
+          608,
+          446
+        ],
+        "packedSHA256": "a0e387de85d97261213f55d0ea573cd314426d0012b45737698f8a0c709760a6",
+        "pixelSHA256": "ad9c7b82045fbbe2131d8306e647d5c6b8c0facb30269add216b23fd83a9d102",
+        "pngSHA256": "504561f17e1be5d654b3d66cb0056c96fc71a41466e454c51699377a26a13f7d"
+      },
+      {
+        "name": "half",
+        "oldPixels": 26107,
+        "newPixels": 37711,
+        "increasePct": 44.44784923583713,
+        "oldBBox": [
+          372,
+          103,
+          591,
+          404
+        ],
+        "newBBox": [
+          349,
+          91,
+          608,
+          450
+        ],
+        "packedSHA256": "2de7a93ac45244c353ba4f357c88dd0c030a16ac29d9d3c6e2fe27f0bb275bfd",
+        "pixelSHA256": "dea65a21fcc146c0e698e74a763ed4450fa53ba198283551e8fb757c0b5ab131",
+        "pngSHA256": "5cbd250626f8611f671e1bf778ccbbe5568173e34c7ec87a5c779322596bbd83"
+      },
+      {
+        "name": "final",
+        "oldPixels": 24048,
+        "newPixels": 34285,
+        "increasePct": 42.56902860944778,
+        "oldBBox": [
+          372,
+          154,
+          591,
+          443
+        ],
+        "newBBox": [
+          349,
+          153,
+          608,
+          495
+        ],
+        "packedSHA256": "62c0220d2b8bcf89e862aee349fa909cfb11d0617f6a1693eec631a0dac361c9",
+        "pixelSHA256": "e1c0674d41adb4244853fd5e0ebd68d6b6127ac63a68ef62634b8b772f3ede08",
+        "pngSHA256": "a9faacb00c35e3db7b8d71b9a082005adf0002a75d023e2919da7e8dcd7afce6"
+      },
+      {
+        "name": "quarter-uncut",
+        "oldPixels": 33981,
+        "newPixels": 51037,
+        "increasePct": 50.19275477472704,
+        "oldBBox": [
+          374,
+          99,
+          647,
+          400
+        ],
+        "newBBox": [
+          351,
+          86,
+          679,
+          446
+        ],
+        "packedSHA256": "d598bbe56a943f81fe0142946b695ee77851dae16f8f89be0a5cdaa6a6659182",
+        "pixelSHA256": "bf86d778eca0a13a94bb2553a53080b8ab7ed3221f956c9e5593f26b081b5bb5",
+        "pngSHA256": "13e154cc21ebd3bc7f09ce26cce37411e4460ecd5ed09f985bd9860225940f45"
+      }
+    ]
+  },
+  "ui": {
+    "method": "Exact old and candidate runtime and source content loaded in V8 with mock DOM and renderer stub. Four actual handler draws: initial, manual zoom, iso switch, reset.",
+    "red": {
+      "initialDistance": 9,
+      "target": 1.9,
+      "resetDistance": 9
+    },
+    "green": {
+      "initialDistance": 7.4,
+      "target": 2.3,
+      "manualZoom": 10.5,
+      "isoZoom": 10.5,
+      "resetDistance": 7.4,
+      "resetZoom": "7.4",
+      "resetMode": "perspective"
+    },
+    "nativeDOM": "NOT_RUN"
+  },
+  "package": {
+    "name": "R28-Kamera-Okunabilirlik-Kanit.zip",
+    "bytes": 2952407,
+    "sha256": "76bf7674806a2846c0e98f35d89ec576fa551e41cd4cd548653bcce18714dab1",
+    "entries": 26,
+    "manifest": 25,
+    "manifestSHA256": "54122c9ec069611d41dca7927236951bd4527e3e35164cb26d3935a5654aed12",
+    "reportSHA256": "e4fe6370a5341d4caa7a936947ecd4cf1ace27d28ab33fed56b398c15fe45d70",
+    "comparisonSHA256": "228a88ba1f9ddc13c1153aac5e43599d1b523e44974ee5898f50412150343647",
+    "restore": "PASS",
+    "delivery": "ZIP in conversation; binary not uploaded to repo."
+  },
+  "checks": {
+    "newCameraRender": 5,
+    "integratedCameraEnvelope": 1,
+    "integratedMockCameraUI": 1
+  },
+  "historicalTotal": 46632,
+  "limits": [
+    "AABB search was conservative; final envelope uses actual vertex positions, sampled not exhaustive. Manual zoom can crop; not all arbitrary orientations, pitch choices or all head shapes tested.",
+    "Actual software EGL replay of historical identical buffers with changed camera uniforms, not native WebGL or execution of full renderer lifecycle. Prior five static renders were not repeated with old camera. Previous Float32 differences retained.",
+    "Mock UI is not native DOM acceptance. Standalone CJS wrapper created but V8 function run, not Node process. No general photorealism, hardware GPU, Windows, sustained animation, performance or listening acceptance. No new material/shader/physics or previous lesson changes."
+  ]
+}
