@@ -54,7 +54,8 @@ window.EDU_R28_MODEL=(function factory(C){
  // Across-flat gap is derived from the same representative head geometry.
  const y=matched?top+headH*.55:ty,half=.69*Math.cos(Math.PI/6)+.045,ca=Math.cos(toolAng-Math.PI/6),sa=Math.sin(toolAng-Math.PI/6);
  function solidBox(x,z,w,d){const first=out.length;if(C)C.box(out,x,y,z,w,.22,d,steel);else return;for(let i=first;i<out.length;i+=6){const X=out[i],Z=out[i+2],nx=out.normals[i/2],nz=out.normals[i/2+2];out[i]=tx+ca*X-sa*Z;out[i+2]=sa*X+ca*Z;out.normals[i/2]=ca*nx-sa*nz;out.normals[i/2+2]=sa*nx+ca*nz}}
- solidBox(.08,half+.13,1.24,.26);solidBox(.08,-half-.13,1.24,.26);solidBox(-.68,0,.28,2*(half+.26));solidBox(-1.46,0,1.35,.32);
+ const rear=-headR-.045-.14,front=.70,left=rear-.02,jawWidth=front-left,jawCenter=(front+left)/2;
+ solidBox(jawCenter,half+.13,jawWidth,.26);solidBox(jawCenter,-half-.13,jawWidth,.26);solidBox(rear,0,.28,2*(half+.26));solidBox(rear-.78,0,1.35,.32);
  }
 
  return out}
