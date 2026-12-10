@@ -1,0 +1,94 @@
+{
+  "baseHead": "a39a92610df31d924e36a3ceb3999c80c9a2553f",
+  "baseTree": "edda4a80478685127b8772365612f8e7448112bc",
+  "standard": "§23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceReferences": {
+    "bolt": {
+      "label": "ISO 4762 M6 × 20",
+      "d": 6,
+      "pitch": 1,
+      "length": 20,
+      "headD": 10,
+      "headH": 6,
+      "drive": "hexsocket",
+      "af": 5,
+      "depth": 3,
+      "thread": 20,
+      "core": 4.773,
+      "material": "steel",
+      "source": "https://www.yyfasteners.com/technical/specifications/iso-4762/",
+      "secondary": "https://www.fasten.it/en/search/suppliers/102",
+      "known": "d, adım, baş çapı/yüksekliği (azami), alyan ağzı, yuva derinliği (asgari)",
+      "estimated": "20 mm seçilmiş örnek; diş kökü, uç, pah, toleranslar"
+    },
+    "nut": {
+      "label": "Bossard BN 5713 M6 — 2051060",
+      "d": 6,
+      "pitch": 1,
+      "af": 10,
+      "height": 5.2,
+      "cornerMin": 11.05,
+      "material": "stainless",
+      "source": "https://www.traceparts.com/en/product/bossard-bn-5713-iso-4032-din-934-hex-nuts-type-1?CatalogPath=BOSSARD%3ABOSSARD.010&Product=34-20032013-068904",
+      "known": "M6, anahtar ağzı, azami yükseklik, asgari köşe ölçüsü; M6 kaba adım ISO 4762 tablosu",
+      "estimated": "ideal altıgen, iç diş kökü ve boşluk, pah; tolerans yok"
+    },
+    "sheet": {
+      "label": "CVT DIN 7981 ST4,2 × 16",
+      "d": 4.2,
+      "pitch": 1.4,
+      "length": 16,
+      "headD": 8.2,
+      "headH": 3.05,
+      "drive": "ph",
+      "thread": 16,
+      "core": 2.9,
+      "material": "zinc",
+      "source": "https://www.cvtcivata.com/en-US/din_7981/457/464/584/0/0",
+      "known": "d, adım, baş çapı/yüksekliği, 9,5–32 mm boy aralığı",
+      "estimated": "16 mm seçilmiş örnek; kök, PH yuva, uç ve kubbe şekli"
+    },
+    "wood": {
+      "label": "Schäfer + Peters DIN 97 A2 4 × 30 — 009724 30",
+      "d": 4,
+      "pitch": 2,
+      "length": 30,
+      "headD": 7.5,
+      "headH": 2.2,
+      "thread": 18,
+      "core": 2.5,
+      "drive": "slot",
+      "material": "stainless",
+      "source": "https://shop.schaefer-peters.com/sp/en/din-97-a2-4-0x30-p61934/",
+      "known": "d, toplam uzunluk, diş boyu, baş çapı/yüksekliği, düz yarık, A2",
+      "estimated": "2 mm adım yalnız öğretim değeri; kök, uç, yarık derinliği/genişliği"
+    }
+  },
+  "checks": {
+    "dimensionChecks": 24,
+    "meshCases": 24,
+    "projectionChecks": 19,
+    "materialChecks": 4,
+    "legacyBridge": 1,
+    "staticIntegration": 3
+  },
+  "priorEvidence": "docs/edu-recovery/R28_EVIDENCE.json unchanged",
+  "quality": {
+    "Q1": "REVIEW_CATALOG_DIMENSIONS_MESH_PASS_ESTIMATED_DETAILS_OPEN",
+    "Q2": "REVIEW_GGX_SHADER_SOURCE_GPU_VISUAL_NOT_RUN",
+    "Q3": "REVIEW_CATALOG_EXPLANATIONS_READY_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_CPU_PROJECTION_AND_PACK_PASS_NATIVE_NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Four separate reference specimens with common mm scale; catalog values are selected nominal/max/min references, not as-built or full CAD. Wood pitch explicitly estimated. No exact tolerance, manufacturing thread, material measurement, fit or torque.",
+    "GGX microfacet direct lighting with Schlick/Smith approximation, explicit roughness/metallic for reference models and color-based legacy mapping; approximated studio environment, no calibrated HDR, GI, ray tracing, shadows or rendered proof.",
+    "Reference cutaway applies to nut only; head recesses approximate. Main model math untouched. CPU tests of exact module sources and static integration only; no DOM/native/GPU test. Reference mesh recomputes when part angle changes, performance not measured."
+  ]
+}
