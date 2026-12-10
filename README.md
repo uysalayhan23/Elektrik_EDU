@@ -49,3 +49,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R21 — Ölçme, Kesme ve Kontrol Kavramları
 [3D mekanik atölye](app/r21/lesson.html) · [Kanıt](docs/edu-recovery/R21_EVIDENCE.json). Birim 3 gerçek başlık indeksi, hareketli kesme modeli, kerf ve tolerans, son kontrol, 12 anlatım ve 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R22 — Uzunluk Ölçümü / Çekiç Atölyesi
+[3D çekiç ölçümü](app/r22/lesson.html) · [Kanıt](docs/edu-recovery/R22_EVIDENCE.json). Üç görünüş, dokuz ölçü oku, iki özgün numune, cetvel/şerit/kumpas ve 12 anlatım, 14 soru. Gerçek görsel ve ses kabulü bekliyor.
