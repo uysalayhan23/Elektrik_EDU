@@ -1,0 +1,80 @@
+{
+  "baseHead": "9ddee5813e5e190727cbd7cbdf48c1cf2120f328",
+  "baseTree": "d4d20858507400355429cffb297dcba8ba1e1a86",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "poses": 6,
+    "sharedAxes": 90,
+    "matchedSamples": 6480,
+    "selection": 18,
+    "invalid": 8,
+    "staticIntegration": 4,
+    "mockUiEvents": 11
+  },
+  "examples": {
+    "range": {
+      "low": 0,
+      "high": 0.35
+    },
+    "heights": [
+      2.2899999999999996,
+      2.67,
+      3.05,
+      3.4299999999999997,
+      3.8099999999999996
+    ],
+    "families": [
+      {
+        "id": "ph",
+        "min": 0.11308147545195102,
+        "max": 0.1375707846397729,
+        "count": 360
+      },
+      {
+        "id": "pz",
+        "min": 0.11929919800925504,
+        "max": 0.1375707846397729,
+        "count": 360
+      },
+      {
+        "id": "torx",
+        "min": 0.05427049999999989,
+        "max": 0.320279030254778,
+        "count": 360
+      }
+    ],
+    "selected": [
+      {
+        "id": "ph",
+        "gap": 0.11849999999999994
+      },
+      {
+        "id": "pz",
+        "gap": 0.11929919800925559
+      },
+      {
+        "id": "torx",
+        "gap": 0.05427049999999989
+      }
+    ]
+  },
+  "priorEvidence": "Previous sources and historical evidence preserved except compare/UI/lesson targeted edits. No geometry or PBR edits.",
+  "quality": {
+    "Q1": "REVIEW_MATCHED_MODEL_POSE_SHARED_AXES",
+    "Q2": "REVIEW_AUXILIARY_TECHNICAL_GRAPH_NATIVE_NOT_RUN",
+    "Q3": "REVIEW_MODEL_COMPARISON_EXPLANATION_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_LIMITED_MOCK_DOM_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Three independent correctly matched representative model scans share approach and rotation, five model heights and 72 directions. No cross-family mating, actual fit, force, torque, tolerance or manufacturing accuracy. Shared range is per comparison, not universal. No new exact manufacturer dimensions verified.",
+    "Cross-family graph uses current selected row and direction; colors of swatches shared within family comparison; existing single-family heatmap retains separate scale. Physical pose changes invalidate comparison; camera changes preserve. Nested SVG title click fixed.",
+    "Limited mock DOM event acceptance uses stub renderer, not native layout/GPU. Real browser/Windows/audio/performance not run; prior administrator block not retried. No new native voice recording."
+  ]
+}
