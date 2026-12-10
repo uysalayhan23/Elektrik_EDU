@@ -1,0 +1,168 @@
+{
+  "baseHead": "cd145eb84ad1c454b4c17d323643522de06aef31",
+  "baseTree": "76f5f4b4d59e86678ae8b3e6d592043bd1c6f584",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "checks": {
+    "scanCases": 12,
+    "coordinateChecks": 4320,
+    "extremaCases": 12,
+    "projectionCases": 108,
+    "measurementLifecycle": 8,
+    "invalidCases": 8,
+    "staticIntegration": 3
+  },
+  "examples": [
+    {
+      "id": "ph",
+      "min": {
+        "j": 1,
+        "k": 45,
+        "y": 2.67,
+        "angle": 225,
+        "theta": 3.9269908169872414,
+        "gap": 0.11308147545195102,
+        "socket": [
+          -0.4476856781186549,
+          2.67,
+          -0.4476856781186548
+        ],
+        "bit": [
+          -0.3677250000000002,
+          2.67,
+          -0.3677250000000001
+        ],
+        "socketRadius": 0.6331231576755976,
+        "bitRadius": 0.5200416822236466
+      },
+      "max": {
+        "j": 2,
+        "k": 38,
+        "y": 3.05,
+        "angle": 190,
+        "theta": 3.316125578789226,
+        "gap": 0.1375707846397729,
+        "socket": [
+          -1.746980775301221,
+          3.05,
+          -0.30803984546459695
+        ],
+        "bit": [
+          -1.6114999999999997,
+          3.05,
+          -0.28415092941169073
+        ],
+        "socketRadius": 1.7739307696936506,
+        "bitRadius": 1.6363599850538777
+      }
+    },
+    {
+      "id": "pz",
+      "min": {
+        "j": 3,
+        "k": 66,
+        "y": 3.4299999999999997,
+        "angle": 330,
+        "theta": 5.759586531581288,
+        "gap": 0.11929919800925504,
+        "socket": [
+          0.8947726526477915,
+          3.4299999999999997,
+          -0.5165972318697175
+        ],
+        "bit": [
+          0.7914565165206667,
+          3.4299999999999997,
+          -0.45694763286509005
+        ],
+        "socketRadius": 1.0331944637394357,
+        "bitRadius": 0.9138952657301807
+      },
+      "max": {
+        "j": 2,
+        "k": 38,
+        "y": 3.05,
+        "angle": 190,
+        "theta": 3.316125578789226,
+        "gap": 0.1375707846397729,
+        "socket": [
+          -1.746980775301221,
+          3.05,
+          -0.30803984546459695
+        ],
+        "bit": [
+          -1.6114999999999997,
+          3.05,
+          -0.28415092941169073
+        ],
+        "socketRadius": 1.7739307696936506,
+        "bitRadius": 1.6363599850538777
+      }
+    },
+    {
+      "id": "torx",
+      "min": {
+        "j": 4,
+        "k": 12,
+        "y": 3.8099999999999996,
+        "angle": 60,
+        "theta": 1.0471975511965976,
+        "gap": 0.05427049999999989,
+        "socket": [
+          1.1250000000000002,
+          3.8099999999999996,
+          1.9485571585149868
+        ],
+        "bit": [
+          1.0978647500000003,
+          3.8099999999999996,
+          1.9015575268389036
+        ],
+        "socketRadius": 2.25,
+        "bitRadius": 2.1957295
+      },
+      "max": {
+        "j": 0,
+        "k": 32,
+        "y": 2.2899999999999996,
+        "angle": 160,
+        "theta": 2.792526803190927,
+        "gap": 0.320279030254778,
+        "socket": [
+          -1.673827480774899,
+          2.2899999999999996,
+          0.6092233802988476
+        ],
+        "bit": [
+          -1.3728636394520175,
+          2.2899999999999996,
+          0.4996815004669022
+        ],
+        "socketRadius": 1.7812499999999998,
+        "bitRadius": 1.4609709697452218
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.iso.org/standard/10742.html",
+    "note": "ISO 4757:1983 defines H/Z recesses and gauge dimensions/penetration; no exact new profile dimensions verified for current specimens. Geometry unchanged."
+  },
+  "quality": {
+    "Q1": "REVIEW_ACTUAL_MESH_SAMPLE_COORDINATES",
+    "Q2": "REVIEW_PROJECTED_XRAY_MARKERS_GPU_NOT_RUN",
+    "Q3": "REVIEW_EXPLANATORY_UI_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Markers are SVG x-ray annotations projected from actual 3D coordinates using same camera math; not depth-tested GPU mesh or literal scale markers. Cut-away removed surface may still be marked. Real visual/browser acceptance not run.",
+    "Five interior planes, 72 directions; extrema sampled only, radial not shortest Euclidean distance or fit certification. No geometry changes. Exact PH/PZ CAD not verified.",
+    "State key includes physical head/tool/approach/angle; presentation changes retain measurements. Offscreen/near clip markers hidden. Static UI checks, no native DOM/GPU proof."
+  ],
+  "priorEvidence": "All earlier source and evidence preserved; existing historical tests not rerun."
+}
