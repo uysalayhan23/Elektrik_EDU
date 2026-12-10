@@ -1,0 +1,211 @@
+{
+  "baseHead": "8420f3d8c29293d9b8378efd36015795aa675df9",
+  "baseTree": "23f154d0d65e26a3cac146c2a7de3b9280461d04",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md 436 lines 19 sections; Q1–Q4",
+  "sources": {
+    "oldReference": "3927b26c8d9794e49a0705824effce1f4c71ad35",
+    "newReference": "8b76c5f1b3353bcc60924fdb45b50b2a946c3208",
+    "bytesEach": 6366,
+    "gitBlob": "2/2 exact; old reconstructed solely by reversing the two phase signs and verified against historical Git blob",
+    "pbr": "493bd1e999a6039a4dfd98daf9c296cae06a2267",
+    "pbrExcerptSHA256": "30dea1f37a729b85317c1a6a80e0ae73d5354cbc27f9fe2ac5ac5ae96049cc85",
+    "referenceUI": "da89bf4bca1551817d58a28687f5068df46c59cc"
+  },
+  "environment": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "egl": "1.5",
+    "resolution": [
+      1000,
+      600
+    ]
+  },
+  "camera": {
+    "yaw": 0.7853981633974483,
+    "pitch": -0.6154797086703873,
+    "distance": 6,
+    "target": "part height × .14 / 2",
+    "ortho": true,
+    "angle": 0,
+    "cut": "nut only"
+  },
+  "shader": {
+    "vertexSHA256": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragmentSHA256": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd",
+    "compileLink": "PASS prerequisite"
+  },
+  "frames": [
+    {
+      "name": "old-bolt",
+      "vertices": 247680,
+      "foregroundPixels": 30400,
+      "bbox": [
+        435,
+        127,
+        564,
+        459
+      ],
+      "packedSHA256": "79eede42e160458c00228095e7f2c53e82f620c60da43364060e8f9b2abebbcd",
+      "pixelSHA256": "b427316b4a6d274834c97c3626a99096f00192f51ae60cb02a34f988ac28a58c",
+      "pngSHA256": "f982b78cdc5bee8d46865f9a22c785f0c53117f8454e3dea9e4f0b9377faacea",
+      "glError": 0
+    },
+    {
+      "name": "new-bolt",
+      "vertices": 247680,
+      "foregroundPixels": 30459,
+      "bbox": [
+        435,
+        127,
+        564,
+        459
+      ],
+      "packedSHA256": "757c37370179a6eade2d3826187caa264f2e918714508d2b6278e440f7c4a841",
+      "pixelSHA256": "d4dce82df0d03184a4abc62850afd6cdcb4aff94e49ccd72d2a3bf0f88b22b66",
+      "pngSHA256": "88e123b25df5851aaf98bcc28d5402e121814526641c46ce7fc9c3de24e2b6cc",
+      "glError": 0
+    },
+    {
+      "name": "old-nut",
+      "vertices": 93120,
+      "foregroundPixels": 10235,
+      "bbox": [
+        428,
+        231,
+        552,
+        357
+      ],
+      "packedSHA256": "16660b7220332556f88d198b6ed00245a0c387f8794c2463f502f6f30ce4c8f9",
+      "pixelSHA256": "cca942feb5e696d2d19462bd335cc1f65380e1a0464ce1aef3280fef954e5a04",
+      "pngSHA256": "a1dcc5ae4bc7de1adb0708803a1c8d1caef4c823304b67cc4b77041ffd47e337",
+      "glError": 0
+    },
+    {
+      "name": "new-nut",
+      "vertices": 93120,
+      "foregroundPixels": 10242,
+      "bbox": [
+        428,
+        231,
+        552,
+        357
+      ],
+      "packedSHA256": "d15ca9d843daacd0291c544eb3363f1f3343d1b1f6025d97a65b339f90a213ca",
+      "pixelSHA256": "0c67fe7b9e876b4bfaa9fd251b41803b8a3311ef2874b5f2d74fb6952d06e47c",
+      "pngSHA256": "39ddff967e92ae22355e5c6ffad995f8a7c4c39dfe235dfd84803af2c00ac248",
+      "glError": 0
+    },
+    {
+      "name": "old-sheet",
+      "vertices": 149184,
+      "foregroundPixels": 14227,
+      "bbox": [
+        447,
+        174,
+        552,
+        402
+      ],
+      "packedSHA256": "6a07eb5d8f69ea0e46c3340b0acae5ade9b314fafe096b3638d93caa581e0405",
+      "pixelSHA256": "8305ea57017702b821979e5bc9431a2739e41705d46c01ef692dcbbefc5f2cc4",
+      "pngSHA256": "4e28ae87461ff67e515e8145b4fa18e51dd216025816f61112c0b044d135f6c3",
+      "glError": 0
+    },
+    {
+      "name": "new-sheet",
+      "vertices": 149184,
+      "foregroundPixels": 14230,
+      "bbox": [
+        447,
+        174,
+        552,
+        402
+      ],
+      "packedSHA256": "a9c48e49c8b9c01fb33afc0f900c7d4081f94ebdf3eff4a10b6955dc5c98f0ce",
+      "pixelSHA256": "f9ff17488ba60b3d941052ed2d78e9140616bdc731caa6081aa97f4e6ec8f436",
+      "pngSHA256": "39aace103b077c2ca29ce17b367a8f05b2355399adbe75029e34f48356a53c2a",
+      "glError": 0
+    },
+    {
+      "name": "old-wood",
+      "vertices": 121506,
+      "foregroundPixels": 18261,
+      "bbox": [
+        451,
+        113,
+        548,
+        459
+      ],
+      "packedSHA256": "3b9952b209fc4ab1b20942e258d17a0a85a236ba3d01f7cbdfa1efc9f6b08743",
+      "pixelSHA256": "da78fd2085c2fa484735a3820d0486daa4995cc8c2aefe2615dcacfd25985643",
+      "pngSHA256": "29e7b15285e386d044eb77d59ed0e76a3c24ee58e815fd070a0c2e46b8219293",
+      "glError": 0
+    },
+    {
+      "name": "new-wood",
+      "vertices": 121506,
+      "foregroundPixels": 18259,
+      "bbox": [
+        451,
+        113,
+        548,
+        459
+      ],
+      "packedSHA256": "ddb99d886ffb591fad60a920abedc3cb67578bf3dfb01e2302faaf0b4bc3b733",
+      "pixelSHA256": "c66e99294e681e199bf7bffcbf3584815ba68d808f41f49a58d73ae9919ba0dc",
+      "pngSHA256": "88838aba98b54f61fb72b6906fd5fcb1259fa19c8ac27559cefcede1b55a5b62",
+      "glError": 0
+    }
+  ],
+  "pairs": [
+    {
+      "id": "bolt",
+      "changedPixels": 14485
+    },
+    {
+      "id": "nut",
+      "changedPixels": 3099
+    },
+    {
+      "id": "sheet",
+      "changedPixels": 6599
+    },
+    {
+      "id": "wood",
+      "changedPixels": 7612
+    }
+  ],
+  "totalChangedPixels": 31795,
+  "checks": {
+    "actualDraws": 8,
+    "newCurrentModelAcceptances": 4,
+    "oldComparativeFramesNotCounted": 4,
+    "oldBoltHistoricalSocketIsoPixelAndPackedExact": true,
+    "pairedBoundsExact": 4,
+    "independentPackedAndPixelChecks": 8
+  },
+  "historicalTotal": 46693,
+  "package": {
+    "name": "R28-Katalog-Sag-Dis-Gercek-Gorsel-Kanit.zip",
+    "bytes": 7462538,
+    "sha256": "8e9edbe7fa2009da8f6331142c003ea957badbd1b48a2e6c19ee3a9f54c1bb0a",
+    "crc": 31,
+    "manifest": 30,
+    "manifestSHA256": "246550c1a796dfd1fa9903fa54ad6f230ddce0c47ceeaa80c27017c22860a5bf",
+    "reportSHA256": "7abc0aa5256d47682148fe3d15e297a554ea841cd37b0079a4685b69de748c35",
+    "comparisonSHA256": "592f090cedd4f7b531c6a1b5785c03f9fb93414c5b7d3bdb4c651696af169441",
+    "restore": "PASS",
+    "delivery": "Binary archive in conversation; repository contains exact replay scripts and evidence."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_CATALOG_RENDER_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "Actual software EGL, not native browser WebGL, Windows, hardware GPU, real listening, performance or continuous motion. No full renderer lifecycle or manufacturing CAD/tolerance acceptance.",
+    "Four current model frames counted only. Old four frames for paired comparison; old bolt matches historical socket repair iso packed and pixel hash. Not counted as new acceptance; previous 12/12 direction tests and 15 preservation states not rerun.",
+    "Same bounding boxes not identical silhouettes. Visual review shows visible threads but small nut and dark flat metal. General photorealism remains open. No product code changed."
+  ]
+}
