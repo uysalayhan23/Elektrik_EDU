@@ -1,0 +1,178 @@
+{
+  "baseHead": "15ba409261f9b215458e83207ddc26fd35c9bb6c",
+  "baseTree": "455ee0d8606ffa760ddeb9de20b53386779f5cda",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceBlobs": {
+    "app/cgi/renderer.js": "4443f875f0815a7897660344ea62def74cec7048",
+    "app/r28/model.js": "1d7a1bccbbe5fd021394eac315c9088dff44115c",
+    "app/r28/pbr.js": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "app/r28/runtime.js": "8324207c6c7c8b15d01e9b94ed557fd2e7929541"
+  },
+  "previousArtifact": {
+    "filename": "R28-Eksik-Gorsel-Kabul-Kanit.zip",
+    "bytes": 259138,
+    "sha256": "02cd71d883b4fa7b0fbee8a45ac3b8f9ad475b5fb54f055f8b68525677ea9f0f",
+    "crc": "26/26 PASS",
+    "manifest": "25/25 PASS"
+  },
+  "method": "Original runtime stop/animate excerpts matched exact live source text; FNV a9d7850f and ef6bf987; independent Node monotonic performance.now, setTimeout scheduler, original M.tick/gate/physics/geometry, P.pack/basis and exact shaders. Synchronous FIFO handshake to one persistent native software GLES context for each changed state; glDrawArrays/glReadPixels. update/voiceStop/RAF substituted by test observer/scheduler; no native DOM, browser animation, audio or performance acceptance. Original renderer/model/PBR local blob identities verified. Selected existing 2 mm pitch, 3 mm target. No product changes.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "scenario": {
+    "pitch": 2,
+    "target": 3,
+    "nominalTurnsPerSecond": 0.6,
+    "deltaCapSeconds": 0.08,
+    "resolution": [
+      480,
+      288
+    ],
+    "camera": {
+      "yaw": 0.4,
+      "pitch": -0.35,
+      "distance": 9,
+      "ortho": false,
+      "target": 1.9
+    }
+  },
+  "events": [
+    {
+      "name": "unchecked start blocked",
+      "t": 101.27947600000005,
+      "turns": 0,
+      "travel": 0,
+      "callbacks": 0,
+      "frames": 0
+    },
+    {
+      "name": "forward start",
+      "t": 101.34910200000002,
+      "turns": 0,
+      "travel": 0,
+      "callbacks": 0,
+      "frames": 0
+    },
+    {
+      "name": "pause start",
+      "t": 2240.467807,
+      "turns": 0.4418749746,
+      "travel": 0.8837499492,
+      "callbacks": 11,
+      "frames": 11
+    },
+    {
+      "name": "pause end",
+      "t": 2490.6923960000004,
+      "turns": 0.4418749746,
+      "travel": 0.8837499492,
+      "callbacks": 11,
+      "frames": 11
+    },
+    {
+      "name": "forward endpoint",
+      "t": 6432.457018,
+      "turns": 1.5,
+      "travel": 3,
+      "callbacks": 35,
+      "frames": 34
+    },
+    {
+      "name": "reverse endpoint",
+      "t": 11597.110868,
+      "turns": 0,
+      "travel": 0,
+      "callbacks": 69,
+      "frames": 67
+    },
+    {
+      "name": "exploded start blocked",
+      "t": 11799.242749,
+      "turns": 0,
+      "travel": 0,
+      "callbacks": 69,
+      "frames": 67
+    }
+  ],
+  "observations": {
+    "callbacks": 69,
+    "draws": 67,
+    "forwardFramesIncludingInitial": 34,
+    "reverseFrames": 33,
+    "glErrors": 0,
+    "allWithinFrame": true,
+    "foregroundPixelsMin": 5518,
+    "foregroundPixelsMax": 5867,
+    "maxStepTurns": 0.04800000000000004,
+    "pauseMs": 250.224589,
+    "forwardEndTurns": 1.5,
+    "forwardEndTravel": 3,
+    "forwardEndAngleRadians": 9.42477796076938,
+    "reverseEndTurns": 0,
+    "initialAndFinalPixelIdentical": true,
+    "initialAndFinalPackedIdentical": true,
+    "initialAndFinalPixelSha256": "7f4253cbbc868fcb26ff1bcfbd5da85577da45a7335ef69f993b26c4ccbd3093",
+    "initialAndFinalPackedSha256": "91ade589e693c8d5c7a9607697445ac72e71ad2499b0b5ee912835f1d2b5a087",
+    "forwardEndpointPixelSha256": "f228adf207d8a6f5d270d56720098c5c8000ee250d6797587b9346264e2af376",
+    "allPngAndRawPixelHashVerified": "67/67",
+    "allTravelAngleBoundsVerified": true
+  },
+  "checks": {
+    "integratedTimedMotionScenario": 1
+  },
+  "subchecks": {
+    "blockedUnchecked": true,
+    "pauseNoDrift": true,
+    "forwardEndpoint": true,
+    "reverseEndpoint": true,
+    "blockedExploded": true,
+    "frameStepDirectionAndBounds": true,
+    "drawReadback": true
+  },
+  "historicalTotal": 46564,
+  "artifact": {
+    "filename": "R28-Gercek-Hareket-Kanit.zip",
+    "bytes": 970698,
+    "sha256": "c975bf703d0d8e3c14542578f2748709f697f7a2a9648fcae8ec4691e87c558e",
+    "entries": 80,
+    "crc": "80/80 PASS",
+    "manifest": "79/79 PASS",
+    "motionResultsSha256": "30b3b0e85f89072ce2ffe0ec388c454bac71db28be0af9570bfb6ee72f973170",
+    "scope": "Conversation attachment: all 67 original PNGs, full monotonic time records, exact sources, shader, both executed scripts, logs, GIF (quantized playback, timings rounded to 10ms), contact sheet and manifest."
+  },
+  "reproduction": {
+    "loop": "docs/edu-recovery/r28-render/motion-loop.cjs",
+    "loopBlob": "16c0409d2e075a138bd62ea35efdec5589aaf595",
+    "loopSha256": "3ee5db7016ee1ec5e337087c3f692c747e96f67468d211d64fbe4e56f2c6808b",
+    "draw": "docs/edu-recovery/r28-render/motion-egl.py",
+    "drawBlob": "05e7ca935ee50a18e5658ed3557acc6f84e98646",
+    "drawSha256": "7313880f59763d54b0c20ffa4d14400df3350fa71ba80948b067fdbf58d34500",
+    "instructions": "In a permitted temporary Linux test directory use exact renderer.js, model.js, pbr.js, optional runtime.js for extra full source verification, exact vertex.glsl/fragment.glsl from prior archive, both scripts. Create fresh request.fifo and ack.fifo with mkfifo. Launch existing Python motion-egl.py then existing Node motion-loop.cjs in same directory; wait for both. Do not install, bypass policy or rerun prior browser method. New timing/poses will vary by scheduler; compare invariants, not identical timestamps or frame count. No user action requested."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_REAL_TIMED_SOFTWARE_DRAW_PASS_GENERAL_METAL_OPEN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_INDEPENDENT_MONOTONIC_MOTION_SCENARIO_PASS",
+    "independentTimerDrivenEglMotion": "PASS_ONE_SCENARIO",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Actual independent time-driven render loop, not actual browser requestAnimationFrame, full DOM events, audio, sustained hardware real-time or performance benchmark. Observed wall time includes mesh/pixel capture overhead and delta cap; not actual industrial screw speed.",
+    "Initial tool wrapper reported status 1 despite completed result file and printed all seven PASS assertions; no explicit process exit-code evidence. Independent verification reopened all 67 PNGs, full RGBA hashes, model equations and endpoint identity, logs and 80/79 ZIP integrity. No claim of successful wrapper exit. No need to repeat the full run.",
+    "Visual review: assembly motion and return visible; model remains dark/flat in some areas and occupies small part of frame under existing camera. No general photorealism PASS. Prior cross-runtime Float32 differences remain.",
+    "Historical evidence and handoff chain had been retrieved in preceding work; current turn verified latest docs and exact standard, did not independently rerun all historical acceptances."
+  ]
+}
