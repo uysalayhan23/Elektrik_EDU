@@ -1,0 +1,172 @@
+{
+  "baseHead": "6d5f1368ed215baa19f351158a2d39a18aaa1be4",
+  "baseTree": "3edbab59fcb5e5fe7996c674590d8ca2ad8b47b7",
+  "paths": {
+    "app/r20/content.js": "3a062596f8ae4cb329accef371c4fd69bb107425",
+    "app/r20/model.js": "91552f00f79e8547a9bd73b15a1b249471d9dab5",
+    "app/r20/runtime.js": "e2a8c84e96f23c9e504b1e85c2721c8ab99ba839",
+    "app/r20/lesson.html": "c9559c7b6a982ebf6a7c6a45331c1a5153345a84",
+    "docs/edu-recovery/catalog.json": "1f5a19c7ec1b4486ba54c1b5d465a7c6add4e099",
+    "app/catalog-data.js": "bc8685a2502ad9edf6d304b4143db91ce219ba9c",
+    "index.html": "78059a3a27fd980e22954ef2d3c99319cbb6a23b"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      56,
+      57
+    ],
+    "imagesInspected": [
+      56,
+      57,
+      58
+    ],
+    "nextUnitPage": 58,
+    "nextUnit": "Temel Mekanik Uygulamaları",
+    "sourcePageCounts": {
+      "textIndex": 308,
+      "p57DirectRender": 306,
+      "catalogOriginal": 309
+    },
+    "editionHash": "NOT_VERIFIED",
+    "officialKey": "NOT_RETRIEVED",
+    "originalQuestionsOrFiguresRepublished": false,
+    "nuances": [
+      "Metre SI birimi; araç ve birim farklı.",
+      "Kumpasın çap ve derinliği de uzunluk boyutudur; tree node 5 işlev kapsamı olarak uyarlanmıştır.",
+      "Tipik mikrometre çözünürlüğü evrensel doğruluk garantisi değildir.",
+      "Desibelmetre teknik olarak ses basınç düzeyi; lüksmetre aydınlık.",
+      "Grid 1 genel uzunluk, 2 özel mekanik, 3 ortam aydınlık/ses/sıcaklık, 4 doğrudan araç/büyüklük, 5 yanlış; pedagojik yorum, resmi anahtar değil."
+    ]
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 17,
+    "unitAssessments": 2,
+    "teacherSegments": 214,
+    "lessonQuestions": 190,
+    "newTeacherSegments": 10,
+    "newObjectiveBankItems": 18,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "treeNodes": 7,
+    "treeExits": 8,
+    "gridCards": 16,
+    "gridQuestions": 5,
+    "caseQuestions": 4,
+    "mcQuestions": 6,
+    "scoredTasksPerAttempt": 14,
+    "supplementalComparisons": 7,
+    "correctTreeExit": 1,
+    "gridExpectedOneBased": [
+      [
+        1,
+        2,
+        4,
+        15
+      ],
+      [
+        5,
+        6,
+        8,
+        13
+      ],
+      [
+        9,
+        11,
+        12
+      ],
+      [
+        4,
+        5,
+        6,
+        9,
+        11,
+        12,
+        14
+      ],
+      [
+        3,
+        7,
+        10,
+        16
+      ]
+    ],
+    "comparisonResults": [
+      [
+        121,
+        140
+      ],
+      [
+        17.28,
+        17.08
+      ],
+      [
+        0.6,
+        0.56
+      ],
+      [
+        0,
+        1000
+      ],
+      [
+        2400,
+        1200
+      ],
+      [
+        53.979541614415254,
+        60.00014152769488
+      ],
+      [
+        61.9739136414392,
+        80
+      ]
+    ],
+    "reusedR10RuntimeBase": "a4b1bdcacb75f88e3c50db781bd3e05fdf575975",
+    "reusedR10HtmlBase": "c78f2a489081c11b9313742def102431787f9b2d",
+    "reusedModels": {
+      "app/cgi/renderer.js": "4443f875f0815a7897660344ea62def74cec7048",
+      "app/r11/model.js": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+      "app/r12/model.js": "ca34b8023ad5546e0f54166bcd55616799bd135d",
+      "app/r13/model.js": "44febe73f5895111605a4f18d7a8a99fceb91f0d",
+      "app/r14/content.js": "9fd7836bcc472a891db60c191d758edaa3f63af3",
+      "app/r14/model.js": "81caa9e764da715757059149ae8c03d58fb2523b",
+      "app/r15/model.js": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+      "app/r16/model.js": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+      "app/r18/model.js": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+      "app/r19/model.js": "572ab93be650ef087f1ad50bb02c2796a7a5923f"
+    }
+  },
+  "checks": {
+    "finalComparisonAndMeshStates": 14,
+    "treeExits": 8,
+    "gridLogic": 10,
+    "mockDOM": 16,
+    "catalogIntegration": 10,
+    "uniqueHtmlIds": 43,
+    "scope": "V8 arithmetic and finite meshes, limited mock DOM/stub renderer, not actual browser or GPU. Wire selected coated 0.56 mm rather than exact coarse 0.50 mm so quantization is observable."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "assessment": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Source key not retrieved; explicit category interpretations. Original source question structure preserved through new wording. Open answers self-comparison only; 14 objective tasks learning indicator, not standardized grade. Session memory only.",
+    "Seven comparisons are educational ideal snapshots, not continuously animated measurement sessions; detailed prior lesson links provide full animation. No actual machine, laser or sound generation, calibration or workplace compliance. Coated outer area not copper cross section.",
+    "Native visual/audio/runtime and actual student learning acceptance not performed. PDF rights/hash unresolved."
+  ]
+}

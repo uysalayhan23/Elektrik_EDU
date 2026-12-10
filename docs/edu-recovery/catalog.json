@@ -1858,7 +1858,30 @@
           "assessmentIndex": {
             "pageStart": 56,
             "pageEnd": 57,
-            "status": "TOC_ONLY"
+            "status": "PAGE_CONTENT_INSPECTED"
+          }
+        },
+        "assessment": {
+          "id": "edu9-tee-u2-assessment",
+          "title": "Ölçme ve Değerlendirme",
+          "pageStart": 56,
+          "pageEnd": 57,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/r20/lesson.html",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              56,
+              57
+            ],
+            "imagesInspected": [
+              56,
+              57,
+              58
+            ],
+            "nextUnitPage": 58,
+            "editionHash": "NOT_VERIFIED",
+            "note": "Text index 308 pages; p57 separate image 306-page render. 7-node tree/8 exits, 16 cards/5 groups, 4 case prompts, 6 multiple choice. Original wording/figures not republished; explicit scientific nuance and category scope, no official answer key retrieved. Seven model-based supplemental comparisons."
           }
         }
       },
@@ -2119,6 +2142,7 @@
     "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent.",
     "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused.",
     "R18: actual s.51–52 inspected; 2.6 linked; silent acoustic model, 3D meter and microphone, F/S graph and measurement records.",
-    "R19: s.52–56 inspected, 2.7 and application 2.5 linked, R16/R18 models reused unchanged. Next unit assessment s.56–57."
+    "R19: s.52–56 inspected, 2.7 and application 2.5 linked, R16/R18 models reused unchanged. Next unit assessment s.56–57.",
+    "R20: unit 2 assessment pages 56–57 and next unit 58 inspected; original R10 preserved; new assessment separate from 17 topics."
   ]
 }

@@ -43,3 +43,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R19 — Termometre Ölçümleri ve Uygulama 2.5
 [Termometre laboratuvarı](app/r19/lesson.html) · [Kanıt](docs/edu-recovery/R19_EVIDENCE.json). 3D cihazlar, NTC ve IR modeli, üç büyüklük uygulaması, 14 anlatım ve 18 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R20 — Fiziksel Ölçme Uygulamaları değerlendirmesi
+[İkinci birim değerlendirmesi](app/r20/lesson.html) · [Kanıt](docs/edu-recovery/R20_EVIDENCE.json). Dallanan ağaç, 16 kartlı grid, dört vaka, altı seçenekli soru görevi, yedi 3D karşılaştırma ve 10 öğretmen anlatımı. Gerçek görsel ve ses kabulü bekliyor.
