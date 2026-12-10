@@ -1,0 +1,124 @@
+{
+  "baseHead": "2aa5a574ca9310f36cf464ee1a90ccf49cae76c1",
+  "baseTree": "7a47832040c4618d9a21c18bce44caad2c1b4c4d",
+  "paths": {
+    "app/r19/content.js": "0ec7d259348933e036c09941c49553f990c745a4",
+    "app/r19/model.js": "572ab93be650ef087f1ad50bb02c2796a7a5923f",
+    "app/r19/runtime.js": "00cb0345e9dd5e7bf19ac5c84f3ce017a0e2f39c",
+    "app/r19/lesson.html": "1222f4c2609cd11ea31bdf0362c9565a3a0a4195",
+    "docs/edu-recovery/catalog.json": "750e724a5066a583aa159a32050afcbf42b0986f",
+    "app/catalog-data.js": "a39c03c74c6c065c185334986357c9dc4456f213",
+    "index.html": "cdd4a4cecb22a79e8a01e7fef074142f05c61900"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      52,
+      53,
+      54,
+      55
+    ],
+    "imagesInspected": [
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "figures": [
+      "2.19",
+      "2.20",
+      "2.21"
+    ],
+    "thermometerSteps": 7,
+    "practice": "2.5",
+    "minutes": 40,
+    "practiceGroups": [
+      8,
+      8,
+      6
+    ],
+    "table": "2.5",
+    "openQuestions": 3,
+    "qrRubric": "NOT_RETRIEVED",
+    "editionHash": "NOT_VERIFIED",
+    "originalImagesRepublished": false,
+    "tableDiscrepancy": "Headings concern distance and illuminance, rows concern RPM, sound and temperature. Adapted to actual quantities.",
+    "supplements": [
+      "https://www.murata.com/en-global/products/thermistor/library/basic/fundamentals",
+      "https://www.fluke.com/en-us/learn/blog/temperature-calibration/infrared-temperature-calibration-101"
+    ]
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 17,
+    "lessonCandidates": 17,
+    "unitAssessments": 1,
+    "teacherSegments": 204,
+    "lessonQuestions": 190,
+    "newTeacherSegments": 14,
+    "newQuestions": 18,
+    "writtenSections": 9,
+    "newPracticeOpenEnded": 3,
+    "assessmentObjectiveBank": 18,
+    "assessmentOpenEnded": 4,
+    "sharedRendererBlob": "4443f875f0815a7897660344ea62def74cec7048",
+    "reusedR16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "reusedR18": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+    "scenes": [
+      "four thermometer mechanisms",
+      "contact NTC",
+      "IR device and cutaway",
+      "motor surface and spot",
+      "integrated practice"
+    ],
+    "ntc": {
+      "R25": 10000,
+      "B": 3950,
+      "tau": 3,
+      "minimumWait": 9
+    },
+    "IR": {
+      "ratio": 12,
+      "temperatureUnit": "K",
+      "model": "centered circular uniform spot, opaque gray body broadband, background equals reflected ambient"
+    },
+    "practiceResults": [
+      1200,
+      60.00014152769488,
+      60
+    ]
+  },
+  "checks": {
+    "initialPredicates": 11,
+    "initialMesh": 24,
+    "finalIRCases": 1728,
+    "invalidCases": 14,
+    "finalMesh": 30,
+    "mockDOM": 20,
+    "uniqueHtmlIds": 76,
+    "catalogIntegration": 8,
+    "scope": "V8 arithmetic, finite geometry, initial normals and mocked DOM/canvas/renderer/RAF; no actual browser, GPU or audio."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "NTC parameters and thermal lag are illustrative; no self heating, actual thermal contact or calibration. IR broadband gray-body approximation, no spectral response, optical weighting, atmospheric effects or actual laser. Invalid inverse results withheld.",
+    "Integrated practice is staged model snapshots and virtual confirmation gates, not actual running motor or hardware safety interlock; numerical examples not book measurements. No physical 230V or laser operation. Session-only records.",
+    "Actual native rendering, student learning and natural speech not accepted. QR rubric and original PDF rights/hash unresolved."
+  ]
+}

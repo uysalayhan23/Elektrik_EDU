@@ -40,3 +40,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R18 — Desibelmetre Ölçümleri
 [Desibelmetre laboratuvarı](app/r18/lesson.html) · [Kanıt](docs/edu-recovery/R18_EVIDENCE.json). 3D cihaz, mikrofon diyaframı, ideal A/Z ve FAST/SLOW, üç ölçüm noktası, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R19 — Termometre Ölçümleri ve Uygulama 2.5
+[Termometre laboratuvarı](app/r19/lesson.html) · [Kanıt](docs/edu-recovery/R19_EVIDENCE.json). 3D cihazlar, NTC ve IR modeli, üç büyüklük uygulaması, 14 anlatım ve 18 soru. Gerçek görsel ve ses kabulü bekliyor.

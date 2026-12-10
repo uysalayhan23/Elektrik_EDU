@@ -1773,9 +1773,32 @@
       ],
       "pageStart": 52,
       "pageEnd": 55,
-      "prerequisites": [],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır."
+      "prerequisites": [
+        "edu9-tee-2-6"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.9 içindekiler; s.32 birim başlıkları. Sonraki başlangıçtan türetilen bitişler aday sınırdır; s.42 ve 50 örtüşmesi kasıtlıdır.",
+      "candidatePath": "app/r19/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          52,
+          53,
+          54,
+          55
+        ],
+        "imagesInspected": [
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "nextHeadingPage": 56,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "2.7, figures 2.19–2.21, seven thermometer steps, application 2.5 (40 min), three measurement groups, table 2.5 and three questions. Table headers mismatched; adapted explicitly. QR rubric not retrieved. Supplemental NTC and IR model, safety gates and representative results. Source figures not republished."
+      }
     }
   ],
   "unitIndexes": {
@@ -2095,6 +2118,7 @@
     "R15: s.47 image recovered by single page request; s.47–49 and next p50 reviewed; 2.4 linked. §22 supplemental photometry and controlled ideal experiment.",
     "R16: actual s.50–51 inspected, 2.5.1 linked; §22 contextual speed and sensor teaching; 2.5.2 remains independent.",
     "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused.",
-    "R18: actual s.51–52 inspected; 2.6 linked; silent acoustic model, 3D meter and microphone, F/S graph and measurement records."
+    "R18: actual s.51–52 inspected; 2.6 linked; silent acoustic model, 3D meter and microphone, F/S graph and measurement records.",
+    "R19: s.52–56 inspected, 2.7 and application 2.5 linked, R16/R18 models reused unchanged. Next unit assessment s.56–57."
   ]
 }
