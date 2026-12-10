@@ -52,3 +52,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R22 — Uzunluk Ölçümü / Çekiç Atölyesi
 [3D çekiç ölçümü](app/r22/lesson.html) · [Kanıt](docs/edu-recovery/R22_EVIDENCE.json). Üç görünüş, dokuz ölçü oku, iki özgün numune, cetvel/şerit/kumpas ve 12 anlatım, 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R23 — Mengeneler ve Özellikleri
+[3D mengene atölyesi](app/r23/lesson.html) · [Kanıt](docs/edu-recovery/R23_EVIDENCE.json). Hareketli vida ve çene, iç kesit, ilk temas, takoz, ergonomi ve bakım, 12 anlatım, 14 soru. Gerçek görsel ve ses kabulü bekliyor.

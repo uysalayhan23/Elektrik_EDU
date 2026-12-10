@@ -1,0 +1,115 @@
+{
+  "baseHead": "12e183e9f5a829633eeae22dd6b57cfd9d697f18",
+  "baseTree": "e70f03ed768d2210bbb431839452148a55148fd5",
+  "paths": {
+    "app/r23/content.js": "9cfe553d26d118be5ac1fb13bfd7bb85f44b4a21",
+    "app/r23/model.js": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da",
+    "app/r23/runtime.js": "7b2dab0d74f982d3b0229708ee9b01e574fc7d77",
+    "app/r23/lesson.html": "e0c361a77d484ff9d20b34d9260d85af7b9b9cd1",
+    "docs/edu-recovery/catalog.json": "5e26eee4773eea07241ddf43644a161181dc617f",
+    "app/catalog-data.js": "44e5d8ada15fa600dcc41175304c01e1396c0108",
+    "index.html": "4ffcd4dc67ae2e646767cfe651d8d54b717d490e"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      62
+    ],
+    "imagesInspected": [
+      62,
+      63,
+      64
+    ],
+    "figure": "3.3",
+    "sourceRules": 6,
+    "editionHash": "NOT_VERIFIED",
+    "originalFiguresRepublished": false,
+    "next": "3.1.4 pp62–63, figures 3.4–3.6; 3.2 p64",
+    "scope": "Fixed and moving jaws, bench vise, elbow minus 5–8 cm, short centered workpiece, equal shim, hand only/no hammer, anvil, cleaning and maintenance. Screw mechanism, dimensions, contact math and lever-arm comparison original supplemental teaching."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 20,
+    "unitAssessments": 2,
+    "teacherSegments": 250,
+    "lessonQuestions": 232,
+    "newTeacherSegments": 12,
+    "newQuestions": 14,
+    "writtenSections": 9,
+    "newOpenEnded": 3,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "openMm": 80,
+    "pitches": [
+      4,
+      6
+    ],
+    "sampleThicknessMm": [
+      20,
+      60
+    ],
+    "placements": [
+      "center",
+      "side",
+      "shim"
+    ],
+    "defaultContact": {
+      "partMm": 30,
+      "pitch": 4,
+      "turns": 12.5,
+      "travelMm": 50,
+      "gapMm": 30
+    },
+    "examples": {
+      "thickShim35": {
+        "partGap": 5,
+        "shimGap": 0
+      },
+      "thinShim25": {
+        "partGap": 0,
+        "shimGap": 5
+      },
+      "equalShim30": {
+        "partGap": 0,
+        "shimGap": 0
+      },
+      "overhangRatio60to20": 3
+    },
+    "mechanism": "single-start translating and rotating screw, fixed annular hex nut with helical bore ridge, moving jaw guide, handle and anvil, front cutaway",
+    "record": "first contact snapshot, session only, opening and maintenance gate after contact"
+  },
+  "checks": {
+    "finalModelCases": 1080,
+    "taskAligned": 90,
+    "diagnostic": 990,
+    "finalMeshNormal": 72,
+    "mockDOMAndModelPredicates": 22,
+    "catalogIntegration": 12,
+    "uniqueHtmlIds": 63,
+    "scope": "V8 independent arithmetic, first contact/return saturation, fixed nut phase invariance, finite meshes/unit normals; limited mock DOM/canvas/renderer/RAF. No actual browser, GPU or sound."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal rigid geometry and single-start pitch relation, not actual thread profile, force, friction, backlash, strength, pressure distribution or real holding ability. Nut ridge and shell are educational geometry, not CAD manufacturing model. No actual hammering or tool use.",
+    "20 mm overhang is selected teaching reference, not source limit or safety rule. Height numerical comparison only, world scene not anthropometric. Task aligned means chosen model conditions only, not safety approval.",
+    "Native visual/audio/performance/student acceptance not performed. PDF rights/hash unresolved. Session records."
+  ]
+}
