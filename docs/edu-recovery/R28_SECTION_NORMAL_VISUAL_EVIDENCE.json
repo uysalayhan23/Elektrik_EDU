@@ -1,0 +1,257 @@
+{
+  "baseHead": "9a2d9926fccf1df2f41d804764a0b0336b26ceca",
+  "baseTree": "15e379ac3cea2081b674fe762d1714026d0a5f88",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md (436 lines, 19 sections); Q1–Q4",
+  "sourceBlobs": {
+    "beforeModel": "1d7a1bccbbe5fd021394eac315c9088dff44115c",
+    "afterModel": "afc72610dbd2146751ca1f06d7ac2b39e6febda9",
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "pbr": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "sceneRender": "7dc1e2eab738589886a2d7e64944828716793729",
+    "normalPack": "d3d31c2c8d9bcf6e4e6319a3ddf4a24e5d892a4c",
+    "normalPixelCheck": "bd42d9b613aff999f58f93c0a153b7729be08172"
+  },
+  "method": "Resume previously generated targeted render artifacts. Exact original and repaired model Git blobs plus shared renderer and PBR used to generate three RED/GREEN pairs. Node pack verifies identical physics and original bolt-intermediate baseline packed SHA. Same camera/physical state within each pair. Actual EGL software draw/readback; all six PNG and raw RGBA hashes verified, silhouette masks identical, pixels changed. Independent extraction of ZIP, all manifest hashes, actual Python pixel-check script exit 0. No re-render of completed motion sequence or previous unrelated scenes.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "clearRGBA": [
+    222,
+    230,
+    237,
+    255
+  ],
+  "shaderHashes": {
+    "vertex": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragment": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd"
+  },
+  "camera": {
+    "yaw": 0.4,
+    "pitch": -0.35,
+    "distance": 9,
+    "target": 1.9,
+    "ortho": false
+  },
+  "state": {
+    "head": "hexsocket",
+    "tool": "hexsocket",
+    "pitch": 1.5,
+    "target": 6,
+    "turns": 1.25,
+    "flags": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cut": true,
+    "light": true,
+    "travel": 1.875
+  },
+  "frames": [
+    {
+      "name": "bolt-assembled-red",
+      "vertices": 90504,
+      "foregroundPixels": 25845,
+      "packedSha256": "816a6e0f416c9c7cab8b55e6504fc78729f08bd25f16835a314f99bdcf4c3e48",
+      "pixelSha256": "44cbcafc78e2de8e1cd2bf4a51d968cadde82ad662775bd51d20c4bfa2e970b7",
+      "pngSha256": "65f35dc7520898dc98d3f74cef2d794db1322093595d2bb6a45eedcd523e7f12",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "bolt",
+      "exploded": false
+    },
+    {
+      "name": "bolt-assembled-green",
+      "vertices": 90504,
+      "foregroundPixels": 25845,
+      "packedSha256": "19f2628a64817bd42b42949c31a806f9ef020e365a79823a688d323d1b3594f6",
+      "pixelSha256": "3e744f684675e940825f8916b7682357a4699acf1c4ce9747119f534914689ed",
+      "pngSha256": "f5f6fdd61e621df4513bfded74a936f95817ae505023427f96e49fc05914ad28",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "bolt",
+      "exploded": false
+    },
+    {
+      "name": "sheet-exploded-red",
+      "vertices": 74544,
+      "foregroundPixels": 26972,
+      "packedSha256": "f092fdbbcbc79d2b2cb94ac1786df06c7ca781652be3c728aaba48a78adde1ad",
+      "pixelSha256": "6874df1b3f50809497dc9549d88dbfd4bbfe728dc36341974b0f729f7b8e6d04",
+      "pngSha256": "4ca51b41d486e3680e84e5a21dc73b0d574d70171ee756a76060defa879d3a20",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "sheet",
+      "exploded": true
+    },
+    {
+      "name": "sheet-exploded-green",
+      "vertices": 74544,
+      "foregroundPixels": 26972,
+      "packedSha256": "ac5f778fb9fe2185aad110560dc28bb9e129c14e91328469e19bad7ce886404d",
+      "pixelSha256": "2358e00e1b95b5b880ea925911cf9a6f2016cdfe38e2178833974eed0e51e6e9",
+      "pngSha256": "74a9e171ab47310e11360fabd59368cd0a740be651c58b81a4a69480eb88e1bb",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "sheet",
+      "exploded": true
+    },
+    {
+      "name": "wood-assembled-red",
+      "vertices": 74544,
+      "foregroundPixels": 22543,
+      "packedSha256": "3a6173cd300f4b808bd46374dfa29b5f0af9bcfb3294a1ebdff8101e557c6e89",
+      "pixelSha256": "925a498a990ff1aba5fcc59fdd8b32e23921879f54138ce3917ae58d3b54820f",
+      "pngSha256": "62d92ec6b6a537535fb065b45385236207187704872a6c1c112e284bd38b8c23",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "wood",
+      "exploded": false
+    },
+    {
+      "name": "wood-assembled-green",
+      "vertices": 74544,
+      "foregroundPixels": 22543,
+      "packedSha256": "201e61984ce3156fa0b94975f519ebaa7ee8595baf03b38079e379851ee1ce04",
+      "pixelSha256": "fbb1be4c70cbd6023aadcd05147065a28d0bc1908078c9f94a0c694fa22a68cb",
+      "pngSha256": "1ce1062287dfa4bcd167eb8b1a08a2cb20e2fff148e67f11e1263062eb0342d0",
+      "glError": 0,
+      "foregroundTouchesBorder": false,
+      "type": "wood",
+      "exploded": false
+    }
+  ],
+  "pixelReview": [
+    {
+      "name": "bolt-assembled",
+      "changedPixels": 2713,
+      "bounds": [
+        394,
+        272,
+        540,
+        342
+      ],
+      "silhouetteIdentical": true,
+      "meanRGBBefore": [
+        67,
+        75.54294139329156,
+        80.08588278658311
+      ],
+      "meanRGBAfter": [
+        70.4898636196093,
+        79.57906376704754,
+        83.5886472539624
+      ],
+      "minChannelDelta": 1,
+      "maxChannelDelta": 5
+    },
+    {
+      "name": "sheet-exploded",
+      "changedPixels": 2088,
+      "bounds": [
+        394,
+        271,
+        474,
+        348
+      ],
+      "silhouetteIdentical": true,
+      "meanRGBBefore": [
+        67,
+        78,
+        85
+      ],
+      "meanRGBAfter": [
+        71.21360153256705,
+        82.52681992337165,
+        88.90421455938697
+      ],
+      "minChannelDelta": 3,
+      "maxChannelDelta": 5
+    },
+    {
+      "name": "wood-assembled",
+      "changedPixels": 2139,
+      "bounds": [
+        394,
+        271,
+        473,
+        309
+      ],
+      "silhouetteIdentical": true,
+      "meanRGBBefore": [
+        123,
+        87,
+        58.81626928471248
+      ],
+      "meanRGBAfter": [
+        126.45021037868163,
+        88.77746610565684,
+        58
+      ],
+      "minChannelDelta": -1,
+      "maxChannelDelta": 4
+    }
+  ],
+  "summary": {
+    "renderDrawReadback": 6,
+    "glErrors": 0,
+    "changedPixels": 6940,
+    "silhouetteIdenticalPairs": 3,
+    "boltRedHistoricalPackedAndPixelIdentical": true,
+    "previousMeshRepair184To0Retained": true,
+    "productCodeChanged": false
+  },
+  "checks": {
+    "targetedDrawReadback": 6
+  },
+  "historicalTotal": 46588,
+  "artifact": {
+    "filename": "R28-Kesit-Normal-Gorsel-Kanit.zip",
+    "bytes": 252016,
+    "sha256": "0c044c889dfb0146e17d3fb51a882ed5c5d6e89ba0f41244624eec800a42410b",
+    "entries": 24,
+    "crc": "24/24 PASS",
+    "manifest": "23/23 PASS",
+    "contactSha256": "ac6b8040a7a5c958d411c103110b8676299a9152dea9c85ea840e6a137118d2a",
+    "renderResultsSha256": "439bb22a6730fd7204208800d4b7287428e5217ccff944f71e00d73bd2d978e1",
+    "frameParametersSha256": "2552b80943d706f0752875875105f24ed06126adced504a9deb4f6479382ba33",
+    "scope": "Conversation attachment, six full-resolution PNGs, contact sheet, exact old/new sources, original renderer, camera data, shaders, executed scripts, logs and hashes. Packed buffers reproducible, not stored."
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/normal-pack.cjs",
+    "pixelCheck": "docs/edu-recovery/r28-render/normal-pixel-check.py",
+    "draw": "docs/edu-recovery/r28-render/scene-render.py",
+    "mainFramesSha256": "cd61f7bfa1e9e89a1bbd2d2b4271365745778044a10133855b9ccd9e5a6399bd",
+    "instructions": "Use exact ZIP inputs in permitted temporary directory: original model-before.js, repaired model.js, renderer.js, pbr.js, main-frames.json and three scripts; run existing Node normal-pack.cjs, then existing Python scene-render.py and normal-pixel-check.py. Historical main-frames.json can also be generated using exact original model and scene-pack.cjs --main-only, then rename frames.json to main-frames.json before replacing model.js. No installation or user action."
+  },
+  "quality": {
+    "Q1": "REVIEW_TARGETED_SECTION_NORMAL_PASS",
+    "Q2": "REVIEW_TARGETED_SOFTWARE_RED_GREEN_PASS_GENERAL_METAL_OPEN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_SOFTWARE_DRAW_ONLY",
+    "hardwareGpu": "NOT_RUN",
+    "nativeWebgl": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Small RGB changes reflect corrected lighting orientation; not a full photorealism claim. Three sampled cut states only; earlier 12 mesh acceptance preserved, not repeated. Previous motion evidence belongs to historical model; not rerun on current model.",
+    "Software EGL is not native browser WebGL, hardware GPU or Windows. Previous Float32 cross-runtime differences and historical motion wrapper status 1 retained. No new product changes.",
+    "Current binding standard and latest docs read; historical evidence retrieved and reviewed through checks/limitations, not a full reread of every handoff body in this resumed turn."
+  ]
+}
