@@ -1,0 +1,108 @@
+{
+  "baseHead": "8edf58f2034b6231a3c1025a2dad01927a1f34ae",
+  "baseTree": "bd8dadac59ad6924061f959d4fc8b70b77218402",
+  "paths": {
+    "app/r21/content.js": "0014a83fc0e6f539ec6b6d70e6685d4c58fc7a44",
+    "app/r21/model.js": "82f7d398904a1db2565bf84c2d73b65bbdc1c999",
+    "app/r21/runtime.js": "5e58b798acf2dcc0749832bc7549ea9723e2117f",
+    "app/r21/lesson.html": "9c40eb4bc211699389853a3c55da618438de893a",
+    "docs/edu-recovery/catalog.json": "62828f5e8e0803bd11307bbf63300bbbe515cb64",
+    "app/catalog-data.js": "e2ae6a3c3f6b2cf367f68a65b532ba01cf7954a3",
+    "index.html": "919a46a0c24b245826be7352cfecbddd7b361242"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      58,
+      59,
+      60
+    ],
+    "imagesInspected": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "headingIndexPages": [
+      58,
+      81
+    ],
+    "nextHeading": "3.1.2 p60–61",
+    "editionHash": "NOT_VERIFIED",
+    "originalFiguresRepublished": false,
+    "scope": "Unit intro, cabinet preparation, 3.1.1 and figure 3.1. Source headings 3.1–3.4 and 12 leaves, three separate practice ranges. Supplemental tolerance, kerf and virtual geometry; later detailed tools not taught yet."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 18,
+    "unitAssessments": 2,
+    "teacherSegments": 226,
+    "lessonQuestions": 204,
+    "newTeacherSegments": 12,
+    "newQuestions": 14,
+    "writtenSections": 9,
+    "newPracticeOpenEnded": 3,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "reusedR11": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "reusedR12": "ca34b8023ad5546e0f54166bcd55616799bd135d",
+    "stockMm": 180,
+    "default": [
+      100,
+      79,
+      1
+    ],
+    "stages": [
+      "setup",
+      "measured",
+      "marked",
+      "clamped",
+      "cutting",
+      "cut",
+      "checked"
+    ],
+    "cycles": 10,
+    "quantizationMm": 0.1,
+    "decision": "ideal half-step interval relative to tolerance",
+    "record": "one per model piece, session only"
+  },
+  "checks": {
+    "modelCases": 486,
+    "decisionCounts": {
+      "accept": 159,
+      "reject": 285,
+      "boundary": 42
+    },
+    "finalMesh": 28,
+    "mockDomAndModelPredicates": 18,
+    "catalogIntegration": 12,
+    "uniqueHtmlIds": 60,
+    "scope": "V8 arithmetic, half-step bounds and finite mesh/normal checks; limited mocked DOM and renderer, canvas and RAF. No actual browser/GPU/audio."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal length and kerf, not cutting forces, material strength, actual blade specifications, real safety or production acceptance. Final half-step only ideal quantization, no actual uncertainty budget. No physical tool use.",
+    "Moving saw and removal depth are pedagogical ten-cycle animation; vice is simplified and actual tool lesson deferred to source order. Separate final R12 scene. No native visual/audio acceptance.",
+    "Headings from text only for p64–81; no full pedagogical review of unproduced topics. PDF rights/hash unresolved. Session records."
+  ]
+}

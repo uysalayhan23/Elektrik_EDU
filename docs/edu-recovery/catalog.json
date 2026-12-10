@@ -1799,6 +1799,284 @@
         "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
         "note": "2.7, figures 2.19–2.21, seven thermometer steps, application 2.5 (40 min), three measurement groups, table 2.5 and three questions. Table headers mismatched; adapted explicitly. QR rubric not retrieved. Supplemental NTC and IR model, safety gates and representative results. Source figures not republished."
       }
+    },
+    {
+      "id": "edu9-tee-3-1-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Ölçme, Kesme ve Kontrol Kavramları",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Ölçme ve Kesme İşlemleri",
+      "order": [
+        3,
+        1,
+        1
+      ],
+      "pageStart": 60,
+      "pageEnd": 60,
+      "prerequisites": [
+        "edu9-tee-2-1",
+        "edu9-tee-2-2"
+      ],
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/r21/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          58,
+          59,
+          60
+        ],
+        "imagesInspected": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "nextHeadingPage": 60,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "Unit intro, preparation cabinet case, 3.1.1 and figure 3.1; 3.1.2 separate R22. Supplemental kerf, tolerance, ideal quantization and virtual cut. No source figures republished."
+      }
+    },
+    {
+      "id": "edu9-tee-3-1-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Uzunluk Ölçümü",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Ölçme ve Kesme İşlemleri",
+      "order": [
+        3,
+        1,
+        2
+      ],
+      "pageStart": 60,
+      "pageEnd": 61,
+      "prerequisites": [
+        "edu9-tee-3-1-1"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-1-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Mengeneler ve Özellikleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Ölçme ve Kesme İşlemleri",
+      "order": [
+        3,
+        1,
+        3
+      ],
+      "pageStart": 62,
+      "pageEnd": 62,
+      "prerequisites": [
+        "edu9-tee-3-1-2"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-1-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "El Testeresi ve Özellikleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Ölçme ve Kesme İşlemleri",
+      "order": [
+        3,
+        1,
+        4
+      ],
+      "pageStart": 62,
+      "pageEnd": 63,
+      "prerequisites": [
+        "edu9-tee-3-1-3"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-2-1-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Matkaplar",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Delme ve Vidalama İşlemleri",
+      "order": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "pageStart": 64,
+      "pageEnd": 64,
+      "prerequisites": [
+        "edu9-tee-3-1-4"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-2-1-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Matkap Uçları",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Delme ve Vidalama İşlemleri",
+      "order": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "pageStart": 65,
+      "pageEnd": 65,
+      "prerequisites": [
+        "edu9-tee-3-2-1-1"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-2-1-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Pançlar",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Delme ve Vidalama İşlemleri",
+      "order": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "pageStart": 66,
+      "pageEnd": 66,
+      "prerequisites": [
+        "edu9-tee-3-2-1-2"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-2-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Vidalar ve Vidalama İşlemleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Delme ve Vidalama İşlemleri",
+      "order": [
+        3,
+        2,
+        2
+      ],
+      "pageStart": 67,
+      "pageEnd": 67,
+      "prerequisites": [
+        "edu9-tee-3-2-1-3"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Eğeleme İşlemleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Eğeleme İşlemleri",
+      "order": [
+        3,
+        3
+      ],
+      "pageStart": 68,
+      "pageEnd": 68,
+      "prerequisites": [
+        "edu9-tee-3-2-2"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-4-1-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zımparalama İşlemleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Zımparalama ve Şekil Verme İşlemleri",
+      "order": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "pageStart": 69,
+      "pageEnd": 69,
+      "prerequisites": [
+        "edu9-tee-3-3"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-4-1-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Taşlama İşlemleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Zımparalama ve Şekil Verme İşlemleri",
+      "order": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "pageStart": 70,
+      "pageEnd": 70,
+      "prerequisites": [
+        "edu9-tee-3-4-1-1"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+    },
+    {
+      "id": "edu9-tee-3-4-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Bükme ve Kıvırma İşlemleri",
+      "unitTitle": "Temel Mekanik Uygulamaları",
+      "sectionTitle": "Zımparalama ve Şekil Verme İşlemleri",
+      "order": [
+        3,
+        4,
+        2
+      ],
+      "pageStart": 71,
+      "pageEnd": 71,
+      "prerequisites": [
+        "edu9-tee-3-4-1-2"
+      ],
+      "status": "NOT_STARTED",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
     }
   ],
   "unitIndexes": {
@@ -1888,7 +2166,60 @@
       {
         "order": 3,
         "title": "Temel Mekanik Uygulamaları",
-        "page": 58
+        "page": 58,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Ölçme ve Kesme İşlemleri",
+            "page": 60
+          },
+          {
+            "order": 2,
+            "title": "Delme ve Vidalama İşlemleri",
+            "page": 64
+          },
+          {
+            "order": 3,
+            "title": "Eğeleme İşlemleri",
+            "page": 68
+          },
+          {
+            "order": 4,
+            "title": "Zımparalama ve Şekil Verme İşlemleri",
+            "page": 69
+          }
+        ],
+        "introduction": {
+          "pageStart": 58,
+          "pageEnd": 59,
+          "sourceStatus": "PAGE_CONTENT_INSPECTED",
+          "candidatePath": "app/r21/lesson.html",
+          "assessmentIndex": {
+            "pageStart": 79,
+            "pageEnd": 81,
+            "status": "TEXT_HEADING_INDEXED"
+          },
+          "applications": [
+            {
+              "order": 1,
+              "title": "Metal Kablo Askısı Uygulaması",
+              "pageStart": 72,
+              "pageEnd": 73
+            },
+            {
+              "order": 2,
+              "title": "Kablo Sıkıştırma Aparatı Uygulaması",
+              "pageStart": 74,
+              "pageEnd": 75
+            },
+            {
+              "order": 3,
+              "title": "Havya Altlığı Uygulaması",
+              "pageStart": 76,
+              "pageEnd": 78
+            }
+          ]
+        }
       },
       {
         "order": 4,
@@ -2143,6 +2474,7 @@
     "R17: actual s.50–51 inspected, 2.5.2 linked; safe virtual workflow and comparison; R16 model reused.",
     "R18: actual s.51–52 inspected; 2.6 linked; silent acoustic model, 3D meter and microphone, F/S graph and measurement records.",
     "R19: s.52–56 inspected, 2.7 and application 2.5 linked, R16/R18 models reused unchanged. Next unit assessment s.56–57.",
-    "R20: unit 2 assessment pages 56–57 and next unit 58 inspected; original R10 preserved; new assessment separate from 17 topics."
+    "R20: unit 2 assessment pages 56–57 and next unit 58 inspected; original R10 preserved; new assessment separate from 17 topics.",
+    "R21: unit 3 heading index from s.58–81, 12 leaf topics, three application ranges, assessment range; only 3.1.1 produced, others NOT_STARTED."
   ]
 }
