@@ -1,0 +1,295 @@
+{
+  "baseHead": "2ba0daa46876be78bb74f020bb746cafa837a750",
+  "baseTree": "8d75fdb2ea0ef3c2e1eb902794a9a38ff82e476a",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sourceBlobs": {
+    "app/cgi/renderer.js": "4443f875f0815a7897660344ea62def74cec7048",
+    "app/r28/model.js": "1d7a1bccbbe5fd021394eac315c9088dff44115c",
+    "app/r28/drive.js": "930c211f6036f0e7fe030e760958b76c5270f2f0",
+    "app/r28/inspection.js": "6263c911af2a7c20eac9cd53010689ebb2c81c82",
+    "app/r28/pbr.js": "4491217d59db8f41f7717a1987e372b2a01d490e"
+  },
+  "method": "Exact Git source blobs executed in local Node. Main uses M.tick and M.geometry with original shared mesh primitives and runtime camera yaw .4, pitch -.35, distance9, target1.9, perspective. Drive uses D.mesh through I.prepare/I.fit, iso auto-frame, zoom1, target0; PH start/end, PH and T25 longitudinal cut angle pi head detail, M6 wrench end wide receiver. Original P.pack (legacy material mapping main, explicit materials drive), original 44-byte layout, shader and EGL glDrawArrays/glReadPixels. Full drive images include receiver, 5 diagnostic prefix draws exclude receiver and compare exact visible object pixels. Three full-focus objects in frame; detail intentionally crops tool. No new code changes. No reference renders repeated.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "shaderHashes": {
+    "vertex": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragment": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd"
+  },
+  "main": [
+    {
+      "name": "main-start",
+      "vertices": 90504,
+      "foregroundPixels": 26263,
+      "bbox": [
+        372,
+        96,
+        591,
+        399
+      ],
+      "rgbUnique": 1474,
+      "packedSha256": "d0c62b5fe7d7adf29177dcd0d6d8f2f5a5857a117996042525f8af5f59398848",
+      "pixelSha256": "374f2594a4c9686889fac2d8af08f1da35f7e4e704151ff170f923cd6e9e312c",
+      "pngSha256": "1666fc37d6b83c6132358ee7d180cbb99232be4b534863b0120e183122363461",
+      "turns": 0,
+      "travel": 0,
+      "glError": 0
+    },
+    {
+      "name": "main-intermediate",
+      "vertices": 90504,
+      "foregroundPixels": 25845,
+      "bbox": [
+        372,
+        114,
+        591,
+        411
+      ],
+      "rgbUnique": 1526,
+      "packedSha256": "816a6e0f416c9c7cab8b55e6504fc78729f08bd25f16835a314f99bdcf4c3e48",
+      "pixelSha256": "44cbcafc78e2de8e1cd2bf4a51d968cadde82ad662775bd51d20c4bfa2e970b7",
+      "pngSha256": "65f35dc7520898dc98d3f74cef2d794db1322093595d2bb6a45eedcd523e7f12",
+      "turns": 1.25,
+      "travel": 1.875,
+      "glError": 0
+    },
+    {
+      "name": "main-end",
+      "vertices": 90504,
+      "foregroundPixels": 24022,
+      "bbox": [
+        372,
+        154,
+        591,
+        443
+      ],
+      "rgbUnique": 1486,
+      "packedSha256": "4fc3cfd2cdfb9476f3ffdfb895ef2bb144076fe965f905870dc3114314ae3b04",
+      "pixelSha256": "e22b64ffc008f373fd646c3f8d952cf2b77f328d670a07a50933bb1168bfd918",
+      "pngSha256": "e7b1dc7ff5ea453aec7efd9a31b4eb8d15f8e9ae6d473dcaa97aec61f53c77ad",
+      "turns": 4,
+      "travel": 6,
+      "glError": 0
+    },
+    {
+      "name": "main-exploded",
+      "vertices": 90504,
+      "foregroundPixels": 28650,
+      "bbox": [
+        372,
+        155,
+        670,
+        443
+      ],
+      "rgbUnique": 1567,
+      "packedSha256": "16ebcf9e5692242e683ff24b80feaee82b5a7f07986ca87f7f1b126d5afe4c48",
+      "pixelSha256": "ca36cd7268bbcce99554a1832404fdb36b2ff6d19478f2666cc1d6fd19deef68",
+      "pngSha256": "f009265bb9ae40c2c0308a995f68edb1e83b70cbeca5ba72969e70ca37e48fac",
+      "turns": 4,
+      "travel": 6,
+      "glError": 0
+    }
+  ],
+  "drive": [
+    {
+      "name": "drive-ph-start",
+      "vertices": 87264,
+      "objectVertices": 56160,
+      "foregroundPixels": 130746,
+      "bbox": [
+        168,
+        76,
+        831,
+        599
+      ],
+      "rgbUnique": 380,
+      "packedSha256": "cadb9145853777ff2ad3c65f27664f426850210d3a603bd62f88df5386fe6f10",
+      "pixelSha256": "0f72f4a56c230d9f240cd1c5ed07c73ec65bddd86cfcbcd7b4d62c73c0e82def",
+      "pngSha256": "7c4c4112bd8b6b5b421b4821a951f6f53ce31924594bd06beb9f2f694b949d28",
+      "objectVisiblePixels": 31282,
+      "objectBBox": [
+        440,
+        76,
+        559,
+        531
+      ],
+      "objectPixelSha256": "87900c9a0bd2737d8cf77cca3e1d8a896c8f74e21562af06f05f80b6ae416758",
+      "objectPngSha256": "d3e817d78e55776217bf6fbcb31cd8b8a3bd26cb3e5dee9c65bf674d969e7ca4",
+      "objectPixelMatch": 31282,
+      "focus": "full",
+      "glError": 0
+    },
+    {
+      "name": "drive-ph-end",
+      "vertices": 87264,
+      "objectVertices": 56160,
+      "foregroundPixels": 196517,
+      "bbox": [
+        78,
+        82,
+        921,
+        599
+      ],
+      "rgbUnique": 347,
+      "packedSha256": "9e10d938f3c220a17da97fce58d1b8fb0ac7c40fc7e7c3eb2559cf97dd68db66",
+      "pixelSha256": "1d8ebee841b734710efdfb5e01d0d7dd72a549c52f9b858058c78426adeba99e",
+      "pngSha256": "d3ebee6fc492fce28d52fae4436136acd4e181363e1cbf0f72873bb2eb5cd647",
+      "objectVisiblePixels": 46830,
+      "objectBBox": [
+        424,
+        82,
+        575,
+        527
+      ],
+      "objectPixelSha256": "499f8a2884830487152dd68eb08d4ba5d891a86fe0f613051cca79fadfe956b9",
+      "objectPngSha256": "d7ac0427b182fd69b0eaf3e49036dbd1611bd9dd7a83d74eb92d8da28517395f",
+      "objectPixelMatch": 46830,
+      "focus": "full",
+      "glError": 0
+    },
+    {
+      "name": "drive-ph-cut",
+      "vertices": 87510,
+      "objectVertices": 56406,
+      "foregroundPixels": 600000,
+      "bbox": [
+        0,
+        0,
+        999,
+        599
+      ],
+      "rgbUnique": 285,
+      "packedSha256": "e8673d59f6b68920a7dcb5671f9c3a10c3eb371e64d0eb9ffd2b6210edb8f1a3",
+      "pixelSha256": "80af8e5c22f4f287b2aedb668ae88460417f9429bc46e5c9f496a651412fe957",
+      "pngSha256": "ab4181ba40bebc6e64675f212e68cbbbbecaa8f7ffbfbdb2dbaf9286ea09bc49",
+      "objectVisiblePixels": 161551,
+      "objectBBox": [
+        336,
+        0,
+        769,
+        545
+      ],
+      "objectPixelSha256": "ec6b8984a880ee2cfa7c2560408c65d12ab9942ed3fb8f7a614ab71cb832bcd2",
+      "objectPngSha256": "ad52de80ce513ac784779f1cead384a8c66ecba5791c5b5a84629d7ea90bdeec",
+      "objectPixelMatch": 161551,
+      "focus": "head",
+      "glError": 0
+    },
+    {
+      "name": "drive-t25-cut",
+      "vertices": 87510,
+      "objectVertices": 56406,
+      "foregroundPixels": 600000,
+      "bbox": [
+        0,
+        0,
+        999,
+        599
+      ],
+      "rgbUnique": 283,
+      "packedSha256": "6ac8d2a5e62b028ecb7a13c37e3df5f6c87d8a6c576c94c0c63a235fdb850b4e",
+      "pixelSha256": "887b661655aa672631ecbf06a6927b806f1f180226e2f04a8cadd8511d388861",
+      "pngSha256": "bfd8dcd1224091d883a9ab3b953034f3b0097e4d78059c43a4bd1a0444a775c6",
+      "objectVisiblePixels": 165998,
+      "objectBBox": [
+        336,
+        0,
+        769,
+        545
+      ],
+      "objectPixelSha256": "5854676ceddbcf30f84b8d8fac08f544686f5f549dacb848006214b402e203f0",
+      "objectPngSha256": "661e9ae3e4c3a3b4d6f0b68e41d7a97c464deea583669d05ca1deaacb674e4d3",
+      "objectPixelMatch": 165998,
+      "focus": "head",
+      "glError": 0
+    },
+    {
+      "name": "drive-hex-end",
+      "vertices": 153288,
+      "objectVertices": 18288,
+      "foregroundPixels": 600000,
+      "bbox": [
+        0,
+        0,
+        999,
+        599
+      ],
+      "rgbUnique": 247,
+      "packedSha256": "a69d568a11803f40aad753327c72192346f9ed52e8a658a92fce819ddfa24876",
+      "pixelSha256": "cd1f7591c33211c6eb2bd9e0b9f6eb043063f37729742c7d3fae765dfe1cca96",
+      "pngSha256": "3cf9ce306018b983c0dfb99d4aa072cc66e9730360b98d2862bf9c967da30f8e",
+      "objectVisiblePixels": 61684,
+      "objectBBox": [
+        110,
+        99,
+        898,
+        444
+      ],
+      "objectPixelSha256": "e5f7ba82b02974ae4c1860c5b5c2d72fdbd37b31607dff22a46f5568a662ab2e",
+      "objectPngSha256": "444a62d3e6cd2d0ec6b8d34d832129f0dfef44096bf74c6147f24ae4e3152b32",
+      "objectPixelMatch": 61684,
+      "focus": "full",
+      "glError": 0
+    }
+  ],
+  "checks": {
+    "mainDrawReadback": 4,
+    "driveDrawReadback": 5
+  },
+  "diagnostic": {
+    "objectPrefixDraws": 5,
+    "exactPixelMatch": 467345,
+    "objectPixels": 467345,
+    "fullFocusWithinFrame": 3,
+    "detailIntentionalCrop": 2,
+    "notCountedSeparately": true
+  },
+  "historicalTotal": 46554,
+  "artifact": {
+    "filename": "R28-Ana-Vidalama-Bas-Takim-Render-Kanit.zip",
+    "bytes": 443154,
+    "sha256": "edeb8b4ad41a4cf88aa9a207544c78f87b1ad7bd1acaafd6776f4d8eba580e8e",
+    "entries": 39,
+    "manifest": "38/38 PASS",
+    "crc": "PASS",
+    "contactSha256": "67f392274660b697302e11ec6be7f5f561a95ea4597bd24f978e69ec0abc7d56",
+    "scope": "Conversation attachment: nine original PNGs, five object-only PNGs, contact sheet, exact sources, harnesses, shader, data/logs and manifest. Raw buffers reproducible, not included."
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/scene-pack.cjs",
+    "draw": "docs/edu-recovery/r28-render/scene-render.py",
+    "diagnostic": "docs/edu-recovery/r28-render/object-check.py",
+    "instructions": "In permitted temporary directory copy exact five JS source files with basename names and three scripts. Node scene-pack.cjs generates frames and buffers, Python scene-render.py draws. For diagnostic regenerate with node scene-pack.cjs --drive-only then python object-check.py, keeping full images. Main first run used prior renderer harness; original output limitation label reference specimens is stale; main states and pixels are actual main scene. No user setup requested. Prior compile/link is prerequisite, not counted again."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_REAL_SCENE_DRAW_PASS_MATERIAL_QUALITY_OPEN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "mainAnimationRender": "PASS_4_STATIC_STATES",
+    "driveSceneRender": "PASS_5_STATIC_STATES",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "continuousAnimation": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Real software rasterization, no native browser DOM/X-ray overlay, hardware GPU, antialiasing, timing or Windows. Nine sampled static states only; not all families or modes (PZ not rendered).",
+    "Some metal surfaces remain dark/flat; approximate shadows; not photorealism PASS. No newly isolated discrete repair warranted in this turn. Geometry/CAD limitations unchanged.",
+    "Previous cross-runtime Float32 differences retained; local packed SHA per frame, no assertion of cross-runtime byte identity. Source identities verified. Prior reference work untouched."
+  ]
+}
