@@ -1,0 +1,51 @@
+{
+  "baseHead": "317ebc0494b3f940c24d73216582bf44d9d3c0f4",
+  "baseTree": "a3784aed3102be4cb0c009130a90fc66706bb04e",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "sources": {
+    "wiha": {
+      "url": "https://www.wihatools.com/pages/torx-sizes",
+      "field": "T25 typical metric P-P 4.43 mm; no torque imported"
+    },
+    "gedore": {
+      "url": "https://shop.gedore.com/en-at/6574090/",
+      "fields": {
+        "overallLength": 105,
+        "nominalLength": 106,
+        "jaw": 10,
+        "jawSet": 15,
+        "headWidth": 22,
+        "headHeight": 4.5
+      },
+      "note": "Manufacturer lists total and nominal dimensions separately; model uses 105 along handle axis; measurement convention not independently documented. Published total width/height differ from head-specific width/height; preserve head-specific figures."
+    }
+  },
+  "checks": {
+    "sectionMeshes": 20,
+    "capChecks": 20,
+    "toolInvariance": 20,
+    "dimensionChecks": 17,
+    "shadowChecks": 6,
+    "gateChecks": 16,
+    "staticIntegration": 3
+  },
+  "priorEvidence": "R28, VISUAL-01 and VISUAL-02 historical evidence unchanged; VISUAL-02 test expectation for obsolete mouth-axis length updated only.",
+  "quality": {
+    "Q1": "REVIEW_TYPICAL_T25_AND_HANDLE_SPAN_SECTION_CPU_PASS",
+    "Q2": "REVIEW_GEOMETRY_SHADOW_SOURCE_GPU_VISUAL_NOT_RUN",
+    "Q3": "REVIEW_TECHNICAL_EXPLANATION_NATIVE_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_TARGETED_MODEL_TESTS_STATIC_INTEGRATION_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "T25 peak dimension sourced typical, other profile dimensions remain educational. PH/PZ exact source profiles unavailable. Wrench 105 mm is calculated caliper span along assumed handle axis, not manufacturer's CAD/drawing measurement convention; 106 nominal retained. No exact fit, force, torque or collision guarantee.",
+    "Longitudinal rotating half-section of head only; tool unchanged; section faces generated from analytical radial profiles, no cavity filling; cap mesh sampling not proven watertight against all tessellation seams. No transverse cut or pressure solver.",
+    "CPU projected directional triangle silhouettes averaged over five directions on bounded 36 mm square receiver; approximate soft shadow, no inter-object shadow or ray-traced GI, GPU/native not run. Performance not measured. Prior tests not rerun except new focused assertions; historical counts retained."
+  ]
+}
