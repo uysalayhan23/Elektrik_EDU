@@ -1,0 +1,44 @@
+{
+  "baseHead": "9f930616952724ed8fa0aaf03b68f87bd687fba6",
+  "baseTree": "e39ec997ea77ef92335735b00c9135e1def65591",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "source": {
+    "iso": "https://www.iso.org/standard/63207.html",
+    "preview": "https://cdn.standards.iteh.ai/samples/63207/b0c723df4cff4b6290d6d6fd8938e84c/ISO-10664-2014.pdf",
+    "fields": {
+      "socketNo": 25,
+      "A": 4.5,
+      "B": 3.25
+    },
+    "note": "Table 1 nominal dimensions only; no document copied. Inspection standard not manufacturing specification. Wiha 4.43 typical bit retained. PH/PZ exact geometry unverified."
+  },
+  "checks": {
+    "topology": 48,
+    "sectionPlanesAndPacking": 44,
+    "toolInvariance": 44,
+    "dimensionChecks": 3,
+    "approachSampling": 167,
+    "shadowChecks": 4,
+    "invalidStateChecks": 4,
+    "staticIntegration": 3
+  },
+  "priorEvidence": "Historical evidence unchanged; VISUAL-02 clearance assertion updated only for new T25 profile. Old tests not rerun.",
+  "quality": {
+    "Q1": "REVIEW_WELDED_HEAD_EDGE_CHECKS_NOMINAL_SOCKET_SAMPLED_GAPS",
+    "Q2": "REVIEW_GPU_VISUAL_NOT_RUN",
+    "Q3": "REVIEW_PANEL_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_V8_STATIC_ONLY",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Head edge incidence and orientation after 1e-7 mm coordinate quantization, positive volume; not general self-intersection or exact CAD proof. Tool unchanged and not included in topology claim. Transverse removes upper head only.",
+    "T25 interpolated A/B contour; no gauge certification, PH/PZ approximate. Gap sampled at common axis and tip only; not full collision, contact pressure or shortest distance.",
+    "Local 36 mm and wide 300 mm receiver, 0.5/2 mm grid; fine triangles may miss wide sampling, explicitly tested and disclosed. No actual performance/GPU/DOM/listening acceptance."
+  ]
+}
