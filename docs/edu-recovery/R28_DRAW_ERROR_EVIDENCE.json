@@ -1,0 +1,52 @@
+{
+  "baseHead": "0d2163a5cb03a893c9104b6b400b31833cbdbd5f",
+  "baseTree": "fae08523b9524449754c1aafaebb9c54d45a3566",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md; Q1–Q4",
+  "defect": "PBR draw previously returned frame metadata after failed buffer allocation or draw commands; invalid cache key could suppress reupload, including restoration.",
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/getError",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/bufferData",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices"
+  ],
+  "method": "Exact remote renderer executed in V8 with injected WebGL error flags, not actual GPU allocation failure. Check error immediately after allocation and after drawing; invalidate cache and return null on error, report potentially stale image, retry on next explicit draw. Existing context loss handling retained. Old lifecycle test mock updated only to implement NO_ERROR/getError.",
+  "red": {
+    "normal": "PASS",
+    "upload": "FAIL: upload failure reported as frame",
+    "draw": "FAIL: draw failure reported as frame",
+    "persistent": "FAIL: failed cache committed",
+    "restore": "FAIL: restore false frame"
+  },
+  "green": {
+    "normal": "PASS",
+    "upload": "PASS",
+    "draw": "PASS",
+    "persistent": "PASS",
+    "restore": "PASS"
+  },
+  "checks": {
+    "targetedErrorScenarios": 5
+  },
+  "historicalTotal": 46593,
+  "protection": {
+    "vertexAndFragmentSourceIdentical": true,
+    "modelAndOtherRuntimeUnchanged": true,
+    "oldLifecycleAssertionsUnchanged": true
+  },
+  "limitations": [
+    "No native WebGL/GPU test, no performance benchmark. getError may synchronize GPU; added checks have unmeasured overhead. Frame metadata indicates no observed GL error, not guaranteed GPU pixel completion. A stale canvas can remain visible but is explicitly reported and no valid frame metadata is returned.",
+    "No historical render or motion rerun. V8 mock tests only. Q1–Q4 REVIEW. All other native and audio gates NOT_RUN."
+  ],
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_TARGETED_ERROR_CONTRACT_MOCK_PASS",
+    "nativeWebgl": "NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  }
+}
