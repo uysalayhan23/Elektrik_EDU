@@ -1,0 +1,185 @@
+{
+  "baseHead": "fcb649bb9cf069a84ef12392cee3aac7f9103412",
+  "baseTree": "4a802b677b8140f3b93b8234f4afdc3d4e566099",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md; Q1–Q4",
+  "source": {
+    "oldModel": "4809c41a43cf3273d1febdbdbd162460f0e433e4",
+    "newModel": "8034015717f4a7d6a27a528a5d8ff27871d9e8c4",
+    "newBytes": 8129,
+    "exactGitBlob": "2/2 PASS",
+    "cgiExcerptSHA256": "0e6cbcbcc9cfa0986271a0c8b997f083346f214e946c9420a9988a058d57b3a3",
+    "pbrExcerptSHA256": "30dea1f37a729b85317c1a6a80e0ae73d5354cbc27f9fe2ac5ac5ae96049cc85",
+    "previousPackageSHA256": "76bf7674806a2846c0e98f35d89ec576fa551e41cd4cd548653bcce18714dab1"
+  },
+  "environment": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "egl": "1.5",
+    "resolution": [
+      1000,
+      600
+    ]
+  },
+  "shader": {
+    "vertexSHA256": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragmentSHA256": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd",
+    "compileLink": "PASS prerequisite, not counted"
+  },
+  "frames": [
+    {
+      "name": "old-top-start",
+      "vertices": 85752,
+      "foregroundPixels": 65008,
+      "bbox": [
+        356,
+        173,
+        626,
+        427
+      ],
+      "packedSHA256": "4e108ee35331db2242f4369d4b15da7e78d10ff6722ec1a946539aa7b4532284",
+      "pixelSHA256": "2e9e979ad140429fcad5eec1687eaa0397ae49798d74939ab076e6c46a65f1f9",
+      "pngSHA256": "f00e23927cecd9e7505fc7131194e5ef1fe07ca0ed95064b2c6844edf89bf4ef",
+      "glError": 0
+    },
+    {
+      "name": "new-top-start",
+      "vertices": 85752,
+      "foregroundPixels": 65359,
+      "bbox": [
+        343,
+        173,
+        626,
+        427
+      ],
+      "packedSHA256": "98afa2cb05e018b50e1c6db1bb3192161bd1da5df368d4af31f64629a16ac11a",
+      "pixelSHA256": "9a964b52995b1dc0b1820e549166fc32ab620ee67caa181a5b02d245560fdeba",
+      "pngSHA256": "bd049c429577a9bfe856ee6142cd61f5e0457df572729eb2f6deedcb5bf50c0d",
+      "glError": 0
+    },
+    {
+      "name": "old-top-quarter",
+      "vertices": 85752,
+      "foregroundPixels": 65035,
+      "bbox": [
+        372,
+        156,
+        626,
+        427
+      ],
+      "packedSHA256": "2dc61ce4c86fca320b7de76041b904b8be3507c145ea1b4b138439b1f753b5a5",
+      "pixelSHA256": "6220c3a16478fada5bd994011eb2c082b76901d69218bd151eb9dc70ff11a74e",
+      "pngSHA256": "ed8163fb36e3b51bde00a4f65257a05b4b296d1c438973501ece094d8091aa24",
+      "glError": 0
+    },
+    {
+      "name": "new-top-quarter",
+      "vertices": 85752,
+      "foregroundPixels": 65386,
+      "bbox": [
+        372,
+        143,
+        626,
+        427
+      ],
+      "packedSHA256": "61aa5f65bbe840b76fa7ffe1c180a240ef57b3d5645b811d35c37cf6c163b7e3",
+      "pixelSHA256": "8ae0c659a3025642a2641e18bcf2df85d062154ec1c095ffae30b04c17d437ac",
+      "pngSHA256": "f4788e02d215c501e55514b7207e5fd256e1e5c93be9daf524c33e6e220c9140",
+      "glError": 0
+    },
+    {
+      "name": "old-perspective-quarter",
+      "vertices": 86256,
+      "foregroundPixels": 34594,
+      "bbox": [
+        349,
+        189,
+        608,
+        446
+      ],
+      "packedSHA256": "3caedf42d96b745f4f526f504ae5b5af78ffca131e67d7f53c3e9f8209bc6f33",
+      "pixelSHA256": "44c9960c5929a9938f4a31c598babbd2aaa6e2858d231d5d89f4bbc39ed11bb4",
+      "pngSHA256": "1e5f0c99e02d906562d88084f4de83aa8e45c8f4a981069d3568f0afa1678a34",
+      "glError": 0
+    },
+    {
+      "name": "new-perspective-quarter",
+      "vertices": 86256,
+      "foregroundPixels": 35018,
+      "bbox": [
+        349,
+        188,
+        608,
+        446
+      ],
+      "packedSHA256": "129d8b502d38873544bc03ea92f2ffe7814e70d590b82cae8359465044a1ae03",
+      "pixelSHA256": "da72c7319135c9616cd496c870ad79468a61e3eada9aa379bd4013384fd41755",
+      "pngSHA256": "40cbb77f0a44b3ed23771de2d0ff13d0d74abd7edcb5d66c64af0d16b5db642a",
+      "glError": 0
+    }
+  ],
+  "pairs": [
+    {
+      "pose": "top-start",
+      "changedPixels": 3735,
+      "unchangedPrefixBytes": 3716064,
+      "prefixSHA256": "51ed9e843511b2baace80eb47a303a2c0f687ced45e539fdeee963b9185f00ac"
+    },
+    {
+      "pose": "top-quarter",
+      "changedPixels": 3743,
+      "unchangedPrefixBytes": 3716064,
+      "prefixSHA256": "95d78dbf363067d92f791c230900b898fc74eeb7d18892cd96380a81b5014c06"
+    },
+    {
+      "pose": "perspective-quarter",
+      "changedPixels": 791,
+      "unchangedPrefixBytes": 3738240,
+      "prefixSHA256": "edba141be2b169ac5bade27232f9e410dcbfb07713b2bcd8a63688e09f34c1e2"
+    }
+  ],
+  "camera": {
+    "distance": 7.4,
+    "target": 2.3,
+    "top": {
+      "yaw": 0,
+      "pitch": -1.5707963267948966,
+      "ortho": true
+    },
+    "perspective": {
+      "yaw": 0.4,
+      "pitch": -0.35,
+      "ortho": false
+    }
+  },
+  "package": {
+    "name": "R28-Acik-Agiz-Anahtar-Gercek-Gorsel-Kanit.zip",
+    "bytes": 3317948,
+    "sha256": "5c055bcbf57329ed1c4138b367cbb280f09863eec6fe5231d727f840c547c351",
+    "crc": 28,
+    "manifest": 27,
+    "manifestSHA256": "acad7f9b6498b6e9f6d71ac23196d30f216fd051ad3af0f1f26d0a9e0455752f",
+    "reportSHA256": "64b873bbf5a3849213b2ac416d8540ccf72cd03176fea8b2d9ef089589aa1ee2",
+    "comparisonSHA256": "9c4bea3cc90d6a874524c3e1f60793f0ba1e9deedf191ddcda4e9b7c5ec459c6",
+    "restore": "PASS",
+    "delivery": "ZIP in conversation; binaries not committed"
+  },
+  "checks": {
+    "newSoftwareDrawReadback": 6,
+    "pairPrefixChecks": 3,
+    "subchecksNotCounted": true
+  },
+  "historicalTotal": 46675,
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_WRENCH_VISUAL_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "Software EGL not native WebGL/Windows/hardware GPU, full renderer lifecycle, sustained animation, performance or Turkish listening. Six frames are three matched old/new pose pairs; not a general visual or collision certification.",
+    "Actual old and new model blobs verified, exact excerpts verified. No prior phase or wrench SAT tests rerun. Previous Float32 and motion wrapper status1 remain historical.",
+    "Visual top pair shows separated rear bridge, still representative block-shaped wrench and flat/dark material; no precision manufacturer CAD or general photorealism claim.",
+    "render.py drawing code unchanged; only historical metadata wording corrected after execution. Initial archive verification wrapper NameError missing json import; independent extraction and verification then exited successfully without rendering again."
+  ]
+}
