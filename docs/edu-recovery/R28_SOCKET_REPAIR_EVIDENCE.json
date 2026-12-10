@@ -1,0 +1,192 @@
+{
+  "baseHead": "9b8a35c996751140b73be8c407a5f91b6562ac3a",
+  "baseTree": "656de966fc4d927ca8d1809b7f4e7f3b3c94fd8f",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "previousArtifact": {
+    "bytes": 108662,
+    "sha256": "8798e80152b4d84fd6a9ad0b708f773767e938e2e6f6af64cadad81dbb91b731",
+    "entries": 17,
+    "crc": "PASS",
+    "manifest": "16/16 PASS"
+  },
+  "sources": {
+    "beforeReference": "442d0e562a8659efd03dd08623e345b560510101",
+    "afterReference": "3927b26c8d9794e49a0705824effce1f4c71ad35",
+    "afterReferenceSha256": "4d1eeb7227e41d407dac5f49a085d3de5598b4e914fde608e8e73249f474de5f",
+    "afterReferenceUI": "da89bf4bca1551817d58a28687f5068df46c59cc",
+    "unchangedPbr": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "unchangedRenderHarness": "b498853173ec841bc55b91266eeaf74ccec47c21",
+    "repairPack": "ed33b8f649e1627b6c73415c5bdb38265b39583f"
+  },
+  "method": "Existing convex hex socket aperture; cosine-weighted upper hemisphere 6 radial strata × 24 azimuths, six aperture half-planes, sample exit test. Local-coordinate rotation and per-scene point cache. RGB shading proxy pow(.18+.82*visibleFraction,1/2.2), applied only to existing bolt socket scene vertex colors; physical geometry, normals and metallic/roughness untouched. This is approximate baked visual shading, not measured reflectance, exact ambient occlusion, shadow ray tracing, or calibrated BRDF. Turkish referenceLimit note added; source syntax checked, native UI NOT_RUN.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "camera": {
+    "distance": 6,
+    "target": 1.8200000000000003,
+    "ortho": true,
+    "angle": 0
+  },
+  "shaderHashes": {
+    "vertex": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragment": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd"
+  },
+  "frames": [
+    {
+      "name": "bolt-top-red",
+      "vertices": 247680,
+      "packedSha256": "30a54d9ffd1bb5d44ab586ccdb6e3f72ce5788d36eb63c43f091762458263d62",
+      "pixelSha256": "68116ddddbe3f62cedbda1298d5219126110e74640d69f0a02a78a221c8e5814",
+      "pngSha256": "84b9f10cac6176afdddc9cfb78c18e9365893bba51f879ae9bc5e2597b0c3d12",
+      "foregroundPixels": 13176,
+      "bbox": [
+        435,
+        235,
+        564,
+        364
+      ],
+      "rgbUnique": 27,
+      "glError": 0
+    },
+    {
+      "name": "bolt-top-green",
+      "vertices": 247680,
+      "packedSha256": "79eede42e160458c00228095e7f2c53e82f620c60da43364060e8f9b2abebbcd",
+      "pixelSha256": "21010f85f2466bfa96232acb74d17677ef9e28bbdebdddaf49e7f35767efd3fe",
+      "pngSha256": "79b8074908d47b5a3451f732eaaa08ec45ff768c467536d418cddf202acd39f8",
+      "foregroundPixels": 13176,
+      "bbox": [
+        435,
+        235,
+        564,
+        364
+      ],
+      "rgbUnique": 48,
+      "glError": 0
+    },
+    {
+      "name": "bolt-iso-green",
+      "vertices": 247680,
+      "packedSha256": "79eede42e160458c00228095e7f2c53e82f620c60da43364060e8f9b2abebbcd",
+      "pixelSha256": "b427316b4a6d274834c97c3626a99096f00192f51ae60cb02a34f988ac28a58c",
+      "pngSha256": "f982b78cdc5bee8d46865f9a22c785f0c53117f8454e3dea9e4f0b9377faacea",
+      "foregroundPixels": 30400,
+      "bbox": [
+        435,
+        127,
+        564,
+        459
+      ],
+      "rgbUnique": 604,
+      "glError": 0
+    }
+  ],
+  "repair": {
+    "priorRedPixelIdentical": true,
+    "silhouetteIdentical": true,
+    "changedPixels": 3604,
+    "changedBounds": [
+      463,
+      268,
+      536,
+      331
+    ],
+    "redFloor": [
+      85,
+      87,
+      90,
+      255
+    ],
+    "redRim": [
+      85,
+      87,
+      90,
+      255
+    ],
+    "greenFloor": [
+      64,
+      66,
+      69,
+      255
+    ],
+    "greenRim": [
+      85,
+      87,
+      90,
+      255
+    ],
+    "differencePerRGBChannel": 21,
+    "visibilityCenter": 0.4166666666666667,
+    "geometryUnchanged": true,
+    "rotationAnglesChecked": [
+      0,
+      0.4487989505128276,
+      1.5707963267948966
+    ],
+    "otherReferencePackedBytesUnchanged": [
+      "nut",
+      "nut-cut",
+      "sheet",
+      "wood"
+    ],
+    "colorComponentsUnchanged": 2222640,
+    "colorComponentsChanged": 6480,
+    "visualReview": "Top hexagon distinguishable and iso recess visible. Metal remains somewhat dark/flat; no full photorealism PASS."
+  },
+  "checks": {
+    "targetedDrawReadbackScenarios": 3
+  },
+  "historicalTotal": 46545,
+  "artifact": {
+    "filename": "R28-Alyan-Render-Onarim-Kanit.zip",
+    "bytes": 61916,
+    "sha256": "ea0b332e0bce0fc02fab281e95bc33220f62b5a547b3e445ac1c91802863c8fd",
+    "entries": 15,
+    "crcAndManifest": "PASS",
+    "scope": "Conversation attachment, exact old/new sources, 3 PNGs, logs, report, scripts."
+  },
+  "greenPng": {
+    "path": "docs/edu-recovery/r28-render/bolt-top-green-lossless.png",
+    "gitBlob": "a1d8fb0af923705f720805ba19cc78520b841e04",
+    "bytes": 2660,
+    "sha256": "376891f727a4d70e82fbde5ddf675ca0bc9f8705f94ca90aa2ae4dea89db8005",
+    "note": "Verified RGB palette conversion with exact pixel colors; original alpha 255. Original PNG hash listed in frames."
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/repair-pack.cjs",
+    "draw": "docs/edu-recovery/r28-render/render.py",
+    "packSha256": "040352cff8f81f18103b172ac053480421077b19f6ff81db6df690be73326739",
+    "instructions": "Copy the exact base reference.js as reference-before.js and current reference.js, pbr.js, repair-pack.cjs and render.py into a permitted temporary directory. Existing Node executes repair-pack.cjs; existing Python EGL/Mesa executes render.py. Then compare prior RED and GREEN pixel hashes and samples, same camera. No user installation or action requested."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_SOCKET_VISIBILITY_REPAIR_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "softwareGlesDrawReadback": "PASS_3_REPAIR_FRAMES",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "mainAnimationRender": "NOT_RUN",
+    "driveSceneRender": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Actual software render only. Main animation and drive scene exact independent render not completed this turn. No browser/layout, hardware GPU, native Windows, performance, or listening acceptance.",
+    "Prior connector/local Float32 hash differences retained; exact tested local reference source and packed SHA256 recorded; baseline red matches prior pixels. No cross-runtime byte identity claim.",
+    "No manufacturer CAD or material measurement added; all earlier tolerances and source rights limitations remain. No other reference scene render repeated."
+  ]
+}

@@ -19,6 +19,10 @@
  const rect=(t,x,y)=>1/Math.max(Math.abs(Math.cos(t))/x,Math.abs(Math.sin(t))/y),socket=t=>{const q=t-angle;if(d.drive==="hexsocket")return d.af/(2*Math.cos(Math.PI/6))*hex(q);if(d.drive==="slot")return rect(q,R*.90,.52);return Math.max(rect(q,R*.54,.52),rect(q-Math.PI/2,R*.54,.52))},depth=d.depth??(id==="wood"?.75:1.15);
  group="head";surface((t,u)=>pt(t,L+u*H,outer(t,u)),20,120,0,tau,true);flat(L,t=>radius(t,L),t=>outer(t,0),true);flat(L+H,socket,t=>outer(t,1),false);group="socket";surface((t,u)=>pt(t,L+H-depth+u*depth,socket(t)),1,120);flat(L+H-depth,()=>0,socket,false)}
  return a}
- function scene(id,cut,angle){const a=mesh(id,cut,angle);for(let i=0;i<a.length;i+=6)for(let j=0;j<3;j++)a[i+j]*=scale;return a}
- return {records,mesh,scene,height,scale,hex}
+ // Visual-only aperture visibility for the existing convex hex socket. No CAD or material change.
+ function socketVisibility(x,y,z,angle){const d=records.bolt,depth=Math.max(0,d.length+d.headH-y);if(depth<1e-9)return 1;const c=Math.cos(angle),s=Math.sin(angle),X=x*c+z*s,Z=-x*s+z*c;let open=0;
+ // Equal-area samples of the cosine-weighted upper hemisphere; projected rays must exit all six aperture half-planes.
+ for(let j=0;j<6;j++){const r=Math.sqrt((j+.5)/6),h=Math.sqrt(1-r*r);for(let k=0;k<24;k++){const t=tau*(k+.5)/24,px=X+depth*r*Math.cos(t)/h,pz=Z+depth*r*Math.sin(t)/h;let inside=true;for(let f=0;f<6;f++){const a=(f+.5)*tau/6;if(px*Math.cos(a)+pz*Math.sin(a)>d.af/2+1e-9){inside=false;break}}if(inside)open++}}return open/144}
+ function scene(id,cut,angle){const a=mesh(id,cut,angle);if(id==="bolt"){const first=a.length-a.groups.socket.length*2;const cache=new Map();for(let i=first;i<a.length;i+=6){const key=a.slice(i,i+3).map(v=>v.toFixed(8)).join(",");let shade=cache.get(key);if(shade===undefined){shade=Math.pow(.18+.82*socketVisibility(a[i],a[i+1],a[i+2],angle),1/2.2);cache.set(key,shade)}for(let j=3;j<6;j++)a[i+j]*=shade}}for(let i=0;i<a.length;i+=6)for(let j=0;j<3;j++)a[i+j]*=scale;return a}
+ return {records,mesh,scene,height,scale,hex,socketVisibility}
 })();
