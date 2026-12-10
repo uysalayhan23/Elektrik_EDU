@@ -1,0 +1,688 @@
+{
+  "baseHead": "ccc139637db42df906cb1cbee87415cea4fd2b49",
+  "baseTree": "311aa6234ac6ddfe3adf4cce59f41d3793759973",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md (436 lines, 19 sections); Q1–Q4",
+  "technicalSource": {
+    "url": "https://www.sciencedirect.com/topics/engineering/hand-thread",
+    "standard": "ISO 6410-1",
+    "scope": "Right-hand convention; LH denotes left-hand; not manufacturer CAD or dimension verification."
+  },
+  "defect": "Independent catalog reference geometry retains y/p - (azimuth-angle)/tau in both internal and external thread phase. With +Y head-side and positive azimuth clockwise when viewed from +Y, this gives left-handed geometry for four ordinary right-hand catalog models.",
+  "repair": "Change only the two phase signs to y/p + (azimuth-angle)/tau. Preserve reference records, pitch, selected representative profiles, all other sources, main experiment, runtime, PBR and safety gates.",
+  "method": "Actual triangle group sections at y and y+p/4, segment/ray intersections for 48 directions. Right-hand invariant compares (y,t) to (y+p/4,t-pi/2); left-hand comparison uses +pi/2. RMS in mm of model coordinates; 4 models x 3 rotations, 576 sample triplets per version. V8 actual source. Numerical diagnostic thresholds .02mm for matching and .1mm for opposite; not engineering tolerance.",
+  "old": [
+    {
+      "id": "bolt",
+      "angle": 0,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 0.4801331291007585,
+      "leftRms": 4.753690988499733e-16,
+      "radialRange": 0.6132051468440238
+    },
+    {
+      "id": "bolt",
+      "angle": 0.4487989505128276,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 0.48009226974480423,
+      "leftRms": 4.2998752849492583e-16,
+      "radialRange": 0.6132051468440238
+    },
+    {
+      "id": "bolt",
+      "angle": 1.5707963267948966,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 0.48013312910075845,
+      "leftRms": 4.666459889952806e-16,
+      "radialRange": 0.6132051468440234
+    },
+    {
+      "id": "nut",
+      "angle": 0,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.4703540999216569,
+      "leftRms": 0.00008707186053048309,
+      "radialRange": 0.6005305776944803
+    },
+    {
+      "id": "nut",
+      "angle": 0.4487989505128276,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.4704249038059363,
+      "leftRms": 0.00008744537102008327,
+      "radialRange": 0.6005305776944798
+    },
+    {
+      "id": "nut",
+      "angle": 1.5707963267948966,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.4703540999216568,
+      "leftRms": 0.00008707186053057989,
+      "radialRange": 0.6005305776944803
+    },
+    {
+      "id": "sheet",
+      "angle": 0,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.5116518401837169,
+      "leftRms": 0.00019084203555374765,
+      "radialRange": 0.6496876046432203
+    },
+    {
+      "id": "sheet",
+      "angle": 0.4487989505128276,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.5115697899829905,
+      "leftRms": 0.00017789908824971054,
+      "radialRange": 0.6496876046432198
+    },
+    {
+      "id": "sheet",
+      "angle": 1.5707963267948966,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.5116518401837168,
+      "leftRms": 0.00019084203555388087,
+      "radialRange": 0.6496876046432203
+    },
+    {
+      "id": "wood",
+      "angle": 0,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 0.5869498282478334,
+      "leftRms": 3.0235322834985704e-16,
+      "radialRange": 0.7496395438190995
+    },
+    {
+      "id": "wood",
+      "angle": 0.4487989505128276,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 0.5869008705832244,
+      "leftRms": 3.8725410908465874e-16,
+      "radialRange": 0.7496395438190997
+    },
+    {
+      "id": "wood",
+      "angle": 1.5707963267948966,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 0.5869498282478334,
+      "leftRms": 2.3768454942498663e-16,
+      "radialRange": 0.7496395438190997
+    }
+  ],
+  "green": [
+    {
+      "id": "bolt",
+      "angle": 0,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 4.002966042486721e-16,
+      "leftRms": 0.47829866251492836,
+      "radialRange": 0.6132051468440238
+    },
+    {
+      "id": "bolt",
+      "angle": 0.4487989505128276,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 3.8459253727671276e-16,
+      "leftRms": 0.4782809796531476,
+      "radialRange": 0.6132051468440238
+    },
+    {
+      "id": "bolt",
+      "angle": 1.5707963267948966,
+      "pitch": 1,
+      "y": 5.1370000000000005,
+      "hi": 5.3870000000000005,
+      "count": 48,
+      "rightRms": 4.753690988499733e-16,
+      "leftRms": 0.47829866251492825,
+      "radialRange": 0.6132051468440238
+    },
+    {
+      "id": "nut",
+      "angle": 0,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.00012173377305416087,
+      "leftRms": 0.4687589972745467,
+      "radialRange": 0.6005305776944798
+    },
+    {
+      "id": "nut",
+      "angle": 0.4487989505128276,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.00012394380119543395,
+      "leftRms": 0.4687283633713609,
+      "radialRange": 0.6005305776944798
+    },
+    {
+      "id": "nut",
+      "angle": 1.5707963267948966,
+      "pitch": 1,
+      "y": 2.137,
+      "hi": 2.387,
+      "count": 48,
+      "rightRms": 0.00012173377305412897,
+      "leftRms": 0.4687589972745469,
+      "radialRange": 0.6005305776944803
+    },
+    {
+      "id": "sheet",
+      "angle": 0,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.00023308517764241495,
+      "leftRms": 0.5111747961376939,
+      "radialRange": 0.6496876046432198
+    },
+    {
+      "id": "sheet",
+      "angle": 0.4487989505128276,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.0002923918577649337,
+      "leftRms": 0.5111540862234966,
+      "radialRange": 0.6496876046432203
+    },
+    {
+      "id": "sheet",
+      "angle": 1.5707963267948966,
+      "pitch": 1.4,
+      "y": 7.1918,
+      "hi": 7.541799999999999,
+      "count": 48,
+      "rightRms": 0.0002330851776424159,
+      "leftRms": 0.5111747961376941,
+      "radialRange": 0.6496876046432198
+    },
+    {
+      "id": "wood",
+      "angle": 0,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 2.7755575615628914e-16,
+      "leftRms": 0.5847515379451199,
+      "radialRange": 0.7496395438190995
+    },
+    {
+      "id": "wood",
+      "angle": 0.4487989505128276,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 2.6814433536895164e-16,
+      "leftRms": 0.5847323439357084,
+      "radialRange": 0.7496395438190995
+    },
+    {
+      "id": "wood",
+      "angle": 1.5707963267948966,
+      "pitch": 2,
+      "y": 10.274000000000001,
+      "hi": 10.774000000000001,
+      "count": 48,
+      "rightRms": 2.220446049250313e-16,
+      "leftRms": 0.5847515379451199,
+      "radialRange": 0.7496395438190995
+    }
+  ],
+  "preservation": {
+    "recordsExact": true,
+    "results": [
+      {
+        "id": "bolt",
+        "angle": 0,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10,
+            10
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "bolt",
+        "angle": 0.4487989505128276,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10,
+            10
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "bolt",
+        "angle": 1.5707963267948966,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10,
+            10
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 0,
+        "cut": false,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            11.547005383792515,
+            11.547005383792515
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            10.000000000000004,
+            10.000000000000004
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 0,
+        "cut": true,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            11.547005383792515,
+            11.547005383792515
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            5.0000000000000036,
+            5.0000000000000036
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 0.4487989505128276,
+        "cut": false,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10.374177753507198,
+            10.374177753507198
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            11.3865390325719,
+            11.3865390325719
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 0.4487989505128276,
+        "cut": true,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10.213907141642007,
+            10.213907141642007
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            5.743343590957807,
+            5.743343590957807
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 1.5707963267948966,
+        "cut": false,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10.000000000000002,
+            10.000000000000002
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            11.547005383792513,
+            11.547005383792513
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "nut",
+        "angle": 1.5707963267948966,
+        "cut": true,
+        "group": "outer",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            10.000000000000004,
+            10.000000000000004
+          ],
+          [
+            5.2,
+            5.2
+          ],
+          [
+            5.773502691896258,
+            5.773502691896258
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "sheet",
+        "angle": 0,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            8.2,
+            8.2
+          ],
+          [
+            19.05,
+            19.05
+          ],
+          [
+            8.2,
+            8.2
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "sheet",
+        "angle": 0.4487989505128276,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            8.2,
+            8.2
+          ],
+          [
+            19.05,
+            19.05
+          ],
+          [
+            8.2,
+            8.2
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "sheet",
+        "angle": 1.5707963267948966,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            8.2,
+            8.2
+          ],
+          [
+            19.05,
+            19.05
+          ],
+          [
+            8.2,
+            8.2
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "wood",
+        "angle": 0,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            7.5,
+            7.5
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            7.5,
+            7.5
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "wood",
+        "angle": 0.4487989505128276,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            7.5,
+            7.5
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            7.5,
+            7.5
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      },
+      {
+        "id": "wood",
+        "angle": 1.5707963267948966,
+        "cut": false,
+        "group": "socket",
+        "groupExact": true,
+        "headOuter": true,
+        "socketShade": true,
+        "layout": true,
+        "materials": true,
+        "dimensions": [
+          [
+            7.5,
+            7.5
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            7.5,
+            7.5
+          ]
+        ],
+        "dimensionMaxDelta": 0
+      }
+    ],
+    "all": true
+  },
+  "checks": {
+    "newTargetedPoses": 12,
+    "preservationGroup": 1,
+    "subsamplesNotCounted": true
+  },
+  "historicalTotal": 46689,
+  "limitations": [
+    "No fresh EGL rendering of modified reference scene. Previous catalog and socket repair image/packed evidence historical for full mesh; exact socket color/position suffix and outer head surface are preserved in sampled states. Main experiment unchanged.",
+    "Not certified manufacturing dimensions, exact CAD, thread tolerances, full contact or native acceptance. CJS wrapper created, actual V8 functions executed; standalone Node process NOT_RUN.",
+    "Previous entire project tests not rerun. Q1–Q4 remain REVIEW; natural Turkish listening, Windows/native WebGL/hardware GPU, performance, continuous animation and general photorealism open."
+  ]
+}
