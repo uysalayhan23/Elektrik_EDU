@@ -1,0 +1,210 @@
+{
+  "baseHead": "df8a85bfcb52b8615e134ce3ba3c101afe7c1f3c",
+  "baseTree": "9fb438616be7d1183e87d9eb62a7a633691b12c8",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md V1.0; Q1–Q4",
+  "source": {
+    "model": {
+      "sha": "4809c41a43cf3273d1febdbdbd162460f0e433e4",
+      "bytes": 8008,
+      "localGitBlob": "PASS"
+    },
+    "cgi": {
+      "sha": "4443f875f0815a7897660344ea62def74cec7048",
+      "excerptChars": 1646,
+      "excerptFNV": "5ce62470",
+      "excerptSha256": "0e6cbcbcc9cfa0986271a0c8b997f083346f214e946c9420a9988a058d57b3a3"
+    },
+    "pbr": {
+      "sha": "493bd1e999a6039a4dfd98daf9c296cae06a2267",
+      "excerptChars": 2935,
+      "excerptFNV": "3c4f854e",
+      "excerptSha256": "30dea1f37a729b85317c1a6a80e0ae73d5354cbc27f9fe2ac5ac5ae96049cc85"
+    }
+  },
+  "environment": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "egl": "1.5",
+    "node": "v22.16.0",
+    "resolution": [
+      1000,
+      600
+    ],
+    "camera": {
+      "yaw": 0.4,
+      "pitch": -0.35,
+      "distance": 9,
+      "target": 1.9,
+      "ortho": false
+    },
+    "clearRGBA": [
+      222,
+      230,
+      237,
+      255
+    ]
+  },
+  "shader": {
+    "vertexSHA256": "1bce7b405903d1735c158e217e832c1bf9526374a277ed28f45d1af97058f550",
+    "fragmentSHA256": "b241753c274529eda6a8f33d058ae8e8b273b7949f2034018a7cd5e468d5dabd",
+    "compileLink": "PASS (prerequisite, not counted)"
+  },
+  "frames": [
+    {
+      "name": "start",
+      "turns": 0,
+      "cut": true,
+      "travel": 0,
+      "vertices": 90504,
+      "connectorFNV": "f61b116f",
+      "localFNV": "f61b116f",
+      "packedSHA256": "3e18dbbdce0d134318b760cd7ebb19c16098ba5e7f7d1d60d96cb0501a72ddc8",
+      "pixelSHA256": "8e588f47660b516dd13faa15795b3237afee699bb738c6be5fd8b0fb3d6a4278",
+      "pngSHA256": "f665b9a640bee983ee1ee6d7bbf3b33a590bb66b291845913e24a743e746fba4",
+      "foregroundPixels": 26271,
+      "bbox": [
+        372,
+        96,
+        591,
+        399
+      ],
+      "glError": 0
+    },
+    {
+      "name": "quarter",
+      "turns": 0.25,
+      "cut": true,
+      "travel": 0.375,
+      "vertices": 90504,
+      "connectorFNV": "3fbe024a",
+      "localFNV": "e293fe32",
+      "packedSHA256": "a0e387de85d97261213f55d0ea573cd314426d0012b45737698f8a0c709760a6",
+      "pixelSHA256": "11030030c2114ac563838bf77e5974ab6c6c243e8ae9e270fc7e2f39949f7a9c",
+      "pngSHA256": "18791acb660ce079b053005daae483b60c18013adee4efe8a1b90b4f16955563",
+      "foregroundPixels": 26135,
+      "bbox": [
+        372,
+        99,
+        591,
+        400
+      ],
+      "glError": 0
+    },
+    {
+      "name": "half",
+      "turns": 0.5,
+      "cut": true,
+      "travel": 0.75,
+      "vertices": 90504,
+      "connectorFNV": "925c3049",
+      "localFNV": "4a0df769",
+      "packedSHA256": "2de7a93ac45244c353ba4f357c88dd0c030a16ac29d9d3c6e2fe27f0bb275bfd",
+      "pixelSHA256": "e327c13228ed85f2a2bbbdb445a49898818c0f02fe3732bf86a7f58c958b007e",
+      "pngSHA256": "bebec269bebafcb527e839686361ec3b40716bd107756537c29ffa9f7edad490",
+      "foregroundPixels": 26107,
+      "bbox": [
+        372,
+        103,
+        591,
+        404
+      ],
+      "glError": 0
+    },
+    {
+      "name": "final",
+      "turns": 4,
+      "cut": true,
+      "travel": 6,
+      "vertices": 90504,
+      "connectorFNV": "36c00323",
+      "localFNV": "36c00323",
+      "packedSHA256": "62c0220d2b8bcf89e862aee349fa909cfb11d0617f6a1693eec631a0dac361c9",
+      "pixelSHA256": "e71faf9f39ed944eb72d3598446e8ec5cef53971347b41ad20ee6bd80bcb9e94",
+      "pngSHA256": "d0f07fd74bc0c107c15e2029c423892d89cb8f91227aa2cdb7ab234ef81a5a3c",
+      "foregroundPixels": 24048,
+      "bbox": [
+        372,
+        154,
+        591,
+        443
+      ],
+      "glError": 0
+    },
+    {
+      "name": "quarter-uncut",
+      "turns": 0.25,
+      "cut": false,
+      "travel": 0.375,
+      "vertices": 90000,
+      "connectorFNV": "8af0cb0a",
+      "localFNV": "a5478b0a",
+      "packedSHA256": "d598bbe56a943f81fe0142946b695ee77851dae16f8f89be0a5cdaa6a6659182",
+      "pixelSHA256": "e12f738fa2d750bf4de442824f87b7e65d792db606000dd03fce187a1d3eb178",
+      "pngSHA256": "ab6c20f25d2856bef80c37d195993d47129b20c9ac4bfd66a479e2e364108a98",
+      "foregroundPixels": 33981,
+      "bbox": [
+        374,
+        99,
+        647,
+        400
+      ],
+      "glError": 0
+    }
+  ],
+  "package": {
+    "filename": "R28-Helisel-Dis-Gercek-Gorsel-Kanit.zip",
+    "bytes": 2904477,
+    "sha256": "c492f2c43bd95d1810392c9902a17bb8eddd14f82fa67ee3549c6fe81dba3215",
+    "crc": 23,
+    "manifestEntries": 22,
+    "manifestSHA256": "94bc29e6c2efb4420dc7255c3c410c688f9baafa9a125127b09c9b536e19f671",
+    "reportSHA256": "a0d2e6f9eaa8e74e7cbe97a7b5d2e2e1a7d75d8247b43a18f67ca923f310ee58",
+    "independentRestore": "PASS",
+    "delivery": "Exact ZIP in conversation; binary PNG/packed buffers not committed. Reproducible scripts and hashes in repository."
+  },
+  "scripts": {
+    "pack": {
+      "path": "docs/edu-recovery/r28-render/helix-phase/pack.cjs",
+      "sha": "415f3971c5c13cfe53b3ac17c1e09c5b41aa7ad9",
+      "sha256": "a3b2413915393b8a4f83ce2f1b80c1de5de83cc60279c740ed02f9f335566427"
+    },
+    "render": {
+      "path": "docs/edu-recovery/r28-render/helix-phase/render.py",
+      "sha": "c758344108b3d787ea6a30c388510fef07d97c0b",
+      "sha256": "498e96443686ae3da684d29a8ac7afa70ba15064afcec5b3a4d029df606be1a0"
+    },
+    "verify": {
+      "path": "docs/edu-recovery/r28-render/helix-phase/verify.py",
+      "sha": "16b1aa7553a885f089f915eaa3d9349f8a59f080",
+      "sha256": "d7c2c791b5d46f39e89042e939e9d31074d7af803102ca18789165c0238ad9ca"
+    },
+    "prepare": {
+      "path": "docs/edu-recovery/r28-render/helix-phase/prepare.cjs",
+      "status": "New convenience extractor for exact repository blobs; not executed separately. Local evidence used verified extracted inputs."
+    }
+  },
+  "checks": {
+    "newSoftwareDrawReadback": 5
+  },
+  "historicalTotal": 46625,
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_NEW_HELIX_RENDER_PASS",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "nativeWebgl": "NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Actual software EGL drawing, not native browser or hardware GPU; no antialiasing, UI, performance, listening or continuous motion acceptance. Five new model-specific sampled poses only. No general photorealism or manufacturing CAD/tolerance certification.",
+    "Full model source exact by Git SHA. CGI/PBR excerpts match connector FNV and recorded local SHA256; not full renderer lifecycle. Three packed fingerprints differ between connector and local Node, counts match; no cross-runtime byte identity claim.",
+    "Visual review of quarter-turn image: dark/flat surfaces and small default-camera framing; current model remains representative. No new code or new discrete defect repair. Previously completed 27 phase poses were not rerun. Historical motion wrapper status1 and other limitations remain.",
+    "Direct raw download unavailable; exact model transferred and verified from connector text. No Chromium administrator policy retry or bypass. ZIP restored independently and 5/5 actual pixel/packed/bounds checks confirmed."
+  ]
+}
