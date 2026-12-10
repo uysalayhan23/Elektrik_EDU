@@ -1,0 +1,523 @@
+{
+  "baseHead": "2e48486263b05a9eed39311da49a1ac2d2adbacc",
+  "baseTree": "22c790d92d33c51d99b1d25f7c002a8f3b8ef06d",
+  "standard": "PROJECT_MANIFESTO.md §7, §18–23; docs/VISUAL_STANDARD_V1.0.md V1.0; Q1–Q4",
+  "defect": "The retained half of the main assembly cut has z<=0. Exposed faces must have normal +Z. Original positive-X nut section and negative-X coupon sections have inward -Z normals; shader receives the wrong normal. Actual mesh inspection, not visual speculation.",
+  "sourceBlobs": {
+    "beforeModel": "1d7a1bccbbe5fd021394eac315c9088dff44115c",
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "pbr": "4491217d59db8f41f7717a1987e372b2a01d490e"
+  },
+  "method": "Exact model, shared renderer and PBR sources executed in V8. Six cut states and six corresponding uncut states (three families × assembled/exploded, fixed 1.25 turns). Identify actual planar triangles on z=0 by positions and component Y bands. Reverse winding of affected triangles while preserving each triangle vertex/color multiset and diagonal. Compare every other triangle's complete vertices/colors/normals exactly in same environment; finite packed arrays, identical gate and physics results. No manufacturer dimensions added.",
+  "red": [
+    {
+      "type": "sheet",
+      "exploded": false,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 4,
+      "counts": {
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "sheet",
+      "exploded": false,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "sheet",
+      "exploded": true,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 4,
+      "counts": {
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "sheet",
+      "exploded": true,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "wood",
+      "exploded": false,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 4,
+      "counts": {
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "wood",
+      "exploded": false,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "wood",
+      "exploded": true,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 4,
+      "counts": {
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "wood",
+      "exploded": true,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "bolt",
+      "exploded": false,
+      "cut": true,
+      "vertices": 90504,
+      "bad": 84,
+      "counts": {
+        "nut-": {
+          "out": 80,
+          "in": 0
+        },
+        "nut+": {
+          "out": 0,
+          "in": 80
+        },
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "bolt",
+      "exploded": false,
+      "cut": false,
+      "vertices": 90000,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "bolt",
+      "exploded": true,
+      "cut": true,
+      "vertices": 90504,
+      "bad": 84,
+      "counts": {
+        "nut-": {
+          "out": 80,
+          "in": 0
+        },
+        "nut+": {
+          "out": 0,
+          "in": 80
+        },
+        "upper-": {
+          "out": 0,
+          "in": 2
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 0,
+          "in": 2
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    },
+    {
+      "type": "bolt",
+      "exploded": true,
+      "cut": false,
+      "vertices": 90000,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": false
+    }
+  ],
+  "green": [
+    {
+      "type": "sheet",
+      "exploded": false,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 0,
+      "counts": {
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 4,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "sheet",
+      "exploded": false,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "sheet",
+      "exploded": true,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 0,
+      "counts": {
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 4,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "sheet",
+      "exploded": true,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "wood",
+      "exploded": false,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 0,
+      "counts": {
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 4,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "wood",
+      "exploded": false,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "wood",
+      "exploded": true,
+      "cut": true,
+      "vertices": 74544,
+      "bad": 0,
+      "counts": {
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 4,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "wood",
+      "exploded": true,
+      "cut": false,
+      "vertices": 74520,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "bolt",
+      "exploded": false,
+      "cut": true,
+      "vertices": 90504,
+      "bad": 0,
+      "counts": {
+        "nut-": {
+          "out": 80,
+          "in": 0
+        },
+        "nut+": {
+          "out": 80,
+          "in": 0
+        },
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 84,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "bolt",
+      "exploded": false,
+      "cut": false,
+      "vertices": 90000,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "bolt",
+      "exploded": true,
+      "cut": true,
+      "vertices": 90504,
+      "bad": 0,
+      "counts": {
+        "nut-": {
+          "out": 80,
+          "in": 0
+        },
+        "nut+": {
+          "out": 80,
+          "in": 0
+        },
+        "upper-": {
+          "out": 2,
+          "in": 0
+        },
+        "upper+": {
+          "out": 2,
+          "in": 0
+        },
+        "lower-": {
+          "out": 2,
+          "in": 0
+        },
+        "lower+": {
+          "out": 2,
+          "in": 0
+        }
+      },
+      "changed": 84,
+      "positionsAndColorsIdentical": true
+    },
+    {
+      "type": "bolt",
+      "exploded": true,
+      "cut": false,
+      "vertices": 90000,
+      "bad": 0,
+      "counts": {},
+      "changed": 0,
+      "positionsAndColorsIdentical": true
+    }
+  ],
+  "checks": {
+    "targetedMeshStates": 12
+  },
+  "summary": {
+    "inwardTrianglesBefore": 184,
+    "inwardTrianglesAfter": 0,
+    "flippedTrianglesAcrossSixStates": 184,
+    "uncutStatesIdentical": 6,
+    "cutStates": 6,
+    "allCoordinatesAndColorsPreserved": true,
+    "kinematicsAndGatePreserved": true
+  },
+  "historicalTotal": 46582,
+  "quality": {
+    "Q1": "REVIEW_TARGETED_SECTION_ORIENTATION_PASS",
+    "Q2": "REVIEW_NEW_MESH_RENDER_NOT_RUN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_V8_MESH_ONLY",
+    "nativeTurkishListening": "NOT_RUN",
+    "nativeWebgl": "NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "No new EGL render or visual acceptance this turn. Historical static/motion evidence belongs to earlier model blob; retained and reproducible using exact historical inputs. Corrected main model normals change corresponding packed bytes, not physical coordinates or motion. Visual acceptance of corrected cut requires new targeted render only if permitted.",
+    "No global watertightness, contact, torque or manufacturer CAD claim. Prior Float32 cross-runtime differences and motion wrapper status 1 remain. Reproducible CJS test written; actual source functions ran in V8, Node process not run.",
+    "Current standard, binding manifesto sections and previous evidence consulted; historical evidence not rerun."
+  ]
+}
