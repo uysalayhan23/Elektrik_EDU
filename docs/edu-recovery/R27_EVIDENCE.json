@@ -1,0 +1,141 @@
+{
+  "baseHead": "c9de972c10199dd38f89cd58ada5ec576764eccd",
+  "baseTree": "31ba0b0b90971f120c4bbba19943adc438d36290",
+  "paths": {
+    "app/r27/content.js": "e887930f6c8289ff020a2798c6c40a9671464277",
+    "app/r27/model.js": "6999f664c423da9cf2464af411847599f08a8419",
+    "app/r27/runtime.js": "e66ec6a5f2ca8cd2dd1535e2bcf344793c383adb",
+    "app/r27/lesson.html": "ec0fa18abe18dddd67a340c1d3c330f7692be56c",
+    "docs/edu-recovery/catalog.json": "07eb04da402a27e632a9bec4576d33618463709f",
+    "app/catalog-data.js": "201dbae42d08acc19ac7a114b9c7ea769eed9971",
+    "index.html": "9bf5003067ae2362b7973a68e7c11ab5a1a309b9"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      66
+    ],
+    "imagesInspected": [
+      66,
+      67
+    ],
+    "figures": [
+      "3.10"
+    ],
+    "editionHash": "NOT_VERIFIED",
+    "originalFiguresRepublished": false,
+    "next": "3.2.2 Vidalar ve Vidalama İşlemleri p67, figures 3.11–3.12",
+    "scope": "Panç geometry, sheet/wood, panel switch/button/lamp openings, ceiling spots, five sequential source stages. Original educational mathematical dimensions, kinematics and diagnostic criteria separately labeled."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 24,
+    "unitAssessments": 2,
+    "teacherSegments": 308,
+    "lessonQuestions": 300,
+    "newTeacherSegments": 15,
+    "newQuestions": 18,
+    "writtenSections": 10,
+    "newOpenEnded": 3,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "reusedR25": "06246b92eb550a7176a7bfa1359389b2778b949e",
+    "R26ConceptualReuse": "center error and positive geometric margin; no modification to R26",
+    "task": {
+      "panel": [
+        120,
+        80
+      ],
+      "target": [
+        60,
+        40
+      ],
+      "tolerance": 0.5,
+      "diameters": [
+        22,
+        30,
+        40,
+        60
+      ],
+      "radialKerf": [
+        1,
+        2
+      ],
+      "pilot": [
+        4,
+        6,
+        8
+      ],
+      "thickness": [
+        2,
+        4,
+        8
+      ],
+      "default": {
+        "D": 40,
+        "k": 1,
+        "p": 6,
+        "h": 4,
+        "d": 38,
+        "A": 1256.6370614359173,
+        "B": 122.52211349000193,
+        "P": 28.274333882308138,
+        "E": 1105.840614063607,
+        "edge": 20,
+        "modelSeconds": 8,
+        "turns": 80
+      }
+    },
+    "stages": [
+      "setup",
+      "clamped",
+      "marked",
+      "pilot",
+      "piloted",
+      "ring",
+      "cut",
+      "separating",
+      "done"
+    ],
+    "geometry": "hollow annular crown with wedge teeth and sector cutaway, fluted/conical pilot, arbor, rectangular panel with staged pilot hole and ring removed, connected lower ring until breakthrough, stationary spindle withdrawal followed by pierced disk rise and slide; simplified edge supports",
+    "record": "final diagnostic record after separation, session only"
+  },
+  "checks": {
+    "areaKinematicCases": 1152,
+    "zeroFeed": 288,
+    "completed": 864,
+    "preparationCases": 2560,
+    "allowed": 12,
+    "blocked": 2548,
+    "meshNormal": 120,
+    "inputValidation": 6,
+    "mockDOMPredicates": 20,
+    "catalogIntegration": 12,
+    "uniqueHtmlIds": 65,
+    "scope": "Independent V8 area/volume, ideal feed, terminal time/turns, distinct pilot and ring progress, blocked motion, mesh finiteness and unit normals. Limited mocked DOM, canvas, renderer and RAF; not native."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal circular cutting volumes, not real tooth loading, actual chips, heat, torque, tool fit or verified cutting settings. Source does not prescribe any selected numeric dimensions or tolerance.",
+    "Simplified edge supports and tool assembly; no collision/force analysis, clearance or safe holding guarantee. Pilot approach has a discrete setup-to-motion pose change; ring approach and stopped withdrawal/lift/slide are animated. Separation is a visual teaching representation rather than actual extraction process. No physical material deformation.",
+    "Native shader/visual/performance, local browser and natural listening remain NOT_RUN; no audio files. PDF rights and edition hash remain open. Session-only records."
+  ]
+}

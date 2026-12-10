@@ -64,3 +64,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R26 — Matkap Uçları ve Merkezleme
 [3D uç ve nokta atölyesi](app/r26/lesson.html) · [Kanıt](docs/edu-recovery/R26_EVIDENCE.json). Dört uç türü, helisel oluk, 100×20 mm lama, Ø10 merkez, altı güvenlik kuralı, 15 anlatım, 18 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R27 — Pançlar ve Dairesel Kesme
+[3D panç atölyesi](app/r27/lesson.html) · [Kanıt](docs/edu-recovery/R27_EVIDENCE.json). Halka kesici ve kılavuz, beş kaynak aşaması, alan/hacim dengesi, ayrılan delikli parça, 15 anlatım, 18 soru. Gerçek görsel ve ses kabulü bekliyor.
