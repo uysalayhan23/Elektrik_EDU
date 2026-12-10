@@ -29,7 +29,7 @@
  const out=(t,u)=>hexHead?profile("hex",t-ang)*(u>.85?1-.12*(u-.85)/.15:1):hr*(u>.9?1-.05*(u-.9)/.1:1);
  // Common rings and a split cap at the socket floor prevent T-junctions.
  const longitudinal=s.cut&&s.cutMode!=="transverse",transverse=s.cut&&s.cutMode==="transverse",top=transverse?(s.cutHeight??3):4,start=longitudinal?(s.cutAngle||0):0,end=start+(longitudinal?Math.PI:tau),N=144;
- const levels=[0,...Array.from({length:20},(_,i)=>(i+1)*.2).filter(y=>y<top-1e-9),top],theta=Array.from({length:N+1},(_,i)=>start+(end-start)*i/N),inner=(t,y)=>recess(head,t-ang,(y-2)/2),O=(t,y)=>pt(t,y,out(t,y/H)),I=(t,y)=>pt(t,y,inner(t,y)),C=y=>[0,y,0],cutMat=[.60,.63,.67,1,.56];
+ const levels=[0,...Array.from({length:20},(_,i)=>(i+1)*.2).filter(y=>y<top-1e-9),top],theta=Array.from({length:N+1},(_,i)=>start+(end-start)*i/N),inner=(t,y)=>recess(head,t-ang,(y-2)/2),O=(t,y)=>pt(t,y,out(t,y/H)),I=(t,y)=>pt(t,y,inner(t,y)),C=y=>[0,y,0],cutMat=[.68,.71,.74,.55,.62];
  function ring(y,innerFn,outerFn,up,material){for(let i=0;i<N;i++){const t=theta[i],T=theta[i+1],A=innerFn(t,y),B=innerFn(T,y),C=outerFn(T,y),D=outerFn(t,y);if(up)quad(A,B,C,D,material);else quad(A,D,C,B,material)}}
  group="headOuter";for(let j=0;j<levels.length-1;j++)for(let i=0;i<N;i++){const y=levels[j],Y=levels[j+1],t=theta[i],T=theta[i+1];quad(O(t,y),O(t,Y),O(T,Y),O(T,y))}
  ring(0,(_,y)=>C(y),O,false);

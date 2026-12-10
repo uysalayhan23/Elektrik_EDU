@@ -1,0 +1,207 @@
+{
+  "baseHead": "45d474db8bf6a7178645a0f2dba75a2d4b23ab25",
+  "baseTree": "4bc025e99ddbdd6f14edbe8757c1187b8d072e74",
+  "standard": "PROJECT_MANIFESTO.md §23; docs/VISUAL_STANDARD_V1.0.md; V1.0 Q1–Q4",
+  "previousArtifact": {
+    "bytes": 443154,
+    "sha256": "edeb8b4ad41a4cf88aa9a207544c78f87b1ad7bd1acaafd6776f4d8eba580e8e",
+    "crc": "39/39 PASS",
+    "manifest": "38/38 PASS"
+  },
+  "sources": {
+    "beforeDrive": "930c211f6036f0e7fe030e760958b76c5270f2f0",
+    "afterDrive": "848f00fb10da26cfcad76ff24e45bf500b8af852",
+    "driveUI": "d706f390a3db8fb388a8c02ac59007982e54af1a",
+    "pbr": "4491217d59db8f41f7717a1987e372b2a01d490e",
+    "inspection": "6263c911af2a7c20eac9cd53010689ebb2c81c82",
+    "pack": "55efcbd4ffe6b73bc1942f9faf78dba566e20602",
+    "pixelCheck": "2886787478ee6c4eb2e76da2697d3732e2226e16"
+  },
+  "method": "Existing technical section face only. Display material [R,G,B,metal,roughness] changed from [.60,.63,.67,1,.56] to [.68,.71,.74,.55,.62]. Illustrative matte cut-face accent, not measured reflectance, actual coating or material identity. Turkish section note explains the distinction. All geometry and shader equations unchanged. Same camera, same renderer, same old source and exact packed RED buffer; two RED renders reproduced historical pixels and two GREEN renders confirm targeted change. No hardware/native browser or performance acceptance.",
+  "environment": {
+    "egl": "1.5",
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "glsl": "OpenGL ES GLSL ES 3.20",
+    "node": "22.16.0"
+  },
+  "resolution": [
+    1000,
+    600
+  ],
+  "frames": [
+    {
+      "name": "drive-ph-cut-red",
+      "packedSha256": "e8673d59f6b68920a7dcb5671f9c3a10c3eb371e64d0eb9ffd2b6210edb8f1a3",
+      "pixelSha256": "80af8e5c22f4f287b2aedb668ae88460417f9429bc46e5c9f496a651412fe957",
+      "pngSha256": "ab4181ba40bebc6e64675f212e68cbbbbecaa8f7ffbfbdb2dbaf9286ea09bc49",
+      "vertices": 87510,
+      "glError": 0
+    },
+    {
+      "name": "drive-ph-cut-green",
+      "packedSha256": "b33987a56cc139e9b4d7d1f272aaff1eb9214890e6630b8d6524fbc45a1a5206",
+      "pixelSha256": "46b4f2b7418179511fff2fb1e01051300added203d5b6fec007c6e7c5c8a3058",
+      "pngSha256": "2954a0b63070e1d63539b931e50bfafc67b3c32ecff36de07d4963460572515f",
+      "vertices": 87510,
+      "glError": 0
+    },
+    {
+      "name": "drive-t25-cut-red",
+      "packedSha256": "6ac8d2a5e62b028ecb7a13c37e3df5f6c87d8a6c576c94c0c63a235fdb850b4e",
+      "pixelSha256": "887b661655aa672631ecbf06a6927b806f1f180226e2f04a8cadd8511d388861",
+      "pngSha256": "bfd8dcd1224091d883a9ab3b953034f3b0097e4d78059c43a4bd1a0444a775c6",
+      "vertices": 87510,
+      "glError": 0
+    },
+    {
+      "name": "drive-t25-cut-green",
+      "packedSha256": "850eb8be62812108f1845328c4a60098f0009ab69bddd1e23fc4fd07bea29c0d",
+      "pixelSha256": "b169534d039ed72a495cfd966d173b78777bbd61939d14bd52b80ef023138875",
+      "pngSha256": "8ad5511919d7e894cd82f7f76e67d3dcbbd98595e83be78a6cc3fdcb6644e0ac",
+      "vertices": 87510,
+      "glError": 0
+    }
+  ],
+  "checks": {
+    "targetedDrawReadback": 4
+  },
+  "historicalTotal": 46558,
+  "geometryProtection": {
+    "sectionVerticesPerSample": 246,
+    "totalVerticesPerSample": 87510,
+    "positionsNormalsGroupsIdentical": true,
+    "nonsectionAttributesIdentical": true,
+    "uncutBufferIdentical": [
+      "drive-ph-start",
+      "drive-ph-end",
+      "drive-hex-end"
+    ],
+    "sourceAndHarnessHashMatch": true
+  },
+  "pixelReview": [
+    {
+      "name": "drive-ph-cut",
+      "changedPixels": 46451,
+      "changedBounds": [
+        410,
+        163,
+        769,
+        545
+      ],
+      "surface": [
+        [
+          67,
+          70,
+          74,
+          255
+        ],
+        [
+          106,
+          108,
+          111,
+          255
+        ]
+      ],
+      "tip": [
+        [
+          58,
+          61,
+          65,
+          255
+        ],
+        [
+          58,
+          61,
+          65,
+          255
+        ]
+      ],
+      "lumaDifference": [
+        9,
+        47.1404
+      ],
+      "redPixelIdentical": true
+    },
+    {
+      "name": "drive-t25-cut",
+      "changedPixels": 36906,
+      "changedBounds": [
+        410,
+        163,
+        769,
+        545
+      ],
+      "surface": [
+        [
+          67,
+          70,
+          74,
+          255
+        ],
+        [
+          106,
+          108,
+          111,
+          255
+        ]
+      ],
+      "tip": [
+        [
+          58,
+          62,
+          65,
+          255
+        ],
+        [
+          58,
+          62,
+          65,
+          255
+        ]
+      ],
+      "lumaDifference": [
+        8.2848,
+        46.4252
+      ],
+      "redPixelIdentical": true
+    }
+  ],
+  "pixelDefinition": "Selected surface (490,415), tip (540,340), top-left origin. All changed pixels exactly old section RGBA [67,70,74,255] and new [106,108,111,255]. Y'=0.2126R+0.7152G+0.0722B on encoded 8-bit channels; not physical luminance. Fourfold target chosen for this specific educational visual distinction, not external standard.",
+  "artifact": {
+    "filename": "R28-Kesit-Gorsel-Onarim-Kanit.zip",
+    "bytes": 247689,
+    "sha256": "deee42d3bc79636ceb10f7a3fd1d87c30c6ad020b380b18bab67bfea06ae6971",
+    "entries": 22,
+    "crc": "PASS",
+    "manifest": "21/21 PASS",
+    "scope": "Conversation attachment: four exact PNGs, contact sheet, drive before/after, PBR and inspection source, existing render harness, two test scripts, original/derived frame parameters, logs and manifests. UI source is in repo, not archive. Packed buffers reproducible, not stored."
+  },
+  "reproduction": {
+    "pack": "docs/edu-recovery/r28-render/cut-pack.cjs",
+    "draw": "docs/edu-recovery/r28-render/scene-render.py",
+    "pixelCheck": "docs/edu-recovery/r28-render/cut-pixel-check.py",
+    "instructions": "Use archive exact sources and prior-frames.json in permitted temporary directory. Existing Node cut-pack.cjs then existing Python scene-render.py and cut-pixel-check.py. No user installation. To reconstruct prior-frames.json from repo, use exact base sources and original scene-pack.cjs --drive-only, save frames.json under prior-frames.json before replacing drive.js with current candidate. Shader GLSL exact strings from prior source. Baseline hash check may reject different runtime; no bypass."
+  },
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW_TARGETED_SECTION_LEGIBILITY_PASS_GENERAL_METAL_OPEN",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW",
+    "softwareGlesDrawReadback": "PASS_4_TARGETED_FRAMES",
+    "hardwareGpu": "NOT_RUN",
+    "webglNativeShader": "NOT_RUN",
+    "continuousAnimation": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Only PH2/T25 longitudinal section frames tested; transversal cuts use same visual material but not rendered in this turn. Other uncut drive examples checked by exact packed-buffer match. No general metal environment/reflection repair; dark uncut metal remains. No manufactured material claim. UI syntax checked, no native UI.",
+    "Prior cross-runtime Float32 differences preserved; local baseline buffer SHA matches prior. Shader/geometry, reference socket shading, main physics and prior lessons untouched.",
+    "Old evidence/devir retrieved by exact connector requests; current standard full text and §7,§18–23 reviewed; historical evidence reviewed via extracted checks and limitations and handoff identities. Not a new full independent historical acceptance."
+  ]
+}
