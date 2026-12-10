@@ -1,0 +1,55 @@
+{
+  "baseHead": "e04847b73c6d5aafa87d62c7bf00f297f42d0dd7",
+  "baseTree": "b08efa815de49c2819ec898bb6ab29320247b319",
+  "standard": "PROJECT_MANIFESTO.md §7, §18–23; docs/VISUAL_STANDARD_V1.0.md V1.0; Q1–Q4",
+  "defect": "SpeechSynthesis.cancel and speak preserve paused state; explicit replay after pause+stop, cue change, or direct replay leaves new utterance queued but not started.",
+  "reference": "https://webaudio.github.io/web-speech-api/#dom-speechsynthesis-cancel",
+  "referenceNote": "Web Speech API specification cancel() does not change paused state; resume() returns synthesis to non-paused state. New utterance starts when non-paused.",
+  "beforeRuntimeBlob": "8324207c6c7c8b15d01e9b94ed557fd2e7929541",
+  "change": "One conditional resume immediately before explicit speak, only after local tr voice and utterance checks. Stop/cue changes do not themselves resume or start audio.",
+  "red": {
+    "normal": "PASS",
+    "stop": "FAIL: restart remains paused",
+    "cue": "FAIL: restart remains paused",
+    "direct": "FAIL: restart remains paused",
+    "noVoice": "PASS"
+  },
+  "green": {
+    "normal": "PASS",
+    "stop": "PASS",
+    "cue": "PASS",
+    "direct": "PASS",
+    "noVoice": "PASS"
+  },
+  "checks": {
+    "targetedSpecModeledVoiceScenarios": 5
+  },
+  "historicalTotal": 46570,
+  "protection": {
+    "motionFunctionIdentical": true,
+    "allOtherRuntimeTextIdentical": true,
+    "staleCallbacksGuardRetained": true,
+    "localVoiceOnly": true,
+    "noAutoplay": true,
+    "geometryUnchanged": true,
+    "previousSourceIdentityPass": true
+  },
+  "method": "Actual exact runtime handler excerpts executed in V8 with deterministic speech synthesis mock implementing specified pause/cancel/speak/resume semantics; syntax checked with new Function. No native speech audio, browser, Windows or pronunciation test. Reproducible app/r28/voice-restart.test.cjs; Node process not executed.",
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW_TARGETED_VOICE_RESTART_SOURCE_REPAIR",
+    "Q4": "REVIEW_SPEC_MODELED_MOCK_ONLY",
+    "nativeTurkishListening": "NOT_RUN",
+    "nativeWebgl": "NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "No native audio or listening claim. Mock reproduces specification-conforming behavior; browser implementation may differ. No new voice or recording.",
+    "Previous render, motion and original PDF acceptance not repeated. Historical runtime blob remains accessible at base commit; motion excerpts unchanged. Source identity and archive rights restrictions preserved."
+  ]
+}
