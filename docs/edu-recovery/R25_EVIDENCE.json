@@ -1,0 +1,111 @@
+{
+  "baseHead": "29853aa907de7aaf48b9de3ed9f4bb619203b52f",
+  "baseTree": "8008872f206c937b762196f32d8155f14c2090ae",
+  "paths": {
+    "app/r25/content.js": "6b5dd05191ec125caf67d4729ded077ecb96d912",
+    "app/r25/model.js": "06246b92eb550a7176a7bfa1359389b2778b949e",
+    "app/r25/runtime.js": "f695d30fc07904787015962be3de15da486ac9aa",
+    "app/r25/lesson.html": "f3838a7f6ff2fa4974e0a58451fb31f8bf64b692",
+    "docs/edu-recovery/catalog.json": "947e604b9b5990c8ed47940d4bfa1810f7a9a744",
+    "app/catalog-data.js": "14c8f84dfb1286efeef61b2221f4e7f28e86da36",
+    "index.html": "95a23490c3f51bcb9a546b47ac64d01a57903869"
+  },
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "printedPages": [
+      64
+    ],
+    "imagesInspected": [
+      64,
+      65,
+      66
+    ],
+    "figures": [
+      "3.7"
+    ],
+    "editionHash": "NOT_VERIFIED",
+    "originalFiguresRepublished": false,
+    "next": "3.2.1.2 pp65–66, figures 3.8–3.9, center punch, six safety rules, 100×20 mm bar Ø10 center marking task; 3.2.1.3 p66 separate",
+    "scope": "3.2 and 3.2.1 introductions; 3.2.1.1 hand drill (corded/battery), bench and pillar drills, their structural and usage differences. Original ideal kinematic model and brief safety bridge."
+  },
+  "product": {
+    "books": 46,
+    "topicsIndexed": 29,
+    "lessonCandidates": 22,
+    "unitAssessments": 2,
+    "teacherSegments": 278,
+    "lessonQuestions": 264,
+    "newTeacherSegments": 14,
+    "newQuestions": 16,
+    "writtenSections": 10,
+    "newOpenEnded": 3,
+    "assessmentObjectiveBankTotal": 36,
+    "assessmentOpenEndedTotal": 8,
+    "sharedRenderer": "4443f875f0815a7897660344ea62def74cec7048",
+    "reusedR16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "reusedR23": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da",
+    "variants": [
+      "corded",
+      "battery",
+      "bench",
+      "pillar"
+    ],
+    "stages": [
+      "setup",
+      "running",
+      "done",
+      "retracting",
+      "checked"
+    ],
+    "default": {
+      "motor": 1200,
+      "ratio": 2,
+      "rpm": 600,
+      "feed": 0.1,
+      "diameter": 8,
+      "thickness": 12,
+      "target": 8,
+      "rate": 1,
+      "time": 8,
+      "turns": 80,
+      "volume": 402.1238596594935
+    },
+    "geometry": "four distinct machine variants, fixed head vs translating hand housing, motor rotor marker, abstract transfer, spindle/chuck/teeth surrogate, moving quill and feed lever, circular coupon with remaining solid and annular void, simplified vise with R23 contact, stopped-spindle withdrawal",
+    "record": "final snapshot after withdrawal, page memory"
+  },
+  "checks": {
+    "preparationCases": 3072,
+    "valid": 108,
+    "blocked": 2964,
+    "kinematicCases": 3888,
+    "zeroFeed": 972,
+    "completed": 2916,
+    "finalMeshNormal": 160,
+    "mockDOMAndModelPredicates": 18,
+    "catalogIntegration": 12,
+    "uniqueHtmlIds": 62,
+    "scope": "V8 independent rates, angle, volume, terminal depth/time and zero-feed checks; finite geometry and unit normals; limited mocked DOM/canvas/renderer/RAF. No native browser/GPU/audio. Two test assertion issues corrected (object identity and case-sensitive text), final checks passed."
+  },
+  "quality": {
+    "sourceAndTechnical": "REVIEW_MODEL_CHECKS_PASS",
+    "cgi": "REVIEW_GEOMETRY_PASS_VISUAL_NOT_RUN",
+    "pedagogy": "REVIEW_CONTEXTUAL_CONTENT_READY_LISTENING_NOT_RUN",
+    "runtime": "REVIEW_MOCK_DOM_PASS_NATIVE_BLOCKED",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "shader": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "audioFiles": 0,
+    "wordTiming": "NOT_RUN",
+    "studentAcceptance": "NOT_RUN",
+    "pdfArchive": "ARCHIVE_BLOCKED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Ideal kinematics only, not cutting force, real motor load, gear transmission, chip formation, conical tip, actual hole measurement or safe holding. Source model values are original examples, not tool settings. Fixed head transmission abstract; motor phase marker rather than a verified actual motor construction.",
+    "Hand drill constrained to vertical ideal axis, not real hand control. Simplified jaws/contact calculation reused, approval removal freezes movement and preserves jaws. Final depth is model value, not measured with an actual instrument.",
+    "Native rendering, performance, Turkish listening and learner acceptance not run; no audio files/word timing. Source PDF rights/hash unresolved. Records in page memory."
+  ]
+}

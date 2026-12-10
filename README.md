@@ -58,3 +58,6 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R24 — El Testeresi ve Özellikleri
 [3D testere atölyesi](app/r24/lesson.html) · [Kanıt](docs/edu-recovery/R24_EVIDENCE.json). Lama ve gergi, üç profil, markalama, ideal kesme, Venn, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R25 — Matkaplar
+[3D matkap atölyesi](app/r25/lesson.html) · [Kanıt](docs/edu-recovery/R25_EVIDENCE.json). Dört makine varyantı, motor/mil/mandren, ideal devir ve besleme, silindirik boşluk ve geri çekme, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.

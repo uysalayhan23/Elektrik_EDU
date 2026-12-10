@@ -1975,8 +1975,24 @@
       "prerequisites": [
         "edu9-tee-3-1-4"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/r25/lesson.html",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "accessedPdfPages": 308,
+        "printedPages": [
+          64
+        ],
+        "imagesInspected": [
+          64,
+          65,
+          66
+        ],
+        "nextHeadingPage": 65,
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
+        "note": "3.2, 3.2.1, 3.2.1.1 and figure 3.7. Three source machine types; corded/battery variants. Original ideal speed ratio, feed and cylindrical void model. Brief safety bridge to p66; drill bits, center punch and p66 safety/activity remain R26; panç R27. No source figures reproduced."
+      }
     },
     {
       "id": "edu9-tee-3-2-1-2",
@@ -2528,6 +2544,7 @@
     "R21: unit 3 heading index from s.58–81, 12 leaf topics, three application ranges, assessment range; only 3.1.1 produced, others NOT_STARTED.",
     "R22: s.60–62 inspected, 3.1.2 and figure 3.2 linked; nine arrows, two original samples, ruler/tape/caliper, range gates and repeated-dimension checks.",
     "R23: s.62–64 inspected, 3.1.3 and figure 3.3 linked; six rules, rotating/translating screw, fixed hollow nut, cutaway, geometric contact, ergonomics and maintenance.",
-    "R24: s.62–64 inspected, 3.1.4 and figures 3.4–3.6 linked. Three profiles, moving blade/tension class, marking, R21/R23 physics reuse, eight Venn cards."
+    "R24: s.62–64 inspected, 3.1.4 and figures 3.4–3.6 linked. Three profiles, moving blade/tension class, marking, R21/R23 physics reuse, eight Venn cards.",
+    "R25: s.64–66 inspected, 3.2 introductions and 3.2.1.1 linked; four machine variants, motor/spindle/chuck, rotating and axial kinematics, cylindrical void, R16/R23 physics reuse."
   ]
 }
