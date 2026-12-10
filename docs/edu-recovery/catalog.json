@@ -2092,7 +2092,7 @@
       "candidatePath": "app/r28/lesson.html",
       "sourceReview": {
         "fileId": "file_00000000742c8210a55159b8fd1008b2",
-        "accessedPdfPages": 308,
+        "accessedPdfPages": 309,
         "printedPages": [
           67
         ],
@@ -2101,8 +2101,13 @@
           68
         ],
         "nextHeadingPage": 68,
-        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_UNVERIFIED",
-        "note": "Görsel 3.11–3.12; üç vida ailesi, altı baş tipi ve altı kural. Temsili geometri; kaynak görselleri çoğaltılmadı."
+        "status": "PAGE_CONTENT_INSPECTED_EDITION_HASH_MATCHED",
+        "note": "Görsel 3.11–3.12; üç vida ailesi, altı baş tipi ve altı kural. Temsili geometri; kaynak görselleri çoğaltılmadı. Fiziksel PDF SHA256 ve bayt boyutu katalogdaki özgün kayıtla birebir eşleşti; iki PDF okuyucusu 309 sayfa doğruladı. Son sayfa tamamen boş. Önceki erişim dizininde 308 raporlanmıştı; eski kanıtlar tarihsel olarak korunur. PDF ve kapak yayın hakları engeli devam eder.",
+        "previousAccessedPdfPages": 308,
+        "editionHash": "cdcff93a7971e3a428131fcad1997f6ea5370b305395a61828f7fe43708c59f7",
+        "editionBytes": 47620838,
+        "editionIdentity": "EXACT_MATCH_CATALOG_ORIGINAL",
+        "sourceIdentityEvidence": "docs/edu-recovery/R28_SOURCE_IDENTITY_EVIDENCE.json"
       }
     },
     {

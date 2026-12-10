@@ -1,0 +1,113 @@
+{
+  "baseHead": "71d521c624f0ce14bcc8d0d9a0dcda85cf91dbd5",
+  "baseTree": "6c77f1015aa326bfab09994758c181a91032a8a6",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md (436 lines, 19 sections); Q1–Q4",
+  "sourceIdentity": {
+    "bookId": "book-cdcff93a7971",
+    "title": "Temel Elektrik-Elektronik",
+    "grade": 9,
+    "isbn": "978-975-11-9107-6",
+    "publisher": "Millî Eğitim Bakanlığı",
+    "catalogBytes": 47620838,
+    "actualBytes": 47620838,
+    "catalogSha256": "cdcff93a7971e3a428131fcad1997f6ea5370b305395a61828f7fe43708c59f7",
+    "actualSha256": "cdcff93a7971e3a428131fcad1997f6ea5370b305395a61828f7fe43708c59f7",
+    "hashMethods": [
+      "Python hashlib SHA256 over complete raw bytes",
+      "sha256sum over complete raw bytes"
+    ],
+    "exactMatch": true,
+    "physicalPages": 309,
+    "independentPageCounts": {
+      "PyMuPDF": 309,
+      "PopplerPdfinfo": 309
+    },
+    "previousAccessIndexPages": 308,
+    "lastPhysicalPage": {
+      "number": 309,
+      "width": 570,
+      "height": 797,
+      "rgbComponentsNonwhite": 0,
+      "textLength": 0,
+      "images": 0,
+      "vectorDrawings": 0,
+      "links": 0
+    },
+    "note": "The historical access index reported 308; raw PDF and catalog original both contain 309 physical pages, including a verified blank final page. The exact cause of the old index count is not asserted. Source file identity matches the pre-existing original archive catalog hash, not an external publisher authenticity signature."
+  },
+  "scope": {
+    "topicId": "edu9-tee-3-2-2",
+    "printedPage": 67,
+    "physicalPdfPage": 67,
+    "nextTopicPhysicalAndPrintedPage": 68,
+    "figures": [
+      "3.11",
+      "3.12"
+    ],
+    "familyCount": 3,
+    "headTypeCount": 6,
+    "preparationRuleCount": 6,
+    "sourcePage67ImageInspected": true,
+    "sourcePage67TextInspected": true,
+    "nextHeadingPage68TextInspected": true,
+    "lessonSections": 9,
+    "lessonCues": 13,
+    "lessonQuestions": 16,
+    "lessonBlob": "dd9a6ef06681c946a4877864ba62259bf196b659",
+    "contentBlob": "da78944c1b003555eb2f92428a940ba1894b2492",
+    "nextTopicStatus": "NOT_STARTED",
+    "note": "The actual page 67 image and extracted text confirm topic scope; page 68 begins the next topic. Existing content.js reviewed for correspondence. No copyrighted prose, image, book PDF, or cover is included in this evidence."
+  },
+  "protection": {
+    "catalogBeforeBlob": "754e72e0fcb290e4fa155881630d43f5e0b713b3",
+    "books": 46,
+    "pages": 12870,
+    "indexedTopics": 29,
+    "lessonCandidates": 25,
+    "teacherSegments": 321,
+    "lessonQuestions": 316,
+    "unitAssessments": 2,
+    "objectiveUnitItems": 36,
+    "openUnitItems": 8,
+    "otherCatalogObjectsIdentical": true,
+    "archiveStatus": "ARCHIVE_BLOCKED",
+    "coverStatus": "RIGHTS_BLOCKED",
+    "sourceRights": "RESTRICTIVE_NOTICE",
+    "historicalEvidenceUnchanged": true,
+    "productCodeChanged": false
+  },
+  "previousArtifact": {
+    "filename": "R28-Gercek-Hareket-Kanit.zip",
+    "bytes": 970698,
+    "sha256": "c975bf703d0d8e3c14542578f2748709f697f7a2a9648fcae8ec4691e87c558e",
+    "crc": "80/80 PASS",
+    "manifest": "79/79 PASS",
+    "reusedNotRerendered": true
+  },
+  "checks": {
+    "integratedSourceIdentityAndScope": 1
+  },
+  "previousHistoricalTotal": 46564,
+  "historicalTotal": 46565,
+  "quality": {
+    "sourceIdentity": "PASS_EXACT_CATALOG_SHA256_AND_BYTES",
+    "sourceScope": "PASS_R28_P67_AND_NEXT_HEADING_P68",
+    "Q1": "REVIEW_SOURCE_IDENTITY_PASS_MANUFACTURER_GEOMETRY_OPEN",
+    "Q2": "REVIEW_GENERAL_METAL_PHOTOREALISM_OPEN",
+    "Q3": "REVIEW_NATURAL_TURKISH_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_NATIVE_BROWSER_WINDOWS_PERFORMANCE_NOT_RUN",
+    "hardwareGpu": "NOT_RUN",
+    "nativeWebgl": "NOT_RUN",
+    "nativeContinuousAnimation": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "windows": "NOT_RUN",
+    "nativeTurkishListening": "NOT_RUN",
+    "fileUrl": "BLOCKED_PREVIOUS_ADMINISTRATOR_POLICY_NOT_RETRIED",
+    "topic": "IN_PROGRESS"
+  },
+  "limitations": [
+    "Actual local source identity and R28 scope verified; no rights clearance, no publisher signature, no manufacturer geometry verification. Earlier 308-page access count remains historical; only the current R28 sourceReview metadata updated, other topics not retroactively certified.",
+    "No static renders, movement scenario, native browser, GPU, audio or performance tests repeated. Previous motion wrapper status 1 and cross-runtime Float32 limitations retained.",
+    "All previous R28 evidence and handoff text read; no independent historical retesting. No new product feature or code."
+  ]
+}
