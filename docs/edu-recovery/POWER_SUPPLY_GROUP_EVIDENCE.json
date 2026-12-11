@@ -1,0 +1,40 @@
+{
+  "base": "4eb6d9ba9ad91d4c663f0360e0efcbdbbbc63728",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      255,
+      266
+    ],
+    "producedPages": [
+      255,
+      266
+    ]
+  },
+  "counts": {
+    "topics": 6,
+    "applications": 2,
+    "sections": 32,
+    "cues": 24,
+    "questions": 24
+  },
+  "targeted": {
+    "model": {
+      "halfHz": 50,
+      "fullHz": 100,
+      "halfMean": 5.056492552082508,
+      "fullMean": 9.440581666467937,
+      "ripple470": 0.3076719550444569,
+      "ripple1000": 0.1482282664693173,
+      "posMean": 5,
+      "negMean": -5,
+      "offMean": 0
+    },
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source text only; images not inspected. Four traces derived from ideal fixed-drop, ideal source, numerical RC/LC model, 120 cycles and periodic replay; no source impedance, inrush or full regulator feedback/thermal solution. Negative regulator separate mirrored supply concept; series approximate zener/base-current model. 3D parts layout representative, not wired schematic or manufacturer CAD. No native/render/voice/student/storage acceptance; Q1–Q4 REVIEW. No full ZIP."
+  ]
+}

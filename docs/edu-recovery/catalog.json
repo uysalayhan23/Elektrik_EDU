@@ -4415,6 +4415,183 @@
       "prerequisites": [
         "edu9-tee-7-7-1"
       ]
+    },
+    {
+      "id": "edu9-tee-7-8",
+      "title": "Doğrultma, filtre ve regüle devreleri",
+      "pageStart": 255,
+      "pageEnd": 255,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=chain",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          255
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8
+      ],
+      "prerequisites": [
+        "edu9-tee-7-7-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-8-1",
+      "title": "Doğrultma devreleri",
+      "pageStart": 255,
+      "pageEnd": 256,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=rect",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          255,
+          256
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-8"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-8-2",
+      "title": "Filtre devreleri",
+      "pageStart": 261,
+      "pageEnd": 261,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=filter",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          261
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-8-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-8-3",
+      "title": "Regüle devreleri",
+      "pageStart": 265,
+      "pageEnd": 265,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=reg",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          265
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-7-8-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-8-3-1",
+      "title": "Transistörlü seri regüle devresi",
+      "pageStart": 265,
+      "pageEnd": 265,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=series",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          265
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8,
+        3,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-8-3"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-8-3-2",
+      "title": "Entegreli regüle devreleri",
+      "pageStart": 265,
+      "pageEnd": 266,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/power-supply/lesson.html?lesson=ic",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          265,
+          266
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Doğrultma, Filtre ve Regüle Devreleri",
+      "order": [
+        7,
+        8,
+        3,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-8-3-1"
+      ]
     }
   ],
   "unitIndexes": {
@@ -5429,6 +5606,45 @@
                 "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
               },
               "order": 5
+            },
+            {
+              "id": "edu9-tee-u7-app6",
+              "title": "Uygulama: doğrultma devreleri",
+              "pageStart": 257,
+              "pageEnd": 260,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/power-supply/lesson.html?lesson=rectapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  257,
+                  258,
+                  259,
+                  260
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+              },
+              "order": 6
+            },
+            {
+              "id": "edu9-tee-u7-app7",
+              "title": "Uygulama: kondansatörlü filtre devresi",
+              "pageStart": 262,
+              "pageEnd": 264,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/power-supply/lesson.html?lesson=filterapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  262,
+                  263,
+                  264
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp255–266 original teaching candidates. Source images not inspected."
+              },
+              "order": 7
             }
           ]
         },
@@ -5467,6 +5683,11 @@
             "order": 7,
             "title": "Osiloskop ile Sinyal Ölçümleri",
             "page": 251
+          },
+          {
+            "order": 8,
+            "title": "Doğrultma, Filtre ve Regüle Devreleri",
+            "page": 255
           }
         ],
         "remainingSections": [
