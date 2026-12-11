@@ -1,0 +1,38 @@
+{
+  "base": "a5ad27d09ad69d3993b025e7d4c341cca7a8622f",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      156,
+      166
+    ],
+    "imagePages": [
+      156,
+      159,
+      161
+    ],
+    "producedPages": [
+      156,
+      163
+    ]
+  },
+  "counts": {
+    "topics": 10,
+    "applications": 1,
+    "sections": 44,
+    "cues": 33,
+    "questions": 22
+  },
+  "targeted": {
+    "meshAndPBRPackSamples": 11,
+    "rcd30mA": true,
+    "twoWayToggle": true,
+    "call2": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "RCD instantaneous illustrative threshold, not real time-current/latching trip model; breaker comparison warning only. Ideal dimmer average resistive power ratio. Video intercom call/answer only; no media protocol or door operation. Representative geometry, no manufacturer CAD or exact pinout; some controls affect calculations only. Native/render/audio/student/storage NOT_RUN; Q1–Q4 REVIEW. Source duplicate 5.3.2.6 uses distinct IDs. pp164–166 read, not produced. No full ZIP."
+  ]
+}

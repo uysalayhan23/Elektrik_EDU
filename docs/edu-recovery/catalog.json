@@ -3005,6 +3005,306 @@
         "status": "PAGE_CONTENT_INSPECTED",
         "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
       }
+    },
+    {
+      "id": "edu9-tee-5-3-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Kuvvetli Akım Tesisatları",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        1
+      ],
+      "pageStart": 159,
+      "pageEnd": 159,
+      "prerequisites": [
+        "edu9-tee-5-2-4"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=distribution",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          159
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Otomatik Sigortalar",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        1
+      ],
+      "pageStart": 160,
+      "pageEnd": 160,
+      "prerequisites": [
+        "edu9-tee-5-3-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=breaker",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          160
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Kaçak Akım Koruma Rölesi",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        2
+      ],
+      "pageStart": 160,
+      "pageEnd": 161,
+      "prerequisites": [
+        "edu9-tee-5-3-2-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=rcd",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          160,
+          161
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektrik Anahtarları",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        3
+      ],
+      "pageStart": 161,
+      "pageEnd": 161,
+      "prerequisites": [
+        "edu9-tee-5-3-2-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=switches",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          161
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Fişler",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        4
+      ],
+      "pageStart": 162,
+      "pageEnd": 162,
+      "prerequisites": [
+        "edu9-tee-5-3-2-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=plug",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          162
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-5",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektrik Prizleri",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        5
+      ],
+      "pageStart": 162,
+      "pageEnd": 162,
+      "prerequisites": [
+        "edu9-tee-5-3-2-4"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=socket",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          162
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-6",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Duylar",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        6
+      ],
+      "pageStart": 162,
+      "pageEnd": 162,
+      "prerequisites": [
+        "edu9-tee-5-3-2-5"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=holder",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          162
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-6-armatur",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Armatürler",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        6
+      ],
+      "pageStart": 163,
+      "pageEnd": 163,
+      "prerequisites": [
+        "edu9-tee-5-3-2-6"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=fixture",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          163
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-7",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "LED Lambalar (LED Ampuller)",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        7
+      ],
+      "pageStart": 163,
+      "pageEnd": 163,
+      "prerequisites": [
+        "edu9-tee-5-3-2-6-armatur"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=led",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          163
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-2-8",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "İmpuls Röle",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        2,
+        8
+      ],
+      "pageStart": 163,
+      "pageEnd": 163,
+      "prerequisites": [
+        "edu9-tee-5-3-2-7"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/lighting/lesson.html?lesson=impulse",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          163
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+      }
     }
   ],
   "unitIndexes": {
@@ -3569,6 +3869,25 @@
                 "status": "PAGE_CONTENT_INSPECTED",
                 "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
               }
+            },
+            {
+              "order": 10,
+              "id": "edu9-tee-u5-app10",
+              "title": "İki katlı iki daireli görüntülü diyafon tesisatı",
+              "pageStart": 156,
+              "pageEnd": 158,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/lighting/lesson.html?lesson=video",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  156,
+                  157,
+                  158
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+              }
             }
           ]
         },
@@ -3586,7 +3905,7 @@
           {
             "order": 3,
             "title": "Aydınlatma ve Priz Tesisat Devreleri",
-            "page": null
+            "page": 159
           },
           {
             "order": 4,
