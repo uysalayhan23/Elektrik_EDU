@@ -109,8 +109,9 @@
         "status": "RIGHTS_BLOCKED",
         "layout": "INSPECT_BEFORE_FRONT_CROP"
       },
-      "indexStatus": "NOT_STARTED",
-      "gradePlacementStatus": "PROVISIONAL_SOURCE_GROUP"
+      "indexStatus": "UNIT_1_TOC_INDEXED",
+      "gradePlacementStatus": "COVER_AND_GROUP_MATCH",
+      "isbn": "978-975-11-6204-5"
     },
     {
       "id": "book-738a9f80f928",
@@ -4881,6 +4882,238 @@
       "prerequisites": [
         "edu9-tee-8-3-2"
       ]
+    },
+    {
+      "id": "edu10-ta-1-1",
+      "title": "Topraklama ve önemi",
+      "pageStart": 16,
+      "pageEnd": 16,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=importance",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          16
+        ],
+        "physicalPages": [
+          18,
+          18
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Topraklama ve Önemi",
+      "order": [
+        1,
+        1
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "edu10-ta-1-1-1",
+      "title": "Topraklamanın tanımı ve gerekliliği",
+      "pageStart": 16,
+      "pageEnd": 16,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=definition",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          16
+        ],
+        "physicalPages": [
+          18,
+          18
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Topraklama ve Önemi",
+      "order": [
+        1,
+        1,
+        1
+      ],
+      "prerequisites": [
+        "edu10-ta-1-1"
+      ]
+    },
+    {
+      "id": "edu10-ta-1-1-2",
+      "title": "Topraklama çeşitleri",
+      "pageStart": 16,
+      "pageEnd": 18,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=types",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          16,
+          17,
+          18
+        ],
+        "physicalPages": [
+          18,
+          20
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Topraklama ve Önemi",
+      "order": [
+        1,
+        1,
+        2
+      ],
+      "prerequisites": [
+        "edu10-ta-1-1-1"
+      ]
+    },
+    {
+      "id": "edu10-ta-1-2",
+      "title": "Bina temel topraklama sistemleri",
+      "pageStart": 19,
+      "pageEnd": 20,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=foundation",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          19,
+          20
+        ],
+        "physicalPages": [
+          21,
+          22
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Bina Temel Topraklama Sistemleri",
+      "order": [
+        1,
+        2
+      ],
+      "prerequisites": [
+        "edu10-ta-1-1-2"
+      ]
+    },
+    {
+      "id": "edu10-ta-1-2-1",
+      "title": "Bina temel topraklaması",
+      "pageStart": 19,
+      "pageEnd": 20,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=ring",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          19,
+          20
+        ],
+        "physicalPages": [
+          21,
+          22
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Bina Temel Topraklama Sistemleri",
+      "order": [
+        1,
+        2,
+        1
+      ],
+      "prerequisites": [
+        "edu10-ta-1-2"
+      ]
+    },
+    {
+      "id": "edu10-ta-1-2-2",
+      "title": "Bina temel topraklama ekipmanları",
+      "pageStart": 21,
+      "pageEnd": 22,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=equipment",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          21,
+          22
+        ],
+        "physicalPages": [
+          23,
+          24
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Bina Temel Topraklama Sistemleri",
+      "order": [
+        1,
+        2,
+        2
+      ],
+      "prerequisites": [
+        "edu10-ta-1-2-1"
+      ]
+    },
+    {
+      "id": "edu10-ta-1-2-3",
+      "title": "Temel topraklamasında dikkat edilecek hususlar",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/earth10/lesson.html?lesson=care",
+      "sourceReview": {
+        "fileId": "file_000000009aa48210906cbab31456438d",
+        "printedPages": [
+          22
+        ],
+        "physicalPages": [
+          24,
+          24
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+      },
+      "bookId": "book-adca0efbc247",
+      "grade": 10,
+      "familyId": "book-adca0efbc247",
+      "unitTitle": "Topraklama ve Paratoner Tesisatları",
+      "sectionTitle": "Bina Temel Topraklama Sistemleri",
+      "order": [
+        1,
+        2,
+        3
+      ],
+      "prerequisites": [
+        "edu10-ta-1-2-2"
+      ]
     }
   ],
   "unitIndexes": {
@@ -6403,6 +6636,99 @@
             "page": 170
           }
         ]
+      }
+    ],
+    "book-adca0efbc247": [
+      {
+        "order": 1,
+        "title": "Topraklama ve Paratoner Tesisatları",
+        "page": 15,
+        "sections": [
+          {
+            "order": 1,
+            "title": "Topraklama ve Önemi",
+            "page": 16
+          },
+          {
+            "order": 2,
+            "title": "Bina Temel Topraklama Sistemleri",
+            "page": 19
+          }
+        ],
+        "introduction": {
+          "applications": [
+            {
+              "id": "edu10-ta-u1-app1",
+              "title": "Temrin: topraklama iletkeninin topraklayıcıya bağlanması",
+              "pageStart": 23,
+              "pageEnd": 23,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/earth10/lesson.html?lesson=rodapp",
+              "sourceReview": {
+                "fileId": "file_000000009aa48210906cbab31456438d",
+                "printedPages": [
+                  23
+                ],
+                "physicalPages": [
+                  25,
+                  25
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+              },
+              "order": 1
+            },
+            {
+              "id": "edu10-ta-u1-app2",
+              "title": "Temrin: galvanizli şerit ve inşaat demiri montajı",
+              "pageStart": 24,
+              "pageEnd": 24,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/earth10/lesson.html?lesson=stripapp",
+              "sourceReview": {
+                "fileId": "file_000000009aa48210906cbab31456438d",
+                "printedPages": [
+                  24
+                ],
+                "physicalPages": [
+                  26,
+                  26
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-6204-5; 15807526 bytes metadata match, raw SHA256 not run. Source figures not inspected. 2020 source, current regulatory approval not asserted."
+              },
+              "order": 2
+            }
+          ]
+        },
+        "remainingSections": [
+          "Eş Potansiyel Barası Bağlantıları",
+          "Topraklama Kolon Hattının Çekilmesi",
+          "Dağıtım Tablo ve Panolarının Topraklanması",
+          "Makine ve Elektrikli Cihazların Topraklanması",
+          "Topraklama ve Yalıtkanlık Direncinin Ölçümü",
+          "Yıldırımdan Korunma Sistemi Montajı"
+        ]
+      },
+      {
+        "order": 2,
+        "title": "Boru, Kanal ve Taşıyıcı Tesisatlar",
+        "page": 47
+      },
+      {
+        "order": 3,
+        "title": "Busbar Sistemler",
+        "page": 79
+      },
+      {
+        "order": 4,
+        "title": "Telefon ve Anten Tesisatları",
+        "page": 95
+      },
+      {
+        "order": 7,
+        "title": "Dış Aydınlatma",
+        "page": 205
       }
     ]
   },

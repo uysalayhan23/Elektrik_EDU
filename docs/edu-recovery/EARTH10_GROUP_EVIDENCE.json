@@ -1,0 +1,51 @@
+{
+  "base": "ea0b1a9e75a717f90cf4f506d92919b937b6f955",
+  "source": {
+    "book": "book-adca0efbc247",
+    "isbn": "978-975-11-6204-5",
+    "fileId": "file_000000009aa48210906cbab31456438d",
+    "physicalPages": [
+      17,
+      27
+    ],
+    "printedPages": [
+      15,
+      25
+    ],
+    "produced": [
+      16,
+      24
+    ],
+    "metadataBytes": 15807526,
+    "rawHash": "NOT_RUN"
+  },
+  "deferred9": [
+    "book-b55537962563",
+    "book-4d46e05cc860"
+  ],
+  "reason": "Both named 9th grade PDFs not found by search or complete PDF metadata listing of 174 accessible items. Temporary next available catalog book selected; no title invented.",
+  "counts": {
+    "topics": 7,
+    "applications": 2,
+    "sections": 36,
+    "cues": 27,
+    "questions": 27
+  },
+  "targeted": {
+    "goodCurrent": 5.714285714285714,
+    "goodVoltage": 0.5714285714285715,
+    "openCurrent": 0,
+    "openVoltage": 12,
+    "corrodedVoltage": 10,
+    "rodOhms": 47.678559951603965,
+    "doubleRho": 95.35711990320793,
+    "wrongStep": false,
+    "looseBlocked": true,
+    "accepted": true,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source figures not inspected; illustrative geometry and separate 12 V resistor model; no actual PE installation, protective device, touch safety, current regulation compliance or soil field model. Current code not verified. Native/render/listening/student/storage NOT_RUN; Q1–Q4 REVIEW. Unit 5/6 headings not emitted because exact TOC segment not retained."
+  ]
+}
