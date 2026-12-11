@@ -1,0 +1,33 @@
+name: EDU R28 Windows Edge native acceptance
+# User explicitly authorized Actions for R28 final acceptance. One initial push only.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/edu-r28-native.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare temporary test dependencies
+        shell: pwsh
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP 'edu-r28-test'
+          npm install --prefix $dir --ignore-scripts --no-audit --no-fund playwright-core@1.51.1 pngjs@7.0.0
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "NODE_PATH=$dir\node_modules" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Actual offline file URL acceptance
+        shell: pwsh
+        run: node qa/r28-native/edge.cjs
+      - name: Upload acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: EDU-R28-Windows-Edge-evidence
+          path: qa/r28-native/evidence/
+          if-no-files-found: error
+          retention-days: 14
