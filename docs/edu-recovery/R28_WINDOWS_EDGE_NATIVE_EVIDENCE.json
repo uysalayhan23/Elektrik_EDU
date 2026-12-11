@@ -1,0 +1,320 @@
+{
+  "baseHead": "b4ed0acfb3f2f948b66fa096675690aa64f854fc",
+  "testedHead": "8dd1d1ed7cd814c1c926a9deaa4e6699c68c3c54",
+  "testedTree": "18077d1cf27c3ac440d03fb8028f4a8222a2e56b",
+  "authorization": "User 2026-12-11 explicitly allowed Actions to resolve R28 acceptance blockers; one path-scoped push-triggered public standard Windows workflow used. No Work/Codex, no change to previous administrator policy, no existing automation changes. [skip ci] omitted only on authorized triggering commit.",
+  "sourcePreservation": {
+    "previous": 297,
+    "identical": 297,
+    "newTestInfrastructure": 2,
+    "productChanges": 0,
+    "remoteReadback": 2
+  },
+  "workflow": {
+    "id": 449402560,
+    "run": 48724304897,
+    "job": 149777973783,
+    "conclusion": "success",
+    "url": "https://github.com/uysalayhan23/Elektrik_EDU/actions/runs/48724304897",
+    "workflowBlob": "ea9f19eed7869b39028d7223c554fdc876d948d3",
+    "scriptBlob": "9bc6e3ddcfa02bc0857b3ecefa88049a2879e17e"
+  },
+  "actualReport": {
+    "head": "8dd1d1ed7cd814c1c926a9deaa4e6699c68c3c54",
+    "run": "48724304897",
+    "os": "10.0.20348",
+    "platform": "win32",
+    "arch": "x64",
+    "checks": [
+      {
+        "name": "offline-library-to-R28",
+        "status": "PASS",
+        "detail": {
+          "url": "file:///D:/a/Elektrik_EDU/Elektrik_EDU/app/r28/lesson.html",
+          "title": "Elektrik EDU R28 — Vidalar",
+          "sections": 9,
+          "questions": 16
+        }
+      },
+      {
+        "name": "native-three-WebGL-scenes",
+        "status": "PASS",
+        "detail": [
+          {
+            "name": "main-initial",
+            "status": "GGX/Smith/Schlick PBR kaynak adayı; GPU/görsel kabul açık.",
+            "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          },
+          {
+            "name": "reference-initial",
+            "status": "GGX/Smith/Schlick PBR kaynak adayı; GPU/görsel kabul açık.",
+            "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          },
+          {
+            "name": "drive-initial",
+            "status": "GGX/Smith/Schlick PBR kaynak adayı; GPU/görsel kabul açık.",
+            "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          }
+        ]
+      },
+      {
+        "name": "native-gates-and-quarter-step",
+        "status": "PASS",
+        "detail": "Adım 2 mm · 0.250 tur · 90.0° · ilerleme 0.500 mm · kalan 2.500 mm"
+      },
+      {
+        "name": "native-forward-animation-and-record",
+        "status": "PASS",
+        "detail": {
+          "elapsedMs": 2181,
+          "records": "bolt/hexsocket: 1.500 tur, 3.000 mm (oturum belleği)"
+        }
+      },
+      {
+        "name": "native-full-reverse-and-new-record",
+        "status": "PASS",
+        "detail": {
+          "reverseMs": 2620,
+          "records": "bolt/hexsocket: 1.500 tur, 3.000 mm | bolt/hexsocket: 2.000 tur, 3.000 mm (oturum belleği)"
+        }
+      },
+      {
+        "name": "native-catalog-cut-and-zoom",
+        "status": "PASS",
+        "detail": {
+          "name": "reference-nut-cut",
+          "gl": {
+            "width": 1018,
+            "height": 611,
+            "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "vendor": "Google Inc. (Microsoft)",
+            "lost": false,
+            "error": 0
+          },
+          "width": 1018,
+          "height": 612,
+          "foreground": 621456,
+          "colors": 1199,
+          "sha256": "70c8374ad795d01a13eb884ab79f2b485e09df00820b9e21d5034c27150d3a7d"
+        }
+      },
+      {
+        "name": "native-drive-measurement",
+        "status": "PASS",
+        "detail": {
+          "measure": "360 aday örnekten 360 ölçüm; en küçük 0.113 mm (kesit 2, 225°), en büyük 0.138 mm (kesit 3, 190°). Eksik: 0. Bunlar örneklenen radyal farklardır, üretici toleransı değildir.",
+          "frame": {
+            "name": "drive-probe",
+            "gl": {
+              "width": 1018,
+              "height": 611,
+              "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+              "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "vendor": "Google Inc. (Microsoft)",
+              "lost": false,
+              "error": 0
+            },
+            "width": 1018,
+            "height": 612,
+            "foreground": 205322,
+            "colors": 816,
+            "sha256": "3b6cb77308c1be4cd0157923efa591e1cb46f316914b19d03691c6da1ea3584a"
+          }
+        }
+      },
+      {
+        "name": "native-quiz-and-transcript",
+        "status": "PASS",
+        "detail": {
+          "score": "0 / 16",
+          "cues": 13
+        }
+      },
+      {
+        "name": "native-Turkish-voice-availability-or-fallback",
+        "status": "PASS",
+        "detail": {
+          "available": [],
+          "status": "Yerel Türkçe ses yok; metin kullanılabilir.",
+          "humanListening": "NOT_RUN"
+        }
+      },
+      {
+        "name": "offline-no-script-errors",
+        "status": "PASS",
+        "detail": {
+          "external": 0,
+          "pageErrors": 0,
+          "failedRequests": 0,
+          "consoleErrors": []
+        }
+      }
+    ],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "externalRequests": [],
+    "failedRequests": [],
+    "frames": [
+      {
+        "name": "main-initial",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 621998,
+        "colors": 3707,
+        "sha256": "fd3d426a735611eb36f657e49b53475861edc38f913676c060d958e460c1a432"
+      },
+      {
+        "name": "reference-initial",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 621998,
+        "colors": 1128,
+        "sha256": "53bc1ee1a8aec70913ff2013f13e26f5f4518829a6cbb60a55e622abc242135a"
+      },
+      {
+        "name": "drive-initial",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 620980,
+        "colors": 1196,
+        "sha256": "cfeaf8b4df943b48be4974899ba69fad15dd5acb8a15c9799e7328bab3989b0a"
+      },
+      {
+        "name": "main-completed",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 621947,
+        "colors": 4024,
+        "sha256": "b89b98f2d71b9f2817a46ce4c0e3d87ca73ba4afeddde76f4494df60eed8bb31"
+      },
+      {
+        "name": "reference-nut-cut",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 621456,
+        "colors": 1199,
+        "sha256": "70c8374ad795d01a13eb884ab79f2b485e09df00820b9e21d5034c27150d3a7d"
+      },
+      {
+        "name": "drive-probe",
+        "gl": {
+          "width": 1018,
+          "height": 611,
+          "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+          "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Microsoft)",
+          "lost": false,
+          "error": 0
+        },
+        "width": 1018,
+        "height": 612,
+        "foreground": 205322,
+        "colors": 816,
+        "sha256": "3b6cb77308c1be4cd0157923efa591e1cb46f316914b19d03691c6da1ea3584a"
+      }
+    ],
+    "limitations": [
+      "Remote standard Windows runner; GPU renderer reported, not assumed physical GPU. No human listening, exact CAD or full photorealism certification. BASLAT.bat shell launch not exercised; actual index.html file URL opened."
+    ],
+    "browser": "158.0.4370.61",
+    "localTurkishVoices": [],
+    "result": "PASS"
+  },
+  "artifact": {
+    "id": 16491952759,
+    "name": "EDU-R28-Windows-Edge-evidence.zip",
+    "bytes": 187039,
+    "sha256": "113bd025c1fc5757252470ed33651758e99e83c0722f6a96b70894672a623ce1",
+    "reportSHA256": "fb055b862fe75b1de0fd82849a9ec31a7e9c771f5f00c83eb6afd3c3550b2a5f",
+    "manifestSHA256": "702df155bd5ab016c45087dfee0e22577795d8940806fe74806a1c4f6f98ea41",
+    "CRC": 8,
+    "manifest": 7,
+    "decodedPNGs": 6,
+    "independentRestore": "PASS",
+    "expiresAt": "2026-12-25T05:55:58Z",
+    "binaryDelivery": "conversation ZIP; artifact available until expiration; report and hashes retained in repository"
+  },
+  "independentVisualDiagnostic": {
+    "dominantBackgroundRGB": [
+      222,
+      230,
+      237
+    ],
+    "nonDominantPixelsAtL1Threshold12": [
+      42465,
+      32792,
+      138288,
+      38183,
+      97298,
+      205322
+    ],
+    "order": [
+      "main-initial",
+      "reference-initial",
+      "drive-initial",
+      "main-completed",
+      "reference-nut-cut",
+      "drive-probe"
+    ],
+    "limitations": "Original corner-pixel foreground diagnostic includes background in some frames. Independent dominant-color diagnostic also includes screenshot border/overlay/ground; not object silhouette or photorealism metric. Six actual screenshots visually inspected and decoded; distinct image hashes verified. Main and reference models visible, representative dark materials remain."
+  },
+  "historicalTotal": 46709,
+  "newNativeGroups": 10,
+  "quality": {
+    "Q1": "REVIEW_PREVIOUS_MESH_ACCEPTANCES_RETAINED",
+    "Q2": "REVIEW_NATIVE_WEBGL_SOFTWARE_RENDER_PASS",
+    "Q3": "REVIEW_QUIZ_TRANSCRIPT_AND_VOICE_FALLBACK_PASS_LISTENING_NOT_RUN",
+    "Q4": "REVIEW_REMOTE_WINDOWS_EDGE_FILE_URL_OFFLINE_INTERACTION_PASS"
+  },
+  "limitations": [
+    "No physical GPU: ANGLE Microsoft Basic Render Driver D3D11. No human listening: zero local Turkish voices, fallback PASS only. No target consumer Windows desktop or BASLAT.bat shell launch acceptance; file URL actual library navigation verified on headless Windows Server 2022 Edge.",
+    "Observed 2181/2620 ms are animation wall-clock observations, not FPS or performance certification. No long-duration stress, full accessibility, real student, exact manufacturer CAD or general photorealism acceptance.",
+    "Node20 deprecation warning for checkout/upload-artifact v4; runner forced Node24, workflow completed. No new workflow run, no rerun, no old mock/EGL tests repeated. No product changes. Q1–Q4 REVIEW."
+  ]
+}
