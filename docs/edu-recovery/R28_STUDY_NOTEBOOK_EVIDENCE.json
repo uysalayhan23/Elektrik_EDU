@@ -1,0 +1,22 @@
+{
+  "base": "7ec7614380a4b9a165d997b1d65707c2a375d61b",
+  "feature": "R28 student-local study notebook",
+  "changed": [
+    "app/r28/runtime.js",
+    "app/r28/lesson.html",
+    "app/r28/notebook.js"
+  ],
+  "design": "Namespaced localStorage, versioned bounded validated JSON, no network, no safety flags or motion restored. Explicit confirmation before import replacement. No global storage deletion; blocked/corrupt/conflicting storage remains untouched.",
+  "checks": {
+    "syntax": "PASS",
+    "moduleTargeted": "PASS",
+    "roundtrip": true,
+    "invalidImportRejected": true,
+    "blockedStoragePortable": true,
+    "safetyGate": true
+  },
+  "limitations": [
+    "Executed V8 notebook module with representative model contract and in-memory storage adapter; not native file URL, actual download or real browser storage acceptance. No prior tests repeated. Previous physical product ZIP is unchanged baseline, not this candidate. No new Actions.",
+    "Only one notebook per browser/path; portability through JSON; no multi-user identity. Q1-Q4 REVIEW."
+  ]
+}
