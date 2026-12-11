@@ -1,0 +1,46 @@
+{
+  "base": "466d627d2459bc1ef98d9abc8b92e1941048eee9",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "isbn": "978-975-11-9107-6",
+    "pages": [
+      113,
+      123
+    ],
+    "imagePages": [
+      113
+    ],
+    "noOriginalReproduction": true
+  },
+  "counts": {
+    "topics": 4,
+    "assessment": 1,
+    "integratedApplication": 1,
+    "sections": 24,
+    "cues": 15,
+    "questions": 30
+  },
+  "targeted": {
+    "V8ActualMeshAndPBRPack": "PASS",
+    "vertices": {
+      "review": 26784,
+      "structure": 23436,
+      "types": 2700,
+      "tools": 23436,
+      "joints": 7500,
+      "COAX": 5796,
+      "DATA": 75276,
+      "DT12": 33948,
+      "TTR": 71856
+    },
+    "network": {
+      "combinations": 1024,
+      "maxPowerBalanceErrorW": 1.7763568394002505e-15
+    },
+    "runtimeSyntax": "PASS",
+    "dashboardSyntax": "PASS"
+  },
+  "limits": [
+    "Original seven-load ten-switch network and decision tree, not the exact source diagram; source image too small for confident exact reconstruction. 3D load indicator row separate from topology diagram. Cable model families illustrative, no manufacturer CAD or measured insulation properties; DATA twisted insulation model, coax screen solid representative annulus. Damage calculation uniformly reduced section 20% illustrative, not localized resistance model. Single strand damage not geometrically represented. Joint models are connectivity illustrations, not approved splice fabrication. Tools described, not individual tool CAD. Real native browser/render/voice/student/storage NOT_RUN. No new full product ZIP. Q1-Q4 REVIEW."
+  ]
+}
