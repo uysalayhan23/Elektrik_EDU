@@ -1,0 +1,43 @@
+{
+  "base": "711919e6e8c2e5c945cc48c3e967f308943124ee",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      281,
+      295
+    ],
+    "producedPages": [
+      281,
+      294
+    ],
+    "imageStatus": "UNAVAILABLE"
+  },
+  "counts": {
+    "topics": 5,
+    "applications": 3,
+    "sections": 32,
+    "cues": 24,
+    "questions": 24
+  },
+  "targeted": {
+    "normal": true,
+    "light_mA": 0,
+    "dark_mA": 9.799999999999999,
+    "open": 1,
+    "short": 1,
+    "openBlocked": true,
+    "shortBlocked": true,
+    "period": 3.049847594463759,
+    "left": true,
+    "right": true,
+    "wrongStep": false,
+    "steps": 4,
+    "mirror": true,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Three-net original bare-board graph is separate from illustrative LDR and flip flop circuit models; not a verified source netlist, layout, Gerber or physical PCB. Source diagrams unavailable. Chemical preparation omitted; mask simulation is conceptual, not reaction or toolpath. Solder task sequence and geometry illustrative; no thermal model. LDR discrete resistance not lux calibration, fixed beta and LED drop; flip flop analytic alternating timing not transistor transient. Native/render/voice/student/storage NOT_RUN; Q1–Q4 REVIEW. No full ZIP."
+  ]
+}
