@@ -1,0 +1,80 @@
+{
+  "base": "69fb6fae4ac91724dc4aadf9dfbb02beb32244a9",
+  "method": "User requested accelerated broad coverage, so new independent grouped candidates after R28; R28 untouched, prior Q1–Q4 gates retained.",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      68,
+      69,
+      70,
+      71
+    ],
+    "originalTextAndImagesNotRepublished": true,
+    "physicalHashNotRepeated": true
+  },
+  "topics": [
+    {
+      "id": "edu9-tee-3-3",
+      "sections": 5,
+      "cues": 3,
+      "questions": 6,
+      "path": "app/mechanics/lesson.html?lesson=file"
+    },
+    {
+      "id": "edu9-tee-3-4-1-1",
+      "sections": 5,
+      "cues": 3,
+      "questions": 6,
+      "path": "app/mechanics/lesson.html?lesson=sand"
+    },
+    {
+      "id": "edu9-tee-3-4-1-2",
+      "sections": 5,
+      "cues": 3,
+      "questions": 6,
+      "path": "app/mechanics/lesson.html?lesson=grind"
+    },
+    {
+      "id": "edu9-tee-3-4-2",
+      "sections": 5,
+      "cues": 3,
+      "questions": 6,
+      "path": "app/mechanics/lesson.html?lesson=bend"
+    }
+  ],
+  "moduleCheck": [
+    {
+      "key": "file",
+      "verticesInitial": 9738,
+      "verticesFinal": 9708,
+      "progress": 1,
+      "measurement": "Temsilî kalan çapak: %0 · gerçek mm veya talaş miktarı değil."
+    },
+    {
+      "key": "sand",
+      "verticesInitial": 5460,
+      "verticesFinal": 5460,
+      "progress": 0.45,
+      "measurement": "Temsilî yüzey iyileşmesi: %45 · Ra değeri değil."
+    },
+    {
+      "key": "grind",
+      "verticesInitial": 18588,
+      "verticesFinal": 18588,
+      "progress": 0,
+      "measurement": "Temsilî tabla aralığı: 2 mm · yalnız yüksüz yavaşlatılmış dönüş."
+    },
+    {
+      "key": "bend",
+      "verticesInitial": 1032,
+      "verticesFinal": 1536,
+      "progress": 1,
+      "measurement": "Açı 30.0° · ideal yay 5.24 mm · düz kısım 94.76 mm · toplam nötr eksen 100 mm."
+    }
+  ],
+  "limits": [
+    "V8 actual model generation and finite layout checks, gates and bend length; native browser, shader rendering, visual fidelity, true manufacturer CAD, real student and natural Turkish audio NOT_RUN. No claim of measured removal, roughness, force, speed or real safety parameters. All four IN_PROGRESS. No actual physical ZIP for new sources. R28 unchanged."
+  ],
+  "finalSourceNote": "Before commit, polygon winding normalized and sanding relief top normal corrected; sanding block height follows the illustrative relief envelope. Source ranges include continuation pages 70 and 71. Initial model smoke used same topology before final normal/position refinement; final candidate native/render not run."
+}

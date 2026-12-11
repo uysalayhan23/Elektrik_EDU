@@ -2127,8 +2127,17 @@
       "prerequisites": [
         "edu9-tee-3-2-2"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/mechanics/lesson.html?lesson=file",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          68
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "Same catalogued library PDF and ISBN; pages 68–71 text read, no new physical PDF hash or source image read. Original instructional text, questions, representative model; rights restriction retained."
+      }
     },
     {
       "id": "edu9-tee-3-4-1-1",
@@ -2145,12 +2154,22 @@
         1
       ],
       "pageStart": 69,
-      "pageEnd": 69,
+      "pageEnd": 70,
       "prerequisites": [
         "edu9-tee-3-3"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/mechanics/lesson.html?lesson=sand",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          69,
+          70
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "Same catalogued library PDF and ISBN; pages 68–71 text read, no new physical PDF hash or source image read. Original instructional text, questions, representative model; rights restriction retained."
+      }
     },
     {
       "id": "edu9-tee-3-4-1-2",
@@ -2167,12 +2186,22 @@
         2
       ],
       "pageStart": 70,
-      "pageEnd": 70,
+      "pageEnd": 71,
       "prerequisites": [
         "edu9-tee-3-4-1-1"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/mechanics/lesson.html?lesson=grind",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          70,
+          71
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "Same catalogued library PDF and ISBN; pages 68–71 text read, no new physical PDF hash or source image read. Original instructional text, questions, representative model; rights restriction retained."
+      }
     },
     {
       "id": "edu9-tee-3-4-2",
@@ -2192,8 +2221,17 @@
       "prerequisites": [
         "edu9-tee-3-4-1-2"
       ],
-      "status": "NOT_STARTED",
-      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi."
+      "status": "IN_PROGRESS",
+      "sourceIndex": "s.58 ana başlıklar, s.60–71 gerçek metin başlıkları; aynı sayfa örtüşmeleri kasıtlı. Sonraki uygulamalar ayrı birim indeksi.",
+      "candidatePath": "app/mechanics/lesson.html?lesson=bend",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          71
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "Same catalogued library PDF and ISBN; pages 68–71 text read, no new physical PDF hash or source image read. Original instructional text, questions, representative model; rights restriction retained."
+      }
     }
   ],
   "unitIndexes": {
