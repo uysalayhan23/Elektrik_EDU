@@ -1,0 +1,72 @@
+{
+  "base": "86a8255d1b7a5217152f0b8bb2b480ba25747548",
+  "scope": "Actual R28 CGI machining appearance and shared section sampling. Part-relative mm coordinates and explicit finish categories 0 unchanged/1 machined/2 cut metal; filtered analytic normal, roughness, albedo modulation. Cut roughness floor .49; frequency and amplitude illustrative. Prior studio lighting retained. Shared axial stations for nut bore and cut faces in main and reference meshes.",
+  "sources": {
+    "app/r28/model.js": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "app/r28/reference.js": "2de8e766bfed1b4fdb687fe9a562d75b1e663d26",
+    "app/r28/pbr.js": "253860c57255f7f1ee63fef56db1522dac051a46",
+    "app/r28/lesson.html": "6457c5ebe26c455907475af5a8f8046574e17bb1"
+  },
+  "physicalSourceEquality": "3/3 CGI sources exact remote blobs",
+  "vertexSHA256": "776c83265342c781a472a9efcaf60c4b90ebb0925d8d752901ed578d02961cf7",
+  "fragmentSHA256": "85c2aa3f3fb0c0f7231071b1d4bd3fdab923c0ffc03d5d980b2e7b3cbf678143",
+  "geometry": {
+    "referenceNutAngle0": {
+      "oldBorePoints": 126,
+      "oldSectionPoints": 81,
+      "newBothPoints": 126,
+      "oldMaxRadialMismatchMm": [
+        0.03085714285714314,
+        0.029999999999999805
+      ],
+      "new": [
+        0,
+        0
+      ],
+      "otherGroupsExact": 3,
+      "sectionVertices": 1500,
+      "incorrectNormals": 0
+    },
+    "mainSelectedPitch1_5": {
+      "nonSectionVerticesExact": 90000,
+      "nonSectionDifferent": 0,
+      "vertices": 90504
+    },
+    "boltBasePackExact": true
+  },
+  "render": {
+    "environment": "EGL1.5 Mesa llvmpipe LLVM19.1.7 OpenGL ES3.2 Mesa25.0.7-2, 1000x600",
+    "finalDraws": 3,
+    "intermediateDraws": 3,
+    "glErrors": 0,
+    "baselineReused": true,
+    "maskEqualPairs": 3,
+    "changedPixels": [
+      13376,
+      83978,
+      21916
+    ],
+    "totalChanged": 119270,
+    "finalPNGs": [
+      "ee60a55cff563d867fbcff48af35d78cce21922610e530b75b7ebff1fbfe8890",
+      "2d5edb91af39a67bd5da5ed2529454643411ab31c4f169ab3eb0a2ce6e2a0e22",
+      "f51b91f90270702bb940d684a011b84fd7db25ef273c751af23d474c39caa57a"
+    ],
+    "packing": "Default pack 11-float API preserved. Actual new renderer uses 15 floats/60 bytes and pixelHeight uniform; no-tag fallback. Each base 11 float attribute equals current geometry base pack. Main/reference material tags; drive unchanged and untagged.",
+    "iteration": "Initial shader compilation failed because flat is reserved; renamed faceBlend. First three renders had too strong bands, reduced normal and albedo amplitude and increased frequency. Final three renders accepted for selected illustration only."
+  },
+  "archive": {
+    "name": "R28-Metal-Yuzey-Kesit-Gercek-CGI.zip",
+    "bytes": 4918545,
+    "sha256": "938ecf73a93ef1674c4d375c6bca3f4f6594e038929bddf3c781b473378f4ee0",
+    "crc": 31,
+    "manifest": 30,
+    "manifestSHA256": "54a469ac155301452d253ac32db2e672355ce22484fe66399da381868ceab74e",
+    "independentRestore": "PASS"
+  },
+  "limitations": [
+    "Only sampled reference nut angle zero seam measured; not manufacturing tolerance or whole mesh watertightness. Main shared station algorithm changed; selected 90,000 other vertices exact. No manufacturer CAD added. No measured Ra, verified machining method or actual coating. Illustrative patterns are not metrology.",
+    "Native WebGL new layout, browser and animation performance, physical GPU, drive and comparison scenes, natural listening NOT_RUN. GPU buffer stride increased 44→60 bytes (36.36%); actual performance not measured. Old 46710 historical controls, 10/10 native and 68.436s endurance not repeated or inherited as new acceptance. Q1–Q4 REVIEW.",
+    "Only final three and old three images archived, intermediate three not retained. First container packaging response transport error, independent restored archive subsequently verified without new rendering. No WORK/Codex/Actions, R29 or product ZIP."
+  ]
+}
