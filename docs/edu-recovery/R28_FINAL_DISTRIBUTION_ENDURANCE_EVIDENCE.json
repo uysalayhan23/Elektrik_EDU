@@ -1,0 +1,298 @@
+{
+  "authorization": "User explicitly reauthorized Actions to resolve R28 and complete product. Two path-scoped Windows-2022 runs: first packaging failed, second corrected and successful. Prior 10/10 native acceptance not rerun. No Work/Codex, new branch, force-push or paid service.",
+  "baseProduct": {
+    "head": "139d1a9bb98367a0721c2db6198309d932138f77",
+    "tree": "f6df935643e4a1bcca8611f8782abd73459e9e6c",
+    "files": 300,
+    "bytes": 2111260,
+    "previousNative": 10,
+    "previousHistoricalTotal": 46709
+  },
+  "trigger": {
+    "firstHead": "9e701499b40ba004e6c17dfad28dbb8ec4ebbb01",
+    "firstTree": "5d6340d0b4167f59ef67c45a843d1eff047d1c09",
+    "testedHead": "160bccef544cfaf78a2e7341fcb90260cfb2a150",
+    "testedTree": "ee23fc7345e3c1f5fc184e22f0d75c71806a5af1",
+    "files": 304,
+    "prior300Exact": true,
+    "workflow": "ae6c5213c3ed73df24a8443da18481343cb79a0a",
+    "package": "58217e8c02eabff8f4648fa53b13e4dc38cf53b7",
+    "shell": "ced90a8a433e46b3b91dc8b7110150c0d0071a05",
+    "stress": "3017512b5a5107d49b68d3858fb399840296f442"
+  },
+  "rejectedRun": {
+    "run": 48752359501,
+    "job": 149871027186,
+    "artifact": 16503487120,
+    "bytes": 846111,
+    "sha256": "25258f4db8ab30e8ff2fb12a317d3607d3141ed831f736d5f67f09d1b0d4e2e1",
+    "failure": "Git archive normalized line endings on Windows; first mismatched file .github/workflows/edu-r28-native.yml 1184 bytes with 33 CRLF vs 1151 original, normalized SHA1 matches original ea9f19eed7869b39028d7223c554fdc876d948d3. Rejected, not delivered as product. Shell/stress skipped."
+  },
+  "correctedRun": {
+    "run": 48752635518,
+    "job": 149871966127,
+    "workflow": 449585374,
+    "result": "success",
+    "url": "https://github.com/uysalayhan23/Elektrik_EDU/actions/runs/48752635518",
+    "method": "Package directly from raw Git objects rather than git archive; verify every Git blob, CRC and extraction; no product modifications."
+  },
+  "packageReport": {
+    "base": "139d1a9bb98367a0721c2db6198309d932138f77",
+    "tree": "f6df935643e4a1bcca8611f8782abd73459e9e6c",
+    "archive": "Elektrik-EDU-R28-139d1a9-Tam-Urun.zip",
+    "bytes": 870057,
+    "sha256": "73267604e5433d610200984ffa820319432d53b2fab72a544abf69af028be92c",
+    "files": 300,
+    "sourceBytes": 2111260,
+    "crc": "PASS",
+    "gitBlobIdentity": "300/300 PASS",
+    "restore": "300/300 PASS"
+  },
+  "shellReport": {
+    "status": "NOT_RUN",
+    "exitCode": 0,
+    "launch": "BASLAT.bat",
+    "target": "index.html",
+    "windows": [],
+    "observedAddress": null,
+    "reason": "Shell returned zero but exact browser address was not independently observable; no native launch PASS claimed."
+  },
+  "stressReport": {
+    "base": "139d1a9bb98367a0721c2db6198309d932138f77",
+    "head": "160bccef544cfaf78a2e7341fcb90260cfb2a150",
+    "run": "48752635518",
+    "platform": "win32",
+    "cycles": [
+      {
+        "pitch": 1,
+        "target": 9,
+        "forward": {
+          "elapsedMs": 16248,
+          "observedUpdates": 192,
+          "intervals": {
+            "count": 191,
+            "medianMs": 83.5,
+            "p95Ms": 96.39999999999418,
+            "maxMs": 101.39999999999418
+          },
+          "first": {
+            "t": 3403,
+            "turns": 0
+          },
+          "last": {
+            "t": 19611.899999999994,
+            "turns": 9
+          }
+        },
+        "reverse": {
+          "elapsedMs": 16132,
+          "observedUpdates": 194,
+          "intervals": {
+            "count": 193,
+            "medianMs": 81.5,
+            "p95Ms": 95.90000000002328,
+            "maxMs": 101.59999999997672
+          },
+          "first": {
+            "t": 19667.600000000006,
+            "turns": 9
+          },
+          "last": {
+            "t": 35777.20000000001,
+            "turns": 0
+          }
+        },
+        "final": "Adım 1 mm · 0.000 tur · 0.0° · ilerleme 0.000 mm · kalan 9.000 mm"
+      },
+      {
+        "pitch": 1.5,
+        "target": 9,
+        "forward": {
+          "elapsedMs": 10186,
+          "observedUpdates": 160,
+          "intervals": {
+            "count": 159,
+            "medianMs": 62.20000000001164,
+            "p95Ms": 73,
+            "maxMs": 77.40000000002328
+          },
+          "first": {
+            "t": 35927.20000000001,
+            "turns": 0
+          },
+          "last": {
+            "t": 46068.20000000001,
+            "turns": 6
+          }
+        },
+        "reverse": {
+          "elapsedMs": 10149,
+          "observedUpdates": 161,
+          "intervals": {
+            "count": 160,
+            "medianMs": 61.59999999997672,
+            "p95Ms": 71.39999999996508,
+            "maxMs": 77.5
+          },
+          "first": {
+            "t": 46110.59999999998,
+            "turns": 6
+          },
+          "last": {
+            "t": 56229.79999999999,
+            "turns": 0
+          }
+        },
+        "final": "Adım 1.5 mm · 0.000 tur · 0.0° · ilerleme 0.000 mm · kalan 9.000 mm"
+      },
+      {
+        "pitch": 2,
+        "target": 9,
+        "forward": {
+          "elapsedMs": 7625,
+          "observedUpdates": 151,
+          "intervals": {
+            "count": 150,
+            "medianMs": 49.40000000002328,
+            "p95Ms": 59.70000000001164,
+            "maxMs": 70.20000000001164
+          },
+          "first": {
+            "t": 56375.29999999999,
+            "turns": 0
+          },
+          "last": {
+            "t": 63955.5,
+            "turns": 4.5
+          }
+        },
+        "reverse": {
+          "elapsedMs": 7599,
+          "observedUpdates": 152,
+          "intervals": {
+            "count": 151,
+            "medianMs": 48.90000000002328,
+            "p95Ms": 58.20000000001164,
+            "maxMs": 87.69999999995343
+          },
+          "first": {
+            "t": 64006.90000000002,
+            "turns": 4.5
+          },
+          "last": {
+            "t": 71578.40000000002,
+            "turns": 0
+          }
+        },
+        "final": "Adım 2 mm · 0.000 tur · 0.0° · ilerleme 0.000 mm · kalan 9.000 mm"
+      }
+    ],
+    "errors": [],
+    "network": [],
+    "limitations": [
+      "Software/physical renderer as reported, not assumed hardware. Measured actual DOM motion update intervals, not GPU FPS. Three full 9 mm forward/reverse cycles; not indefinite stress or human listening. No previous 10 group tests repeated."
+    ],
+    "browser": "158.0.4370.61",
+    "gl": {
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "lost": false,
+      "error": 0
+    },
+    "metricsBefore": [
+      {
+        "name": "Documents",
+        "value": 1
+      },
+      {
+        "name": "Nodes",
+        "value": 1536
+      },
+      {
+        "name": "JSHeapUsedSize",
+        "value": 117198792
+      },
+      {
+        "name": "JSHeapTotalSize",
+        "value": 171159552
+      }
+    ],
+    "totalElapsedMs": 68436,
+    "metricsAfter": [
+      {
+        "name": "Documents",
+        "value": 1
+      },
+      {
+        "name": "Nodes",
+        "value": 1528
+      },
+      {
+        "name": "JSHeapUsedSize",
+        "value": 17262232
+      },
+      {
+        "name": "JSHeapTotalSize",
+        "value": 86253568
+      }
+    ],
+    "screenshotSHA256": "8ef94c79a1fe33a0dc221be08a1ccf5b33158db6061e774c528b4cfa9ba232e3",
+    "finalGL": {
+      "lost": false,
+      "error": 0
+    },
+    "status": "PASS"
+  },
+  "independentVerification": {
+    "outerArchive": "EDU-R28-final-product-and-native-evidence.zip",
+    "artifact": 16503832611,
+    "expiresAt": "2027-01-10T09:19:41Z",
+    "outerBytes": 903970,
+    "outerSHA256": "322646f489e5cea7280963d8351dec5cf9345a17727f8c167c78b3903b8d65f6",
+    "outerCRC": 5,
+    "innerArchive": "Elektrik-EDU-R28-Windows-Tam-Urun.zip",
+    "innerBytes": 870057,
+    "innerSHA256": "73267604e5433d610200984ffa820319432d53b2fab72a544abf69af028be92c",
+    "innerCRC": 300,
+    "manifestVerified": 300,
+    "localRecoveryByteMatches": 300,
+    "sourceBytes": 2111260,
+    "restore": 300,
+    "stressStatus": "PASS",
+    "shellStatus": "NOT_RUN",
+    "totalElapsedMs": 68436,
+    "updates": 1010,
+    "reportSHA256": "4e63b74aaf8449015817b6a7d655aa22101a7dc153db2e0fccf02d4a4a131172",
+    "shellSHA256": "ec4d5108fa22c73c8f3f63a33277269bcb1a4227fe97df981c6d429740247e50",
+    "manifestSHA256": "3bf7f5d653edc53c49b6a0f7661709a6ac1415e8aa7e795bf741439fd130a88b",
+    "pngSHA256": "8ef94c79a1fe33a0dc221be08a1ccf5b33158db6061e774c528b4cfa9ba232e3",
+    "pngDimensions": [
+      1018,
+      612
+    ],
+    "localRecovery": {
+      "archive": "Elektrik-EDU-R28-Tam-Urun.zip",
+      "bytes": 870057,
+      "sha256": "725a3486937944392def64ce9c16b54e789633021e588873994f303adf246d6c",
+      "source": "Independently reversed CRLF transformations in rejected archive while preserving original CRLF BASLAT and binary PNG; recalculated complete Git tree f6df935643e4a1bcca8611f8782abd73459e9e6c, 300/300 exact; extracted independently; subsequent runner archive 300/300 content exact. ZIP container hashes differ; all file bytes equal."
+    }
+  },
+  "checks": {
+    "newEnduranceGroup": 1,
+    "packageIntegrityNotCounted": true,
+    "threeCyclesAnd1010ObservedUpdatesNotCountedSeparately": true,
+    "shellExit0ButNotRun": true
+  },
+  "historicalTotal": 46710,
+  "quality": {
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW_NATIVE_EDGE_EXTENDED_ENDURANCE_AND_EXACT_DISTRIBUTION_PASS"
+  },
+  "limitations": [
+    "Actual Windows shell command returned exit 0; UIAutomation found no observable window/address, so BASLAT end-to-end shell browser launch NOT_RUN, not PASS. No new runner policy bypass.",
+    "68.436 seconds, three 9 mm forward/reverse cycles, 1010 observed updates; no errors or external requests. DOM update intervals are not GPU FPS, no indefinite stress or memory-leak proof. Microsoft Basic Render Driver software rendering, physical GPU NOT_RUN. No human listening, exact manufacturer CAD, general photorealism or real student acceptance.",
+    "Previous ten native groups, previous combined evidence archive and all historical limitations preserved. Product package is exact approved 300-file base, not the subsequent 304-file QA repo snapshot. Binary archive and evidence delivered in conversation, persistent JSON and replay scripts in repository. No claim of 4/4 final quality."
+  ]
+}
