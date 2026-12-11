@@ -1,0 +1,51 @@
+{
+  "base": "6c33c1407bb3198a088ceb4f35a14f58b1b33bbb",
+  "source": {
+    "book": "book-b55537962563",
+    "isbn": "978-625-5498-80-9",
+    "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+    "bytes": 24837062,
+    "sha256": "b55537962563f70d5a8b3a5a6a7fc3a7c01f29cb99f4ec8dd5b816bd8b87b0ac",
+    "pages": 402,
+    "exactCatalogMatch": true,
+    "read": [
+      14,
+      22
+    ],
+    "produced": [
+      14,
+      18
+    ],
+    "figuresInspected": [
+      17,
+      18
+    ],
+    "rights": "RESTRICTIVE_NOTICE"
+  },
+  "counts": {
+    "topics": 9,
+    "activities": 1,
+    "sections": 40,
+    "cues": 30,
+    "questions": 30,
+    "grades": 18,
+    "units": 5
+  },
+  "targeted": {
+    "half": 50,
+    "double": 200,
+    "fitBlocked": true,
+    "missing": 2,
+    "zeroVisible": false,
+    "maxLead": 3,
+    "woodBlocked": true,
+    "wrongEra": false,
+    "stage": 4,
+    "meshCases": 50,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source PDF and cover not published because restrictive notice. History examples source-based; no independent historical research. Graphite grade order used, no graphite composition claim. Model dimensions and pencil body illustrative, no manufacturer CAD. Scale numerical, not calibrated physical display. Mesh contract tested; rendered photorealism/native/voice/student/storage NOT_RUN; Q1–Q4 REVIEW. No ZIP."
+  ]
+}

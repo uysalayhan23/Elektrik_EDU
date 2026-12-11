@@ -1,0 +1,17 @@
+'use strict';
+window.EDU_DRAW9_MODEL=(function(C){
+const grades=['9H','8H','7H','6H','5H','4H','3H','2H','H','F','HB','B','2B','3B','4B','5B','6B','7B'],choices={width:[60,80,100,120],depth:[40,60,80],thick:[5,10,15],scale:[.5,1,2],dims:[0,1],material:[0,1],title:[0,1],era:[0,1,2,3],stage:[0,1,2,3,4],tool:['mechanical','wood','rapido','fineliner','eraser'],grade:grades,tip:[.2,.25,.3,.35,.5,.7,1,2],pressure:[1,2,3],lead:[0,.5,1,1.5,2,2.5,3]};
+const eras=['Eski yapı çizimleri – yapı biçimini kaydetme','Rönesans – mekanik tasarımın görsel aktarımı','Tasarı geometrisi – uzamsal ilişkilerin sistematik ifadesi','Modern standardizasyon – ortak çizim dili'];
+function initial(key){return {key,power:false,width:100,depth:60,thick:10,scale:1,dims:1,material:1,title:1,era:0,stage:0,tool:key==='ink'?'rapido':'mechanical',grade:'HB',tip:.5,pressure:2,lead:1}}
+function step(s,i){if(i!==s.stage||i>=4)return false;s.stage++;return true}
+function lead(s,d){if(s.tool!=='mechanical')return false;const n=Math.max(0,Math.min(3,s.lead+d));if(n===s.lead)return false;s.lead=n;return true}
+function calc(s){const graphite=['mechanical','wood'].includes(s.tool);return {drawing:[s.width,s.depth,s.thick].map(x=>x*s.scale),fit:s.width<=100&&s.depth<=70,clearance:[100-s.width,70-s.depth],missing:['dims','material','title'].filter(k=>!s[k]),graphite,tone:graphite?Math.min(.95,.13+grades.indexOf(s.grade)*.035+s.pressure*.065):s.tool==='eraser'?.15:.9,visible:s.tool!=='mechanical'||s.lead>0}}
+function geometry(s){const o=[];o.normals=[];o.material=[];function add(fn,m){let t=[];t.normals=[];fn(t,m.slice(0,3));for(let j=0;j<t.length;j+=6){o.push(...t.slice(j,j+6));o.normals.push(...t.normals.slice(j/2,j/2+3));o.material.push(m[3],m[4])}}const box=(x,y,z,w,h,d,m)=>add((a,c)=>C.box(a,x,y,z,w,h,d,c),m),tube=(p,r,m,n=48)=>add((a,c)=>C.tube(a,p,r,c,n),m);const metal=[.66,.69,.72,1,.36],wood=[.74,.53,.3,0,.68],blue=[.09,.22,.39,0,.46],black=[.13,.14,.15,0,.6],paper=[.92,.91,.86,0,.88],ink=[.54,.12,.16,0,.42],rubber=[.82,.85,.82,0,.86];
+if(['meaning','sector','history','standards','communication','activity'].includes(s.key)){let k=.045,w=s.width*k,h=s.thick*k,d=s.depth*k;box(0,-.09,0,6.4,.16,4.7,paper);box(0,h/2,0,w,h,d,metal);if(s.key==='sector'){let x=100*k/2,z=70*k/2;for(const a of [-1,1]){tube([[-x,.02,a*z],[x,.02,a*z]],.025,blue);tube([[a*x,.02,-z],[a*x,.02,z]],.025,blue)}}return o}
+box(0,-.18,0,6.8,.16,3.1,paper);const y=.23,z=-.35,seg=(a,b,r,m,n)=>tube([[a,y,z],[b,y,z]],r,m,n);
+if(s.tool==='wood'){seg(-2.7,1.8,.19,blue,6);for(let j=0;j<24;j++)seg(1.8+j*.025,1.8+(j+1)*.025,.19-.165*(j+.5)/24,wood,12);seg(2.4,2.58,.026,black,16)}
+else if(s.tool==='eraser'){box(0,.19,z,2.7,.45,.8,rubber);box(-.35,.19,z,1.65,.49,.85,blue)}
+else if(s.tool==='mechanical'){seg(-2.7,1.18,.18,blue);seg(-2.95,-2.7,.135,metal);seg(.72,1.67,.2,metal);for(let j=0;j<22;j++)seg(.76+j*.04,.78+j*.04,.204,black,32);for(let j=0;j<22;j++)seg(1.67+j*.025,1.67+(j+1)*.025,.2-.165*(j+.5)/22,metal);seg(2.22,2.42,.035,metal);if(s.lead>0)seg(2.42,2.42+s.lead*.075,Math.max(.012,s.tip*.025),black);box(-2.05,.43,z,.85,.08,.13,metal)}
+else{seg(-2.8,1.65,.2,ink);seg(-2.94,-2.8,.17,black);seg(.72,1.65,.21,black);for(let j=0;j<20;j++)seg(1.65+j*.028,1.65+(j+1)*.028,.21-.16*(j+.5)/20,metal);seg(2.21,2.43,Math.max(.014,s.tip*.03),s.tool==='rapido'?metal:black);box(-2.1,.46,z,.7,.08,.14,ink)}
+let r=calc(s);if(r.visible){let g=1-r.tone;box(0,-.09,.8,3.6,.009,Math.max(.018,s.tip*.09),[g,g,g,0,.85])}return o}
+return {choices,initial,calc,lead,step,eras,grades,geometry};})(window.EDU_CGI);
