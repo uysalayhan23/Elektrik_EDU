@@ -1,0 +1,187 @@
+{
+  "base": "c8221a199f171f38df911b8e725043ff9bebc8ee",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      72,
+      91
+    ],
+    "images": [
+      72,
+      74,
+      76,
+      87
+    ],
+    "physicalHashNotRepeated": true,
+    "noOriginalReproduction": true
+  },
+  "counts": {
+    "lessons": 10,
+    "sections": 40,
+    "cues": 30,
+    "questions": 51,
+    "grid": 5,
+    "matches": 5,
+    "open": 4
+  },
+  "topics": [
+    {
+      "id": "edu9-tee-u3-app1",
+      "path": "app/batch/lesson.html?lesson=hook",
+      "kind": "project",
+      "pages": [
+        72,
+        73
+      ]
+    },
+    {
+      "id": "edu9-tee-u3-app2",
+      "path": "app/batch/lesson.html?lesson=clamp",
+      "kind": "project",
+      "pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "id": "edu9-tee-u3-app3",
+      "path": "app/batch/lesson.html?lesson=stand",
+      "kind": "project",
+      "pages": [
+        76,
+        78
+      ]
+    },
+    {
+      "id": "edu9-tee-u3-assessment",
+      "path": "app/batch/lesson.html?lesson=review",
+      "kind": "review",
+      "pages": [
+        79,
+        81
+      ]
+    },
+    {
+      "id": "edu9-tee-4-1-1",
+      "path": "app/batch/lesson.html?lesson=elements",
+      "kind": "electric",
+      "pages": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": "edu9-tee-4-1-2",
+      "path": "app/batch/lesson.html?lesson=types",
+      "kind": "electric",
+      "pages": [
+        85,
+        86
+      ]
+    },
+    {
+      "id": "edu9-tee-u4-app1",
+      "path": "app/batch/lesson.html?lesson=five",
+      "kind": "electric",
+      "pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "id": "edu9-tee-4-2-1",
+      "path": "app/batch/lesson.html?lesson=quantities",
+      "kind": "electric",
+      "pages": [
+        89,
+        89
+      ]
+    },
+    {
+      "id": "edu9-tee-4-2-2",
+      "path": "app/batch/lesson.html?lesson=meters",
+      "kind": "electric",
+      "pages": [
+        90,
+        91
+      ]
+    },
+    {
+      "id": "edu9-tee-4-2-3",
+      "path": "app/batch/lesson.html?lesson=terms",
+      "kind": "electric",
+      "pages": [
+        91,
+        91
+      ]
+    }
+  ],
+  "targeted": {
+    "meshSamples": [
+      [
+        "hook",
+        0,
+        648
+      ],
+      [
+        "hook",
+        2,
+        3444
+      ],
+      [
+        "hook",
+        3,
+        456
+      ],
+      [
+        "clamp",
+        0,
+        648
+      ],
+      [
+        "clamp",
+        2,
+        6444
+      ],
+      [
+        "clamp",
+        3,
+        10416
+      ],
+      [
+        "stand",
+        0,
+        1296
+      ],
+      [
+        "stand",
+        2,
+        4092
+      ],
+      [
+        "stand",
+        3,
+        12000
+      ],
+      [
+        "elements",
+        13608
+      ],
+      [
+        "five",
+        38688
+      ],
+      [
+        "meters",
+        15408
+      ]
+    ],
+    "all32SwitchCombinationsPowerBalanceMaxW": 3.552713678800501e-15,
+    "bypassCheck": true,
+    "syntax": "PASS"
+  },
+  "limitations": [
+    "Actual code/model generation and ideal resistive network computation in V8 only. Native browser, renders, teacher listening, real student, manufacturer CAD, storage/download NOT_RUN. Project final shapes illustrative; nominal stock only; hole positions representative; no thermal/structural or real safety approval. 14.4 ohm resistive approximation not LED driver. Assessment extra grid/matching session-only, original tree structure not reproduced. Electrical meter models representative, no real meter readings. Source s109 heading start inferred from earlier unit sequence, must verify before production. No old tests repeated. No physical candidate ZIP."
+  ]
+}

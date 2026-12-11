@@ -2232,6 +2232,153 @@
         "status": "PAGE_TEXT_INSPECTED",
         "note": "Same catalogued library PDF and ISBN; pages 68–71 text read, no new physical PDF hash or source image read. Original instructional text, questions, representative model; rights restriction retained."
       }
+    },
+    {
+      "id": "edu9-tee-4-1-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektrik devre elemanları",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Temel Elektrik Devresi",
+      "order": [
+        4,
+        1,
+        1
+      ],
+      "pageStart": 84,
+      "pageEnd": 84,
+      "prerequisites": [
+        "edu9-tee-3-4-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/batch/lesson.html?lesson=elements",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          84
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-1-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektrik devre çeşitleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Temel Elektrik Devresi",
+      "order": [
+        4,
+        1,
+        2
+      ],
+      "pageStart": 85,
+      "pageEnd": 86,
+      "prerequisites": [
+        "edu9-tee-4-1-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/batch/lesson.html?lesson=types",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          85,
+          86
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-2-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektriksel büyüklükler",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Elektriksel Ölçü Aletleri ve Türleri",
+      "order": [
+        4,
+        2,
+        1
+      ],
+      "pageStart": 89,
+      "pageEnd": 89,
+      "prerequisites": [
+        "edu9-tee-4-1-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/batch/lesson.html?lesson=quantities",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          89
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-2-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektriksel ölçü aleti çeşitleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Elektriksel Ölçü Aletleri ve Türleri",
+      "order": [
+        4,
+        2,
+        2
+      ],
+      "pageStart": 90,
+      "pageEnd": 91,
+      "prerequisites": [
+        "edu9-tee-4-2-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/batch/lesson.html?lesson=meters",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          90,
+          91
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-2-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Ölçü aletlerine ait terimler",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Elektriksel Ölçü Aletleri ve Türleri",
+      "order": [
+        4,
+        2,
+        3
+      ],
+      "pageStart": 91,
+      "pageEnd": 91,
+      "prerequisites": [
+        "edu9-tee-4-2-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/batch/lesson.html?lesson=terms",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          91
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+      }
     }
   ],
   "unitIndexes": {
@@ -2359,27 +2506,145 @@
               "order": 1,
               "title": "Metal Kablo Askısı Uygulaması",
               "pageStart": 72,
-              "pageEnd": 73
+              "pageEnd": 73,
+              "id": "edu9-tee-u3-app1",
+              "candidatePath": "app/batch/lesson.html?lesson=hook",
+              "status": "IN_PROGRESS",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  72,
+                  73
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+              }
             },
             {
               "order": 2,
               "title": "Kablo Sıkıştırma Aparatı Uygulaması",
               "pageStart": 74,
-              "pageEnd": 75
+              "pageEnd": 75,
+              "id": "edu9-tee-u3-app2",
+              "candidatePath": "app/batch/lesson.html?lesson=clamp",
+              "status": "IN_PROGRESS",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  74,
+                  75
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+              }
             },
             {
               "order": 3,
               "title": "Havya Altlığı Uygulaması",
               "pageStart": 76,
-              "pageEnd": 78
+              "pageEnd": 78,
+              "id": "edu9-tee-u3-app3",
+              "candidatePath": "app/batch/lesson.html?lesson=stand",
+              "status": "IN_PROGRESS",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  76,
+                  77,
+                  78
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+              }
             }
           ]
+        },
+        "assessment": {
+          "id": "edu9-tee-u3-assessment",
+          "title": "Ölçme ve Değerlendirme",
+          "pageStart": 79,
+          "pageEnd": 81,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/batch/lesson.html?lesson=review",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              79,
+              80,
+              81
+            ],
+            "status": "PAGE_CONTENT_INSPECTED",
+            "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+          }
         }
       },
       {
         "order": 4,
         "title": "Elektriksel Ölçme Uygulamaları",
-        "page": 82
+        "page": 82,
+        "introduction": {
+          "pageStart": 82,
+          "pageEnd": 83,
+          "sourceStatus": "PAGE_CONTENT_INSPECTED",
+          "candidatePath": "app/batch/lesson.html?lesson=elements",
+          "applications": [
+            {
+              "order": 1,
+              "id": "edu9-tee-u4-app1",
+              "title": "Beş lambalı karışık devre deneyi",
+              "pageStart": 87,
+              "pageEnd": 88,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/batch/lesson.html?lesson=five",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  87,
+                  88
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
+              }
+            }
+          ]
+        },
+        "sections": [
+          {
+            "order": 1,
+            "title": "Temel Elektrik Devresi",
+            "page": 84
+          },
+          {
+            "order": 2,
+            "title": "Elektriksel Ölçü Aletleri ve Türleri",
+            "page": 89
+          },
+          {
+            "order": 3,
+            "title": "Voltmetreyle Gerilim Ölçümleri",
+            "page": 92
+          },
+          {
+            "order": 4,
+            "title": "Ampermetreyle Akım Ölçümleri",
+            "page": 96
+          },
+          {
+            "order": 5,
+            "title": "Frekansmetreyle Frekans Ölçümü",
+            "page": 101
+          },
+          {
+            "order": 6,
+            "title": "Wattmetre ve Kosinüsfimetreyle Güç ve Güç Katsayısı Ölçümleri",
+            "page": 104
+          },
+          {
+            "order": 7,
+            "title": "Elektrik Sayacıyla Enerji Ölçümleri",
+            "page": 109
+          }
+        ]
       },
       {
         "order": 5,
