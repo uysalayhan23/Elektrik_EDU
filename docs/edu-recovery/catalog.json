@@ -3305,6 +3305,65 @@
         "status": "PAGE_CONTENT_INSPECTED",
         "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
       }
+    },
+    {
+      "id": "edu9-tee-5-3-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Aydınlatma ve Priz Tesisatı Topraklama Sistemleri",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        3
+      ],
+      "pageStart": 164,
+      "pageEnd": 164,
+      "prerequisites": [
+        "edu9-tee-5-3-2-8"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/light-lab/lesson.html?lesson=earth",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          164
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+      }
+    },
+    {
+      "id": "edu9-tee-5-3-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Aydınlatma ve Priz Tesisat Devreleri Çizim Teknikleri",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Aydınlatma ve Priz Tesisat Devreleri",
+      "order": [
+        5,
+        3,
+        4
+      ],
+      "pageStart": 165,
+      "pageEnd": 166,
+      "prerequisites": [
+        "edu9-tee-5-3-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/light-lab/lesson.html?lesson=drawing",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          165,
+          166
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+      }
     }
   ],
   "unitIndexes": {
@@ -3887,6 +3946,119 @@
                 ],
                 "status": "PAGE_CONTENT_INSPECTED",
                 "note": "ISBN 978-975-11-9107-6; pp156–166 text and pp156,159,161 images inspected. Original instructional text and representative geometry."
+              }
+            },
+            {
+              "order": 11,
+              "id": "edu9-tee-u5-app11",
+              "title": "Kuvvetli akım tesisat devre sembolleri çizimi",
+              "pageStart": 167,
+              "pageEnd": 169,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=symbols",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  167,
+                  168,
+                  169
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+              }
+            },
+            {
+              "order": 12,
+              "id": "edu9-tee-u5-app12",
+              "title": "Adi anahtarlı aydınlatma tesisat devreleri",
+              "pageStart": 170,
+              "pageEnd": 172,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=single",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  170,
+                  171,
+                  172
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+              }
+            },
+            {
+              "order": 13,
+              "id": "edu9-tee-u5-app13",
+              "title": "Komütatör anahtarlı aydınlatma tesisat devreleri",
+              "pageStart": 173,
+              "pageEnd": 175,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=dual",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  173,
+                  174,
+                  175
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+              }
+            },
+            {
+              "order": 14,
+              "id": "edu9-tee-u5-app14",
+              "title": "Vaviyen anahtarlı aydınlatma tesisat devreleri",
+              "pageStart": 176,
+              "pageEnd": 178,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=twoWay",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  176,
+                  177,
+                  178
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+              }
+            },
+            {
+              "order": 15,
+              "id": "edu9-tee-u5-app15",
+              "title": "Dimmer anahtarlı aydınlatma tesisatı",
+              "pageStart": 179,
+              "pageEnd": 180,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=dimmer",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  179,
+                  180
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
+              }
+            },
+            {
+              "order": 16,
+              "id": "edu9-tee-u5-app16",
+              "title": "İmpuls (darbe akım) röleli aydınlatma tesisatı",
+              "pageStart": 181,
+              "pageEnd": 183,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/light-lab/lesson.html?lesson=pulse",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  181,
+                  182,
+                  183
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
               }
             }
           ]

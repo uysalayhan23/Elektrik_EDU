@@ -1,0 +1,35 @@
+{
+  "base": "e61d279ab625b2576cc6910df1790006d9110359",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      164,
+      184
+    ],
+    "producedPages": [
+      164,
+      183
+    ],
+    "images": "New group images not returned as usable content; original educational diagrams, not exact source reproduction."
+  },
+  "counts": {
+    "topics": 2,
+    "applications": 6,
+    "sections": 32,
+    "cues": 24,
+    "questions": 24
+  },
+  "targeted": {
+    "meshAndPBRPackSamples": 7,
+    "pulseOverlapAndNextEdge": true,
+    "dualFourLoads2A": true,
+    "pwm50Percent3W": true,
+    "drawingExactEdgeSet": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Teaching graph validates a fixed three-edge target, not an unrestricted circuit solver. 3D shows conceptual component states rather than complete physical wiring. Ground fault 12V series resistance example only, not TN/TT or human safety; PWM model is not actual AC dimmer. Symbol palette six functional symbols, not full IEC or complete source plates. Pulse toggled press/release UI; actual browser, physical GPU/render, voice, students, storage/download NOT_RUN. Q1-Q4 REVIEW. No new full ZIP. Source images could not be inspected in this group."
+  ]
+}
