@@ -6064,7 +6064,7 @@
           }
         ],
         "remainingSections": [
-          "Baskı devre uygulamalarının devamı ve ünite değerlendirmesi"
+          "EK-A/EK-B kaynak görselleri doğrulaması ve gerçek kabul açık; özgün başvuru adayları mevcut"
         ],
         "introduction": {
           "applications": [
@@ -6124,8 +6124,81 @@
                 "note": "ISBN 978-975-11-9107-6; pp281–295 text inspected; pp281–294 candidates. Source diagrams unavailable. Chemical recipes omitted; original conceptual exercises."
               },
               "order": 3
+            },
+            {
+              "id": "edu9-tee-u8-app4",
+              "title": "Baskı devre montajlı güç kaynağı",
+              "pageStart": 295,
+              "pageEnd": 299,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/book-end/lesson.html?lesson=supply",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  295,
+                  296,
+                  297,
+                  298,
+                  299
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6. Source figures unavailable; original exercises; positive regulator source inconsistency documented."
+              },
+              "order": 4
+            },
+            {
+              "id": "edu9-tee-extra-a",
+              "title": "PCB ölçüleri — özgün ölçülendirme alıştırması",
+              "pageStart": 303,
+              "pageEnd": 303,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/book-end/lesson.html?lesson=dimensions",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  303
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6. Source figures unavailable; original exercises; positive regulator source inconsistency documented."
+              },
+              "order": 5
+            },
+            {
+              "id": "edu9-tee-extra-b",
+              "title": "Direnç renk kodları — etkileşimli başvuru",
+              "pageStart": 304,
+              "pageEnd": 304,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/book-end/lesson.html?lesson=colors",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  304
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6. Source figures unavailable; original exercises; positive regulator source inconsistency documented."
+              },
+              "order": 6
             }
           ]
+        },
+        "assessment": {
+          "id": "edu9-tee-u8-assessment",
+          "title": "Lehimleme ve PCB — ölçme ve değerlendirme",
+          "pageStart": 300,
+          "pageEnd": 302,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/book-end/lesson.html?lesson=review",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              300,
+              301,
+              302
+            ],
+            "status": "PAGE_TEXT_INSPECTED",
+            "note": "ISBN 978-975-11-9107-6. Source figures unavailable; original exercises; positive regulator source inconsistency documented."
+          }
         }
       }
     ],

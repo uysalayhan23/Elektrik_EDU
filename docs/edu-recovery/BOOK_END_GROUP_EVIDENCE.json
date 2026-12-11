@@ -1,0 +1,47 @@
+{
+  "base": "8ce082d6cfc93792b044e9b4ff1b0bf310aee0a0",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      295,
+      307
+    ],
+    "producedPages": [
+      295,
+      304
+    ],
+    "imageStatus": "UNAVAILABLE"
+  },
+  "counts": {
+    "applications": 1,
+    "assessment": 1,
+    "supplemental": 2,
+    "sections": 17,
+    "cues": 12,
+    "questions": 22,
+    "gridStatements": 10,
+    "gridQuestions": 5,
+    "treeNodes": 7
+  },
+  "targeted": {
+    "fixed": 12,
+    "minimum": 1.25,
+    "maxRequested": 29.659090909090907,
+    "maxActual": 13.427176210257322,
+    "blocked": true,
+    "blockedOutput": 0,
+    "ohms": 1000,
+    "min": 950,
+    "max": 1050,
+    "five": 1020,
+    "area": 6300,
+    "mirror": true,
+    "tree": 7,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source pp297–299 lists positive 7812/LM317 and 12 V AC, but measurement asks negative 12 V and labels adjustable 0–24 V. Not supported by simple positive topology; diagram not inspected. Model ideal two loads, fixed diode drop, illustrative dropout, no thermal or physical netlist. Generic PCB scene is not source schematic. Appendix figures unavailable; dimension exercise and color code tool original. Assessment original tree/grid, not source images. Native/render/voice/student/storage NOT_RUN; Q1–Q4 REVIEW. No full ZIP."
+  ]
+}
