@@ -3981,6 +3981,208 @@
       "prerequisites": [
         "edu9-tee-7-2-3"
       ]
+    },
+    {
+      "id": "edu9-tee-7-3",
+      "title": "Bobinli devreler",
+      "pageStart": 236,
+      "pageEnd": 236,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=coil",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          236
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Bobinli Devreler",
+      "order": [
+        7,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-7-2-4"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-3-1",
+      "title": "Bobin çeşitleri",
+      "pageStart": 237,
+      "pageEnd": 237,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=types",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          237
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Bobinli Devreler",
+      "order": [
+        7,
+        3,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-3"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-3-2",
+      "title": "Bobin bağlantıları",
+      "pageStart": 237,
+      "pageEnd": 237,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=connect",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          237
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Bobinli Devreler",
+      "order": [
+        7,
+        3,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-3-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-3-3",
+      "title": "Bobin endüktans değerinin ölçülmesi",
+      "pageStart": 238,
+      "pageEnd": 238,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=measure",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          238
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Bobinli Devreler",
+      "order": [
+        7,
+        3,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-7-3-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-4",
+      "title": "Diyotlu devreler",
+      "pageStart": 241,
+      "pageEnd": 241,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=diode",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          241
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Diyotlu Devreler",
+      "order": [
+        7,
+        4
+      ],
+      "prerequisites": [
+        "edu9-tee-7-3-3"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-4-1",
+      "title": "Diyot çeşitleri",
+      "pageStart": 241,
+      "pageEnd": 242,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=diotypes",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          241,
+          242
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Diyotlu Devreler",
+      "order": [
+        7,
+        4,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-4"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-4-2",
+      "title": "Diyotların okunması ve sağlamlık kontrolü",
+      "pageStart": 242,
+      "pageEnd": 242,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/coil-diode/lesson.html?lesson=diocheck",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          242
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Diyotlu Devreler",
+      "order": [
+        7,
+        4,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-4-1"
+      ]
     }
   ],
   "unitIndexes": {
@@ -4922,6 +5124,61 @@
                 "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
               },
               "order": 1
+            },
+            {
+              "id": "edu9-tee-u7-app2",
+              "title": "Kondansatörlerin bağlantısı ve ölçümleri",
+              "pageStart": 234,
+              "pageEnd": 235,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/coil-diode/lesson.html?lesson=capapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  234,
+                  235
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+              },
+              "order": 2
+            },
+            {
+              "id": "edu9-tee-u7-app3",
+              "title": "Bobin bağlantıları ve ölçümleri",
+              "pageStart": 239,
+              "pageEnd": 240,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/coil-diode/lesson.html?lesson=coilapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  239,
+                  240
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+              },
+              "order": 3
+            },
+            {
+              "id": "edu9-tee-u7-app4",
+              "title": "Diyot uygulamaları",
+              "pageStart": 243,
+              "pageEnd": 245,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/coil-diode/lesson.html?lesson=dioapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  243,
+                  244,
+                  245
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
+              },
+              "order": 4
             }
           ]
         },
@@ -4935,11 +5192,19 @@
             "order": 2,
             "title": "Kondansatör Devreleri",
             "page": 230
+          },
+          {
+            "order": 3,
+            "title": "Bobinli Devreler",
+            "page": 236
+          },
+          {
+            "order": 4,
+            "title": "Diyotlu Devreler",
+            "page": 241
           }
         ],
         "remainingSections": [
-          "Bobinli Devreler",
-          "Diyotlu Devreler",
           "Transistörlü Devreler",
           "Röleli Devreler",
           "Osiloskop ile Sinyal Ölçümleri",

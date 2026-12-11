@@ -1,0 +1,34 @@
+{
+  "base": "7faae381b4920be3b63b6b9bab14482b9cef3c6e",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      234,
+      246
+    ],
+    "producedPages": [
+      234,
+      245
+    ]
+  },
+  "counts": {
+    "topics": 7,
+    "applications": 3,
+    "sections": 40,
+    "cues": 30,
+    "questions": 30
+  },
+  "targeted": {
+    "initialMeshPack": 10,
+    "capSeries25nF": true,
+    "coilSeries20mH": true,
+    "zener6_9mA": true,
+    "runtimeSyntax": true,
+    "finalModelSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source images not inspected. Representative mesh, no actual manufacturer dimensions or native rendering. Reduced winding count visual. Ideal uncoupled coils, linear RL step, fixed voltage-drop diode approximation; no saturation, reverse leakage, breakdown dynamics or calibration. Diode fault model and LCR readings illustrative. No native, audio, student, storage acceptance or new ZIP. Q1–Q4 REVIEW."
+  ]
+}
