@@ -4183,6 +4183,238 @@
       "prerequisites": [
         "edu9-tee-7-4-1"
       ]
+    },
+    {
+      "id": "edu9-tee-7-5",
+      "title": "Transistörlü devreler",
+      "pageStart": 246,
+      "pageEnd": 246,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=trans",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          246
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Transistörlü Devreler",
+      "order": [
+        7,
+        5
+      ],
+      "prerequisites": [
+        "edu9-tee-7-4-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-5-1",
+      "title": "Transistörlerin yapısı ve çalışması",
+      "pageStart": 246,
+      "pageEnd": 246,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=structure",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          246
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Transistörlü Devreler",
+      "order": [
+        7,
+        5,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-5"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-5-2",
+      "title": "BJT transistör değerlerinin okunması",
+      "pageStart": 247,
+      "pageEnd": 247,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=rating",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          247
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Transistörlü Devreler",
+      "order": [
+        7,
+        5,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-5-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-5-3",
+      "title": "BJT transistörün uçlarının belirlenmesi ve sağlamlık kontrolü",
+      "pageStart": 247,
+      "pageEnd": 247,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=check",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          247
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Transistörlü Devreler",
+      "order": [
+        7,
+        5,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-7-5-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-6",
+      "title": "Röleli devreler",
+      "pageStart": 248,
+      "pageEnd": 248,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=relay",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          248
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Röleli Devreler",
+      "order": [
+        7,
+        6
+      ],
+      "prerequisites": [
+        "edu9-tee-7-5-3"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-7",
+      "title": "Osiloskop ile sinyal ölçümleri",
+      "pageStart": 251,
+      "pageEnd": 251,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=scope",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          251
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Osiloskop ile Sinyal Ölçümleri",
+      "order": [
+        7,
+        7
+      ],
+      "prerequisites": [
+        "edu9-tee-7-6"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-7-1",
+      "title": "Osiloskop ayar düğmeleri",
+      "pageStart": 251,
+      "pageEnd": 252,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=controls",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          251,
+          252
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Osiloskop ile Sinyal Ölçümleri",
+      "order": [
+        7,
+        7,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-7"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-7-2",
+      "title": "Osiloskopla sinyal ölçümleri",
+      "pageStart": 252,
+      "pageEnd": 254,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/trans-scope/lesson.html?lesson=signal",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          252,
+          253,
+          254
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Osiloskop ile Sinyal Ölçümleri",
+      "order": [
+        7,
+        7,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-7-1"
+      ]
     }
   ],
   "unitIndexes": {
@@ -5179,6 +5411,24 @@
                 "note": "ISBN 978-975-11-9107-6; pp234–246 text inspected; pp234–245 original teaching models; images not inspected."
               },
               "order": 4
+            },
+            {
+              "id": "edu9-tee-u7-app5",
+              "title": "Transistörlü röle devresi",
+              "pageStart": 249,
+              "pageEnd": 250,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/trans-scope/lesson.html?lesson=relayapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  249,
+                  250
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp246–260 text inspected; pp246–254 original teaching models. Source pictures not inspected."
+              },
+              "order": 5
             }
           ]
         },
@@ -5202,12 +5452,24 @@
             "order": 4,
             "title": "Diyotlu Devreler",
             "page": 241
+          },
+          {
+            "order": 5,
+            "title": "Transistörlü Devreler",
+            "page": 246
+          },
+          {
+            "order": 6,
+            "title": "Röleli Devreler",
+            "page": 248
+          },
+          {
+            "order": 7,
+            "title": "Osiloskop ile Sinyal Ölçümleri",
+            "page": 251
           }
         ],
         "remainingSections": [
-          "Transistörlü Devreler",
-          "Röleli Devreler",
-          "Osiloskop ile Sinyal Ölçümleri",
           "Doğrultma, Filtre ve Regüle Devreleri"
         ]
       },

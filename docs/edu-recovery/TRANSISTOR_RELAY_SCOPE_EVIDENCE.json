@@ -1,0 +1,32 @@
+{
+  "base": "1cd095f4ba4cfab02f6498c894c6bbf21c00c143",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      246,
+      260
+    ],
+    "producedPages": [
+      246,
+      254
+    ]
+  },
+  "counts": {
+    "topics": 8,
+    "applications": 1,
+    "sections": 36,
+    "cues": 27,
+    "questions": 27
+  },
+  "targeted": {
+    "meshPackSamples": 9,
+    "relayPullHoldRelease": true,
+    "scopeProbeMismatchAndRms": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Source diagrams not inspected. BJT fixed VBE/VCE and beta approximation, PNP mirrored sign, independent control supply; not transistor SPICE or actual amplifier transfer curve. FET conceptual only. Relay static illustrative thresholds, no magnetic/transient solution, welded contact represented numerically, not realistic deformation. Scope 2001 analytic plot points, not ADC or actual hardware bandwidth; ideal AC coupling; trigger approximate; 3D instrument illustrative, wave on separate SVG. No manufacturer CAD/pinout, native rendering, human voice/student/storage acceptance or full ZIP. Q1–Q4 REVIEW."
+  ]
+}
