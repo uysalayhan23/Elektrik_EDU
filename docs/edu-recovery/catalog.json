@@ -2737,6 +2737,274 @@
         "status": "PAGE_CONTENT_INSPECTED",
         "note": "ISBN 978-975-11-9107-6; pp113–123 text, p113 image inspected; original seven-load graph is not exact source circuit. Original text/images not republished."
       }
+    },
+    {
+      "id": "edu9-tee-5-2-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zayıf Akım Tesisatları",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        1
+      ],
+      "pageStart": 137,
+      "pageEnd": 137,
+      "prerequisites": [
+        "edu9-tee-5-1-4"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=weak",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          137
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zil Trafosu",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        1
+      ],
+      "pageStart": 137,
+      "pageEnd": 137,
+      "prerequisites": [
+        "edu9-tee-5-2-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=trafo",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          137
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Sigortalar",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "pageStart": 137,
+      "pageEnd": 137,
+      "prerequisites": [
+        "edu9-tee-5-2-2-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=fuse",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          137
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zil Butonu",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        3
+      ],
+      "pageStart": 137,
+      "pageEnd": 137,
+      "prerequisites": [
+        "edu9-tee-5-2-2-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=button",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          137
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektronik (Melodili) Ziller",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        4
+      ],
+      "pageStart": 138,
+      "pageEnd": 138,
+      "prerequisites": [
+        "edu9-tee-5-2-2-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=bell",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          138
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-5",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Kapı Otomatiği",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        5
+      ],
+      "pageStart": 138,
+      "pageEnd": 138,
+      "prerequisites": [
+        "edu9-tee-5-2-2-4"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=lock",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          138
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-2-6",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Diyafon Sistemi",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        2,
+        6
+      ],
+      "pageStart": 139,
+      "pageEnd": 139,
+      "prerequisites": [
+        "edu9-tee-5-2-2-5"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=intercom",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          139
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zil ve Diyafon Tesisatlarında Montaj Elemanları",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        3
+      ],
+      "pageStart": 139,
+      "pageEnd": 139,
+      "prerequisites": [
+        "edu9-tee-5-2-2-6"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=mount",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          139
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
+    },
+    {
+      "id": "edu9-tee-5-2-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Zil ve Diyafon Tesisatı Çizim Aşamaları",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Zil ve Diyafon Tesisat Devreleri",
+      "order": [
+        5,
+        2,
+        4
+      ],
+      "pageStart": 140,
+      "pageEnd": 141,
+      "prerequisites": [
+        "edu9-tee-5-2-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/bell/lesson.html?lesson=drawing",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          140,
+          141
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+      }
     }
   ],
   "unitIndexes": {
@@ -3239,6 +3507,68 @@
                 "status": "PAGE_TEXT_INSPECTED",
                 "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
               }
+            },
+            {
+              "order": 7,
+              "id": "edu9-tee-u5-app7",
+              "title": "Zayıf akım tesisat devre sembolleri çizimi",
+              "pageStart": 142,
+              "pageEnd": 143,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/bell/lesson.html?lesson=drawing",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  142,
+                  143
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+              }
+            },
+            {
+              "order": 8,
+              "id": "edu9-tee-u5-app8",
+              "title": "Zil ve Kapı Otomatiği Tesisatları",
+              "pageStart": 144,
+              "pageEnd": 147,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/bell/lesson.html?lesson=basic",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  144,
+                  145,
+                  146,
+                  147
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+              }
+            },
+            {
+              "order": 9,
+              "id": "edu9-tee-u5-app9",
+              "title": "Aşağıdan Çağırmalı Zil ve Kapı Otomatiği Tesisatları",
+              "pageStart": 148,
+              "pageEnd": 155,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/bell/lesson.html?lesson=building",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  148,
+                  149,
+                  150,
+                  151,
+                  152,
+                  153,
+                  154,
+                  155
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp137–155 text and pp142,144,145,148,150,152 diagrams inspected; functional interpretation, not exact source drawing."
+              }
             }
           ]
         },
@@ -3251,7 +3581,7 @@
           {
             "order": 2,
             "title": "Zil ve Diyafon Tesisat Devreleri",
-            "page": null
+            "page": 137
           },
           {
             "order": 3,

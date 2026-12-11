@@ -1,0 +1,39 @@
+{
+  "base": "2955928dec1c07b156b17903ce20d080ec4d6b21",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "isbn": "978-975-11-9107-6",
+    "textPages": [
+      137,
+      155
+    ],
+    "imagePages": [
+      142,
+      144,
+      145,
+      148,
+      150,
+      152
+    ]
+  },
+  "counts": {
+    "topics": 9,
+    "standaloneApplications": 2,
+    "integratedApplication": 1,
+    "sections": 44,
+    "cues": 33,
+    "questions": 33
+  },
+  "targeted": {
+    "initialMeshAndPackSamples": 18,
+    "commonReturnOpen": true,
+    "apartment3Addressing": true,
+    "twoParallelLoads12VCurrentA": 1,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true,
+    "finalModelSyntax": true
+  },
+  "limitations": [
+    "Actual native browser, render, audio, real students and persistence NOT_RUN. Ideal 24 ohm independent load branch model with OR button controls, not general nodal solver, transformer electrical dynamics, actual protection curve or real door access. Diagram functional and simplified; route representation not complete conductor-count documentation. 5.7 linked to conceptual drawing lesson, independent symbol drawing and full IEC acceptance open. 3D models representative, no manufacturer CAD or physical dimensions; coil turns and pipe construction illustrative. Initial mesh checks preceded duplicate lamination removal; final model syntax only. First runtime blob write invalid argument, corrected on second call; prior product sources unchanged. No new full ZIP. Q1–Q4 REVIEW."
+  ]
+}
