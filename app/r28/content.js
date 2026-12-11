@@ -18,7 +18,7 @@ window.EDU_R28={
     ],
     [
       "Birlikte hesaplayalım",
-      "p=1,5 mm, hedef 6 mm olduğunda n=6/1,5=4 tur, açı 1440 derecedir. Yarım tur 0,75 mm ilerleme verir. Ters yönde aynı miktar geri gider. Gerçekte boşluk, elastik şekil değiştirme ve sürtünme bulunur."
+      "p=1,5 mm, hedef 6 mm olduğunda n=6/1,5=4 tur, açı 1440 derecedir. Yarım tur 0,75 mm ilerleme verir. Ters yönde aynı miktar geri gider. Gerçekte boşluk, elastik şekil değiştirme ve sürtünme bulunur. Aynı 6 mm hedefte p=1 mm için 6 tur, p=2 mm için 3 tur gerekir. Diğer koşulları sabit tutarsak adım iki katına çıktığında ideal tur sayısı yarıya iner. Çalışma defterinde iki ayrı kaydı seçerek bu ilişkiyi kendi deneyinle inceleyebilirsin. Bu oran dayanım veya tork oranı değildir."
     ],
     [
       "Altı hazırlık kuralı",
@@ -64,11 +64,11 @@ window.EDU_R28={
     ],
     [
       "Adım",
-      "Adım bir uzunluktur. Bir buçuk milimetrelik tek başlangıçlı ideal vida bir turda bir buçuk milimetre ilerler."
+      "Adım, iki komşu eşdeğer diş noktasının eksen boyunca uzaklığıdır. Tek başlangıçlı ideal vidada bir turda bir adım ilerleriz. Aynı hedefi seçip sadece adımı değiştirirsek dönüş sayısının nasıl değiştiğini görebiliriz. Örneğin bir buçuk milimetre adımla altı milimetre için dört tur gerekir. Önce kendi tahminini yap, sonra hazırlık kontrollerini değerlendirerek deneyini kaydet."
     ],
     [
       "Tahmin",
-      "Altı milimetre ilerlemek için kaç tur gerekir? Bölme işlemini yap ve deneyle karşılaştır."
+      "İki kayıt aynı bağlantı ailesi, baş ve hedefe aitse adımın etkisini karşılaştırabiliriz. Altı milimetre için bir milimetre adımda altı tur, iki milimetre adımda üç tur gerekir. Hedefi adıma böldük. Daha az tur, daha az tork ya da daha sağlam bağlantı demek değildir. Kendi kayıtlarındaki farkı açıkla; gerçek vida seçimi için üretici ve malzeme koşullarını ayrıca değerlendir."
     ],
     [
       "Merkez",

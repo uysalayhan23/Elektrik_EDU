@@ -1,0 +1,14 @@
+{
+  "base": "66ac09776b30fac956731032429031b73dc477fa",
+  "scope": "Product development: controlled experiment comparison, prediction-observation feedback, teacher cue integration, opt-in side-by-side actual model reconstruction from completed records at common camera/scale. No model or PBR shader changes.",
+  "checks": {
+    "syntax": "PASS",
+    "pureComparison": "PASS",
+    "controlledVariables": true,
+    "teacherCueCount": 13,
+    "questionCount": 16
+  },
+  "limitations": [
+    "V8 source/model calculation checks only; actual native DOM, comparison WebGL, persistence, audio and real visual acceptance NOT_RUN. Prediction remains session-only; no notebook schema change. Prior baseline tests not repeated. No new physical ZIP or Actions. General photorealism not claimed; existing material/lighting unchanged."
+  ]
+}
