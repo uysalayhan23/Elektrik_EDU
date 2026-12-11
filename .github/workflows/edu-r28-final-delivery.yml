@@ -1,4 +1,5 @@
 name: EDU R28 final distribution and extended native acceptance
+# Corrected raw Git blob packaging after confirmed CRLF conversion in first run.
 on:
   push:
     branches: [main]

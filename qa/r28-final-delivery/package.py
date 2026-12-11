@@ -14,7 +14,15 @@ for entry in git('ls-tree','-rz',base).split(b'\0'):
  expected[name.decode('utf-8')]=sha
 assert len(expected)==300
 zpath=out/'Elektrik-EDU-R28-139d1a9-Tam-Urun.zip'
-git('archive','--format=zip','--output='+str(zpath),base)
+# Raw Git objects avoid Windows checkout/archive EOL transformations.
+with zipfile.ZipFile(zpath,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+ for name,sha in sorted(expected.items()):
+  b=git('cat-file','blob',sha)
+  assert hashlib.sha1(('blob %d\0'%len(b)).encode()+b).hexdigest()==sha,name
+  info=zipfile.ZipInfo(name,date_time=(2026,12,11,0,0,0))
+  info.compress_type=zipfile.ZIP_DEFLATED
+  info.external_attr=0o100644<<16
+  z.writestr(info,b)
 target=pathlib.Path(os.environ['RUNNER_TEMP'])/'Elektrik EDU R28'
 target.mkdir()
 manifest=[]
