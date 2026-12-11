@@ -1,0 +1,80 @@
+{
+  "base": "706cf0137a5f456a8d4e2104767dc3131205101e",
+  "scope": "R28 industrial material/studio illumination upgrade: only fragment shader changed; prior GGX direct term kept with adjusted light energies; three roughness-broadened and attenuated analytic elliptical reflection lobes, hemisphere diffuse irradiance, roughness-aware Fresnel response. No geometry or packed vertex changes, no new texture assets or dependency.",
+  "previousPBR": "493bd1e999a6039a4dfd98daf9c296cae06a2267",
+  "newPBR": "a865ff42b58df1e5a9c8455eefc541611a04654e",
+  "fragmentSHA256": "2d8081955253eac9cc9e949a5ae29ab3d0efc42ad642097001dc392e31ed8559",
+  "physicalSourceIdentity": "Exact prior product ZIP PBR/model/reference/drive/CGI source Git blob identities; new physical PBR matches remote blob exactly; vertex, pack, material mapping and renderer lifecycle unchanged.",
+  "environment": "EGL 1.5, Mesa llvmpipe LLVM 19.1.7, OpenGL ES 3.2 Mesa 25.0.7-2; 1000x600 pbuffer, not browser WebGL or hardware GPU.",
+  "pairs": [
+    {
+      "name": "main",
+      "vertices": 90504,
+      "packedSHA256": "63a0506f07f75134c29166227b39b2fb918afb5faaa2d6f3ea0976bd0a903209",
+      "foreground": 36417,
+      "changed": 36363,
+      "maskEqual": true,
+      "oldMeanRGB": [
+        84.9049,
+        92.4206,
+        96.4495
+      ],
+      "newMeanRGB": [
+        100.6667,
+        110.2612,
+        116.5371
+      ],
+      "oldPNG": "65b848f846ba271df51b0f7cf3fdbb13b359f09bf05dc2f3b11d0279d7d3677d",
+      "newPNG": "0e1ba0f65ce53b9a3de63627e32f44c11c34314f9380652d1ff247d58e44007c"
+    },
+    {
+      "name": "nut",
+      "vertices": 93120,
+      "packedSHA256": "455d1fe8ae74384d868a1f0a7104ea73421c81e1ee9d98283cf21380267bbd05",
+      "foreground": 90496,
+      "changed": 90496,
+      "maskEqual": true,
+      "oldMeanRGB": [
+        75.2745,
+        76.5302,
+        78.4728
+      ],
+      "newMeanRGB": [
+        104.8041,
+        110.2882,
+        115.9471
+      ],
+      "oldPNG": "68f57bcf3302d9d151b7d78ca03bc4ff4c23da3359c23fe2bb7546eb7ff4a88d",
+      "newPNG": "ba9a41cc6a5517291088a640e23c000b8a75ec32aa49d94f0de96a5517534ebc"
+    },
+    {
+      "name": "bolt",
+      "vertices": 247680,
+      "packedSHA256": "757c37370179a6eade2d3826187caa264f2e918714508d2b6278e440f7c4a841",
+      "foreground": 30459,
+      "changed": 30459,
+      "maskEqual": true,
+      "oldMeanRGB": [
+        81.9471,
+        84.7541,
+        87.6968
+      ],
+      "newMeanRGB": [
+        104.7354,
+        110.7096,
+        116.8781
+      ],
+      "oldPNG": "88e123b25df5851aaf98bcc28d5402e121814526641c46ce7fc9c3de24e2b6cc",
+      "newPNG": "226392c182b4c54076fea13d4b4aa3f3cb61ad133ad50d324cf233791a4cee1d"
+    }
+  ],
+  "newDraws": 6,
+  "glErrors": 0,
+  "changedPixels": 157318,
+  "maskEqualPairs": 3,
+  "visualReview": "Metal broad highlights and internal thread brightness visibly improved in selected scenes. Remaining flat/faceted representative meshes, no measured surface data. RGB is descriptive, not photorealism score.",
+  "limitations": [
+    "Analytic approximate environment, not measured HDR/IBL integration, area-light integration, ray tracing, microtexture or occlusion. No claim of material parameter measurement or general photorealism.",
+    "Native WebGL/Windows on new candidate, comparison scene, drive scene, other materials, continuous animation, hardware GPU, performance and actual Turkish listening NOT_RUN. Prior 10/10 and endurance belong to older product; no test loop. Historical 46710 retained separately. Q1-Q4 REVIEW."
+  ]
+}

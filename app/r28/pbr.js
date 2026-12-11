@@ -5,7 +5,41 @@
  function material(c){if(c[0]>.55&&c[1]<.48&&c[2]<.35)return [0,.72];if(c[0]<.2&&c[1]<.35&&c[2]<.4)return [0,.62];if(c[2]-c[0]>.12)return [.72,.48];return [1,c[0]<.45?.45:.30]}
  function pack(a){if(a.length%18||a.normals?.length!==a.length/2||a.material&&a.material.length!==a.length/3)throw Error("mesh layout");const o=new Float32Array(a.length/6*11);for(let i=0,j=0;i<a.length;i+=6,j+=11){o.set(a.slice(i,i+6),j);o.set(a.normals.slice(i/2,i/2+3),j+6);o.set(a.material?a.material.slice(i/3,i/3+2):material(a.slice(i+3,i+6)),j+9)}return o}
  const vertex=`attribute vec3 pos,col,normal;attribute vec2 mr;uniform vec3 axisR,axisU;uniform mediump vec3 axisB;uniform float distance,aspect,target;uniform mediump float ortho;varying mediump vec3 nrm,base,eye;varying mediump vec2 material;void main(){vec3 p=pos-vec3(0.,target,0.);float z=distance-dot(p,axisB);float w=mix(z,distance,ortho);float ndc=(2.*z-.4-100.)/99.6;float pz=(100.4*z-80.)/99.6;gl_Position=vec4(1.85*dot(p,axisR)/aspect,1.85*dot(p,axisU),mix(pz,ndc*w,ortho),w);nrm=normal;base=col;material=mr;eye=axisB*distance-p;}`;
- const fragment=`precision mediump float;varying mediump vec3 nrm,base,eye;varying mediump vec2 material;uniform float illumination;uniform mediump float ortho;uniform mediump vec3 axisB;const float PI=3.14159265;vec3 light(vec3 N,vec3 V,vec3 L,vec3 albedo,vec3 F0,float metal,float rough,vec3 energy){vec3 H=normalize(V+L);float nl=max(dot(N,L),0.),nv=max(dot(N,V),.001),nh=max(dot(N,H),0.),vh=max(dot(V,H),0.);float a=rough*rough,a2=a*a,d=nh*nh*(a2-1.)+1.;float D=a2/max(PI*d*d,.0001);float k=(rough+1.)*(rough+1.)/8.;float G=(nv/(nv*(1.-k)+k))*(nl/(nl*(1.-k)+k));vec3 F=F0+(1.-F0)*pow(1.-vh,5.);vec3 spec=D*G*F/max(4.*nv*nl,.001);vec3 diffuse=(1.-F)*(1.-metal)*albedo/PI;return (diffuse+spec)*energy*nl;}void main(){vec3 N=normalize(nrm),V=normalize(mix(eye,axisB,ortho));float metal=clamp(material.x,0.,1.),rough=clamp(material.y,.08,1.);vec3 albedo=pow(clamp(base,0.,1.),vec3(2.2)),F0=mix(vec3(.04),albedo,metal);vec3 lit=light(N,V,normalize(vec3(.45,1.,.65)),albedo,F0,metal,rough,vec3(3.2,3.,2.8))+light(N,V,normalize(vec3(-.8,.5,.2)),albedo,F0,metal,rough,vec3(1.2,1.4,1.7))+light(N,V,normalize(vec3(.15,.65,-1.)),albedo,F0,metal,rough,vec3(2.1));vec3 R=reflect(-V,N);float studio=pow(max(dot(R,normalize(vec3(.6,.8,.4))),0.),mix(26.,3.,rough));lit=(lit+albedo*(1.-metal)*.17+F0*(.10+.35*studio))*illumination;lit=lit/(lit+vec3(1.));gl_FragColor=vec4(pow(max(lit,vec3(0.)),vec3(1./2.2)),1.);}`;
+ const fragment=`precision mediump float;
+varying mediump vec3 nrm,base,eye;
+varying mediump vec2 material;
+uniform float illumination;
+uniform mediump float ortho;
+uniform mediump vec3 axisB;
+const float PI=3.14159265;
+vec3 light(vec3 N,vec3 V,vec3 L,vec3 albedo,vec3 F0,float metal,float rough,vec3 energy){vec3 H=normalize(V+L);float nl=max(dot(N,L),0.),nv=max(dot(N,V),.001),nh=max(dot(N,H),0.),vh=max(dot(V,H),0.);float a=rough*rough,a2=a*a,d=nh*nh*(a2-1.)+1.;float D=a2/max(PI*d*d,.0001);float k=(rough+1.)*(rough+1.)/8.;float G=(nv/(nv*(1.-k)+k))*(nl/(nl*(1.-k)+k));vec3 F=F0+(1.-F0)*pow(1.-vh,5.);vec3 spec=D*G*F/max(4.*nv*nl,.001);vec3 diffuse=(1.-F)*(1.-metal)*albedo/PI;return (diffuse+spec)*energy*nl;}
+// Analytic elliptical studio reflection lobes: roughness broadens and attenuates them.
+// Not a measured HDR environment, ray tracing or surface occlusion.
+float panel(vec3 R,vec3 L,vec3 U,float sx,float sy,float rough){
+ vec3 X=normalize(cross(U,L)),Y=cross(L,X);float z=max(dot(R,L),0.);
+ vec2 w=vec2(sx,sy),b=sqrt(w*w+vec2(.36*rough*rough));
+ vec2 q=vec2(dot(R,X),dot(R,Y))/b;
+ return exp(-2.*dot(q,q))*smoothstep(0.,.55,z)*(w.x*w.y)/(b.x*b.y);
+}
+vec3 studio(vec3 R,float rough){
+ vec3 sky=mix(vec3(.095,.105,.12),vec3(.48,.52,.56),smoothstep(-.75,.85,R.y));
+ float key=panel(R,normalize(vec3(.55,.85,.55)),vec3(0.,1.,0.),.32,.76,rough);
+ float strip=panel(R,normalize(vec3(-.85,.20,.38)),vec3(0.,1.,0.),.17,.81,rough);
+ float rim=panel(R,normalize(vec3(.25,.60,-1.)),vec3(0.,1.,0.),.48,.28,rough);
+ return sky+key*vec3(1.55,1.46,1.32)+strip*vec3(.88,1.02,1.18)+rim*vec3(1.05,1.12,1.20);
+}
+void main(){
+ vec3 N=normalize(nrm),V=normalize(mix(eye,axisB,ortho));
+ float metal=clamp(material.x,0.,1.),rough=clamp(material.y,.08,1.);
+ vec3 albedo=pow(clamp(base,0.,1.),vec3(2.2)),F0=mix(vec3(.04),albedo,metal);
+ vec3 lit=light(N,V,normalize(vec3(.45,1.,.65)),albedo,F0,metal,rough,vec3(2.25,2.12,1.98))+light(N,V,normalize(vec3(-.8,.5,.2)),albedo,F0,metal,rough,vec3(.85,.98,1.12))+light(N,V,normalize(vec3(.15,.65,-1.)),albedo,F0,metal,rough,vec3(1.45));
+ float nv=clamp(dot(N,V),0.,1.);vec3 F=F0+(max(vec3(1.-rough),F0)-F0)*pow(1.-nv,5.);
+ vec3 irradiance=mix(vec3(.19,.21,.23),vec3(.52,.55,.58),N.y*.5+.5);
+ vec3 env=studio(reflect(-V,N),rough);
+ lit=(lit+F*env+(1.-F)*(1.-metal)*albedo*irradiance)*illumination;
+ lit=lit/(lit+vec3(1.));gl_FragColor=vec4(pow(max(lit,vec3(0.)),vec3(1./2.2)),1.);
+}
+`;
  // All three R28 scenes use this local renderer; no shared CGI module changes.
  function create(canvas,status,geometry,config,onFrame){const gl=canvas.getContext('webgl',{alpha:false,antialias:true,depth:true});if(!gl){status("WebGL erişilemiyor; metin ve ölçüler kullanılabilir.");return null}
  let vs=null,fs=null,p=null,b=null,us=null,attrs=null,key=null,count=0,closed=false,ready=false,latest=null,drawFailed=false;
