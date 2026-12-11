@@ -2379,6 +2379,246 @@
         "status": "PAGE_CONTENT_INSPECTED",
         "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
       }
+    },
+    {
+      "id": "edu9-tee-4-3",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Voltmetreyle Gerilim Ölçümleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Voltmetreyle Gerilim Ölçümleri",
+      "order": [
+        4,
+        3
+      ],
+      "pageStart": 92,
+      "pageEnd": 95,
+      "prerequisites": [
+        "edu9-tee-4-2-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=volt",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          92,
+          93,
+          94,
+          95
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-4",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Ampermetreyle Akım Ölçümleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Ampermetreyle Akım Ölçümleri",
+      "order": [
+        4,
+        4
+      ],
+      "pageStart": 96,
+      "pageEnd": 96,
+      "prerequisites": [
+        "edu9-tee-4-3"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=amp",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          96
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-4-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Akım Birim Dönüşümleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Ampermetreyle Akım Ölçümleri",
+      "order": [
+        4,
+        4,
+        1
+      ],
+      "pageStart": 96,
+      "pageEnd": 96,
+      "prerequisites": [
+        "edu9-tee-4-4"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=units",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          96
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-4-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Pens Ampermetreyle Akım Ölçümü",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Ampermetreyle Akım Ölçümleri",
+      "order": [
+        4,
+        4,
+        2
+      ],
+      "pageStart": 97,
+      "pageEnd": 97,
+      "prerequisites": [
+        "edu9-tee-4-4-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=clamp",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          97
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-5",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Frekansmetreyle Frekans Ölçümü",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Frekansmetreyle Frekans Ölçümü",
+      "order": [
+        4,
+        5
+      ],
+      "pageStart": 101,
+      "pageEnd": 103,
+      "prerequisites": [
+        "edu9-tee-4-4-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=freq",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          101,
+          102,
+          103
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-6-1",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Wattmetreyle Güç Ölçme",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Wattmetre ve Kosinüsfimetreyle Güç ve Güç Katsayısı Ölçümleri",
+      "order": [
+        4,
+        6,
+        1
+      ],
+      "pageStart": 104,
+      "pageEnd": 105,
+      "prerequisites": [
+        "edu9-tee-4-5"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=watt",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          104,
+          105
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-6-2",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Kosinüsfimetreyle Güç Katsayısı Ölçme",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Wattmetre ve Kosinüsfimetreyle Güç ve Güç Katsayısı Ölçümleri",
+      "order": [
+        4,
+        6,
+        2
+      ],
+      "pageStart": 105,
+      "pageEnd": 108,
+      "prerequisites": [
+        "edu9-tee-4-6-1"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=cos",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          105,
+          106,
+          107,
+          108
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
+    },
+    {
+      "id": "edu9-tee-4-7",
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "title": "Elektrik Sayacıyla Enerji Ölçümleri",
+      "unitTitle": "Elektriksel Ölçme Uygulamaları",
+      "sectionTitle": "Elektrik Sayacıyla Enerji Ölçümleri",
+      "order": [
+        4,
+        7
+      ],
+      "pageStart": 109,
+      "pageEnd": 112,
+      "prerequisites": [
+        "edu9-tee-4-6-2"
+      ],
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/measurement/lesson.html?lesson=energy",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          109,
+          110,
+          111,
+          112
+        ],
+        "status": "PAGE_CONTENT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+      }
     }
   ],
   "unitIndexes": {
@@ -2605,8 +2845,106 @@
                 "status": "PAGE_CONTENT_INSPECTED",
                 "note": "Library edition ISBN 978-975-11-9107-6; source text inspected; diagrams pp72,74,76,87 inspected; original wording/images not republished; physical hash not repeated."
               }
+            },
+            {
+              "order": 2,
+              "id": "edu9-tee-u4-app2",
+              "title": "Gerilim ölçme uygulaması",
+              "pageStart": 93,
+              "pageEnd": 95,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/measurement/lesson.html?lesson=volt",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  93,
+                  94,
+                  95
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+              }
+            },
+            {
+              "order": 3,
+              "id": "edu9-tee-u4-app3",
+              "title": "Akım ölçme uygulaması",
+              "pageStart": 98,
+              "pageEnd": 100,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/measurement/lesson.html?lesson=amp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  98,
+                  99,
+                  100
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+              }
+            },
+            {
+              "order": 4,
+              "id": "edu9-tee-u4-app4",
+              "title": "Frekans ölçme uygulaması",
+              "pageStart": 102,
+              "pageEnd": 103,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/measurement/lesson.html?lesson=freq",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  102,
+                  103
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+              }
+            },
+            {
+              "order": 5,
+              "id": "edu9-tee-u4-app5",
+              "title": "Güç ve güç katsayısı uygulaması",
+              "pageStart": 106,
+              "pageEnd": 108,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/measurement/lesson.html?lesson=cos",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  106,
+                  107,
+                  108
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+              }
+            },
+            {
+              "order": 6,
+              "id": "edu9-tee-u4-app6",
+              "title": "Elektrik sayacıyla enerji ölçme uygulaması",
+              "pageStart": 111,
+              "pageEnd": 112,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/measurement/lesson.html?lesson=energy",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  111,
+                  112
+                ],
+                "status": "PAGE_CONTENT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp92–113 text and pp93/98/102/106/111 source diagrams inspected. Original text/images not republished; physical hash not repeated."
+              }
             }
-          ]
+          ],
+          "assessmentIndex": {
+            "pageStart": 113,
+            "pageEnd": 113,
+            "status": "TEXT_HEADING_INDEXED"
+          }
         },
         "sections": [
           {

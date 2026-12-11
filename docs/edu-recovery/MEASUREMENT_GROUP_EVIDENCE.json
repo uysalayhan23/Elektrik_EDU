@@ -1,0 +1,61 @@
+{
+  "base": "c4a6b0221b9c5aca16d586ddad6d6048ece896a1",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      92,
+      113
+    ],
+    "images": [
+      93,
+      98,
+      102,
+      106,
+      111
+    ],
+    "corrections": [
+      "s101: 20 MHz=20,000,000 Hz; 0.025 GHz=25,000 kHz",
+      "power factor is P/S, not efficiency"
+    ],
+    "noOriginalReproduction": true
+  },
+  "counts": {
+    "topics": 8,
+    "integratedApplications": 5,
+    "sections": 32,
+    "cues": 24,
+    "questions": 32
+  },
+  "targeted": {
+    "V8ActualMeshAndPBRPack": "PASS",
+    "vertices": {
+      "volt": 14904,
+      "amp": 22812,
+      "units": 22812,
+      "clamp": 21816,
+      "freq": 14904,
+      "watt": 17952,
+      "cos": 17952,
+      "energy": 17952
+    },
+    "arithmetic": {
+      "voltLoadOpen": 12,
+      "ampTwoBranches": 1,
+      "clampCancellation": 0,
+      "invalidCTDC": null,
+      "frequencyLoadOpen": 50,
+      "frequencyNoSignal": null,
+      "pf": 0.8,
+      "capacitiveQ": -5.76,
+      "energyTenMinKWh": 0.001,
+      "wrongConnectionBlocked": true
+    },
+    "runtimeSyntax": "PASS",
+    "dashboardSyntax": "PASS"
+  },
+  "limitations": [
+    "First large connector operation returned UNKNOWN; recreated smaller source blobs and delivered via controlled commit, no claim of success for failed operation.",
+    "Native WebGL/Windows, actual rendered images, audio, human student, storage/download NOT_RUN. Conceptual instrument geometry and connection channels, no manufacturer CAD or actual device terminals. Clamp inspection geometry separate from connected network, not a physical wiring replica. No current safety approval. Five applications integrated into eight related lessons; not thirteen independent completed lessons. Unit4 assessment p113 not produced. No physical candidate ZIP. Q1–Q4 REVIEW."
+  ]
+}
