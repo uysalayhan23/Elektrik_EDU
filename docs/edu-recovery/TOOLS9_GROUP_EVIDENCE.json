@@ -1,0 +1,51 @@
+{
+  "base": "127417e59a46267290a29f8386415be9b7552417",
+  "source": {
+    "book": "book-b55537962563",
+    "isbn": "978-625-5498-80-9",
+    "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+    "read": [
+      19,
+      26
+    ],
+    "produced": [
+      19,
+      25
+    ],
+    "rights": "RESTRICTIVE_NOTICE"
+  },
+  "counts": {
+    "topics": 8,
+    "subExercises": 2,
+    "sections": 40,
+    "cues": 30,
+    "questions": 30
+  },
+  "targeted": {
+    "all": 0,
+    "protectedCount": 2,
+    "crumbs": 0,
+    "scaled": 12,
+    "reverse": 150,
+    "invalid": null,
+    "diff": 15,
+    "sum": 75,
+    "mesh": 60,
+    "curveEndpoints": [
+      [
+        0,
+        0
+      ],
+      [
+        120,
+        0
+      ]
+    ],
+    "length": 80,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "T and pistole are original subdivisions of 1.3.1.2. Source page 22 grouping exercise addressed conceptually; not duplicated. Erasing is discrete line mask, not physical material simulation; protractor and rulers are uncalibrated screen examples. 3D tools illustrative, not manufacturer CAD. T-line model applies current tilt to all drawn lines, not independent stored angle. Native/render/listening/student/storage NOT_RUN; Q1–Q4 REVIEW. PDF/cover not published."
+  ]
+}
