@@ -1,0 +1,45 @@
+{
+  "base": "7d9bceef2903f14cdbdad697fbf106ce68ad7f06",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      267,
+      280
+    ],
+    "producedPages": [
+      267,
+      273,
+      276,
+      280
+    ],
+    "imageStatus": "UNAVAILABLE"
+  },
+  "counts": {
+    "topics": 5,
+    "applications": 2,
+    "assessment": 1,
+    "sections": 32,
+    "cues": 24,
+    "questions": 28,
+    "treeNodes": 7
+  },
+  "targeted": {
+    "series": 11.299999999999583,
+    "positive": 5,
+    "negative": -5,
+    "adjust": 6.458333333333479,
+    "limited": 5.058090725514537,
+    "off": 0,
+    "sequence": 6,
+    "wrong": false,
+    "remove": 3,
+    "blocked": false,
+    "tree": 7,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "C/D labels functional not verified against images. Fixed regulator model uses 12 V Zener, 1 kΩ reference, 10 kΩ load, beta 60 approximation; IC headroom 2 V, adjust pin current omitted. No physical pinout, thermal, minimum load or source impedance validation. Review tree is original, not source diagram. Solder geometry illustrative; sequence and continuity scenarios are not thermal or metallurgical simulation. Native/render/voice/student/storage NOT_RUN; Q1–Q4 REVIEW. No full ZIP."
+  ]
+}
