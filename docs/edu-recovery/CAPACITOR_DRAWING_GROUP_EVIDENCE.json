@@ -1,0 +1,40 @@
+{
+  "base": "1ad5cddebf13325f6592ddf2f61c86ffb57bbef8",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      222,
+      233
+    ],
+    "producedPages": [
+      222,
+      233
+    ],
+    "images": "not inspected"
+  },
+  "counts": {
+    "topics": 6,
+    "applications": 1,
+    "assessment": 1,
+    "sections": 32,
+    "cues": 24,
+    "questions": 30,
+    "treePrompts": 7
+  },
+  "targeted": {
+    "initialMeshPack": 8,
+    "series68_75uF": true,
+    "seriesVoltageSum": true,
+    "energyBalance": true,
+    "parallel320uF": true,
+    "measurementGate": true,
+    "reversePolarityGate": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true,
+    "finalModelSyntax": true
+  },
+  "limits": [
+    "Original assessment and decision tree, not exact source tree/grid. RC three-edge target and separate symbol grid, not a complete free circuit editor, not the three original source circuits. Q is a designation, not a transistor symbol. Capacitor bodies and foil layers are schematic 3D geometry, not verified manufacturer CAD or photorealistic render; film shell removed in cut state after initial mesh pack, syntax checked only. Ideal electrostatic and equivalent capacitance calculation, not transient, ESR or actual physical measurement. Nominal compatibility checks are illustrative only. Native/render/audio/student/storage NOT_RUN. Q1–Q4 REVIEW. No new full ZIP."
+  ]
+}

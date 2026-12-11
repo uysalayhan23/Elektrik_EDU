@@ -3806,6 +3806,181 @@
       "prerequisites": [
         "edu9-tee-6-6-2"
       ]
+    },
+    {
+      "id": "edu9-tee-7-1",
+      "title": "Elektronik Devre Çizimleri",
+      "pageStart": 226,
+      "pageEnd": 227,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=drawing",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          226,
+          227
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Elektronik Devre Çizimleri",
+      "order": [
+        7,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-6-6-3"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-2",
+      "title": "Kondansatör Devreleri",
+      "pageStart": 230,
+      "pageEnd": 231,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=cap",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          230,
+          231
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Kondansatör Devreleri",
+      "order": [
+        7,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-2-1",
+      "title": "Kondansatör Çeşitleri",
+      "pageStart": 231,
+      "pageEnd": 232,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=types",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          231,
+          232
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Kondansatör Devreleri",
+      "order": [
+        7,
+        2,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-7-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-2-2",
+      "title": "Kondansatör Değerlerinin Okunması",
+      "pageStart": 232,
+      "pageEnd": 232,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=codes",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          232
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Kondansatör Devreleri",
+      "order": [
+        7,
+        2,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-7-2-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-2-3",
+      "title": "Kondansatör Bağlantıları",
+      "pageStart": 233,
+      "pageEnd": 233,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=connections",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          233
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Kondansatör Devreleri",
+      "order": [
+        7,
+        2,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-7-2-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-7-2-4",
+      "title": "Kondansatör Kapasite Değerinin Ölçülmesi",
+      "pageStart": 233,
+      "pageEnd": 233,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/capacitors/lesson.html?lesson=measure",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          233
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devre Uygulamaları",
+      "sectionTitle": "Kondansatör Devreleri",
+      "order": [
+        7,
+        2,
+        4
+      ],
+      "prerequisites": [
+        "edu9-tee-7-2-3"
+      ]
     }
   ],
   "unitIndexes": {
@@ -4702,12 +4877,74 @@
             "page": 212
           }
         ],
-        "remainingSections": []
+        "remainingSections": [],
+        "assessment": {
+          "id": "edu9-tee-u6-assessment",
+          "title": "Elektronik devrelerde temel ölçümler — değerlendirme",
+          "pageStart": 222,
+          "pageEnd": 223,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/capacitors/lesson.html?lesson=review",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              222,
+              223
+            ],
+            "status": "PAGE_TEXT_INSPECTED",
+            "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+          }
+        }
       },
       {
         "order": 7,
         "title": "Elektronik Devre Uygulamaları",
-        "page": 224
+        "page": 224,
+        "introduction": {
+          "pageStart": 224,
+          "pageEnd": 226,
+          "sourceStatus": "PAGE_TEXT_INSPECTED",
+          "applications": [
+            {
+              "id": "edu9-tee-u7-app1",
+              "title": "Elektronik devre çizimi — uygulama",
+              "pageStart": 228,
+              "pageEnd": 229,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/capacitors/lesson.html?lesson=drawapp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  228,
+                  229
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp222–233 text inspected. Original educational material; source pictures not inspected or reproduced."
+              },
+              "order": 1
+            }
+          ]
+        },
+        "sections": [
+          {
+            "order": 1,
+            "title": "Elektronik Devre Çizimleri",
+            "page": 226
+          },
+          {
+            "order": 2,
+            "title": "Kondansatör Devreleri",
+            "page": 230
+          }
+        ],
+        "remainingSections": [
+          "Bobinli Devreler",
+          "Diyotlu Devreler",
+          "Transistörlü Devreler",
+          "Röleli Devreler",
+          "Osiloskop ile Sinyal Ölçümleri",
+          "Doğrultma, Filtre ve Regüle Devreleri"
+        ]
       },
       {
         "order": 8,
