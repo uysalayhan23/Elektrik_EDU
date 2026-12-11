@@ -1,0 +1,30 @@
+{
+  "base": "687e5262e458faf7b6e444cd5efd83d91f96bd03",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "pages": [
+      123,
+      136
+    ],
+    "textInspected": true,
+    "sourceImagesNotReconstructed": true
+  },
+  "counts": {
+    "applications": 5,
+    "variants": 16,
+    "sections": 20,
+    "cues": 10,
+    "questions": 20
+  },
+  "targeted": {
+    "geometryAndPackVariants": 16,
+    "nominalAndOpenPathChecks": true,
+    "lampMotionAndShortGate": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limitations": [
+    "Original conceptual path diagrams and 3D representations, not manufacturer CAD or exact wiring/pinouts. Extension and connector exercises deenergized functional continuity only; lamp ideal 12 V 24 ohm model, not real LED/sensor timing. Cross and short paths modeled as conceptual connectivity, no insulation test. Source physical images, actual browser/render/audio/student/storage and physical ZIP not accepted. Q1-Q4 REVIEW. Prior tests not repeated."
+  ]
+}

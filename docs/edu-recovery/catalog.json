@@ -3145,6 +3145,100 @@
                 "status": "PAGE_CONTENT_INSPECTED",
                 "note": "ISBN 978-975-11-9107-6; pp113–123 text, p113 image inspected; original seven-load graph is not exact source circuit. Original text/images not republished."
               }
+            },
+            {
+              "order": 2,
+              "id": "edu9-tee-u5-app2",
+              "title": "Çeşitli iletken ekleri",
+              "pageStart": 123,
+              "pageEnd": 125,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/install-apps/lesson.html?lesson=splice",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  123,
+                  124,
+                  125
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
+              }
+            },
+            {
+              "order": 3,
+              "id": "edu9-tee-u5-app3",
+              "title": "Yüksük, kablo pabucu ve klemens bağlantıları",
+              "pageStart": 126,
+              "pageEnd": 128,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/install-apps/lesson.html?lesson=terminal",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  126,
+                  127,
+                  128
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
+              }
+            },
+            {
+              "order": 4,
+              "id": "edu9-tee-u5-app4",
+              "title": "Özel kablolara konnektör takılması",
+              "pageStart": 129,
+              "pageEnd": 131,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/install-apps/lesson.html?lesson=connector",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  129,
+                  130,
+                  131
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
+              }
+            },
+            {
+              "order": 5,
+              "id": "edu9-tee-u5-app5",
+              "title": "Uzatma kablosu uygulamaları",
+              "pageStart": 132,
+              "pageEnd": 134,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/install-apps/lesson.html?lesson=extension",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  132,
+                  133,
+                  134
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
+              }
+            },
+            {
+              "order": 6,
+              "id": "edu9-tee-u5-app6",
+              "title": "Lamba ve armatür bağlantıları",
+              "pageStart": 135,
+              "pageEnd": 136,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/install-apps/lesson.html?lesson=lamp",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  135,
+                  136
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp123–136 text inspected; original instructional scenarios; source pictures not reconstructed, no actual mains or manufacturer connection approval."
+              }
             }
           ]
         },
