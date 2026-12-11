@@ -1,0 +1,49 @@
+{
+  "baseHead": "8213a23796eb51b32314f02e16dffeef3f393a34",
+  "baseTree": "0196dab808f523671d05ba2fce7dcae62057c4dd",
+  "standard": "PROJECT_MANIFESTO.md V3.0 LOCKED §7, §18–23; docs/VISUAL_STANDARD_V1.0.md V1.0; Q1–Q4",
+  "defect": "Three student-visible R28 lesson notices imply no shader/actual visual acceptance or mark all shader/PBR/visual checks NOT_RUN, inconsistent with recorded actual software EGL evidence.",
+  "evidenceSources": {
+    "R28_CAMERA_READABILITY_EVIDENCE.json": "a37a0b65bf24d3212f2aecc49bbb85a93091253a",
+    "R28_WRENCH_BRIDGE_VISUAL_EVIDENCE.json": "f7a81b3779420f88cdd99cde6f31d855c330185e",
+    "R28_REFERENCE_HANDEDNESS_VISUAL_EVIDENCE.json": "4fcbbc9ddb53cc8c2c82e8efde2f3d6058a05691",
+    "R28_REFERENCE_CUT_NORMAL_VISUAL_EVIDENCE.json": "7b85b20a968980e477a6f5f9ec7abc9f50b66772"
+  },
+  "oldLessonBlob": "dd9a6ef06681c946a4877864ba62259bf196b659",
+  "replacements": [
+    {
+      "before": "GGX PBR kaynak adayı, gerçek GPU/görsel kabul bekliyor. Gerçek görsel ve native kabul bekliyor.",
+      "after": "GGX tabanlı PBR ile seçili ana deney durumları yazılımsal EGL ortamında çizilerek doğrulandı. Bu, fiziksel GPU veya gerçek tarayıcı kabulü değildir."
+    },
+    {
+      "before": "GGX tabanlı metalik/pürüzlülük shader adayı; ölçülmüş malzeme parametresi, gerçek ışın izleme, gölge, görsel ve GPU kabulü yok.",
+      "after": "Dört katalog modeli ve onarılan somun kesiti yazılımsal EGL ortamında çizilerek doğrulandı. GGX tabanlı metaliklik ve pürüzlülük değerleri temsilîdir; ölçülmüş yüzey parametresi, gerçek ışın izleme veya fiziksel GPU kabulü yoktur."
+    },
+    {
+      "before": "Q1–Q4 REVIEW; gerçek native, shader, PBR, görsel, performans, Windows ve dinleme NOT_RUN.",
+      "after": "Q1–Q4 incelemesi sürüyor. Seçili shader derleme, çizim ve piksel kontrolleri yazılımsal EGL ortamında başarılıdır. Genel fotogerçekçilik, üretici CAD doğruluğu, gerçek tarayıcı/WebGL, Windows, fiziksel GPU, sürekli animasyon, performans ve doğal Türkçe dinleme kabulü açık kalmaktadır."
+    }
+  ],
+  "validation": {
+    "oldIncorrectStatements": 3,
+    "newIncorrectStatements": 0,
+    "newScopedStatements": 3,
+    "exactInverse": true,
+    "sections": 7,
+    "sectionsSame": true,
+    "scriptReferences": 13,
+    "scriptsSame": true,
+    "ids": 154,
+    "idsSame": true,
+    "safetyDisclaimerPreserved": true,
+    "nativeStillOpen": true,
+    "sourceLimitsPreserved": true
+  },
+  "scope": "Only three text passages in lesson.html changed; reverse substitutions restore complete original source exactly. No scripts, IDs, controls, geometry, shader, lesson questions, voice or safety limits changed.",
+  "historicalTotal": 46699,
+  "newHistoricalAcceptances": 0,
+  "limitations": [
+    "Static source consistency correction, not new runtime, EGL, native UI, accessibility or hardware acceptance. Prior renders and tests not repeated.",
+    "Q1–Q4 remain REVIEW. No universal photorealism, precise manufacturer CAD or real student acceptance. All prior limitations retained."
+  ]
+}
