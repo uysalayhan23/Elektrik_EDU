@@ -24,7 +24,7 @@
 
 
  const ctl=$('controls'),safe=el('input'),safetyLabel=el('label'),flags={},pulseButtons=[],ns='http://www.w3.org/2000/svg';
- safetyLabel.append(safe,document.createTextNode(' Yalnız sanal 12 V öğretim modeli olduğunu anladım.'));$('safety').append(safetyLabel);let selected=null,palette='lamp',power=null;
+ safe.type='checkbox';safetyLabel.append(safe,document.createTextNode(' Yalnız sanal 12 V öğretim modeli olduğunu anladım.'));$('safety').append(safetyLabel);let selected=null,palette='lamp',power=null;
  const svg=(tag,attrs={},t)=>{const n=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,String(v)));if(t!==undefined)n.textContent=t;return n};
  function button(t,fn){const b=el('button',t);b.type='button';b.onclick=()=>{fn();update()};ctl.append(b);return b}
  function flag(k,t){const l=el('label',t+' '),c=el('input');c.type='checkbox';c.checked=state[k];c.onchange=()=>{state[k]=c.checked;update()};l.append(c);ctl.append(l);flags[k]=c;return c}

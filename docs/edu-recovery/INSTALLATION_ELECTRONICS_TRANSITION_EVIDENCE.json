@@ -1,0 +1,41 @@
+{
+  "base": "c045c7d282a0a7f5b4e854a750f5b68bbbf023ea",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      184,
+      199
+    ],
+    "imageRead": "text only"
+  },
+  "counts": {
+    "topics": 2,
+    "applications": 3,
+    "assessment": 1,
+    "sections": 24,
+    "cues": 18,
+    "questions": 18,
+    "gridStatements": 8
+  },
+  "targeted": {
+    "meshAndPBRPackSamples": 6,
+    "led12V2m0_8A": true,
+    "voltageMismatchBlocked": true,
+    "meter36W10min0_006kWh": true,
+    "breadSameGroup": true,
+    "breadMiddleIsolation": true,
+    "breadSplitRail": true,
+    "breadCrossHalfShort": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "repair": {
+    "path": "app/light-lab/runtime.js",
+    "baseBlob": "6ce57c1e69f0586377c518c9091f036707218ed3",
+    "change": "Missing type=checkbox in safety input; default text input prevented real mouse checking. One declaration added, syntax checked; native interaction not run."
+  },
+  "limits": [
+    "Representative models, no manufacturer CAD or exact source diagram. LED nominal-power arithmetic not actual semiconductor/switching or thermal model. 12V ideal resistance branches not mains installation. Breadboard 144-hole teaching subset, ideal connectivity only, hole surfaces not precision CAD; no physical measurements. Unit assessment original questions and session-only grid, not full source assessment or exact decision tree. Actual browser/render/audio/student/storage NOT_RUN, Q1-Q4 REVIEW. No new physical product ZIP."
+  ]
+}

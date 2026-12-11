@@ -3364,6 +3364,63 @@
         "status": "PAGE_TEXT_INSPECTED",
         "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
       }
+    },
+    {
+      "id": "edu9-tee-5-4",
+      "title": "Sayaçlı elektrik tesisat devreleri",
+      "pageStart": 189,
+      "pageEnd": 189,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/transition/lesson.html?lesson=distribution",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          189
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektrik Tesisat Uygulamaları",
+      "sectionTitle": "Sayaçlı Elektrik Tesisat Devreleri",
+      "order": [
+        5,
+        4
+      ],
+      "prerequisites": [
+        "edu9-tee-5-3-4"
+      ]
+    },
+    {
+      "id": "edu9-tee-6-1",
+      "title": "Breadboardun yapısı",
+      "pageStart": 198,
+      "pageEnd": 199,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/transition/lesson.html?lesson=bread",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          198,
+          199
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Breadboardun Yapısı",
+      "order": [
+        6,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-5-4"
+      ]
     }
   ],
   "unitIndexes": {
@@ -4060,6 +4117,63 @@
                 "status": "PAGE_TEXT_INSPECTED",
                 "note": "ISBN 978-975-11-9107-6; pp164–184 text examined; images for new group not returned as usable evidence. Original teaching models, not exact source drawings."
               }
+            },
+            {
+              "id": "edu9-tee-u5-app17",
+              "title": "LED armatürlü aydınlatma uygulamaları",
+              "pageStart": 184,
+              "pageEnd": 186,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/transition/lesson.html?lesson=led",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  184,
+                  185,
+                  186
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+              },
+              "order": 17
+            },
+            {
+              "id": "edu9-tee-u5-app18",
+              "title": "Priz tesisat devresi",
+              "pageStart": 187,
+              "pageEnd": 188,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/transition/lesson.html?lesson=socket",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  187,
+                  188
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+              },
+              "order": 18
+            },
+            {
+              "id": "edu9-tee-u5-app19",
+              "title": "Elektrik sayaçlı aydınlatma ve priz tesisatı",
+              "pageStart": 190,
+              "pageEnd": 193,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/transition/lesson.html?lesson=meter",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  190,
+                  191,
+                  192,
+                  193
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+              },
+              "order": 19
             }
           ]
         },
@@ -4082,14 +4196,51 @@
           {
             "order": 4,
             "title": "Sayaçlı Elektrik Tesisat Devreleri",
-            "page": null
+            "page": 189
           }
-        ]
+        ],
+        "assessment": {
+          "id": "edu9-tee-u5-assessment",
+          "title": "Elektrik tesisat uygulamaları — ölçme ve değerlendirme",
+          "pageStart": 194,
+          "pageEnd": 195,
+          "status": "IN_PROGRESS",
+          "candidatePath": "app/transition/lesson.html?lesson=review",
+          "sourceReview": {
+            "fileId": "file_00000000742c8210a55159b8fd1008b2",
+            "printedPages": [
+              194,
+              195
+            ],
+            "status": "PAGE_TEXT_INSPECTED",
+            "note": "ISBN 978-975-11-9107-6; pp184–199 text inspected. Image read returned text only. Original functional models, not exact source diagrams."
+          }
+        }
       },
       {
         "order": 6,
         "title": "Elektronik Devrelerde Temel Ölçümler",
-        "page": 196
+        "page": 196,
+        "introduction": {
+          "pageStart": 196,
+          "pageEnd": 198,
+          "sourceStatus": "PAGE_TEXT_INSPECTED",
+          "applications": []
+        },
+        "sections": [
+          {
+            "order": 1,
+            "title": "Breadboardun Yapısı",
+            "page": 198
+          }
+        ],
+        "remainingSections": [
+          "Dirençlerin Özellikleri ve Türleri",
+          "Direnç Renk Kodlarıyla Direnç Hesabı",
+          "Ohm ve Kirşof Kanunlarıyla Devre Bağlantıları",
+          "Multimetre ve LCR Metrelerin Yapısı ve Çalışması",
+          "Multimetre ve LCR Metreyle Devre Ölçümleri"
+        ]
       },
       {
         "order": 7,
