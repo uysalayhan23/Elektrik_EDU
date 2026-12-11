@@ -1,0 +1,35 @@
+{
+  "base": "7d6a39dfc2f6f43542b08da73a52d1e998957764",
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "textPages": [
+      210,
+      222
+    ],
+    "producedPages": [
+      210,
+      221
+    ],
+    "sourceImages": "not inspected for this group"
+  },
+  "counts": {
+    "topics": 5,
+    "applications": 3,
+    "sections": 32,
+    "cues": 24,
+    "questions": 24
+  },
+  "targeted": {
+    "meshPackSamples": 8,
+    "series16800": true,
+    "single12V": true,
+    "amp12mA": true,
+    "wrongParallelCurrentBlocked": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Ideal DC network and ideal meter channel, not calibrated DMM/LCR or real AC measurement. Source diagrams not reproduced; five-resistor parallel and mixed networks are original alternatives, not book numerical results. Active load indexing changes when branches open, explicitly labeled. 3D instrument and functional block diagram are representative, not exact probe contacts or wiring. HOLD modified to preserve display across voltage/power changes, syntax checked only; storage and native UI NOT_RUN. No actual render, audio, student or physical acceptance. Q1–Q4 REVIEW; no new full ZIP."
+  ]
+}

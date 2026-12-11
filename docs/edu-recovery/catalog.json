@@ -3661,6 +3661,151 @@
         "status": "PAGE_TEXT_INSPECTED",
         "note": "ISBN 978-975-11-9107-6; pp200–214 text read, pp200–209 produced. Original teaching text and representative geometry; no source images reproduced."
       }
+    },
+    {
+      "id": "edu9-tee-6-5-1",
+      "title": "Multimetrelerin Yapısı ve Çalışması",
+      "pageStart": 210,
+      "pageEnd": 210,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/meters/lesson.html?lesson=dmm",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          210
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Multimetre ve LCR Metrelerin Yapısı ve Çalışması",
+      "order": [
+        6,
+        5,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-6-4-2-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-6-5-2",
+      "title": "LCR Metrelerin Yapısı ve Çalışması",
+      "pageStart": 211,
+      "pageEnd": 211,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/meters/lesson.html?lesson=lcr",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          211
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Multimetre ve LCR Metrelerin Yapısı ve Çalışması",
+      "order": [
+        6,
+        5,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-6-5-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-6-6-1",
+      "title": "Multimetre ve LCR Metreyle Direnç Ölçme",
+      "pageStart": 212,
+      "pageEnd": 212,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/meters/lesson.html?lesson=res",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          212
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Multimetre ve LCR Metreyle Devre Ölçümleri",
+      "order": [
+        6,
+        6,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tee-6-5-2"
+      ]
+    },
+    {
+      "id": "edu9-tee-6-6-2",
+      "title": "Multimetreyle Gerilim Ölçme",
+      "pageStart": 212,
+      "pageEnd": 212,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/meters/lesson.html?lesson=volt",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          212
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Multimetre ve LCR Metreyle Devre Ölçümleri",
+      "order": [
+        6,
+        6,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tee-6-6-1"
+      ]
+    },
+    {
+      "id": "edu9-tee-6-6-3",
+      "title": "Multimetreyle Akım Ölçme",
+      "pageStart": 212,
+      "pageEnd": 212,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/meters/lesson.html?lesson=amp",
+      "sourceReview": {
+        "fileId": "file_00000000742c8210a55159b8fd1008b2",
+        "printedPages": [
+          212
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+      },
+      "bookId": "book-cdcff93a7971",
+      "grade": 9,
+      "familyId": "temel-elektrik-elektronik",
+      "unitTitle": "Elektronik Devrelerde Temel Ölçümler",
+      "sectionTitle": "Multimetre ve LCR Metreyle Devre Ölçümleri",
+      "order": [
+        6,
+        6,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tee-6-6-2"
+      ]
     }
   ],
   "unitIndexes": {
@@ -4465,7 +4610,65 @@
           "pageStart": 196,
           "pageEnd": 198,
           "sourceStatus": "PAGE_TEXT_INSPECTED",
-          "applications": []
+          "applications": [
+            {
+              "id": "edu9-tee-u6-app1",
+              "title": "Dirençli Devrelerde Eşdeğer Direnç Ölçümleri",
+              "pageStart": 213,
+              "pageEnd": 215,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/meters/lesson.html?lesson=equiv",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  213,
+                  214,
+                  215
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+              },
+              "order": 1
+            },
+            {
+              "id": "edu9-tee-u6-app2",
+              "title": "Tek Dirençli Devrede Akım ve Gerilim Ölçümleri",
+              "pageStart": 216,
+              "pageEnd": 218,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/meters/lesson.html?lesson=single",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  216,
+                  217,
+                  218
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+              },
+              "order": 2
+            },
+            {
+              "id": "edu9-tee-u6-app3",
+              "title": "Çok Dirençli Devrelerde Akım ve Gerilim Ölçümleri",
+              "pageStart": 219,
+              "pageEnd": 221,
+              "status": "IN_PROGRESS",
+              "candidatePath": "app/meters/lesson.html?lesson=multi",
+              "sourceReview": {
+                "fileId": "file_00000000742c8210a55159b8fd1008b2",
+                "printedPages": [
+                  219,
+                  220,
+                  221
+                ],
+                "status": "PAGE_TEXT_INSPECTED",
+                "note": "ISBN 978-975-11-9107-6; pp210–221 source text inspected across current and prior turn. Original teaching examples, no exact diagram reproduction."
+              },
+              "order": 3
+            }
+          ]
         },
         "sections": [
           {
@@ -4487,12 +4690,19 @@
             "order": 4,
             "title": "Ohm ve Kirşof Kanunlarıyla Devre Bağlantıları",
             "page": 206
+          },
+          {
+            "order": 5,
+            "title": "Multimetre ve LCR Metrelerin Yapısı ve Çalışması",
+            "page": 210
+          },
+          {
+            "order": 6,
+            "title": "Multimetre ve LCR Metreyle Devre Ölçümleri",
+            "page": 212
           }
         ],
-        "remainingSections": [
-          "Multimetre ve LCR Metrelerin Yapısı ve Çalışması",
-          "Multimetre ve LCR Metreyle Devre Ölçümleri"
-        ]
+        "remainingSections": []
       },
       {
         "order": 7,
