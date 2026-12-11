@@ -1,0 +1,37 @@
+{
+  "base": "40f0056da7dcd37975442688952e239755f0e493",
+  "source": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "isbn": "978-975-11-9107-6",
+    "textPages": [
+      200,
+      214
+    ],
+    "producedPages": [
+      200,
+      209
+    ],
+    "corrections": [
+      "p204 3-9-0 not 3-0-9; p208 12/1020=11.7647mA"
+    ]
+  },
+  "counts": {
+    "topics": 8,
+    "sections": 32,
+    "cues": 24,
+    "questions": 24
+  },
+  "targeted": {
+    "initialMeshPack": 8,
+    "mixedReq691_1": true,
+    "powerBalance": true,
+    "defaultBand1000": true,
+    "seriesOpenZero": true,
+    "finalModelSyntax": true,
+    "runtimeSyntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Final model removes misleading fixed decorative bands after initial mesh checks; final syntax checked. Actual WebGL rendering, native browser, audio, storage and student acceptance NOT_RUN. Representative geometry only; breadboard display is not a complete wiring replica, no source terminals, circuit solved from selected graph not arbitrary breadboard wiring. Pot/trimpot/rheostat share representative shape; sensor curves illustrative. No manufacturer CAD. Q1–Q4 REVIEW. No new full ZIP."
+  ]
+}
