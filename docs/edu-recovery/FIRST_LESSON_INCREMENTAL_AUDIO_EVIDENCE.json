@@ -1,0 +1,31 @@
+{
+  "base": "66d3accc8b7c3b352c96d7a094d54f9e18ea4c2c",
+  "checks": {
+    "syntax": true,
+    "canonical26": true,
+    "missingOnly": true,
+    "changedOnly": true,
+    "all": true,
+    "one": true,
+    "mixedPreserved": true,
+    "replaceOne": true,
+    "restoreTwo": true,
+    "changedSkipped": true,
+    "legacyRead": true,
+    "pointerParse": true,
+    "fullRebuildStaged": true,
+    "oldRemovalAfterPointer": true,
+    "oneMap": true,
+    "mixedSchema": true
+  },
+  "scope": "INCREMENTAL_MIXED_VOICE_REPLACEMENT_FIRST_LESSON",
+  "fixtures": "Synthetic PCM and digest stub; pure logic, no live files, actual speech or native Edge.",
+  "actualONNX": "NOT_RUN",
+  "nativeFileWrite": "NOT_RUN",
+  "acousticAcceptance": "BLOCKED",
+  "limits": [
+    "One first lesson only. Existing local combined file is read and unchanged exact ID/text clips recovered; mixed ZIP schema 2 and legacy schema 1 accepted. New or changed IDs require production; removed paragraphs omitted at next complete save.",
+    "All-rebuild stages in memory; interruption keeps earlier active records. Selective successful generation replaces a single working record. Source folder save stages new content-hash WAV, verifies pointer before cleanup of the immediately superseded managed WAV. Cleanup failure is reported; old legacy backups or unrelated files untouched. Cross-tab writes not an atomic multi-file transaction; use one workshop tab.",
+    "Folder pick and removal APIs and actual browser SHA/ONNX/playback not tested. Previously exported ZIP backups are not deleted."
+  ]
+}

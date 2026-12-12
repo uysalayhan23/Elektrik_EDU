@@ -30,3 +30,5 @@ Kullanıcı kararı 12.12.2026: **Şimdilik yalnız ses. Aşağıdaki ayarlar ER
 - Yerel ZIP içe alma ve oynatma yolu kodlandı; gerçek tarayıcı/işitsel kabul halen açık.
 
 - Dokuz Enpe anlatıcısı, dört kalite ve hız seçimi; kaynak klasörüne izinli kaydetme kodlandı. Gerçek tarayıcı ve ses kabulü açık; geri yükleme arayüzü sonraki ses işi.
+
+- Artımlı ses güncelleme, paragraf başına tek kayıt, karma anlatıcılar, seçili/tümü yeniden üretme ve başarılı kayıt sonrası önceki etkin WAV temizliği: kodlandı; native kabul açık.
