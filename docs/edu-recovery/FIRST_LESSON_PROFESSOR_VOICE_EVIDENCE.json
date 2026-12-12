@@ -1,0 +1,53 @@
+{
+  "base": "5339fbbef967036c1e3289bc5405c0feb83f4daf",
+  "scope": "FIRST_LESSON_ONLY_PROFESSOR_STYLE_NARRATION",
+  "production": {
+    "script": "699 words, 26 connected spoken paragraphs, five teaching sections; previous 641-word script retained in first-workshop.js; new transcript and playback share exact new paragraph text. Familiar greeting, rhetorical questions, reflective intervals, conversational transitions, content recap.",
+    "playback": "650 ms scheduled pre-start; 400–1200 ms semantic pauses; fewer speech-engine starts (26 instead of 68); avoid redundant cancel; same paragraph retry/resume; existing scene mapping preserved. Initial scheduling is not proof of audio hardware warmup.",
+    "voiceProfile": "Desired middle-aged male professor, warm, natural Turkish. Existing local voice remains temporary; age, sex and natural timbre are not guaranteed by browser.",
+    "candidateResearch": [
+      "https://huggingface.co/rhasspy/piper-voices/blob/1af0d6b01d3dbe698a426f0c3424650ef77fc131/tr/tr_TR/fahrettin/medium/MODEL_CARD",
+      "https://huggingface.co/rhasspy/piper-voices/blob/c943ef2ef718de2600086f77cb0b3b5353110efd/tr/tr_TR/fettah/medium/MODEL_CARD"
+    ],
+    "blocker": "No audio-generation tool or installed neural Turkish engine. Container curl DNS failed to huggingface.co. Model/config could not be obtained. No license-approved recorded audio generated or added."
+  },
+  "checks": {
+    "paragraphCounts": [
+      6,
+      6,
+      5,
+      4,
+      5
+    ],
+    "total": 26,
+    "words": 699,
+    "maxChars": 276,
+    "openingDelayMs": 650,
+    "pauseRangeMs": [
+      400,
+      1200
+    ],
+    "exactTextPlayback": true,
+    "transcriptMatch": true,
+    "startFromThirdRestartsFirst": true,
+    "retrySame": true,
+    "stopBeforeStart": true,
+    "sceneEvents": true,
+    "taskAndQuestion": true,
+    "finish100": true,
+    "otherRoutes": true,
+    "method": "Simulated speech and minimal DOM only",
+    "actualSpeech": "NOT_RUN",
+    "actualBrowser": "NOT_RUN",
+    "professorVoice": "BLOCKED",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "No actual acoustic listening or clipping measurement. Delay and fewer starts are mitigations, not proof of restored initial phonemes.",
+    "Piper candidates' model cards list dataset CC0; voice style and distribution/consent need actual review. No candidate was generated or listened to.",
+    "No other lessons migrated; original graphics and source text retained. User approval required before moving on."
+  ]
+}
