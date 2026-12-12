@@ -1,0 +1,39 @@
+{
+  "base": "68ea9c6c39ac0008e7dda07fa42ba6550283ec59",
+  "scope": "FIRST_LESSON_V11_LEARNING_CONTINUITY",
+  "production": {
+    "checkpoint": "First lesson only: explicit resume of saved paragraph or quiz, completed lesson recap, restart; practice restarts from controlled initial conditions. Old two-question completion resumes at added third question. Existing local key retained; new schema records paragraph.",
+    "assessment": "Two original questions plus four original scenario questions with individualized answer explanations, four recap cards. Safety and lesson scope unchanged.",
+    "navigation": "Global paragraph position, scene reset keeps paragraph, back across section boundary returns to previous final paragraph."
+  },
+  "checks": {
+    "originalQuestions": 2,
+    "newQuestions": 4,
+    "totalQuestions": 6,
+    "recapCards": 4,
+    "paragraphCheckpoint": true,
+    "legacyFinishReopensAtNewQuestion": true,
+    "invalidCompletionRejected": true,
+    "fullyAnsweredCompletion": true,
+    "reloadRestoresParagraph": true,
+    "resetKeepsParagraph": true,
+    "sixWrongBlocked": true,
+    "sixCorrectFinish": true,
+    "finishedResume": true,
+    "explicitRestart": true,
+    "otherRoutes": true,
+    "method": "JS pure functions and minimal DOM with in-memory localStorage; renderer stub",
+    "native": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "No actual native local file storage, acoustic, GPU or student acceptance. Storage may be denied by file:// browser policies.",
+    "No new CGI or natural professor recording. Previous V10 lighting/fan, 26 paragraphs, 699-word narration and V7 experiment are unchanged. Approved recording manifest remains pending.",
+    "The extra questions are original pedagogical extensions based on current lesson goals, not transcriptions from the book. User approval required before moving to other lessons."
+  ]
+}
