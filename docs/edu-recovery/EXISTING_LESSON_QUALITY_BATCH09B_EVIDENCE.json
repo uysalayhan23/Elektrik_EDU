@@ -1,0 +1,70 @@
+{
+  "base": "8cbdb2638b08c2f079a52cb8abe6d7dd027ecaac",
+  "scope": "R20_AND_SHARED_ROUTE_ALIASES",
+  "r20": {
+    "id": "edu9-tee-u2-assessment",
+    "paragraphs": 10,
+    "cues": 10
+  },
+  "aliases": [
+    {
+      "id": "edu9-tee-u4-app2",
+      "title": "Gerilim ölçme uygulaması",
+      "path": "app/measurement/lesson.html?lesson=volt",
+      "targetId": "edu9-tee-4-3"
+    },
+    {
+      "id": "edu9-tee-u4-app3",
+      "title": "Akım ölçme uygulaması",
+      "path": "app/measurement/lesson.html?lesson=amp",
+      "targetId": "edu9-tee-4-4"
+    },
+    {
+      "id": "edu9-tee-u4-app4",
+      "title": "Frekans ölçme uygulaması",
+      "path": "app/measurement/lesson.html?lesson=freq",
+      "targetId": "edu9-tee-4-5"
+    },
+    {
+      "id": "edu9-tee-u4-app5",
+      "title": "Güç ve güç katsayısı uygulaması",
+      "path": "app/measurement/lesson.html?lesson=cos",
+      "targetId": "edu9-tee-4-6-2"
+    },
+    {
+      "id": "edu9-tee-u4-app6",
+      "title": "Elektrik sayacıyla enerji ölçme uygulaması",
+      "path": "app/measurement/lesson.html?lesson=energy",
+      "targetId": "edu9-tee-4-7"
+    },
+    {
+      "id": "edu9-tee-u5-app1",
+      "title": "Kesme, soyma ve yalıtma incelemesi",
+      "path": "app/installation/lesson.html?lesson=tools",
+      "targetId": "edu9-tee-5-1-3"
+    },
+    {
+      "id": "edu9-tee-u5-app7",
+      "title": "Zayıf akım tesisat devre sembolleri çizimi",
+      "path": "app/bell/lesson.html?lesson=drawing",
+      "targetId": "edu9-tee-5-2-4"
+    }
+  ],
+  "coverage": {
+    "catalogEntries": 218,
+    "uniqueNarrationContexts": 211,
+    "sharedAliases": 7,
+    "covered": 218
+  },
+  "checks": {
+    "sourceRoundTrip": true,
+    "aliasIdenticalContext": true,
+    "aliasReturnRoute": true,
+    "syntax": true,
+    "fullCatalogIdentityCoverage": true
+  },
+  "native": "NOT_RUN",
+  "audio": "NOT_GENERATED",
+  "CGI": "UNCHANGED",
+  "limitations": "Seven application catalog entries intentionally reuse their existing lesson page and narration; no independent new lessons or duplicate WAV archives. R20 source and models unchanged."
+}

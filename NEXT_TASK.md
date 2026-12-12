@@ -257,3 +257,6 @@ BİRİNCİ DERS — SES KAYIT ATÖLYESİ (yarı otomatik hazırlık): b4c2ad5a2e
 
 
 2026-12-12 — GRUP09A: install-apps ve book-end 9 ek mevcut içerik ortak ses altyapısına bağlandı. 210 kayıtlı kimlik; 218 katalog kaydından kalan 8 (R20 ve 7 ortak adresli uygulama). 156/156 konu altyapısı korunur. Gerçek ses/native/CGI açık. Yeni konu yok. AGENTS.md, PROJECT_MANIFESTO.md V3.0 LOCKED §7 §18–23, MIGRATION.json ve görsel üretimden önce docs/VISUAL_STANDARD_V1.0.md V1.0 tüm 19 bölüm eksiksiz, Q1–Q4. WORK/Codex/Actions/PR/yeni dal/force-push/kurulum yasak. expected-HEAD force:false, [skip ci], uzak readback.
+
+
+2026-12-12 — GRUP09B: R20 fiziksel ölçme değerlendirmesi ortak ses altyapısına bağlandı. 7 ek uygulama kaydı zaten aynı ders adresini kullanıyor; açık alias eşlemesiyle tek anlatım ve WAV arşivini paylaşır, ayrı yeni ders sayılmaz. 218/218 katalog kimliği, 211 ayrı anlatım bağlamı. 156/156 konu altyapısı korunur. Gerçek ses/native/CGI açık. Yeni konu yok; sırada mevcut derslerin pedagojik, animasyon ve görsel kalite yükseltmesi, toplu ses üretim kolaylığı ve kamera paneli. AGENTS.md, PROJECT_MANIFESTO.md V3.0 LOCKED §7 §18–23, MIGRATION.json, NEXT_TASK.md ve görsel üretimden önce docs/VISUAL_STANDARD_V1.0.md V1.0 tüm 19 bölüm eksiksiz, Q1–Q4. WORK/Codex/Actions/PR/yeni dal/force-push/kurulum yasak. expected-HEAD force:false, [skip ci], uzak readback.
