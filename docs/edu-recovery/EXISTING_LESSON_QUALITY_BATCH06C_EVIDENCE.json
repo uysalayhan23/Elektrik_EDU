@@ -1,0 +1,99 @@
+{
+  "base": "9dbbb62abe8131eca4f8f582db30e61742102d9b",
+  "scope": "METERS_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-6-5-1",
+      "title": "Multimetrelerin Yapısı ve Çalışması",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-5-2",
+      "title": "LCR Metrelerin Yapısı ve Çalışması",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-6-1",
+      "title": "Multimetre ve LCR Metreyle Direnç Ölçme",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-6-2",
+      "title": "Multimetreyle Gerilim Ölçme",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-6-3",
+      "title": "Multimetreyle Akım Ölçme",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u6-app1",
+      "title": "Dirençli Devrelerde Eşdeğer Direnç Ölçümleri",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u6-app2",
+      "title": "Tek Dirençli Devrede Akım ve Gerilim Ölçümleri",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u6-app3",
+      "title": "Çok Dirençli Devrelerde Akım ve Gerilim Ölçümleri",
+      "dir": "meters",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 81,
+    "PENDING_QUALITY_MIGRATION": 74
+  },
+  "totalParagraphs": 40,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Model, questions, simulation and study storage unchanged. Shared audio and full text integration only. No new CGI or real audio."
+}

@@ -528,35 +528,35 @@
       "title": "Multimetrelerin Yapısı ve Çalışması",
       "grade": 9,
       "path": "app/meters/lesson.html?lesson=dmm",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-5-2",
       "title": "LCR Metrelerin Yapısı ve Çalışması",
       "grade": 9,
       "path": "app/meters/lesson.html?lesson=lcr",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-6-1",
       "title": "Multimetre ve LCR Metreyle Direnç Ölçme",
       "grade": 9,
       "path": "app/meters/lesson.html?lesson=res",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-6-2",
       "title": "Multimetreyle Gerilim Ölçme",
       "grade": 9,
       "path": "app/meters/lesson.html?lesson=volt",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-6-3",
       "title": "Multimetreyle Akım Ölçme",
       "grade": 9,
       "path": "app/meters/lesson.html?lesson=amp",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-1",
