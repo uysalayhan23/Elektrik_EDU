@@ -1,0 +1,232 @@
+{
+  "baseHead": "08034835b58f25a17f4c5ae09775490bba050144",
+  "baseTree": "4b1e7bab34eab43cb7e19e62a4fe8f2901d127ea",
+  "scope": "R10–R27 existing lesson pages only",
+  "results": [
+    {
+      "path": "app/r10/lesson.html",
+      "originalBlob": "551cfa8cec5fd7e34a721f4dd52d72ca8abe1b88",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r11/lesson.html",
+      "originalBlob": "a8e80a14168972c01d40f572933efe3d96fb602a",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r12/lesson.html",
+      "originalBlob": "7f9ffb43b2a59aee9236a756bfab6bd218b2c026",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r13/lesson.html",
+      "originalBlob": "f546baa35cd5faba6e9c7c559af76f2053e32497",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r14/lesson.html",
+      "originalBlob": "eeb3a34d242157cd5c4a04869a4961cdcf9d1901",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r15/lesson.html",
+      "originalBlob": "93f711618d642e3ed045594b7e2aca5b90a318df",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r16/lesson.html",
+      "originalBlob": "3ecdb3510191a44af46bdbb7923f4b17fdef5f3a",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r17/lesson.html",
+      "originalBlob": "9b6665f93f0a8dddfd4ba48659f76161f263e66e",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r18/lesson.html",
+      "originalBlob": "cc6e05e8f761b99827c718a755196b7d9bd0f866",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r19/lesson.html",
+      "originalBlob": "f7a92676f598c2032b85c276f0295695de724330",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r20/lesson.html",
+      "originalBlob": "5602fc1e9d68f48a3ec7e61d874dd4d4c53344b8",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r21/lesson.html",
+      "originalBlob": "9d3fcf7d87e6a803d6a54122b91fec278cddef36",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r22/lesson.html",
+      "originalBlob": "d9402af245e9624f43180e0e299333e89a28a4a8",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r23/lesson.html",
+      "originalBlob": "74ea1d86de9951f09d8eee4a7b17d70500ee5c75",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r24/lesson.html",
+      "originalBlob": "d7382a6f5498806be28dfdd0d1e0c3f9a7d9c182",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r25/lesson.html",
+      "originalBlob": "74a9764d6c351a8c18f80187cc21663df967c43c",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r26/lesson.html",
+      "originalBlob": "77b217d7b53d8c858c9344c9baea9c5f867a73d5",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r27/lesson.html",
+      "originalBlob": "2a039690ecfb97ab20b4ed1d077a4da7d974dd88",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    }
+  ],
+  "sourceChecks": 108,
+  "windows": "NOT_RUN",
+  "visualAcceptance": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "Q1": "UNCHANGED / NOT_RUN",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "SOURCE CHECKS ONLY",
+  "preservation": "Exact reversal of HTML changes; control attributes/order, scene, questions, scripts and existing audio retained."
+}
