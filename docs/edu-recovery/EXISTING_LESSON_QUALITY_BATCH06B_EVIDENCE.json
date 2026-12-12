@@ -1,0 +1,225 @@
+{
+  "base": "1440a0b7efcb9243cc8507a0d257093731c06aad",
+  "scope": "LIGHT_LAB_TRANSITION_RESISTORS_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-5-3-3",
+      "title": "Aydınlatma ve Priz Tesisatı Topraklama Sistemleri",
+      "dir": "light-lab",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-4",
+      "title": "Aydınlatma ve Priz Tesisat Devreleri Çizim Teknikleri",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app11",
+      "title": "Kuvvetli akım tesisat devre sembolleri çizimi",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app12",
+      "title": "Adi anahtarlı aydınlatma tesisat devreleri",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app13",
+      "title": "Komütatör anahtarlı aydınlatma tesisat devreleri",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app14",
+      "title": "Vaviyen anahtarlı aydınlatma tesisat devreleri",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app15",
+      "title": "Dimmer anahtarlı aydınlatma tesisatı",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app16",
+      "title": "İmpuls (darbe akım) röleli aydınlatma tesisatı",
+      "dir": "light-lab",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app17",
+      "title": "LED armatürlü aydınlatma uygulamaları",
+      "dir": "transition",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app18",
+      "title": "Priz tesisat devresi",
+      "dir": "transition",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-4",
+      "title": "Sayaçlı elektrik tesisat devreleri",
+      "dir": "transition",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app19",
+      "title": "Elektrik sayaçlı aydınlatma ve priz tesisatı",
+      "dir": "transition",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-assessment",
+      "title": "Elektrik tesisat uygulamaları — ölçme ve değerlendirme",
+      "dir": "transition",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-1",
+      "title": "Breadboardun yapısı",
+      "dir": "transition",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-2-1",
+      "title": "Sabit Dirençler",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-2-2",
+      "title": "Ayarlı Dirençler",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-2-3",
+      "title": "Ortam Etkili Dirençler",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-3-1",
+      "title": "Direnç Birim Dönüşümleri",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-3-2",
+      "title": "Direnç Renk Kodlarının Okunması",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-4-1",
+      "title": "Ohm Kanunu",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-4-2-1",
+      "title": "Kirşof Gerilimler Kanunu",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-6-4-2-2",
+      "title": "Kirşof Akımlar Kanunu",
+      "dir": "resistors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 76,
+    "PENDING_QUALITY_MIGRATION": 79
+  },
+  "totalParagraphs": 114,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Model, questions, simulation and study storage unchanged. Shared audio and full text integration only. No new CGI or real audio."
+}

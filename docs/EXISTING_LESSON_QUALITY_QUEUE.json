@@ -444,84 +444,84 @@
       "title": "Aydınlatma ve Priz Tesisatı Topraklama Sistemleri",
       "grade": 9,
       "path": "app/light-lab/lesson.html?lesson=earth",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-4",
       "title": "Aydınlatma ve Priz Tesisat Devreleri Çizim Teknikleri",
       "grade": 9,
       "path": "app/light-lab/lesson.html?lesson=drawing",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-4",
       "title": "Sayaçlı elektrik tesisat devreleri",
       "grade": 9,
       "path": "app/transition/lesson.html?lesson=distribution",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-1",
       "title": "Breadboardun yapısı",
       "grade": 9,
       "path": "app/transition/lesson.html?lesson=bread",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-2-1",
       "title": "Sabit Dirençler",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=fixed",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-2-2",
       "title": "Ayarlı Dirençler",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=adjust",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-2-3",
       "title": "Ortam Etkili Dirençler",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=sensor",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-3-1",
       "title": "Direnç Birim Dönüşümleri",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=units",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-3-2",
       "title": "Direnç Renk Kodlarının Okunması",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=bands",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-4-1",
       "title": "Ohm Kanunu",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=ohm",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-4-2-1",
       "title": "Kirşof Gerilimler Kanunu",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=kvl",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-4-2-2",
       "title": "Kirşof Akımlar Kanunu",
       "grade": 9,
       "path": "app/resistors/lesson.html?lesson=kcl",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-6-5-1",
