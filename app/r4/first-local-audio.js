@@ -1,6 +1,7 @@
 'use strict';
 (function(){
-const TOPIC=window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1',ID=new RegExp('^'+TOPIC.replace(/^edu[0-9]+-/,'')+'-[0-9]+-[0-9]+$'),RATE=24000,LIMIT=96*1024*1024;
+function createFor(context){
+const TOPIC=context?.topicId||'edu9-tee-1-1-1',ID=new RegExp('^'+TOPIC.replace(/^edu[0-9]+-/,'')+'-[0-9]+-[0-9]+$'),RATE=24000,LIMIT=96*1024*1024;
 function fail(m){throw Error(m)}
 const table=Uint32Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0});
 function crc32(b){let c=0xffffffff;for(const x of b)c=(c>>>8)^table[(c^x)&255];return(c^0xffffffff)>>>0}
@@ -79,5 +80,6 @@ async function recover(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8'
 }
 function openDb(){return new Promise((resolve,reject)=>{let req,settled=false;const end=(err,db)=>{if(settled){db?.close();return}settled=true;clearTimeout(timer);err?reject(err):resolve(db)};const timer=setTimeout(()=>end(Error('Yerel depolama zaman aşımı.')),3500);try{req=indexedDB.open('ElektrikEDU.firstAudio.v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('packs'))req.result.createObjectStore('packs')};req.onsuccess=()=>end(null,req.result);req.onerror=()=>end(req.error);req.onblocked=()=>end(Error('Yerel depolama engellendi.'))}catch(e){end(e)}})}
 async function dbOp(mode,op){const db=await openDb();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('packs',mode),req=op(tx.objectStore('packs'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error||req.error||Error('Yerel depolama hatası.'));tx.onabort=()=>reject(tx.error||Error('Yerel işlem kesildi.'));})}finally{db.close()}}
-window.EDU_LOCAL_AUDIO={prepare,recover,readZip,wav,validateClip,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC))};
+return {prepare,recover,readZip,wav,validateClip,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC)),loadDraft:()=>dbOp('readonly',s=>s.get(TOPIC+':batchDraft')),saveDraft:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC+':batchDraft')),clearDraft:()=>dbOp('readwrite',s=>s.delete(TOPIC+':batchDraft'))};}
+window.EDU_LOCAL_AUDIO={...createFor(window.EDU_AUDIO_CONTEXT),createFor};
 })();

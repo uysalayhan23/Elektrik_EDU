@@ -1,15 +1,15 @@
 'use strict';
 (function(){
 function validateIntervals(c){if(c.speech===undefined)return true;if(!Array.isArray(c.speech)||!c.speech.length)return false;let last=c.start,offset=-1;for(const s of c.speech){if(!Number.isFinite(s.start)||!Number.isFinite(s.end)||s.start<last||s.end<=s.start||s.end>c.end||!Number.isInteger(s.charIndex)||s.charIndex<=offset||s.charIndex>=c.text.length)return false;last=s.end;offset=s.charIndex}return c.speech[0].charIndex===0}
-function validateStructure(m,parts){
- if(!m||m.schema!==1||m.topicId!==(window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1')||!parts.length)return false;
+function validateStructure(m,parts,topic=window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1'){
+ if(!m||m.schema!==1||m.topicId!==topic||!parts.length)return false;
  const a=m.asset;if(!a||typeof a.voiceId!=='string'||!a.voiceId.trim()||!/^audio\/[a-zA-Z0-9_-]+\.(mp3|wav|ogg)$/.test(a.path)||!(/^[a-f0-9]{64}$/).test(a.sha256)||!Number.isSafeInteger(a.bytes)||a.bytes<=0||!Number.isFinite(a.duration)||a.duration<=0)return false;
  if(!Array.isArray(m.cues)||m.cues.length!==parts.length)return false;
  let last=0;for(let i=0;i<parts.length;i++){let c=m.cues[i],p=parts[i];if(c.id!==p.id||c.text!==p.text||c.lesson!==p.lesson||c.chunk!==p.chunk||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.start<last||c.end<=c.start||c.end>a.duration||!validateIntervals(c))return false;last=c.end}
  return m.cues[0].start>=.65&&a.duration-last>=.25;
 }
 function validate(m,parts){const r=m?.rights;return !!(m?.status==='READY'&&r?.redistributionApproved===true&&typeof r.license==='string'&&r.license.trim()&&typeof r.source==='string'&&r.source.trim()&&validateStructure(m,parts))}
-function validateLocal(m,parts){return m?.status==='LOCAL_PREVIEW'&&validateStructure(m,parts)}
+function validateLocal(m,parts,topic){return m?.status==='LOCAL_PREVIEW'&&validateStructure(m,parts,topic)}
 function create({media,manifest,mediaSource=manifest.asset.path,schedule,unschedule,onState,onStatus,onPart,onDone,onBoundary=()=>{},onQuiet=()=>{},onSpeaking=()=>{}}){
  let epoch=0,state='idle',parts=[],first=-1,last=-1,active=-1,timer=null,from=0,to=0,desiredRate=1,desiredVolume=1,handlers=null,ready=false,speaking=false,boundary=-1;
  function quiet(){if(speaking){speaking=false;onQuiet()}boundary=-1}

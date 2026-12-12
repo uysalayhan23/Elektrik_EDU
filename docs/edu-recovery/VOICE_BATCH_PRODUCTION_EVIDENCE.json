@@ -1,0 +1,17 @@
+{
+  "base": "e9f3a82460becb9739b942d8ea9ed99ef4073e2e",
+  "scope": "211 separate lesson contexts, 218 catalog entries including 7 aliases",
+  "checks": {
+    "syntax": true,
+    "skipExistingAndSave": true,
+    "stopPreservesDraft": true,
+    "saveFailurePreservesDraft": true,
+    "topicIsolation": true,
+    "firstPathPreserved": true,
+    "separateGradePath": true,
+    "registryScope": true
+  },
+  "native": "NOT_RUN",
+  "realAudio": "NOT_GENERATED",
+  "limitations": "Mock queue and source syntax tests, no real ONNX or disk run. Partial draft stored on controlled stop/error; tab crash may lose unfinished lesson. No new models or CGI. Existing complete recordings skipped; only explicit user click writes local disk."
+}
