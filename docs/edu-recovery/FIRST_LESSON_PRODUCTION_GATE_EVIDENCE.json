@@ -1,0 +1,17 @@
+{
+  "base": "fed598d8cf85ff825c4e39d117f278c9889eb75a",
+  "scope": "PREVENT_REPLACING_VALID_AUDIO_WITH_INVALID_GENERATION",
+  "checks": {
+    "valid": true,
+    "silentRejected": true,
+    "durationRejected": true,
+    "truncatedRejected": true,
+    "validationBeforeReturn": true,
+    "replacementAfterProduction": true
+  },
+  "actualSpeech": "NOT_GENERATED",
+  "nativeWindows": "NOT_RUN",
+  "externalAccess": "BLOCKED",
+  "observed": "Container DNS resolution of huggingface.co, cdn.jsdelivr.net and github.com failed; onnxruntime Python module absent. Supplied original Enpe studio HTML inspected: all nine voice keys, four model modes and ONNX runtime 1.20.1 match current production source.",
+  "limitations": "Synthetic PCM fixture; no acoustic acceptance. No source audio files, model weights or GitHub Actions. User browser run is now required to validate real model generation, folder permissions and offline playback."
+}

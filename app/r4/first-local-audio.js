@@ -42,6 +42,7 @@ function wav(b){
  if(peak<256||peak>=32767||first<RATE*.12||frames-1-last<RATE*.18||frames<RATE||frames>RATE*120)fail('Sessiz, kırpılmış veya başlangıç/bitiş payı yetersiz WAV.');
  return {pcm,frames};
 }
+function validateClip(bytes,text,duration){const w=wav(bytes),sec=w.frames/RATE,words=text.trim().split(/\s+/).length;if(!Number.isFinite(duration)||Math.abs(duration-sec)>.005||sec<words/4.5||sec>Math.max(12,words/.7))fail('Paragraf süresi metinle uyuşmuyor.');return w}
 function makeWav(chunks){const n=chunks.reduce((a,c)=>a+c.length,0),b=new Uint8Array(44+n),v=new DataView(b.buffer),tag=(i,s)=>{for(let j=0;j<s.length;j++)b[i+j]=s.charCodeAt(j)};
  tag(0,'RIFF');v.setUint32(4,n+36,true);tag(8,'WAVE');tag(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);tag(36,'data');v.setUint32(40,n,true);let i=44;for(const c of chunks){b.set(c,i);i+=c.length}return b}
 async function hash(b){if(!globalThis.crypto?.subtle)fail('Tarayıcı SHA-256 doğrulamasına izin vermiyor.');return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')}
@@ -78,5 +79,5 @@ async function recover(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8'
 }
 function openDb(){return new Promise((resolve,reject)=>{let req,settled=false;const end=(err,db)=>{if(settled){db?.close();return}settled=true;clearTimeout(timer);err?reject(err):resolve(db)};const timer=setTimeout(()=>end(Error('Yerel depolama zaman aşımı.')),3500);try{req=indexedDB.open('ElektrikEDU.firstAudio.v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('packs'))req.result.createObjectStore('packs')};req.onsuccess=()=>end(null,req.result);req.onerror=()=>end(req.error);req.onblocked=()=>end(Error('Yerel depolama engellendi.'))}catch(e){end(e)}})}
 async function dbOp(mode,op){const db=await openDb();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('packs',mode),req=op(tx.objectStore('packs'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error||req.error||Error('Yerel depolama hatası.'));tx.onabort=()=>reject(tx.error||Error('Yerel işlem kesildi.'));})}finally{db.close()}}
-window.EDU_LOCAL_AUDIO={prepare,recover,readZip,wav,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC))};
+window.EDU_LOCAL_AUDIO={prepare,recover,readZip,wav,validateClip,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC))};
 })();

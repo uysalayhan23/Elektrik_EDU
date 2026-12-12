@@ -20,14 +20,14 @@ async function ensureORT(){
         const cache = await caches.open("enpe-ai-tts-cache-v1");
         const hit = await cache.match(url);
         if (hit) return await hit.arrayBuffer();
-        st.textContent = `Downloading ${label} (cached after first run)...`;
+        st.textContent = `${label} indiriliyor (tarayıcı izin verirse önbelleğe alınacak)…`;
         const resp = await fetch(url);
         if (!resp.ok) throw new Error(`${label} HTTP ${resp.status}`);
         await cache.put(url, resp.clone());
         return await resp.arrayBuffer();
       }
     } catch (_) {}
-    st.textContent = `Downloading ${label}...`;
+    st.textContent = `${label} indiriliyor…`;
     const resp = await fetch(url);
     if (!resp.ok) throw new Error(`${label} HTTP ${resp.status}`);
     return await resp.arrayBuffer();
@@ -46,7 +46,7 @@ async function ensureORT(){
     const decBuf = await fetchBuf(`${BASE}/${subdir}/decoder_step.onnx`, "decoder_step.onnx");
     pFill.style.width = "82%";
     const vocBuf = await fetchBuf(`${BASE}/${subdir}/vocos_spec.onnx`, "vocos_spec.onnx");
-    st.textContent = "Initializing ONNX WebAssembly...";
+    st.textContent = "ONNX WebAssembly hazırlanıyor…";
     await tick();
     const opts = { executionProviders: ["wasm"], graphOptimizationLevel: "all" };
     const enc = await ort.InferenceSession.create(new Uint8Array(encBuf), opts);
@@ -206,7 +206,7 @@ async function makeParagraph(eng,p,i){
  const sr=24000,lead=Math.round(sr*.20),tail=Math.round(sr*.25),gap=Math.round(sr*.22),n=lead+tail+chunks.reduce((a,c)=>a+c.length,0)+(chunks.length-1)*gap;
  const wav=new Float32Array(n);let at=lead;for(const c of chunks){wav.set(c,at);at+=c.length+gap}
  const duration=n/sr,words=p.text.trim().split(/\s+/).length;if(duration<words/4.5||duration>Math.max(12,words/.7))throw Error("Kayıt süresi metinle uyumsuz: "+duration.toFixed(1)+" sn.");
- const blob=wavBlob(wav,sr);let sha256=null;if(globalThis.crypto?.subtle){const hash=await crypto.subtle.digest("SHA-256",await blob.arrayBuffer());sha256=Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,"0")).join("")}
+ const blob=wavBlob(wav,sr),bytes=new Uint8Array(await blob.arrayBuffer());window.EDU_LOCAL_AUDIO.validateClip(bytes,p.text,duration);if(!globalThis.crypto?.subtle)throw Error("SHA-256 doğrulaması kullanılamıyor.");const hash=await crypto.subtle.digest("SHA-256",bytes),sha256=Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,"0")).join("");
  return {blob,text:p.text,duration,sha256,profile:{...profile,speakerId},sentenceCount:sents.length};
 }
 async function run(indices,rebuild=false){
@@ -216,7 +216,7 @@ async function run(indices,rebuild=false){
   for(const i of indices){if(stopRequested)break;activeIndex=i;update();const p=PARTS[i],r=await makeParagraph(eng,p,i);staged.set(p.id,r);if(!rebuild){dirty=true;dirtyIds.add(p.id)}update();await tick()}
   if(rebuild){if(staged.size!==PARTS.length){st.textContent="Tam yenileme yarıda kesildi; önceki kayıtların tamamı korundu.";return}records=staged;dirty=true;for(const id of records.keys())dirtyIds.add(id)}
   st.textContent=stopRequested?"Üretim durduruldu. Başarılı yeni kayıtlar korunuyor.":records.size===PARTS.length?"Tüm güncel kayıtlar hazır. Önce dinle; sonra kaynak klasörüne kaydet veya ZIP yedeği indir.":"Seçili kayıt üretildi. Kalan kayıtları üretebilirsin.";
- }catch(e){$("errors").textContent="Üretim durdu: "+(e.message||e)+(rebuild?". Tam yenileme iptal edildi; önceki kayıtlar korunuyor.":". Başarılı yeni kayıtlar korunuyor.");st.textContent="Hata giderildiğinde aynı düğmeyle devam edebilirsin.";console.error(e)}
+ }catch(e){$("errors").textContent="Üretim durdu: "+(e.message||e)+(rebuild?". Tam yenileme iptal edildi; önceki kayıtlar korunuyor.":". Başarılı yeni kayıtlar korunuyor.");st.textContent="Başarısız paragraf eski kaydın üzerine yazılmadı. Hata giderilince devam edebilirsin.";console.error(e)}
  finally{running=false;stopRequested=false;pBar.style.display="none";update()}
 }
 function crc32(b){let c=0xffffffff;for(const x of b){c^=x;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(c^0xffffffff)>>>0}
