@@ -2,6 +2,7 @@
 (function(){
 const W=window,fmt=x=>Number(x).toLocaleString('tr-TR',{maximumFractionDigits:3});
 function definitions(id){
+ if(typeof id==='string')return W.EDU_GROUP_COMPARE?.definitions(id,new URLSearchParams(location.search).get('lesson'))||null;
  const M=W['EDU_R'+id+'_MODEL'],I=()=>M.initial(),make=(title,explain,unit,a,b,value,labels,motion)=>({title,explain,unit,a,b,value,labels,motion});
  switch(id){
  case 11:{const s={mode:'ruler',part:140,offset:0,angle:0,width:3.2,length:4,axis:'width',reference:'rear',extension:1,exploded:false,power:false,aim:false};return {M,view:{yaw:0,pitch:.12,distance:9},cases:[
@@ -56,5 +57,5 @@ function mount(root,id){
  controls.append(a,b,open,play,pause,label,cameraLabel);root.append(tabs,title,desc,controls,canvas,status,prediction,answers,reveal,table,result,feedback);select(0);
  W.addEventListener('pagehide',dispose);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});W.addEventListener('resize',()=>{if(active)draw()});return true;
 }
-W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root)mount(root,Number(root.dataset.lesson));
+W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z]+$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
 })();

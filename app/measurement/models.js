@@ -30,14 +30,21 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  function geometry(s){const out=[];out.normals=[];out.material=[];
  function add(fn,m){const a=[];a.normals=[];fn(a,m.slice(0,3));for(let i=0;i<a.length;i+=6){out.push(...a.slice(i,i+6));out.normals.push(...a.normals.slice(i/2,i/2+3));out.material.push(m[3],m[4])}}
  const box=(x,y,z,w,h,d,m)=>add((a,c)=>C.box(a,x,y,z,w,h,d,c),m),cyl=(x,y,z,r,h,m)=>add((a,c)=>C.cylinder(a,x,y,z,r,h,c,48),m),tube=(p,r,m)=>add((a,c)=>C.tube(a,p,r,c,16),m),ell=(x,y,z,rx,ry,rz,m)=>add((a,c)=>C.ellipsoid(a,x,y,z,rx,ry,rz,c),m);
+ // Model-driven seven-segment readouts on the existing horizontal LCD faces.
+ // Digits are raised only by a small rendering clearance, not physical engraving.
+ function lcdValue(s,label){const r=calc(s);return label==='I'?r.I:label==='U'?r.U:label==='V'||label==='Hz'||label==='clamp'?r.reading:null}
+ function lcdText(value){if(!Number.isFinite(value))return '--';return String(Number(value.toFixed(3)))}
+ function lcd(x,y,z,w,d,label){const str=lcdText(lcdValue(s,label)),ink=[.075,.13,.10,0,.86],glyph={'0':'abcdef','1':'bc','2':'abdeg','3':'abcdg','4':'bcfg','5':'acdfg','6':'acdefg','7':'abc','8':'abcdefg','9':'abcdfg','-':'g','.':'p'},step=w/(str.length+1),H=Math.min(d*.67,step*1.48),S=step*.68,K=Math.max(.004,Math.min(S,H)*.13),seg={a:[0,-H/2,S,K],b:[S/2,-H/4,K,H/2-K],c:[S/2,H/4,K,H/2-K],d:[0,H/2,S,K],e:[-S/2,H/4,K,H/2-K],f:[-S/2,-H/4,K,H/2-K],g:[0,0,S,K],p:[S*.42,H/2,K,K]};
+  for(let i=0;i<str.length;i++)for(const k of glyph[str[i]]||''){const [dx,dz,ww,dd]=seg[k];box(x+(i-(str.length-1)/2)*step+dx,y,z+dz,ww,.004,dd,ink)}
+ }
  const r=calc(s),y=.13;box(0,-.13,0,7.3,.26,4.8,mat.board);
  function wire(a,b,m=mat.black){if(Math.hypot(a[0]-b[0],a[1]-b[1])>.001)tube([[a[0],y,a[1]],[b[0],y,b[1]]],.042,m)}
  for(const e of diagram(s)){const [a,b]=[e.a,e.b],x=(a[0]+b[0])/2,z=(a[1]+b[1])/2,dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),u=[dx/l,dz/l];if(e.type==='wire'){wire(a,b);continue}const h=e.type==='switch'?.20:e.type==='source'?.58:e.type==='meter'?.4:.34,p=[x-u[0]*h,z-u[1]*h],q=[x+u[0]*h,z+u[1]*h];wire(a,p,e.type==='source'?mat.red:mat.black);wire(q,b);
  if(e.type==='switch'){for(const t of [p,q])cyl(t[0],.22,t[1],.075,.24,mat.metal);tube([[p[0],.37,p[1]],[q[0],e.closed?.37:.68,q[1]]],.045,mat.metal)}
  if(e.type==='source'){box(x,.38,z,Math.abs(u[0])*1.15+.72,.74,Math.abs(u[1])*1.15+.72,mat.blue);box(x,.77,z,.55,.025,.33,mat.black)}
- if(e.type==='meter'){box(x,.32,z,.75,.57,.75,mat.black);box(x,.622,z,.55,.027,.37,mat.green);for(const t of [p,q])cyl(t[0],.23,t[1],.065,.22,mat.metal)}
+ if(e.type==='meter'){box(x,.32,z,.75,.57,.75,mat.black);box(x,.622,z,.55,.027,.37,mat.green);lcd(x,.638,z,.50,.32,e.label);for(const t of [p,q])cyl(t[0],.23,t[1],.065,.22,mat.metal)}
  if(e.type==='load'){const on=e.label==='R2'?s.load2:s.load1;box(x,.25,z,.6,.38,.67,mat.black);cyl(x,.49,z,.22,.13,mat.metal);ell(x,.72,z,.23,.27,.23,r.live&&on?mat.yellow:mat.white)}}
- if(s.key==='clamp'){const x=-1.1,z=.55;box(x,.26,z,.56,.52,.92,mat.black);for(const side of [0,1]){const pts=Array.from({length:49},(_,i)=>{const a=side*Math.PI+i*Math.PI/48;return [x+.40*Math.cos(a),.77+.40*Math.sin(a),z]});tube(pts,.092,mat.metal)}for(const [i,m] of [[0,mat.red],[1,mat.blue]]){const xx=x+(i===0?-.13:s.clamp==='both'?.13:.70);tube([[xx,.77,-.28],[xx,.77,1.52]],.058,m)}box(x,.53,z+.31,.39,.025,.31,mat.green)}
+ if(s.key==='clamp'){const x=-1.1,z=.55;box(x,.26,z,.56,.52,.92,mat.black);for(const side of [0,1]){const pts=Array.from({length:49},(_,i)=>{const a=side*Math.PI+i*Math.PI/48;return [x+.40*Math.cos(a),.77+.40*Math.sin(a),z]});tube(pts,.092,mat.metal)}for(const [i,m] of [[0,mat.red],[1,mat.blue]]){const xx=x+(i===0?-.13:s.clamp==='both'?.13:.70);tube([[xx,.77,-.28],[xx,.77,1.52]],.058,m)}box(x,.53,z+.31,.39,.025,.31,mat.green);lcd(x,.545,z+.31,.35,.27,'clamp')}
  return out}
  function snapshot(s){return Object.fromEntries(['key','voltage','resistance','source','frequency','xRatio','main','load1','load2','clamp','sensor','energy','minutes'].map(k=>[k,s[k]]))}
  function validSnapshot(x,key){if(!x||x.key!==key||!keys.includes(key)||![6,12,18].includes(x.voltage)||![12,24,48].includes(x.resistance)||!['AC','DC'].includes(x.source)||![20,50,60,100,400].includes(x.frequency)||![-.75,0,.75].includes(x.xRatio)||!['single','both'].includes(x.clamp)||!['hall','ct'].includes(x.sensor)||!['main','load1','load2'].every(k=>typeof x[k]==='boolean')||!Number.isFinite(x.energy)||x.energy<0||x.energy>10000||!Number.isInteger(x.minutes)||x.minutes<0||x.minutes>10000000)throw Error('Geçersiz deney kaydı');return snapshot(x)}

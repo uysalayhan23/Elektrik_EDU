@@ -1,0 +1,157 @@
+{
+  "baseHead": "c6beec64e6b8c9e56dce863523e3cf2e66ad009a",
+  "results": [
+    {
+      "group": "mechanics",
+      "key": "file",
+      "title": "Eğe diş yapısı",
+      "a": 44.879999999999974,
+      "b": 72.44,
+      "unit": "%"
+    },
+    {
+      "group": "mechanics",
+      "key": "sand",
+      "title": "Kaba yüzeye başlangıç",
+      "a": 0,
+      "b": 45,
+      "unit": "%"
+    },
+    {
+      "group": "mechanics",
+      "key": "grind",
+      "title": "Sanal güvenlik kapısı",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: engel, 1: izin)"
+    },
+    {
+      "group": "mechanics",
+      "key": "bend",
+      "title": "Nötr eksende yay uzunluğu",
+      "a": 15.707963267948966,
+      "b": 31.41592653589793,
+      "unit": "mm"
+    },
+    {
+      "group": "batch",
+      "key": "elements",
+      "title": "Kapalı ve açık akım yolu",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "batch",
+      "key": "types",
+      "title": "Seri ve paralel devre",
+      "a": 0.25,
+      "b": 1,
+      "unit": "A"
+    },
+    {
+      "group": "batch",
+      "key": "five",
+      "title": "Beş lambalı ağ: ortak besleme",
+      "a": 0.27777777777777785,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "batch",
+      "key": "quantities",
+      "title": "Gerilim ve güç",
+      "a": 1.5,
+      "b": 6,
+      "unit": "W"
+    },
+    {
+      "group": "batch",
+      "key": "meters",
+      "title": "Akım ve direnç",
+      "a": 0.5,
+      "b": 0.25,
+      "unit": "A"
+    },
+    {
+      "group": "batch",
+      "key": "terms",
+      "title": "Ölçülen büyüklük ve çözünürlük",
+      "a": 12,
+      "b": 18,
+      "unit": "V"
+    },
+    {
+      "group": "measurement",
+      "key": "volt",
+      "title": "Gerilim ve yük anahtarı",
+      "a": 12,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "measurement",
+      "key": "amp",
+      "title": "Paralel dal akımları",
+      "a": 0.5,
+      "b": 1,
+      "unit": "A"
+    },
+    {
+      "group": "measurement",
+      "key": "units",
+      "title": "Amperden miliampere",
+      "a": 500,
+      "b": 750,
+      "unit": "mA"
+    },
+    {
+      "group": "measurement",
+      "key": "clamp",
+      "title": "Pens: gidiş ve dönüş birlikte",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "measurement",
+      "key": "freq",
+      "title": "Frekans ve periyot",
+      "a": 20,
+      "b": 10,
+      "unit": "ms"
+    },
+    {
+      "group": "measurement",
+      "key": "watt",
+      "title": "Aktif güç: yük direnci",
+      "a": 6,
+      "b": 3,
+      "unit": "W"
+    },
+    {
+      "group": "measurement",
+      "key": "cos",
+      "title": "Güç katsayısı: reaktif bileşen",
+      "a": 1,
+      "b": 0.8,
+      "unit": ""
+    },
+    {
+      "group": "measurement",
+      "key": "energy",
+      "title": "Enerji: çalışma süresi",
+      "a": 0.1,
+      "b": 1,
+      "unit": "Wh"
+    }
+  ],
+  "newGeometry": "Seven segment numeric geometry on existing meter LCD faces driven by calc; representative not vendor-specific; voltage, frequency, current, clamp. Existing circuit topology untouched.",
+  "checks": "Finite numeric results, existing and modified meshes evaluated and PBR packed; no actual GPU render.",
+  "Q1": "MODEL ONLY",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "MODEL ONLY",
+  "audio": "UNCHANGED",
+  "excluded": "Three project contexts and unit review not included in comparisons."
+}
