@@ -136,21 +136,21 @@
       "title": "Matkaplar",
       "grade": 9,
       "path": "app/r25/lesson.html",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-2-1-2",
       "title": "Matkap Uçları",
       "grade": 9,
       "path": "app/r26/lesson.html",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-2-1-3",
       "title": "Pançlar",
       "grade": 9,
       "path": "app/r27/lesson.html",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-2-2",

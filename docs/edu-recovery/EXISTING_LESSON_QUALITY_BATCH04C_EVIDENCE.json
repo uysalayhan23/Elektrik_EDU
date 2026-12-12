@@ -1,0 +1,33 @@
+{
+  "base": "773f46a1c4f7f4636b44b5dda6a6d3f3d73dc2c3",
+  "scope": "R25_R27_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-3-2-1-1",
+      "title": "Matkaplar — Dönme ve Besleme Atölyesi",
+      "cues": 14,
+      "paragraphs": 14
+    },
+    {
+      "id": "edu9-tee-3-2-1-2",
+      "title": "Matkap Uçları ve Merkezleme Atölyesi",
+      "cues": 15,
+      "paragraphs": 15
+    },
+    {
+      "id": "edu9-tee-3-2-1-3",
+      "title": "Pançlar — Dairesel Kesme Atölyesi",
+      "cues": 15,
+      "paragraphs": 15
+    }
+  ],
+  "checks": {
+    "runtimeSyntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "requiredControls": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN"
+}
