@@ -1,0 +1,38 @@
+{
+  "base": "5fcd07f84d0496bc8ca33663fe8bd33831ec8282",
+  "scope": "FIRST_LESSON_V12_WORKSHOP_PREPARATION_PRACTICE",
+  "production": {
+    "activity": "Optional guided four-case practical exercise after the existing controlled exit experiment. Lighting, tool organization, blocked exit and absent supervision; scene and camera follow the case, wrong choices explain the error without changing the scene, correct choices show the relevant simulated change. Supervision case does not fabricate teacher presence or authorize live electrical work.",
+    "integration": "Return or finish restores the exact original experiment state and camera target. Existing assessment, 26 narration paragraphs, checkpoints and other R4 lessons retained. Extra practice is optional and its completion indicator is session-only, so prior completed records are not invalidated."
+  },
+  "checks": {
+    "cases": 4,
+    "wrongUnchanged": 4,
+    "correct": 4,
+    "sceneChanges": [
+      "light",
+      "tools",
+      "blocked",
+      "none: wait for teacher"
+    ],
+    "primaryExperimentPreserved": true,
+    "cancelRestores": true,
+    "allSceneStatesCorrect": true,
+    "finish100": true,
+    "otherRoutes": true,
+    "syntax": true,
+    "method": "JS pure functions and minimal DOM; renderer and storage simulated",
+    "actualBrowser": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "No new mesh or natural professor recording; V10 illustrative lighting and fan motion retained. Recording manifest remains awaiting approved audio.",
+    "Not a real student, native file://, GPU, audio or visual quality acceptance.",
+    "New cases are original pedagogical practice based on existing lesson goals, not new textbook content. User approval remains mandatory before migrating other lessons."
+  ]
+}
