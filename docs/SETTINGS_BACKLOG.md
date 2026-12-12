@@ -26,3 +26,5 @@ Kullanıcı kararı 12.12.2026: **Şimdilik yalnız ses. Aşağıdaki ayarlar ER
 - [ ] Gerçek Studio16 Erkek 4 üretiminin tarayıcı kabulü; 26/26 WAV paketi.
 - [ ] ZIP paketinin ders ses ayarlarından güvenli yerel yüklenmesi, oynatma, güncelleme ve mümkünse kalıcı yerel saklama. Önceki paketi koruyarak doğrulama; public READY/yayın hakkı ayrı.
 - [ ] İlk dersin gerçek işitsel kabulü; görev/soru sesleri ve daha sonra diğer derslerin ses kapsamı.
+
+- Yerel ZIP içe alma ve oynatma yolu kodlandı; gerçek tarayıcı/işitsel kabul halen açık.

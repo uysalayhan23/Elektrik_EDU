@@ -1,0 +1,28 @@
+{
+  "base": "ce12a52c24467ad0cf0cda2c467dddaa66806b29",
+  "scope": "FIRST_LESSON_LOCAL_ZIP_IMPORT",
+  "checks": {
+    "syntax": true,
+    "canonical26": true,
+    "localCue26": true,
+    "localAccepted": true,
+    "releaseRejected": true,
+    "crcReject": true,
+    "incompleteReject": true,
+    "wrongVoiceReject": true,
+    "staleTextReject": true,
+    "shaReject": true,
+    "noReleaseRightsInvented": true,
+    "realDuration": true
+  },
+  "fixture": "Synthetic PCM, actual workshop ZIP writer and CRC-based digest stub only; no real speech or cryptographic implementation test.",
+  "actualAudio": "NOT_GENERATED",
+  "nativeBrowser": "NOT_RUN",
+  "acousticAcceptance": "BLOCKED",
+  "limitations": [
+    "Only first lesson, 26 paragraphs; task/quiz not covered.",
+    "File:// WebCrypto, IndexedDB, media Blob URL and native Edge playback untested. Session fallback on persistence failure. ZIP backup recommended.",
+    "Imported manifest LOCAL_PREVIEW; metadata cannot prove model identity, acoustic quality, or public redistribution rights.",
+    "No automatic upload, model weights or Actions."
+  ]
+}
