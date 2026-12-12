@@ -15,7 +15,22 @@ return {samples,locked,pp,mean,rms,displayPP:s.coupling==='GND'?0:pp*scale,displ
 const mat={board:[.73,.77,.8,0,.8],body:[.1,.13,.16,0,.58],metal:[.72,.75,.78,1,.33],copper:[.74,.37,.16,1,.34],green:[.16,.44,.29,0,.58],white:[.83,.85,.84,0,.63],red:[.68,.13,.08,0,.46],silicon:[.35,.42,.52,0,.42],screen:[.07,.19,.16,0,.45]};
 function geometry(s){const o=[];o.normals=[];o.material=[];function add(fn,m){const t=[];t.normals=[];fn(t,m.slice(0,3));for(let j=0;j<t.length;j+=6){o.push(...t.slice(j,j+6));o.normals.push(...t.normals.slice(j/2,j/2+3));o.material.push(m[3],m[4])}}const box=(x,y,z,w,h,d,m)=>add((a,c)=>C.box(a,x,y,z,w,h,d,c),m),tube=(p,r,m)=>add((a,c)=>C.tube(a,p,r,c,24),m),cyl=(x,y,z,r,h,m)=>add((a,c)=>C.cylinder(a,x,y,z,r,h,c,48),m);
 box(0,-.16,0,7.4,.28,4.8,mat.board);
-if(scopeKeys.includes(s.key)){box(0,.42,0,6.5,.82,4,mat.body);box(0,.86,0,6.25,.08,3.8,mat.white);box(-1.25,.93,-.25,3.5,.07,2.65,mat.screen);for(let i=0;i<4;i++)cyl(1.65+(i%2)*.75,.99,-.85+Math.floor(i/2)*.9,.23,.18,mat.body);for(let i=0;i<2;i++)cyl(1.65+i*.75,.96,1.25,.15,.16,mat.metal);return o}
+if(scopeKeys.includes(s.key)){box(0,.42,0,6.5,.82,4,mat.body);box(0,.86,0,6.25,.08,3.8,mat.white);box(-1.25,.93,-.25,3.5,.07,2.65,mat.screen);
+// The physical screen mesh shows the same voltage samples and time window as scope().
+// Clip line segments to the eight-division voltage window; do not flatten out-of-range peaks.
+const grid=[.20,.34,.28,0,.8],axis=[.33,.47,.38,0,.75],trace=[.34,.95,.48,0,.38],sx=3.28,sz=2.4,x0=-1.25-sx/2,z0=-.25,y=.969;
+for(let j=0;j<=10;j++)box(x0+j*sx/10,y,z0,.009,.003,sz,j===5?axis:grid);
+for(let j=0;j<=8;j++)box(-1.25,y,z0-sz/2+j*sz/8,sx,.003,.009,j===4?axis:grid);
+const samples=scope(s).samples,lim=4*s.vd,point=(i,v)=>[x0+sx*i/(samples.length-1),y+.012,z0-sz*v/(2*lim)];
+let line=[];const flush=()=>{if(line.length>1)tube(line,.009,trace);line=[]};
+for(let i=1;i<samples.length;i++){
+ const a=samples[i-1],b=samples[i],dv=b-a;let lo=0,hi=1;
+ if(Math.abs(dv)<1e-15){if(Math.abs(a)>lim){flush();continue}}
+ else{const p=(-lim-a)/dv,q=(lim-a)/dv;lo=Math.max(0,Math.min(p,q));hi=Math.min(1,Math.max(p,q));if(hi<=lo){flush();continue}}
+ const A=point(i-1+lo,a+dv*lo),B=point(i-1+hi,a+dv*hi);
+ if(line.length&&Math.hypot(...A.map((v,k)=>v-line.at(-1)[k]))>1e-7)flush();
+ if(!line.length)line.push(A);line.push(B);if(hi<1)flush();
+}flush();for(let i=0;i<4;i++)cyl(1.65+(i%2)*.75,.99,-.85+Math.floor(i/2)*.9,.23,.18,mat.body);for(let i=0;i<2;i++)cyl(1.65+i*.75,.96,1.25,.15,.16,mat.metal);return o}
 if(['relay','relayapp'].includes(s.key)){box(0,.13,0,5,.25,3.1,mat.body);if(!s.cut){box(0,.95,0,4.8,1.4,2.9,mat.white);return o}tube([[-1.85,.7,0],[.3,.7,0]],.35,mat.metal);const p=Array.from({length:513},(_,i)=>[-1.6+1.7*i/512,.7+.51*Math.cos(i*Math.PI/16),.51*Math.sin(i*Math.PI/16)]);tube(p,.035,mat.copper);box(.48,.75,0,.24,.95,1.25,mat.metal);const r=calc(s),z=s.pulled?.32:-.32;tube([[.72,.85,0],[1.8,.85,z]],.075,mat.metal);for(const q of [-.32,.32]){cyl(1.9,.77,q,.13,.12,mat.copper);tube([[1.9,.71,q],[1.9,.27,q]],.08,mat.metal)}return o}
 for(let j=0;j<3;j++)tube([[(j-1)*.48,.35,0],[(j-1)*.48,.05,0],[(j-1)*.48,-.02,1.15]],.055,mat.metal);
 if(s.cut){box(0,.62,0,1.4,.45,1,mat.metal);for(let j=0;j<3;j++)box(0,.9+j*.12,0,1.02,.11,.75,(j===1)===(s.type==='NPN')?mat.red:mat.silicon);for(let j=0;j<3;j++)tube([[(j-1)*.34,1.17,0],[(j-1)*.48,.65,.35],[(j-1)*.48,.35,0]],.026,mat.copper)}else{cyl(0,.95,0,.91,1.2,mat.body);box(0,.95,.62,1.45,1.2,.58,mat.body)}return o}

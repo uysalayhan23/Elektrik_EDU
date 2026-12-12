@@ -1,0 +1,200 @@
+{
+  "baseHead": "74607e9d94f5ee96bbef618df751e320dcb13c47",
+  "results": [
+    {
+      "group": "capacitors",
+      "key": "review",
+      "a": 0.30937499999999996,
+      "b": 1.2374999999999998,
+      "unit": "mJ"
+    },
+    {
+      "group": "capacitors",
+      "key": "drawing",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: eksik, 1: doğru)"
+    },
+    {
+      "group": "capacitors",
+      "key": "drawapp",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: eksik, 1: doğru)"
+    },
+    {
+      "group": "capacitors",
+      "key": "cap",
+      "a": 26.562563438400005,
+      "b": 13.281281719200003,
+      "unit": "pF"
+    },
+    {
+      "group": "capacitors",
+      "key": "types",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: uyumsuz, 1: uyumlu)"
+    },
+    {
+      "group": "capacitors",
+      "key": "codes",
+      "a": 100000,
+      "b": 1000000,
+      "unit": "pF"
+    },
+    {
+      "group": "capacitors",
+      "key": "connections",
+      "a": 68.75,
+      "b": 320,
+      "unit": "µF"
+    },
+    {
+      "group": "capacitors",
+      "key": "measure",
+      "a": 100,
+      "b": 105,
+      "unit": "µF"
+    },
+    {
+      "group": "coil-diode",
+      "key": "capapp",
+      "a": 25,
+      "b": 400,
+      "unit": "µF"
+    },
+    {
+      "group": "coil-diode",
+      "key": "coil",
+      "a": 37.92723352971346,
+      "b": 58.90106166667594,
+      "unit": "mA"
+    },
+    {
+      "group": "coil-diode",
+      "key": "types",
+      "a": 0.025132741228718343,
+      "b": 0.10053096491487337,
+      "unit": "mH"
+    },
+    {
+      "group": "coil-diode",
+      "key": "connect",
+      "a": 20,
+      "b": 5,
+      "unit": "mH"
+    },
+    {
+      "group": "coil-diode",
+      "key": "measure",
+      "a": 20,
+      "b": 21,
+      "unit": "mH"
+    },
+    {
+      "group": "coil-diode",
+      "key": "coilapp",
+      "a": 20,
+      "b": 5,
+      "unit": "mH"
+    },
+    {
+      "group": "coil-diode",
+      "key": "diode",
+      "a": 11.27659574468085,
+      "b": 0,
+      "unit": "mA"
+    },
+    {
+      "group": "coil-diode",
+      "key": "diotypes",
+      "a": 8.51063829787234,
+      "b": 5.957446808510638,
+      "unit": "mA"
+    },
+    {
+      "group": "coil-diode",
+      "key": "diocheck",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: OL, 1: değer)"
+    },
+    {
+      "group": "coil-diode",
+      "key": "dioapp",
+      "a": 11.27659574468085,
+      "b": 5.3,
+      "unit": "mA"
+    },
+    {
+      "group": "trans-scope",
+      "key": "trans",
+      "a": 0,
+      "b": 11.8,
+      "unit": "mA"
+    },
+    {
+      "group": "trans-scope",
+      "key": "structure",
+      "a": 0,
+      "b": 11.8,
+      "unit": "mA"
+    },
+    {
+      "group": "trans-scope",
+      "key": "rating",
+      "a": 1.5000000000000002,
+      "b": 3.0000000000000004,
+      "unit": "mA"
+    },
+    {
+      "group": "trans-scope",
+      "key": "check",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: OL, 1: değer)"
+    },
+    {
+      "group": "trans-scope",
+      "key": "relay",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: kapalı)"
+    },
+    {
+      "group": "trans-scope",
+      "key": "relayapp",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: kapalı)"
+    },
+    {
+      "group": "trans-scope",
+      "key": "scope",
+      "a": 2,
+      "b": 4,
+      "unit": "V"
+    },
+    {
+      "group": "trans-scope",
+      "key": "controls",
+      "a": 4,
+      "b": 0.4,
+      "unit": "V"
+    },
+    {
+      "group": "trans-scope",
+      "key": "signal",
+      "a": 1,
+      "b": 0.5,
+      "unit": "ms"
+    }
+  ],
+  "geometry": "Oscilloscope 3D screen graticule and trace from scope() samples with geometric clipping, representative device body. Two intermediate meshes for moving scenarios. No GPU or native browser acceptance.",
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED"
+}
