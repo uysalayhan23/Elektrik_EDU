@@ -11,7 +11,15 @@ const items=[
  ['aid','İlk yardım dolabı','İlk yardım donanımının bilinen ve erişilebilir konumunu temsil eder.','İlk yardım dolabı ile yangın söndürücünün amaçları aynı değildir.'],
  ['tools','Araç düzeni','Aletlerin yerde değil, belirlenmiş çalışma ve saklama alanlarında bulunması güvenli hareketi destekler.','Düzen, sonraki arkadaşının da güvenli başlamasını sağlar.']
 ].map(([key,title,text,remember],i)=>({key,title,text,remember,number:i+1}));
-function get(key){return items.find(x=>x.key===key)||null}
+const details=[
+ {key:'scope',parent:'measure',title:'Osiloskop',text:'Büyük ekranı bir sayıdan fazlasını gösterir: gerilimin zaman içinde nasıl değiştiğini görmeye yarar. Ön paneldeki düğmeler ve yuvalar temsilîdir.',remember:'Örneğin bir sinyalin tekrarlanıp tekrarlanmadığını merak ediyorsan osiloskop bu soruyu incelemeye yardım eder.'},
+ {key:'supply',parent:'measure',title:'Güç kaynağı',text:'Bir deney devresinin ihtiyaç duyduğu elektrik enerjisini sağlar. Ekranlar ve ayar düğmeleri bu makette kapalı ve işlevsizdir; çıkışlar bağlı değildir.',remember:'Güç kaynağı ile ölçü aleti aynı işi yapmaz. Gerçek devreye enerji vermeden önce öğretmenin kontrolünü bekle.'},
+ {key:'meter',parent:'measure',title:'Dijital multimetre',text:'Ekranı, seçim düğmesi ve prob yuvaları vardır. İşleve göre gerilim, direnç veya akım gibi büyüklükleri ölçebilir; doğru yöntem ve güvenlik koşulları ölçüme göre değişir.',remember:'Bir sayısal ölçümle bir dalga biçimi aynı bilgi değildir. Bu model ölçüm yapmaz ve problar bağlı değildir.'},
+ {key:'board',parent:'work',title:'Baskılı devre kartı',text:'Kart, elektronik bileşenleri taşır. Bakır yüzeyler ve yollar bileşenler arasındaki elektriksel bağlantıları sağlar. Bu örnekteki bağlantılar temsilîdir.',remember:'Kartın üzerinde bileşenleri görmek, devrenin enerjili olduğu anlamına gelmez.'},
+ {key:'vise',parent:'work',title:'Mengene',text:'Sabit ve hareketli çeneler iş parçasını tutmak için kullanılır. Açık çeneleri ve ayar kolunu fark edebilirsin. Burada gerçek sıkma işlemi yapılmaz.',remember:'Montaj yaparken iş parçasının uygun şekilde sabitlenmesi önemlidir.'}
+];
+function get(key){return [...items,...details].find(x=>x.key===key)||null}
+function children(key){return details.filter(x=>x.parent===key)}
 function positions(inspect,state,view,canvasWidth,canvasHeight,width,height){
  if(![canvasWidth,canvasHeight,width,height].every(v=>Number.isFinite(v)&&v>0))return [];
  const scale=Math.min(width/canvasWidth,height/canvasHeight),cw=canvasWidth*scale,ch=canvasHeight*scale,placed=[];
@@ -20,5 +28,5 @@ function positions(inspect,state,view,canvasWidth,canvasHeight,width,height){
  const x=(width-cw)/2+p.u*cw,y=(height-ch)/2+p.v*ch;if(placed.some(q=>Math.hypot(q.x-x,q.y-y)<32))continue;placed.push({key:item.key,x,y})}
  return placed
 }
-window.EDU_FIRST_TOUR={items,get,positions};
+window.EDU_FIRST_TOUR={items,details,get,children,positions};
 })();

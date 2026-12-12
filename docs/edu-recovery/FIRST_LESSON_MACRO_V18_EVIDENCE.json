@@ -1,0 +1,33 @@
+{
+  "base": "d6d65c46af3299e7967abf91ad68358299da4a58",
+  "scope": "FIRST_LESSON_V18_INDIVIDUAL_DEVICE_INSPECTION",
+  "production": {
+    "navigation": "Nine existing room equipment selections retained; measurement bench opens three individual device views, assembly bench opens two. Dedicated object label, functional explanation, related observation, parent and overview return. Existing mesh is unchanged; magnification is camera-only. Macro transitions snap deliberately to avoid sweeping through objects.",
+    "models": "Oscilloscope, bench supply, multimeter, PCB and vise, all illustrative V17 geometry. Screens blank, probes disconnected, no actual measurement or energization.",
+    "pedagogy": "Original enrichment of the existing first lesson; distinction between supplying energy, measuring a number and observing a time-varying signal; distinction between electrical board and mechanical holding tool."
+  },
+  "checks": {
+    "macroViews": 5,
+    "projectedBoundingCorners": 40,
+    "projectedFocusAnchors": 5,
+    "overviewPins": 9,
+    "groupSizes": [
+      3,
+      2
+    ],
+    "syntax": true,
+    "method": "JS source evaluation and bounding-box projection with current camera transform; no native UI or occlusion test",
+    "actualBrowser": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "Projection checks cover representative bounding boxes, not full depth/occlusion or real rendering. No new physical mesh or manufacturer dimensions.",
+    "No new audio asset or natural-professor voice acceptance; existing recording manifest is unchanged and awaiting approved audio.",
+    "No other lesson migrated. No native student acceptance."
+  ]
+}
