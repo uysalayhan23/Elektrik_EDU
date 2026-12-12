@@ -1,0 +1,29 @@
+{
+  "base": "d699af8191dda4126b30312ec8a209033b055f24",
+  "scope": "WELCOME_CLASS_COURSE_UNIT_NAVIGATION",
+  "checks": {
+    "gradeCards": 4,
+    "readyClasses": 2,
+    "plannedClasses": 2,
+    "defaultVisibleBooks": {
+      "9": 2,
+      "10": 1,
+      "11": 33,
+      "12": 18
+    },
+    "catalog": 46,
+    "reachable": 211,
+    "search": true,
+    "resumed": true,
+    "help": true,
+    "about": true,
+    "syntax": true,
+    "realBrowser": "NOT_RUN"
+  },
+  "decision": "Explicit welcome grade choice; no default 9th class. Last opened content is not claimed to be completed. Planned classes and books visible without false availability. Original covers not displayed due rights; text-only course cards.",
+  "limits": [
+    "Minimal DOM harness, not native browser or screenshot.",
+    "No new CGI or lesson content; R4 pilot retained and other lessons still old UI.",
+    "Browser local file storage not verified; no claim of cross-file progress."
+  ]
+}
