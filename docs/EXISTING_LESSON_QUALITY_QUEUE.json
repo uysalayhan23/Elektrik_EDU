@@ -710,112 +710,112 @@
       "title": "Doğrultma, filtre ve regüle devreleri",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=chain",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8-1",
       "title": "Doğrultma devreleri",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=rect",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8-2",
       "title": "Filtre devreleri",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=filter",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8-3",
       "title": "Regüle devreleri",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=reg",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8-3-1",
       "title": "Transistörlü seri regüle devresi",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=series",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8-3-2",
       "title": "Entegreli regüle devreleri",
       "grade": 9,
       "path": "app/power-supply/lesson.html?lesson=ic",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-1",
       "title": "Lehimleme uygulamaları",
       "grade": 9,
       "path": "app/reg-solder/lesson.html?lesson=solder",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-1-1",
       "title": "Lehimleme elemanları",
       "grade": 9,
       "path": "app/reg-solder/lesson.html?lesson=tools",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-1-2",
       "title": "Lehimleme işlemleri",
       "grade": 9,
       "path": "app/reg-solder/lesson.html?lesson=process",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-1-3",
       "title": "Lehimleme özellikleri ve hataları",
       "grade": 9,
       "path": "app/reg-solder/lesson.html?lesson=faults",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-1-4",
       "title": "Lehim sökme işlemleri",
       "grade": 9,
       "path": "app/reg-solder/lesson.html?lesson=remove",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-2",
       "title": "Baskı devre paterni oluşturma işlemleri",
       "grade": 9,
       "path": "app/pcb/lesson.html?lesson=pattern",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-3",
       "title": "Baskı devre plaketi çıkarma işlemleri",
       "grade": 9,
       "path": "app/pcb/lesson.html?lesson=board",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-3-1",
       "title": "Patern aktarma yöntemleri",
       "grade": 9,
       "path": "app/pcb/lesson.html?lesson=transfer",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-3-2",
       "title": "Asit banyosu ve PCB kartın hazırlanması",
       "grade": 9,
       "path": "app/pcb/lesson.html?lesson=etch",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-8-4",
       "title": "Baskı devre uygulamaları",
       "grade": 9,
       "path": "app/pcb/lesson.html?lesson=assembly",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-1",

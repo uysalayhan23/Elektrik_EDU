@@ -1,0 +1,243 @@
+{
+  "base": "bb5530ee754dba1fda2dd680f0d3da2198f2b805",
+  "scope": "POWER_SUPPLY_REG_SOLDER_PCB_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-7-8",
+      "title": "Doğrultma, filtre ve regüle devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-8-1",
+      "title": "Doğrultma devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app6",
+      "title": "Uygulama: doğrultma devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-8-2",
+      "title": "Filtre devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app7",
+      "title": "Uygulama: kondansatörlü filtre devresi",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-8-3",
+      "title": "Regüle devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-8-3-1",
+      "title": "Transistörlü seri regüle devresi",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-8-3-2",
+      "title": "Entegreli regüle devreleri",
+      "dir": "power-supply",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app8",
+      "title": "Uygulama: sabit gerilimli regüle devreleri",
+      "dir": "reg-solder",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app9",
+      "title": "Uygulama: ayarlanabilir gerilimli regüle devreleri",
+      "dir": "reg-solder",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-assessment",
+      "title": "Elektronik devre uygulamaları — ölçme ve değerlendirme",
+      "dir": "reg-solder",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-1",
+      "title": "Lehimleme uygulamaları",
+      "dir": "reg-solder",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-1-1",
+      "title": "Lehimleme elemanları",
+      "dir": "reg-solder",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-1-2",
+      "title": "Lehimleme işlemleri",
+      "dir": "reg-solder",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-1-3",
+      "title": "Lehimleme özellikleri ve hataları",
+      "dir": "reg-solder",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-1-4",
+      "title": "Lehim sökme işlemleri",
+      "dir": "reg-solder",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u8-app1",
+      "title": "Uygulama: lehimleme ve lehim sökme",
+      "dir": "pcb",
+      "paragraphs": 7,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-2",
+      "title": "Baskı devre paterni oluşturma işlemleri",
+      "dir": "pcb",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-3",
+      "title": "Baskı devre plaketi çıkarma işlemleri",
+      "dir": "pcb",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-3-1",
+      "title": "Patern aktarma yöntemleri",
+      "dir": "pcb",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-3-2",
+      "title": "Asit banyosu ve PCB kartın hazırlanması",
+      "dir": "pcb",
+      "paragraphs": 6,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-8-4",
+      "title": "Baskı devre uygulamaları",
+      "dir": "pcb",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u8-app2",
+      "title": "Uygulama: LDR devresi",
+      "dir": "pcb",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u8-app3",
+      "title": "Uygulama: flip flop devresi",
+      "dir": "pcb",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 118,
+    "PENDING_QUALITY_MIGRATION": 37
+  },
+  "totalParagraphs": 127,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Model, questions, simulation and study storage unchanged. Shared audio and full text integration only. No new CGI or real audio."
+}
