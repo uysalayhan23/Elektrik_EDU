@@ -1,0 +1,180 @@
+{
+  "baseHead": "cea7aa0a4f5b6541007f8f7dad8a0a085f5b72c5",
+  "results": [
+    {
+      "group": "power-supply",
+      "key": "chain",
+      "a": 0.3076719550444569,
+      "b": 0,
+      "unit": "Vpp"
+    },
+    {
+      "group": "power-supply",
+      "key": "rect",
+      "a": 50,
+      "b": 100,
+      "unit": "Hz"
+    },
+    {
+      "group": "power-supply",
+      "key": "rectapp",
+      "a": 50,
+      "b": 100,
+      "unit": "Hz"
+    },
+    {
+      "group": "power-supply",
+      "key": "filter",
+      "a": 15.570562748477142,
+      "b": 0.3076719550444569,
+      "unit": "Vpp"
+    },
+    {
+      "group": "power-supply",
+      "key": "filterapp",
+      "a": 0.3076719550444569,
+      "b": 0.1482282664693173,
+      "unit": "Vpp"
+    },
+    {
+      "group": "power-supply",
+      "key": "reg",
+      "a": 5.016246324491712,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "power-supply",
+      "key": "series",
+      "a": 54.55702352010113,
+      "b": 11.74507738432886,
+      "unit": "mW"
+    },
+    {
+      "group": "power-supply",
+      "key": "ic",
+      "a": 5.016246324491712,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "reg-solder",
+      "key": "fixed",
+      "a": 5,
+      "b": 5,
+      "unit": "V"
+    },
+    {
+      "group": "reg-solder",
+      "key": "adjust",
+      "a": 1.25,
+      "b": 5,
+      "unit": "V"
+    },
+    {
+      "group": "reg-solder",
+      "key": "review",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: iletim)"
+    },
+    {
+      "group": "reg-solder",
+      "key": "solder",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: iletim)"
+    },
+    {
+      "group": "reg-solder",
+      "key": "tools",
+      "a": 0,
+      "b": 3,
+      "unit": "adım"
+    },
+    {
+      "group": "reg-solder",
+      "key": "process",
+      "a": 0,
+      "b": 3,
+      "unit": "adım"
+    },
+    {
+      "group": "reg-solder",
+      "key": "faults",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: iletim)"
+    },
+    {
+      "group": "reg-solder",
+      "key": "remove",
+      "a": 0,
+      "b": 3,
+      "unit": "adım"
+    },
+    {
+      "group": "pcb",
+      "key": "solderapp",
+      "a": 0,
+      "b": 2,
+      "unit": "adım"
+    },
+    {
+      "group": "pcb",
+      "key": "pattern",
+      "a": 0,
+      "b": 1,
+      "unit": "adet"
+    },
+    {
+      "group": "pcb",
+      "key": "board",
+      "a": 0,
+      "b": 1,
+      "unit": "adet"
+    },
+    {
+      "group": "pcb",
+      "key": "transfer",
+      "a": 0,
+      "b": 0,
+      "unit": "adet"
+    },
+    {
+      "group": "pcb",
+      "key": "etch",
+      "a": 0,
+      "b": 1,
+      "unit": "adet"
+    },
+    {
+      "group": "pcb",
+      "key": "assembly",
+      "a": 0,
+      "b": 1,
+      "unit": "adet"
+    },
+    {
+      "group": "pcb",
+      "key": "ldr",
+      "a": 0,
+      "b": 9.799999999999999,
+      "unit": "mA"
+    },
+    {
+      "group": "pcb",
+      "key": "flip",
+      "a": 1.3862943611198906,
+      "b": 6.515583497263485,
+      "unit": "s"
+    }
+  ],
+  "geometry": "Continuous rotational solder fillet mesh instead of stacked cylinders, annular ends and interrupted crack example. Representative geometry; thermal and metallurgical accuracy not verified.",
+  "checks": "24 numerical cases, 48 endpoint and one intermediate mesh pack; 3 HTML reversals. GPU/native NOT_RUN.",
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED"
+}

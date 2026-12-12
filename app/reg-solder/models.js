@@ -21,7 +21,14 @@ function geometry(s){
  box(0,-.13,0,6.5,.24,4.2,mat.pcb);for(const x of [-.7,.7]){box(x,.02,1.1,.42,.035,1.6,mat.copper);cyl(x,.04,0,.48,.05,mat.copper)}
  const free=s.key==='remove'&&s.removed===3,has=s.key==='process'?s.stage>=3:s.key==='remove'?s.removed<2:true;
  for(const x of [-.7,.7])tube([[x,free?.8:.05,0],[x,free?2.05:1.3,0]],.09,mat.tin);
- if(has){for(const x of [-.7,.7]){const bad=x<0?s.fault:'good',height=bad==='spike'?.95:bad==='low'?.16:bad==='excess'?.75:.48,rad=bad==='low'?.24:bad==='excess'?.63:.43;for(let j=0;j<18;j++){const u=(j+.5)/18,r=rad+( .10-rad)*Math.pow(u,.65);if(bad==='crack'&&j===8)continue;cyl(x,.07+height*u,0,r,height/18+.004,bad==='cold'?mat.dark:mat.tin)}}if(s.fault==='bridge')tube([[-.7,.15,0],[.7,.15,0]],.16,mat.tin)}
+ if(has){for(const x of [-.7,.7]){const bad=x<0?s.fault:'good',height=bad==='spike'?.95:bad==='low'?.16:bad==='excess'?.75:.48,rad=bad==='low'?.24:bad==='excess'?.63:.43;// Continuous curved solder fillet around the lead, with true interrupted surface for crack example.
+ const m=bad==='cold'?mat.dark:mat.tin,N=64,K=24,rr=u=>rad+(.10-rad)*Math.pow(u,.65),p=(j,i)=>{const u=j/K,a=i*2*Math.PI/N,r=rr(u);return [x+r*Math.cos(a),.065+height*u,r*Math.sin(a)]};
+ const tri=(a,b,c)=>{const u=b.map((v,i)=>v-a[i]),v=c.map((v,i)=>v-a[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=Math.hypot(...n);if(l<1e-12)return;for(const q of [a,b,c]){o.push(...q,...m.slice(0,3));o.normals.push(...n.map(v=>v/l));o.material.push(m[3],m[4])}};
+ for(let j=0;j<K;j++)for(let i=0;i<N;i++){if(bad==='crack'&&j===12)continue;const A=p(j,i),B=p(j+1,i),D=p(j,i+1),E=p(j+1,i+1);tri(A,B,D);tri(B,E,D)}
+ // Annular end faces close the material up to the existing lead, not through it.
+ const inner=(j,i)=>{const a=i*2*Math.PI/N;return [x+.09*Math.cos(a),.065+height*j/K,.09*Math.sin(a)]};
+ for(const [j,up] of [[0,false],[K,true],...(bad==='crack'?[[12,true],[13,false]]:[])])for(let i=0;i<N;i++){const A=p(j,i),B=p(j,i+1),D=inner(j,i),E=inner(j,i+1);if(up){tri(A,D,B);tri(B,D,E)}else{tri(A,B,D);tri(B,E,D)}}
+ }if(s.fault==='bridge')tube([[-.7,.15,0],[.7,.15,0]],.16,mat.tin)}
  if(s.key==='tools'||s.key==='process'||s.key==='remove'){
  const t=s.key==='tools'?s.tool:s.key==='remove'?s.method:'iron';
  if(t==='iron'){tube([[1.5,1.45,-1.5],[3.1,1.45,-1.5]],.25,mat.handle);tube([[.45,1.45,-1.5],[1.5,1.45,-1.5]],.105,mat.tin);tube([[.05,1.45,-1.5],[.45,1.45,-1.5]],.055,mat.tin)}

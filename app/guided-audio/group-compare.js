@@ -35,7 +35,7 @@ function definitions(group,key){
  case 'terms':c=make('Ölçülen büyüklük ve çözünürlük','İki ideal devre değerini karşılaştır. Cihaz çözünürlüğü ve hata sınırı ayrıca değerlendirilir.','V',s,{...s,voltage:18},x=>M.simple(x).u,['12 V','18 V']);break;
  }cases=[c];
  }
- if(!M)return W.EDU_INSTALL_COMPARE?.definitions(group,key)||W.EDU_ELECTRONICS_COMPARE?.definitions(group,key)||W.EDU_COMPONENT_COMPARE?.definitions(group,key)||null;
+ if(!M)return W.EDU_INSTALL_COMPARE?.definitions(group,key)||W.EDU_ELECTRONICS_COMPARE?.definitions(group,key)||W.EDU_COMPONENT_COMPARE?.definitions(group,key)||W.EDU_POWER_COMPARE?.definitions(group,key)||null;
  if(!cases?.every(Boolean))return null;
  return {M:{geometry:M.geometry,create:(canvas,status)=>P.create(canvas,status,M.geometry,()=>({target}))},view:{yaw:.45,pitch:-.48,distance:10,ortho:group!=='mechanics'},cases};
 }
