@@ -28,3 +28,5 @@ Kullanıcı kararı 12.12.2026: **Şimdilik yalnız ses. Aşağıdaki ayarlar ER
 - [ ] İlk dersin gerçek işitsel kabulü; görev/soru sesleri ve daha sonra diğer derslerin ses kapsamı.
 
 - Yerel ZIP içe alma ve oynatma yolu kodlandı; gerçek tarayıcı/işitsel kabul halen açık.
+
+- Dokuz Enpe anlatıcısı, dört kalite ve hız seçimi; kaynak klasörüne izinli kaydetme kodlandı. Gerçek tarayıcı ve ses kabulü açık; geri yükleme arayüzü sonraki ses işi.

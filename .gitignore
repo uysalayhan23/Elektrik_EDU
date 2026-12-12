@@ -1,0 +1,4 @@
+# Elektrik EDU kişisel, yayın hakkı doğrulanmamış yerel sesler
+/app/r4/audio/local-*.wav
+/app/r4/audio/local-recording.js
+/app/r4/audio/local-backup-*.js

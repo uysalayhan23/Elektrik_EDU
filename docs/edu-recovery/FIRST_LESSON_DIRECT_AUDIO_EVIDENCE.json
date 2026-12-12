@@ -1,0 +1,31 @@
+{
+  "base": "1a2d97c28326a46607e7d60ea3653d72cb2540a9",
+  "scope": "NINE_VOICES_AND_DIRECT_LOCAL_FILE_SAVE",
+  "checks": {
+    "syntax": true,
+    "nineVoices": true,
+    "fourModes": true,
+    "default435": true,
+    "nonDefaultFromConfig": true,
+    "wrongDefaultRejected": true,
+    "unknownRejected": true,
+    "invalidSpeedRejected": true,
+    "legacyIntake": true,
+    "newIntake": true,
+    "canonical26": true,
+    "gitignoreLocal": true,
+    "offlinePointer": true,
+    "separateBanks": true,
+    "nativeSaveGuard": true
+  },
+  "actualModel": "NOT_RUN",
+  "nativeFolderPermission": "NOT_RUN",
+  "nativeOfflinePlayback": "NOT_RUN",
+  "notes": [
+    "Only first lesson. Voice IDs for other voices are resolved from live model config, not guessed. Synthetic model selection fixture is not an actual voice.",
+    "Separate in-memory generation banks per voice, quality and speed. Sample not counted as lesson audio. ZIP fallback retained.",
+    "File writes restricted to selected EDU root app/r4/audio; versioned content-addressed WAV and prior pointer backup. Native permission, write/readback and offline reload still need real acceptance.",
+    "Optional local script contains data-only generated manifest and is ignored by Git. A missing local script may produce a console resource warning. No READY rights approval.",
+    "Previously saved directory recording has priority over old IndexedDB on reopening; manual ZIP overrides for session. Automatic multi-lesson selection and restore UI are not implemented."
+  ]
+}

@@ -47,7 +47,8 @@ function makeWav(chunks){const n=chunks.reduce((a,c)=>a+c.length,0),b=new Uint8A
 async function hash(b){if(!globalThis.crypto?.subtle)fail('Tarayıcı SHA-256 doğrulamasına izin vermiyor.');return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')}
 async function prepare(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b)){
  const f=readZip(bytes,parts),m=JSON.parse(decode(f.get('intake.json')));
- if(m.schema!==1||m.status!=='UNVERIFIED_INTAKE'||m.topicId!==TOPIC||m.model!=='Enpeai/enpe-ai-tts'||m.voiceKey!=='erkek_4'||m.speakerId!==435||m.modelPath!=='onnx_studio'||m.steps!==16||m.cfgScale!==1.65||m.speed!==1||m.sampleRate!==RATE||m.expected!==parts.length||m.received!==parts.length||!Array.isArray(m.clips)||m.clips.length!==parts.length)fail('Paket ders veya Erkek 4 üretim ayarlarıyla eşleşmiyor.');
+ if(m.schema!==1||m.status!=='UNVERIFIED_INTAKE'||m.topicId!==TOPIC||m.model!=='Enpeai/enpe-ai-tts'||m.sampleRate!==RATE||m.expected!==parts.length||m.received!==parts.length||!Array.isArray(m.clips)||m.clips.length!==parts.length)fail('Paket ders veya üretim ayarlarıyla eşleşmiyor.');
+ const profile=window.EDU_VOICE_PROFILES.fromIntake(m);
  let frames=RATE*.75;const chunks=[new Uint8Array(frames*2)],cues=[];
  for(let i=0;i<parts.length;i++){
   const p=parts[i],r=m.clips[i],b=f.get(p.id+'.wav');
@@ -58,7 +59,7 @@ async function prepare(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8'
   const pause=Math.round(RATE*Math.max(650,Number(p.pause)||0)/1000);chunks.push(new Uint8Array(pause*2));frames+=pause;
  }
  const audio=makeWav(chunks);
- return {audio,manifest:{schema:1,status:'LOCAL_PREVIEW',topicId:TOPIC,asset:{path:'audio/first-professor.wav',sha256:await digest(audio),bytes:audio.length,duration:frames/RATE,voiceId:'Enpe Male 4 (435)'},cues}};
+ return {audio,manifest:{schema:1,status:'LOCAL_PREVIEW',topicId:TOPIC,asset:{path:'audio/first-professor.wav',sha256:await digest(audio),bytes:audio.length,duration:frames/RATE,voiceId:'Enpe '+profile.voice+' ('+profile.speakerId+')',profile},cues}};
 }
 function openDb(){return new Promise((resolve,reject)=>{let req,settled=false;const end=(err,db)=>{if(settled){db?.close();return}settled=true;clearTimeout(timer);err?reject(err):resolve(db)};const timer=setTimeout(()=>end(Error('Yerel depolama zaman aşımı.')),3500);try{req=indexedDB.open('ElektrikEDU.firstAudio.v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('packs'))req.result.createObjectStore('packs')};req.onsuccess=()=>end(null,req.result);req.onerror=()=>end(req.error);req.onblocked=()=>end(Error('Yerel depolama engellendi.'))}catch(e){end(e)}})}
 async function dbOp(mode,op){const db=await openDb();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('packs',mode),req=op(tx.objectStore('packs'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error||req.error||Error('Yerel depolama hatası.'));tx.onabort=()=>reject(tx.error||Error('Yerel işlem kesildi.'));})}finally{db.close()}}
