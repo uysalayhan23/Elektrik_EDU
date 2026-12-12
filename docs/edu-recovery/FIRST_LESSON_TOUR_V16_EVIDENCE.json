@@ -1,0 +1,32 @@
+{
+  "base": "e7f5a5ca7cbe9cacb7306381ece3322f46f1548a",
+  "scope": "FIRST_LESSON_V16_INTERACTIVE_EQUIPMENT_TOUR",
+  "production": {
+    "tour": "Optional equipment inspection during learning, nine projected numbered anchors and nine keyboard-accessible object buttons, camera close-ups and contextual explanations. No state-changing controls in tour. Returns to original camera target and narrative paragraph without changing progress; normal learning navigation closes tour.",
+    "limitations": "Projected teaching anchors with overlap suppression; not occlusion-aware ray-cast selection. No new geometry, manufacturer CAD, photorealistic rendering or audio bytes."
+  },
+  "checks": {
+    "items": 9,
+    "overviewPinsAt800x480": 9,
+    "closeViewAnchorProjection": 9,
+    "nineObjectSelections": true,
+    "stateUnchanged": true,
+    "exactCameraReturn": true,
+    "checkpointUnchanged": true,
+    "advanceClosesTour": true,
+    "otherRoutes": true,
+    "syntax": true,
+    "method": "JS projection and minimal DOM with renderer stub, reduced-motion route",
+    "actualBrowser": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "blockers": [
+    "Actual natural professor recording remains absent. This turn environment inventory confirmed no Piper, ONNX runtime, transformers or resolved Hugging Face/GitHub host via getent. Existing recording manifest remains AWAITING_APPROVED_AUDIO.",
+    "Real browser presentation, visual occlusion and hearing not accepted. Existing 3D mesh and voice retained."
+  ]
+}
