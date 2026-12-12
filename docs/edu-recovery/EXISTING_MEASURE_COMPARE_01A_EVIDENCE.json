@@ -1,0 +1,94 @@
+{
+  "baseHead": "01b855463e6492fd1611cd526e2d68c9f63eba4a",
+  "scope": "R11–R15",
+  "outcomes": [
+    {
+      "n": 11,
+      "title": "Cetvel: doğrultu hatası",
+      "a": 140,
+      "b": 135,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 11,
+      "title": "Metre: eğik ölçme",
+      "a": 3.2,
+      "b": 3.313,
+      "unit": "m",
+      "motion": true
+    },
+    {
+      "n": 12,
+      "title": "Kumpas: sıfır hatası",
+      "a": 17.08,
+      "b": 17.2,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 12,
+      "title": "Kumpas: çözünürlük",
+      "a": 17.1,
+      "b": 17.08,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 13,
+      "title": "Mikrometre: bir tam tur",
+      "a": 2.5,
+      "b": 3,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 13,
+      "title": "Mikrometre: tek bölüntü",
+      "a": 2.5,
+      "b": 2.51,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 14,
+      "title": "Emaye ve bakır çapı",
+      "a": 0.56,
+      "b": 0.5,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 14,
+      "title": "Ham okuma ve sıfır hatası",
+      "a": 1.03,
+      "b": 1.05,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 15,
+      "title": "Lüksmetre: mesafe",
+      "a": 999.9999999999998,
+      "b": 249.99999999999994,
+      "unit": "lx",
+      "motion": true
+    },
+    {
+      "n": 15,
+      "title": "Lüksmetre: geliş açısı",
+      "a": 999.9999999999998,
+      "b": 500,
+      "unit": "lx",
+      "motion": true
+    }
+  ],
+  "mesh": "Existing model geometry evaluated, not rendered",
+  "windows": "NOT_RUN",
+  "visual": "NOT_RUN",
+  "audio": "UNCHANGED",
+  "Q1": "Model checks only",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only"
+}
