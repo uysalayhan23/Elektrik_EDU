@@ -2,7 +2,7 @@
 (function(){
 const items=[
  ['work','Montaj tezgâhı','Burada bir parçayı sabitlemek, bileşenleri düzenlemek ve montaj yapmak için çalışma yüzeyi bulunur. Maket kartı enerjisizdir.','Montaj yaparken hangi ürünü ortaya çıkarmak istediğini düşün.'],
- ['measure','Ölçüm tezgâhı','Ekranlı cihazlar ve problar ölçme fikrini temsil eder. Gerçek ölçüm için doğru büyüklük, ölçüm aralığı ve bağlantı yöntemi seçilir.','Deneyde neyi ölçmek istediğini önceden belirle.'],
+ ['measure','Ölçüm tezgâhı','Solda ekranlı osiloskop modeli, yanında güç kaynağı, tezgâh üzerinde el tipi multimetre ve bağlantısız problar bulunur. Ekranlar kapalıdır. Boyutlar ve ön paneller temsilîdir; gerçek ölçüm için doğru büyüklük, ölçüm aralığı ve bağlantı yöntemi seçilir.','Deneyde neyi ölçmek istediğini önceden belirle.'],
  ['light','Aydınlatma','Tezgâh üzerindeki küçük işaretlerin ve ölçü ekranlarının okunmasını kolaylaştırır. Maketteki ışık, gerçek lüks ölçümü değildir.','Bir işareti okuyamıyorsan tahmin etmeden önce çalışma koşulunu kontrol et.'],
  ['air','Havalandırma','Koruyucu ızgaranın arkasındaki kanatların dönüşü gösterilir. Gerçek havalandırma yeterliliği yalnızca fanın dönmesine bakılarak belirlenemez.','Işık ile havalandırmanın farklı amaçları olduğunu hatırla.'],
  ['outlets','Duvar tesisatı','Duvar üzerindeki priz ve tesisat hattı konum örneğidir; elektriksel bağlantı veya enerjilendirme şeması değildir.','Gerçek cihazı çalıştırmadan önce öğretmenin kontrolünü bekle.'],

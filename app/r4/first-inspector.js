@@ -2,8 +2,8 @@
 (function(){
 const details={
 wide:['İki farklı çalışma alanı','Montajda ürün, deneyde ölçüm ve yorum öne çıkar.'],
-work:['Montaj tezgâhı','Enerjisiz örnek kart, mengene ve araçların bulunduğu çalışma yüzeyi.'],
-measure:['Ölçüm tezgâhı','Ölçü cihazlarının ekranları ve probları. Gösterilen devre enerjisizdir.'],
+work:['Montaj tezgâhı','Enerjisiz örnek baskılı devre kartı, açık çeneli mengene ve araçların bulunduğu çalışma yüzeyi. Boyutlar temsilîdir.'],
+measure:['Ölçüm tezgâhı','Osiloskop, güç kaynağı ve el tipi multimetreyi temsil eden ayrı gövdeler. Ekranlar kapalı, problar bağlantısız; gerçek ölçüm veya bağlantı şeması değildir.'],
 light:['Tezgâh aydınlatması','Küçük işaretleri ve ölçü ekranlarını okumayı kolaylaştırır.'],
 air:['Havalandırma fanı','Koruyucu ızgaranın arkasındaki kanatlar döner. Maket hava debisini ölçmez.'],
 exit:['Acil çıkış','Geçiş yolunun açık kalması gerekir.'],
@@ -15,7 +15,7 @@ blocked:['Geçiş yolu','Kutu fiziksel bir engeldir; aydınlatma ve fan onu orta
 safety:['Acil durum donanımı','Çıkış, söndürücü ve ilk yardım dolabı farklı amaçlara hizmet eder.'],
 outlets:['Duvar tesisatı','Prizler ve tesisat temsili gösterilir. Gerçek elektrik güvenliği ölçülmez.']
 };
-function anchor(key,s){const fixed={work:[-3.13,1.095,-.79],measure:[-.76,1.27,-.697],light:[-3.25,2.207,-1.24],air:[-.2,2.43,-4.015],exit:[3.9,2.49,-4.17],fire:[1.96,.82,-3.86],aid:[2.70,1.66,-4.078],outlets:[-2.55,1.1,-4.16]};if(fixed[key])return fixed[key];if(key==='supervisor')return s.supervisor?[-4.8,1.56,.52]:null;if(key==='tools'){const q=s.toolOpen??(s.tools?1:0);return [-2.15+(-4.2+2.15)*q,.075+(1.012-.075)*q+.45*Math.sin(Math.PI*q),.79+(-.40-.79)*q]}if(key==='blocked'){const p=s.boxOpen??(s.blocked?0:1);return [p<.5?3.9+(5.2-3.9)*p*2:5.2,.643,p<.5?-3.05:-3.05+.95*(p-.5)*2]}return null}
+function anchor(key,s){const fixed={work:[-3.13,1.045,-.78],measure:[-.70,1.073,-.92],light:[-3.25,2.207,-1.24],air:[-.2,2.43,-4.015],exit:[3.9,2.49,-4.17],fire:[1.96,.82,-3.86],aid:[2.70,1.66,-4.078],outlets:[-2.55,1.1,-4.16]};if(fixed[key])return fixed[key];if(key==='supervisor')return s.supervisor?[-4.8,1.56,.52]:null;if(key==='tools'){const q=s.toolOpen??(s.tools?1:0);return [-2.15+(-4.2+2.15)*q,.075+(1.012-.075)*q+.45*Math.sin(Math.PI*q),.79+(-.40-.79)*q]}if(key==='blocked'){const p=s.boxOpen??(s.blocked?0:1);return [p<.5?3.9+(5.2-3.9)*p*2:5.2,.643,p<.5?-3.05:-3.05+.95*(p-.5)*2]}return null}
 // Same view transform and focal coefficient as the existing WebGL vertex shader.
 function project(point,v,aspect=5/3){if(!point)return null;const c=Math.cos(v.yaw),s=Math.sin(v.yaw),cp=Math.cos(v.pitch),sp=Math.sin(v.pitch),x=point[0]-(v.x??0),y=point[1]-(v.y??0),z=point[2]-(v.z??0),xx=c*x+s*z,zz=-s*x+c*z,yy=cp*y+sp*zz,depth=v.distance+sp*y-cp*zz;if(depth<=.2)return null;const u=.5+1.85*xx/(2*aspect*depth),w=.5-1.85*yy/(2*depth);return u>=.04&&u<=.96&&w>=.04&&w<=.96?{u,v:w}:null}
 function sceneAt(first,groups,base,i,j){if(!groups[i]||!Number.isInteger(j)||j<0||j>=groups[i].length)return null;let state={...base,...first.presets[i]},event=null;for(let k=0;k<=j;k++){event=first.narrationScene(groups[i][k].id);if(!event)return null;Object.assign(state,event.state)}return {state,focus:event.focus,view:event.view}}

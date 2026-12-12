@@ -1,0 +1,99 @@
+{
+  "base": "2302e4f6f6096327de88d062e32e42d4a24e2145",
+  "scope": "FIRST_LESSON_V17_DISTINCT_INSTRUMENT_MESH_AND_CAMERA",
+  "production": {
+    "workbench": "Reduced oversized illustrative PCB and vise, board raised above mat, physical component geometry and open vise jaws.",
+    "measurement": "Distinct oscilloscope, bench supply and handheld multimeter models with dark screens, knobs, representative sockets, disconnected probes, separate feet and surface details. No live electrical readings or claimed wiring.",
+    "camera": "Closer work and measurement views and updated projected anchors. Nine-object tour kept.",
+    "dimensions": "Chosen illustrative housing envelopes in metres. Not manufacturer measurements or confirmed engineering dimensions."
+  },
+  "checks": {
+    "meshTriangles": [
+      42576,
+      42576,
+      42576,
+      26972,
+      42576
+    ],
+    "closeViewProjections": [
+      {
+        "key": "work",
+        "projected": true
+      },
+      {
+        "key": "measure",
+        "projected": true
+      },
+      {
+        "key": "light",
+        "projected": true
+      },
+      {
+        "key": "air",
+        "projected": true
+      },
+      {
+        "key": "outlets",
+        "projected": true
+      },
+      {
+        "key": "exit",
+        "projected": true
+      },
+      {
+        "key": "fire",
+        "projected": true
+      },
+      {
+        "key": "aid",
+        "projected": true
+      },
+      {
+        "key": "tools",
+        "projected": true
+      }
+    ],
+    "overviewPins": 9,
+    "narrationParagraphs": 26,
+    "envelopesMetres": {
+      "board": [
+        0.18,
+        0.018,
+        0.13
+      ],
+      "scope": [
+        0.36,
+        0.18,
+        0.2
+      ],
+      "supply": [
+        0.25,
+        0.15,
+        0.23
+      ],
+      "meter": [
+        0.088,
+        0.038,
+        0.175
+      ],
+      "vise": [
+        0.24,
+        0.14,
+        0.18
+      ]
+    },
+    "syntax": true,
+    "actualBrowser": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "No actual render, visual comparison or frame-rate measurement; source and projection checks only. Geometry remains illustrative, not accepted photorealism, PBR or manufacturer CAD.",
+    "Existing natural voice production remains blocked; no audio generated or approved. Temporary TTS is not a native professor voice. Recording manifest unchanged.",
+    "No other lessons or narration changed. No student/native acceptance."
+  ]
+}
