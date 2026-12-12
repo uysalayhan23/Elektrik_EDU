@@ -1,0 +1,30 @@
+{
+  "base": "8c363851c17926333b8ebea454382f855da9a175",
+  "scope": "CENTRAL_AUDIO_FOLDER_AND_REMEMBERED_DIRECTORY",
+  "checks": {
+    "syntax": true,
+    "centralPath": true,
+    "legacyPointer": true,
+    "centralPointer": true,
+    "missingDirectory": true,
+    "createDirectory": true,
+    "pickerStartIn": true,
+    "pickerFirst": true,
+    "granted": true,
+    "regrant": true,
+    "denied": true,
+    "centralPlayback": true,
+    "cleanupAfterReadback": true,
+    "gitIgnore": true,
+    "remember": true,
+    "oldFallback": true
+  },
+  "tests": "Pure JS, mock directory/permission handles and static integration checks; no actual directory writes, migration or Windows browser run.",
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "limitations": [
+    "First lesson only. Central directory priority, legacy app/r4/audio fallback. Legacy cleanup only after explicit save and verified central pointer; unrelated backups remain.",
+    "Stored handle and startIn are browser best effort, not forced OS path. file:// IndexedDB, permission persistence and picker behavior not native tested. Optional missing local manifest scripts may log resource warnings.",
+    "No physical user files accessed in this session. No audio or model weights uploaded; Git ignore applies to untracked local files."
+  ]
+}

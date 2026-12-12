@@ -2,3 +2,8 @@
 /app/r4/audio/local-*.wav
 /app/r4/audio/local-recording.js
 /app/r4/audio/local-backup-*.js
+
+# Merkezi kişisel ses arşivi: üretilen dosyalar GitHub'a eklenmez.
+/audio/**/local-*.wav
+/audio/**/local-recording.js
+/audio/**/local-backup-*.js
