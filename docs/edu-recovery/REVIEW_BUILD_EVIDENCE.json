@@ -1,0 +1,19 @@
+{
+  "base": "3a64e2a40e78bbcaa118998a91387fc7535c90ee",
+  "kind": "USER_REVIEW_BUILD",
+  "checks": {
+    "grade9": 2,
+    "grade10": 1,
+    "grade11Empty": true,
+    "grade11All": 33,
+    "search": true,
+    "uniqueReachable": 211,
+    "uniqueExpected": 211,
+    "entries": 218,
+    "syntax": true
+  },
+  "launcher": "BASLAT.bat unchanged",
+  "limits": [
+    "Minimal DOM source test only; real Windows/browser/GPU/audio/storage/student acceptance NOT_RUN, Q1–Q4 REVIEW. Source archive could not be downloaded into container because DNS failed. GitHub pinned source archive is distribution route. Source PDF and covers not distributed."
+  ]
+}
