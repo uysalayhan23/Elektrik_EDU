@@ -1,0 +1,49 @@
+{
+  "base": "26cfc06a66db7cb1a9a4f2be3a14a6896d74cdcc",
+  "scope": "R11_R14_SHARED_AUDIO_AND_PARAGRAPH_NAVIGATION",
+  "report": [
+    {
+      "id": "edu9-tee-2-1",
+      "title": "Metre Ölçümleri",
+      "cues": 12,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 12
+    },
+    {
+      "id": "edu9-tee-2-2",
+      "title": "Kumpasla Ölçümler",
+      "cues": 12,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 12
+    },
+    {
+      "id": "edu9-tee-2-3-1",
+      "title": "Mikrometre Çeşitleri ve Yapısı",
+      "cues": 12,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 12
+    },
+    {
+      "id": "edu9-tee-2-3-2",
+      "title": "Mikrometreyle Çap Ölçümleri",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 28
+    }
+  ],
+  "checks": {
+    "runtimeSyntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "topicSpecificPaths": true,
+    "requiredControls": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Existing scenes, measurement calculations, content and questions unchanged. Shared infrastructure only; no new CGI or acoustic acceptance."
+}
