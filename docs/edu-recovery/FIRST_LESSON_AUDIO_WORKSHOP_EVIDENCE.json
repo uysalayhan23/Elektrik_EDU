@@ -1,0 +1,26 @@
+{
+  "base": "b4c2ad5a2e4299026debf711bfa8e74c36f5cc76",
+  "scope": "MANUAL_BROWSER_RECORDING_INTAKE",
+  "checks": {
+    "syntax": true,
+    "canonical26": true,
+    "uniqueIds": true,
+    "validWav": true,
+    "truncatedRejected": true,
+    "crcKnown": true,
+    "zipLocal": true,
+    "zipCentral": true,
+    "zipOffset": true,
+    "unsafeNameRejected": true,
+    "noRemoteScript": true,
+    "noSyntheticVoice": true
+  },
+  "actualInference": "BLOCKED",
+  "browserAcceptance": "NOT_RUN",
+  "limitations": [
+    "No automatic Enpe production integration; official source unavailable to current environment.",
+    "WAV collection and ZIP packing only. No acoustic or redistribution approval. No actual WAV generated.",
+    "In-memory clips are lost on page reload; export partial ZIP before closing. Imported WAV format restricted to 24 kHz PCM16 mono. Real demo format not tested.",
+    "Pure JavaScript logic tests only; clipboard, file input, native playback and browser UI not tested."
+  ]
+}
