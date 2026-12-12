@@ -1,0 +1,34 @@
+{
+  "base": "b5b745fed14c76a52caed2b230d43436e4041115",
+  "scope": "FIRST_LESSON_V8_SCENE_CHOREOGRAPHY_AND_PHYSICAL_DETAIL",
+  "checks": {
+    "paragraphEvents": 26,
+    "distinctFocus": 13,
+    "lightBeforeFan": true,
+    "toolsBeforeSupervisor": true,
+    "controlledObstruction": true,
+    "meshTriangles": [
+      23908,
+      23908,
+      23908,
+      23908,
+      23908
+    ],
+    "rotorChanges": true,
+    "syntax": true,
+    "actualBrowser": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "actualGPU": "NOT_RUN"
+  },
+  "production": {
+    "narration": "All 26 stable paragraph IDs map to specific focus and scene state. New text unchanged. Light and fan independent; teacher appears after tool gathering; exit obstruction follows prediction.",
+    "geometry": "Instrument knobs on front plane with end cap, mounting brackets for luminaires, circular fan guard and radial supports, adjusted blade envelope, mannequin neck. These are illustrative geometry, not manufacturer CAD.",
+    "performance": "Optional state-only geometry cache key used only in first workshop; shared renderer default unchanged. No measured frame-rate claim.",
+    "ui": "Active focus name follows narration or manual object actions; selected action styling."
+  },
+  "limits": [
+    "No neural Turkish audio asset produced; installed engine espeak is not acceptable. Container DNS and unavailable connected voice generator remain blockers; recording manifest remains pending.",
+    "No actual GPU rendering, acoustic evaluation, real student or Edge acceptance. Q1–Q4 REVIEW.",
+    "No other lessons migrated; existing source text, V7 prediction/observation/explanation, catalog and launcher preserved."
+  ]
+}
