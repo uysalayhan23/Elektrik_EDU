@@ -1,0 +1,1080 @@
+{
+  "policy": "Existing lessons before new topics; preserve pilot, migrate by groups, no blanket quality pass.",
+  "topics": [
+    {
+      "id": "edu9-tee-1-1-1",
+      "title": "Atölye ve Laboratuvarların Temel Özellikleri",
+      "path": "app/r4/lesson.html?lesson=1",
+      "status": "PILOT_USER_ACCEPTED"
+    },
+    {
+      "id": "edu9-tee-1-1-2",
+      "title": "Atölye ve Laboratuvar Kuralları",
+      "path": "app/r4/lesson.html?lesson=2",
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
+    },
+    {
+      "id": "edu9-tee-1-1-3",
+      "title": "Atölyede İş Sağlığı ve Güvenliği",
+      "path": "app/r4/lesson.html?lesson=3",
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
+    },
+    {
+      "id": "edu9-tee-1-1-4",
+      "title": "Atölye Ortamındaki Riskler, Kazalar ve Yaralanmalar",
+      "path": "app/r5/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-1-1-5",
+      "title": "Atölyede İlk Yardım İşlemleri",
+      "path": "app/r6/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-1-1-6",
+      "title": "Atölyede İSG Tedbirlerinin Alınması ve Korunma İşlemleri",
+      "path": "app/r7/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-1-2-1",
+      "title": "İş Kazalarının İnsan Vücuduna Etkileri",
+      "path": "app/r8/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-1-2-2",
+      "title": "Kişisel Koruyucu Donanım (KKD) Türleri",
+      "path": "app/r9/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-1",
+      "title": "Metre Ölçümleri",
+      "path": "app/r11/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-2",
+      "title": "Kumpasla Ölçümler",
+      "path": "app/r12/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-3-1",
+      "title": "Mikrometre Çeşitleri ve Yapısı",
+      "path": "app/r13/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-3-2",
+      "title": "Mikrometreyle Çap Ölçümleri",
+      "path": "app/r14/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-4",
+      "title": "Lüksmetre Ölçümleri",
+      "path": "app/r15/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-5-1",
+      "title": "Dijital Takometrenin Yapısı ve Çalışması",
+      "path": "app/r16/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-5-2",
+      "title": "Dijital Takometreyle Devir Ölçümleri",
+      "path": "app/r17/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-6",
+      "title": "Desibelmetre Ölçümleri",
+      "path": "app/r18/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-2-7",
+      "title": "Termometre Ölçümleri",
+      "path": "app/r19/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-1-1",
+      "title": "Ölçme, Kesme ve Kontrol Kavramları",
+      "grade": 9,
+      "path": "app/r21/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-1-2",
+      "title": "Uzunluk Ölçümü",
+      "grade": 9,
+      "path": "app/r22/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-1-3",
+      "title": "Mengeneler ve Özellikleri",
+      "grade": 9,
+      "path": "app/r23/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-1-4",
+      "title": "El Testeresi ve Özellikleri",
+      "grade": 9,
+      "path": "app/r24/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-2-1-1",
+      "title": "Matkaplar",
+      "grade": 9,
+      "path": "app/r25/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-2-1-2",
+      "title": "Matkap Uçları",
+      "grade": 9,
+      "path": "app/r26/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-2-1-3",
+      "title": "Pançlar",
+      "grade": 9,
+      "path": "app/r27/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-2-2",
+      "title": "Vidalar ve Vidalama İşlemleri",
+      "grade": 9,
+      "path": "app/r28/lesson.html",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-3",
+      "title": "Eğeleme İşlemleri",
+      "grade": 9,
+      "path": "app/mechanics/lesson.html?lesson=file",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-4-1-1",
+      "title": "Zımparalama İşlemleri",
+      "grade": 9,
+      "path": "app/mechanics/lesson.html?lesson=sand",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-4-1-2",
+      "title": "Taşlama İşlemleri",
+      "grade": 9,
+      "path": "app/mechanics/lesson.html?lesson=grind",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-3-4-2",
+      "title": "Bükme ve Kıvırma İşlemleri",
+      "grade": 9,
+      "path": "app/mechanics/lesson.html?lesson=bend",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-1-1",
+      "title": "Elektrik devre elemanları",
+      "grade": 9,
+      "path": "app/batch/lesson.html?lesson=elements",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-1-2",
+      "title": "Elektrik devre çeşitleri",
+      "grade": 9,
+      "path": "app/batch/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-2-1",
+      "title": "Elektriksel büyüklükler",
+      "grade": 9,
+      "path": "app/batch/lesson.html?lesson=quantities",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-2-2",
+      "title": "Elektriksel ölçü aleti çeşitleri",
+      "grade": 9,
+      "path": "app/batch/lesson.html?lesson=meters",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-2-3",
+      "title": "Ölçü aletlerine ait terimler",
+      "grade": 9,
+      "path": "app/batch/lesson.html?lesson=terms",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-3",
+      "title": "Voltmetreyle Gerilim Ölçümleri",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=volt",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-4",
+      "title": "Ampermetreyle Akım Ölçümleri",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=amp",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-4-1",
+      "title": "Akım Birim Dönüşümleri",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=units",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-4-2",
+      "title": "Pens Ampermetreyle Akım Ölçümü",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=clamp",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-5",
+      "title": "Frekansmetreyle Frekans Ölçümü",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=freq",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-6-1",
+      "title": "Wattmetreyle Güç Ölçme",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=watt",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-6-2",
+      "title": "Kosinüsfimetreyle Güç Katsayısı Ölçme",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=cos",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-4-7",
+      "title": "Elektrik Sayacıyla Enerji Ölçümleri",
+      "grade": 9,
+      "path": "app/measurement/lesson.html?lesson=energy",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-1-1",
+      "title": "İletken ve Kabloların Özellikleri",
+      "grade": 9,
+      "path": "app/installation/lesson.html?lesson=structure",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-1-2",
+      "title": "Kablo Çeşitleri",
+      "grade": 9,
+      "path": "app/installation/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-1-3",
+      "title": "İletken Bağlantılarında Kullanılan Araç Gereç",
+      "grade": 9,
+      "path": "app/installation/lesson.html?lesson=tools",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-1-4",
+      "title": "İletken Ekleme Yöntemleri ve Bağlantı Elemanları",
+      "grade": 9,
+      "path": "app/installation/lesson.html?lesson=joints",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-1",
+      "title": "Zayıf Akım Tesisatları",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=weak",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-1",
+      "title": "Zil Trafosu",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=trafo",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-2",
+      "title": "Sigortalar",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=fuse",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-3",
+      "title": "Zil Butonu",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=button",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-4",
+      "title": "Elektronik (Melodili) Ziller",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=bell",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-5",
+      "title": "Kapı Otomatiği",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=lock",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-2-6",
+      "title": "Diyafon Sistemi",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=intercom",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-3",
+      "title": "Zil ve Diyafon Tesisatlarında Montaj Elemanları",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=mount",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-2-4",
+      "title": "Zil ve Diyafon Tesisatı Çizim Aşamaları",
+      "grade": 9,
+      "path": "app/bell/lesson.html?lesson=drawing",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-1",
+      "title": "Kuvvetli Akım Tesisatları",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=distribution",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-1",
+      "title": "Otomatik Sigortalar",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=breaker",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-2",
+      "title": "Kaçak Akım Koruma Rölesi",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=rcd",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-3",
+      "title": "Elektrik Anahtarları",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=switches",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-4",
+      "title": "Fişler",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=plug",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-5",
+      "title": "Elektrik Prizleri",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=socket",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-6",
+      "title": "Duylar",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=holder",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-6-armatur",
+      "title": "Armatürler",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=fixture",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-7",
+      "title": "LED Lambalar (LED Ampuller)",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=led",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-2-8",
+      "title": "İmpuls Röle",
+      "grade": 9,
+      "path": "app/lighting/lesson.html?lesson=impulse",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-3",
+      "title": "Aydınlatma ve Priz Tesisatı Topraklama Sistemleri",
+      "grade": 9,
+      "path": "app/light-lab/lesson.html?lesson=earth",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-3-4",
+      "title": "Aydınlatma ve Priz Tesisat Devreleri Çizim Teknikleri",
+      "grade": 9,
+      "path": "app/light-lab/lesson.html?lesson=drawing",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-5-4",
+      "title": "Sayaçlı elektrik tesisat devreleri",
+      "grade": 9,
+      "path": "app/transition/lesson.html?lesson=distribution",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-1",
+      "title": "Breadboardun yapısı",
+      "grade": 9,
+      "path": "app/transition/lesson.html?lesson=bread",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-2-1",
+      "title": "Sabit Dirençler",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=fixed",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-2-2",
+      "title": "Ayarlı Dirençler",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=adjust",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-2-3",
+      "title": "Ortam Etkili Dirençler",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=sensor",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-3-1",
+      "title": "Direnç Birim Dönüşümleri",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=units",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-3-2",
+      "title": "Direnç Renk Kodlarının Okunması",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=bands",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-4-1",
+      "title": "Ohm Kanunu",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=ohm",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-4-2-1",
+      "title": "Kirşof Gerilimler Kanunu",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=kvl",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-4-2-2",
+      "title": "Kirşof Akımlar Kanunu",
+      "grade": 9,
+      "path": "app/resistors/lesson.html?lesson=kcl",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-5-1",
+      "title": "Multimetrelerin Yapısı ve Çalışması",
+      "grade": 9,
+      "path": "app/meters/lesson.html?lesson=dmm",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-5-2",
+      "title": "LCR Metrelerin Yapısı ve Çalışması",
+      "grade": 9,
+      "path": "app/meters/lesson.html?lesson=lcr",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-6-1",
+      "title": "Multimetre ve LCR Metreyle Direnç Ölçme",
+      "grade": 9,
+      "path": "app/meters/lesson.html?lesson=res",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-6-2",
+      "title": "Multimetreyle Gerilim Ölçme",
+      "grade": 9,
+      "path": "app/meters/lesson.html?lesson=volt",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-6-6-3",
+      "title": "Multimetreyle Akım Ölçme",
+      "grade": 9,
+      "path": "app/meters/lesson.html?lesson=amp",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-1",
+      "title": "Elektronik Devre Çizimleri",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=drawing",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-2",
+      "title": "Kondansatör Devreleri",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=cap",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-2-1",
+      "title": "Kondansatör Çeşitleri",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-2-2",
+      "title": "Kondansatör Değerlerinin Okunması",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=codes",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-2-3",
+      "title": "Kondansatör Bağlantıları",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=connections",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-2-4",
+      "title": "Kondansatör Kapasite Değerinin Ölçülmesi",
+      "grade": 9,
+      "path": "app/capacitors/lesson.html?lesson=measure",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-3",
+      "title": "Bobinli devreler",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=coil",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-3-1",
+      "title": "Bobin çeşitleri",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-3-2",
+      "title": "Bobin bağlantıları",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=connect",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-3-3",
+      "title": "Bobin endüktans değerinin ölçülmesi",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=measure",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-4",
+      "title": "Diyotlu devreler",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=diode",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-4-1",
+      "title": "Diyot çeşitleri",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=diotypes",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-4-2",
+      "title": "Diyotların okunması ve sağlamlık kontrolü",
+      "grade": 9,
+      "path": "app/coil-diode/lesson.html?lesson=diocheck",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-5",
+      "title": "Transistörlü devreler",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=trans",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-5-1",
+      "title": "Transistörlerin yapısı ve çalışması",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=structure",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-5-2",
+      "title": "BJT transistör değerlerinin okunması",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=rating",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-5-3",
+      "title": "BJT transistörün uçlarının belirlenmesi ve sağlamlık kontrolü",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=check",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-6",
+      "title": "Röleli devreler",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=relay",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-7",
+      "title": "Osiloskop ile sinyal ölçümleri",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=scope",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-7-1",
+      "title": "Osiloskop ayar düğmeleri",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=controls",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-7-2",
+      "title": "Osiloskopla sinyal ölçümleri",
+      "grade": 9,
+      "path": "app/trans-scope/lesson.html?lesson=signal",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8",
+      "title": "Doğrultma, filtre ve regüle devreleri",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=chain",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8-1",
+      "title": "Doğrultma devreleri",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=rect",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8-2",
+      "title": "Filtre devreleri",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=filter",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8-3",
+      "title": "Regüle devreleri",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=reg",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8-3-1",
+      "title": "Transistörlü seri regüle devresi",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=series",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-7-8-3-2",
+      "title": "Entegreli regüle devreleri",
+      "grade": 9,
+      "path": "app/power-supply/lesson.html?lesson=ic",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-1",
+      "title": "Lehimleme uygulamaları",
+      "grade": 9,
+      "path": "app/reg-solder/lesson.html?lesson=solder",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-1-1",
+      "title": "Lehimleme elemanları",
+      "grade": 9,
+      "path": "app/reg-solder/lesson.html?lesson=tools",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-1-2",
+      "title": "Lehimleme işlemleri",
+      "grade": 9,
+      "path": "app/reg-solder/lesson.html?lesson=process",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-1-3",
+      "title": "Lehimleme özellikleri ve hataları",
+      "grade": 9,
+      "path": "app/reg-solder/lesson.html?lesson=faults",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-1-4",
+      "title": "Lehim sökme işlemleri",
+      "grade": 9,
+      "path": "app/reg-solder/lesson.html?lesson=remove",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-2",
+      "title": "Baskı devre paterni oluşturma işlemleri",
+      "grade": 9,
+      "path": "app/pcb/lesson.html?lesson=pattern",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-3",
+      "title": "Baskı devre plaketi çıkarma işlemleri",
+      "grade": 9,
+      "path": "app/pcb/lesson.html?lesson=board",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-3-1",
+      "title": "Patern aktarma yöntemleri",
+      "grade": 9,
+      "path": "app/pcb/lesson.html?lesson=transfer",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-3-2",
+      "title": "Asit banyosu ve PCB kartın hazırlanması",
+      "grade": 9,
+      "path": "app/pcb/lesson.html?lesson=etch",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tee-8-4",
+      "title": "Baskı devre uygulamaları",
+      "grade": 9,
+      "path": "app/pcb/lesson.html?lesson=assembly",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-1",
+      "title": "Topraklama ve önemi",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=importance",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-1-1",
+      "title": "Topraklamanın tanımı ve gerekliliği",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=definition",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-1-2",
+      "title": "Topraklama çeşitleri",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-2",
+      "title": "Bina temel topraklama sistemleri",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=foundation",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-2-1",
+      "title": "Bina temel topraklaması",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=ring",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-2-2",
+      "title": "Bina temel topraklama ekipmanları",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=equipment",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu10-ta-1-2-3",
+      "title": "Temel topraklamasında dikkat edilecek hususlar",
+      "grade": 10,
+      "path": "app/earth10/lesson.html?lesson=care",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-1",
+      "title": "Teknik resim ve önemi",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=meaning",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-1-1",
+      "title": "Teknik resmin sektörel önemi",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=sector",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-1-1-1",
+      "title": "Teknik resmin tarihteki önemi",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=history",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-1-1-2",
+      "title": "Teknik resim ve standardizasyon",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=standards",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-1-1-3",
+      "title": "Teknik resmin haberleşmedeki yeri",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=communication",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2",
+      "title": "Teknik resimde kullanılan kalemler ve silgiler",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=pens",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2-1",
+      "title": "Teknik resme özgü kalemler, silgiler ve özellikleri",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=features",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2-1-1",
+      "title": "Kurşun kalemler",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=graphite",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2-1-2",
+      "title": "Mürekkepli kalemler",
+      "grade": 9,
+      "path": "app/draw9/lesson.html?lesson=ink",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2-1-3",
+      "title": "Silgiler",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=erasers",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-2-1-4",
+      "title": "Silmeye yardımcı araçlar",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=helpers",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3",
+      "title": "Teknik resimde kullanılan cetveller",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=group",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1",
+      "title": "Teknik resme özgü cetveller ve özellikleri",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=features",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1-1",
+      "title": "Düz cetveller",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=straight",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2",
+      "title": "Ölçek cetvelleri",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=scale",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2-tee",
+      "title": "T cetveli — uygulamalı araç incelemesi",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=tee",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2-curve",
+      "title": "Pistole — uygulamalı araç incelemesi",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=curve",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-3-1-3",
+      "title": "İletkiler",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=angle",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-4",
+      "title": "Teknik resimde kullanılan gönyeler",
+      "grade": 9,
+      "path": "app/tools9/lesson.html?lesson=square",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-5",
+      "title": "Teknik resimde kullanılan pergel ve şablonlar",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=intro",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-5-1",
+      "title": "Teknik resme özgü pergeller, şablonlar ve özellikleri",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=features",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-5-1-1",
+      "title": "Pergeller",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=compass",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-5-1-2",
+      "title": "Şablonlar",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=templates",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-6",
+      "title": "Teknik resimde kullanılan resim kâğıtları",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=paper",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-6-1",
+      "title": "Teknik resme özgü resim kâğıtlarının temel özellikleri",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=properties",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-6-1-1",
+      "title": "Teknik resimde kullanılan kâğıt çeşitleri",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=types",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-6-1-2",
+      "title": "Teknik resimde kullanılan kâğıtların ölçüleri",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=sizes",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-6-1-3",
+      "title": "Teknik resimde kullanılan kâğıtlarda antet kullanımı",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=title",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-1-7",
+      "title": "Teknik resimde kullanılan çizim araçlarının saklanması",
+      "grade": 9,
+      "path": "app/paper9/lesson.html?lesson=storage",
+      "status": "PENDING_QUALITY_MIGRATION"
+    },
+    {
+      "id": "edu9-tr-2-1",
+      "title": "Eğik ve dik standart yazı",
+      "grade": 9,
+      "path": "app/review9/lesson.html?lesson=letter",
+      "status": "PENDING_QUALITY_MIGRATION"
+    }
+  ]
+}

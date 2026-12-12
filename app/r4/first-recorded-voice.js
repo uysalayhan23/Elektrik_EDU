@@ -2,7 +2,7 @@
 (function(){
 function validateIntervals(c){if(c.speech===undefined)return true;if(!Array.isArray(c.speech)||!c.speech.length)return false;let last=c.start,offset=-1;for(const s of c.speech){if(!Number.isFinite(s.start)||!Number.isFinite(s.end)||s.start<last||s.end<=s.start||s.end>c.end||!Number.isInteger(s.charIndex)||s.charIndex<=offset||s.charIndex>=c.text.length)return false;last=s.end;offset=s.charIndex}return c.speech[0].charIndex===0}
 function validateStructure(m,parts){
- if(!m||m.schema!==1||m.topicId!=='edu9-tee-1-1-1'||!parts.length)return false;
+ if(!m||m.schema!==1||m.topicId!==(window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1')||!parts.length)return false;
  const a=m.asset;if(!a||typeof a.voiceId!=='string'||!a.voiceId.trim()||!/^audio\/[a-zA-Z0-9_-]+\.(mp3|wav|ogg)$/.test(a.path)||!(/^[a-f0-9]{64}$/).test(a.sha256)||!Number.isSafeInteger(a.bytes)||a.bytes<=0||!Number.isFinite(a.duration)||a.duration<=0)return false;
  if(!Array.isArray(m.cues)||m.cues.length!==parts.length)return false;
  let last=0;for(let i=0;i<parts.length;i++){let c=m.cues[i],p=parts[i];if(c.id!==p.id||c.text!==p.text||c.lesson!==p.lesson||c.chunk!==p.chunk||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.start<last||c.end<=c.start||c.end>a.duration||!validateIntervals(c))return false;last=c.end}

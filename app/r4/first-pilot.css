@@ -91,3 +91,6 @@ body:not(.first-pilot) .reading{display:contents}body:not(.first-pilot) .visual-
 .first-pilot .camera-panel #inspectionCount{font-weight:700;margin:9px 0 2px}
 .first-pilot .camera-panel #inspection{margin:0;padding-left:20px;line-height:1.45}
 @media(max-width:600px){.first-pilot .camera-panel #cameraDetails>.controls:first-of-type{grid-template-columns:1fr}.first-pilot .camera-panel #conditions{grid-template-columns:1fr}}
+
+/* Existing R4 scenes retained: shared reading and audio controls, original topic-specific CGI and task. */
+.first-pilot.guided-expanded .keypoint,.first-pilot.guided-expanded .keypoint strong{display:block}.first-pilot.guided-expanded #status{display:block}.first-pilot.guided-expanded #scenarios{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.first-pilot.guided-expanded #scenarios button{font-size:14px;min-height:38px;padding:7px 10px}

@@ -1,0 +1,38 @@
+{
+  "base": "ac1c49ca0b48165fda0577884ecfa67dfa59040d",
+  "scope": "EXISTING_LESSONS_QUALITY_MIGRATION_BATCH_01",
+  "checks": {
+    "syntax": true,
+    "first26": true,
+    "firstPreserved": true,
+    "groups2": true,
+    "groups3": true,
+    "allOriginalTextPreserved": true,
+    "noIdDuplicates": true,
+    "firstAccept": true,
+    "secondAccept": true,
+    "thirdAccept": true,
+    "crossReject": true,
+    "threePaths": true,
+    "oldFirstPath": true,
+    "legacyIsolated": true,
+    "cameraInline": true,
+    "lessonPicker": true,
+    "existingScenes": true,
+    "inventory156": true
+  },
+  "counts": {
+    "pilot": 26,
+    "lesson2": 28,
+    "lesson3": 18,
+    "catalog": 156
+  },
+  "native": "NOT_RUN",
+  "realAudio": "FIRST_LESSON_USER_ACCEPTED; LESSONS_2_3_NOT_GENERATED",
+  "limitations": [
+    "First lesson exact narration and local path preserved. Existing topic-specific scenes and task logic retained for lessons 2/3, not upgraded to first lesson V18 geometry or procedural teacher gestures. No new 3D renders or books.",
+    "New narration includes all prior cue and section text plus original connections; source pages not reread in this migration. Some repeated ideas remain for later editorial review.",
+    "Pure V8 syntax, manifest contract and source coverage, not browser DOM/full playback or real folder write. Task and quiz prerecorded voices remain open.",
+    "156 indexed topic paths only; historical 218 topic/application/review records include additional entries. No claim all migrated."
+  ]
+}
