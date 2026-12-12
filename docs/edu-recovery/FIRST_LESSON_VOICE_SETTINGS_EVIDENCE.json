@@ -1,0 +1,21 @@
+{
+  "base": "7cd32564643487b76b98acb7caf2138fc1c53e66",
+  "checks": {
+    "canonical26": true,
+    "canonicalExact": true,
+    "syntax": true,
+    "dashboardLink": true,
+    "lazyRuntime": true,
+    "modelIdentityGuard": true,
+    "shaRequired": true,
+    "backlogRecorded": true
+  },
+  "browser": "NOT_RUN",
+  "modelInference": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "limitations": [
+    "Dashboard and generation source connected; real file:// ONNX, CDN and model CORS behavior untested.",
+    "ZIP download source present; direct in-lesson import not yet integrated. Existing release manifest unchanged.",
+    "Only 26 first-lesson paragraphs; no task/question audio. No generated audio, model weights, Actions or other settings implementation."
+  ]
+}

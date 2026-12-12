@@ -1,0 +1,236 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Elektrik EDU | Erkek 4 toplu ses üretimi</title>
+<style>
+:root{font:18px/1.55 system-ui,sans-serif;color:#19364b;background:#edf3f6}*{box-sizing:border-box}body{margin:0}header{background:#153c52;color:#fff;padding:24px max(22px,calc((100% - 1050px)/2))}h1{font-size:30px;margin:0}header p{margin:5px 0 0}main{max-width:1050px;margin:22px auto;padding:0 18px 30px}.card{background:white;border:1px solid #d3dfe7;border-radius:14px;padding:20px;margin-bottom:16px}h2{font-size:23px;margin:0 0 12px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}button,select{font:inherit}button{background:#146746;color:white;border:0;border-radius:9px;padding:13px 19px;font-weight:700;cursor:pointer}button.secondary{background:#e0eaf0;color:#18384d}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,select:focus-visible{outline:3px solid #cf941e;outline-offset:3px}.notice{padding:12px;border-left:5px solid #bc8219;background:#fff6e2;border-radius:5px}.label{display:inline-block;margin:0 6px 7px 0;background:#e3f2eb;color:#15583c;padding:4px 10px;border-radius:6px;font-weight:650}progress{width:100%;height:24px;accent-color:#146746}.bar{height:10px;background:#dfe9ef;border-radius:8px;overflow:hidden}.fill{height:100%;background:#167e9b;width:0%}#st{white-space:pre-wrap;overflow-wrap:anywhere;color:#21475e}select{width:100%;padding:9px}#transcript{white-space:pre-wrap;padding:14px;background:#f1f5f8;border-radius:8px}audio{width:100%}small{display:block;color:#506677}a{color:#0e5c81}footer{font-size:14px;color:#506677}#zip{background:#165e89}#count{font-weight:700}#errors{color:#922b20;white-space:pre-wrap}
+</style></head><body><header><h1>Elektrik EDU · Ses Üretim Atölyesi</h1><p>Atölye ve Laboratuvarların Temel Özellikleri · 1. ders</p><p><a href="../../index.html" style="color:white">← Ana menü</a></p></header><main>
+<section class="card"><span class="label">Erkek 4 · 435</span><span class="label">Studio · 16 adım</span><span class="label">26 paragraf</span><p>Bu araç dersin bütün metnini Enpe AI TTS ile kendi tarayıcında seslendirir. GitHub hesabında işlem yapmaz. İlk çalıştırmada Hugging Face model dosyaları ve ONNX WebAssembly, jsDelivr üzerinden indirilir; internet bağlantısı gerekir. Program kurulmaz.</p><p class="notice">Yapay zekâ ile üretilen ses. İlk model yüklemesi büyük olabilir. Sekmeyi açık tut. Bu araç gerçek üretim için hazırlanmıştır; model erişimi ve ses kalitesi henüz burada doğrulanmamıştır.</p><div class="row"><button id="all">▶ Tüm ders seslerini üret</button><button id="stop" class="secondary" disabled>Paragraf sonunda dur</button><button id="zip" disabled>ZIP indir</button></div><p id="count" aria-live="polite">0 / 26 paragraf</p><progress id="overall" max="26" value="0"></progress><div id="pBar" class="bar" style="display:none"><div id="pFill" class="fill"></div></div><p id="st" role="status">Hazır. Başlamak için üretim düğmesine bas.</p><p id="errors" role="alert"></p></section>
+<section class="card"><h2>Ön dinleme ve tekrar üretim</h2><label for="picker">Paragraf seç</label><select id="picker"></select><div id="transcript"></div><audio id="player" controls preload="metadata"></audio><p id="clipState">Henüz kayıt yok.</p><div class="row"><button id="single" class="secondary">Seçili paragrafı üret / yeniden üret</button></div><small>Başarısız veya beğenilmeyen kayıt yeniden üretilebilir. ZIP, mevcut gerçek kayıtları ve aktarım manifestini içerir; kısmi ZIP de indirilebilir. Sayfa kapanırsa bellekteki kayıtlar kaybolabilir.</small></section>
+<footer><a href="LICENSE-Apache-2.0.txt">Apache-2.0 lisans metni</a> · Elektrik EDU için değiştirilmiş üretim aracı (2026-12-12). Kaynak: kullanıcının ilettiği Enpe AI TTS Studio HTML kodundan uyarlanan üretim motoru. <a href="https://huggingface.co/Enpeai/enpe-ai-tts" target="_blank" rel="noopener noreferrer">Enpe AI model kartı</a> · Kaynakta belirtilen lisans Apache-2.0; atıflar: antalia-voice-corpus (CC BY 4.0), alania-tr-250h-24k (CC BY 4.0), vocos-mel-24khz (MIT), normalizer-tr (Apache-2.0). ONNX Runtime Web 1.20.1. Model/çıkış hakları kamuya dağıtımdan önce ayrıca doğrulanacaktır. Bu bağımsız üretim aracı eğitim uygulamasının parçası değildir.</footer></main><script src="../r4/first-narration.js"></script><script>
+'use strict';
+const PARTS=window.EDU_FIRST_NARRATION.flatMap((g,lesson)=>g.map((p,chunk)=>({...p,lesson,chunk})));
+const BASE = "https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main", ENGINES={}, $=id=>document.getElementById(id), st=$("st"),pBar=$("pBar"),pFill=$("pFill"),player=$("player"),tick=()=>new Promise(r=>setTimeout(r,0));
+const records=new Map();let running=false,stopRequested=false,activeIndex=0,audioURL=null,ortPromise=null;
+async function ensureORT(){
+ if(window.ort)return;
+ if(!ortPromise)ortPromise=new Promise((resolve,reject)=>{const tag=document.createElement("script");tag.src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.wasm.min.js";tag.onload=()=>{if(window.ort)resolve();else reject(Error("ONNX yüklenemedi."))};tag.onerror=()=>{tag.remove();reject(Error("ONNX dosyası CDN üzerinden yüklenemedi. İnternet veya tarayıcı erişimini kontrol et."))};document.head.append(tag)}).catch(e=>{ortPromise=null;throw e});
+ await ortPromise;
+}
+  async function fetchBuf(url, label) {
+    try {
+      if ("caches" in window) {
+        const cache = await caches.open("enpe-ai-tts-cache-v1");
+        const hit = await cache.match(url);
+        if (hit) return await hit.arrayBuffer();
+        st.textContent = `Downloading ${label} (cached after first run)...`;
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`${label} HTTP ${resp.status}`);
+        await cache.put(url, resp.clone());
+        return await resp.arrayBuffer();
+      }
+    } catch (_) {}
+    st.textContent = `Downloading ${label}...`;
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error(`${label} HTTP ${resp.status}`);
+    return await resp.arrayBuffer();
+  }
+
+  async function loadEngine(subdir) {
+    if (ENGINES[subdir]) return ENGINES[subdir];
+    pBar.style.display = "block"; pFill.style.width = "10%";
+    const cfgBuf = await fetchBuf(`${BASE}/${subdir}/config.json`, "config.json");
+    const cfg = JSON.parse(new TextDecoder("utf-8").decode(cfgBuf));
+    if(Number(cfg.voice_map?.erkek_4)!==435)throw Error("Modelin Erkek 4 ses kimliği beklenen 435 değil.");
+    if(Number(cfg.sample_rate||24000)!==24000)throw Error("Model örnekleme hızı 24 kHz değil.");
+    pFill.style.width = "25%";
+    const encBuf = await fetchBuf(`${BASE}/${subdir}/encoder.onnx`, "encoder.onnx");
+    pFill.style.width = "55%";
+    const decBuf = await fetchBuf(`${BASE}/${subdir}/decoder_step.onnx`, "decoder_step.onnx");
+    pFill.style.width = "82%";
+    const vocBuf = await fetchBuf(`${BASE}/${subdir}/vocos_spec.onnx`, "vocos_spec.onnx");
+    st.textContent = "Initializing ONNX WebAssembly...";
+    await tick();
+    const opts = { executionProviders: ["wasm"], graphOptimizationLevel: "all" };
+    const enc = await ort.InferenceSession.create(new Uint8Array(encBuf), opts);
+    const dec = await ort.InferenceSession.create(new Uint8Array(decBuf), opts);
+    const voc = await ort.InferenceSession.create(new Uint8Array(vocBuf), opts);
+    const stoi = {}; cfg.vocab.forEach((c, i) => { stoi[c] = i; });
+    ENGINES[subdir] = { cfg, enc, dec, voc, stoi, mean: new Float32Array(cfg.mel_mean), std: new Float32Array(cfg.mel_std) };
+    pFill.style.width = "100%";
+    return ENGINES[subdir];
+  }
+
+  const ONES = ["","bir","iki","üç","dört","beş","altı","yedi","sekiz","dokuz"];
+  const TENS = ["","on","yirmi","otuz","kırk","elli","altmış","yetmiş","seksen","doksan"];
+  const HAT = {
+    "harika":"hârika","harikalar":"hârikalar","harikaydı":"hârikaydı","hikaye":"hikâye","hikayesi":"hikâyesi",
+    "rüzgar":"rüzgâr","rüzgarı":"rüzgârı","kağıt":"kâğıt","mekan":"mekân","imkan":"imkân","imkansız":"imkânsız",
+    "kamil":"kâmil","katip":"kâtip","kabus":"kâbus","dükkan":"dükkân","zeka":"zekâ","lazım":"lâzım","ahlak":"ahlâk",
+    "istiklal":"istiklâl","inkar":"inkâr","hakim":"hâkim","mahkum":"mahkûm","malum":"malûm","sükunet":"sükûnet","şahane":"şâhane"
+  };
+  const HAT_RE = new RegExp(`(^|[^a-zçğıöşüâîû])(${Object.keys(HAT).sort((a,b)=>b.length-a.length).join("|")})(?=[^a-zçğıöşüâîû]|$)`, "g");
+  const ABBR = {"dr":"doktor","prof":"profesör","doç":"doçent","av":"avukat","vb":"ve benzeri","vs":"vesaire","örn":"örneğin","no":"numara"};
+
+  function u1000(n){const p=[],h=Math.floor(n/100),r=n%100;if(h===1)p.push("yüz");else if(h>1)p.push(ONES[h]+" yüz");const t=Math.floor(r/10),o=r%10;if(t)p.push(TENS[t]);if(o)p.push(ONES[o]);return p.join(" ");}
+  function n2w(n){if(!Number.isFinite(n)||n===0)return"sıfır";const sc=[[1e9,"milyar"],[1e6,"milyon"],[1e3,"bin"],[1,""]],p=[];let rem=Math.floor(Math.abs(n));for(const[s,nm]of sc){const q=Math.floor(rem/s);rem%=s;if(!q)continue;p.push(s===1000&&q===1?"bin":(u1000(q)+(nm?" "+nm:"")).trim());}return p.join(" ");}
+  function frac2w(f){let z=0;while(z<f.length&&f[z]==="0")z++;if(z===f.length)return"sıfır";return("sıfır ".repeat(z)+n2w(Number(f.slice(z)))).trim();}
+
+  function normTr(text){
+    let s=String(text||"").trim().replace(/’/g,"'").replace(/[–—]/g,"-").replace(/…/g,"...");
+    s=s.replace(/\b(dr|prof|doç|av|vb|vs|örn|no)\./gi,(_,a)=>(ABBR[a.toLowerCase()]||a)+" ");
+    s=s.replace(/\b(\d{1,3})(?:\.(\d{3}))+\b/g,m=>m.replace(/\./g,""));
+    s=s.replace(/\b(\d{1,2}):(\d{2})\b/g,(_,a,b)=>n2w(Number(a))+(b==="00"?"":" "+frac2w(b)));
+    s=s.replace(/%\s*(\d+)(?:[.,](\d+))?/g,(_,a,b)=>"yüzde "+n2w(Number(a))+(b?" virgül "+frac2w(b):""));
+    s=s.replace(/\b(\d+)([,.])(\d+)\b/g,(_,a,sp,b)=>n2w(Number(a))+(sp==="."?" nokta ":" virgül ")+frac2w(b));
+    s=s.replace(/\b\d{1,12}\b/g,m=>n2w(Number(m)));
+    s=s.replace(/İ/g,"i").replace(/I/g,"ı").replace(/Â/g,"â").replace(/Î/g,"î").replace(/Û/g,"û").toLowerCase();
+    s=s.replace(HAT_RE,(_,p,w)=>p+(HAT[w]||w));
+    return s.replace(/[^a-zçğıöşüâîû .,!?;:\-']/g," ").replace(/\s+/g," ").trim();
+  }
+
+  function splitSents(raw, maxC=165){
+    const out=[];
+    for(const line of String(raw||"").split(/\r?\n+/).map(l=>l.trim()).filter(Boolean)){
+      for(let p of (line.match(/[^.!?…]+(?:[.!?…]+)?|[^.!?…]+$/g)||[line])){
+        p=p.trim();
+        while(p.length>maxC){
+          let cut=p.lastIndexOf(", ",maxC); if(cut<45)cut=p.lastIndexOf(" ",maxC);
+          cut=cut>=40?cut+1:maxC; out.push(p.slice(0,cut).trim()); p=p.slice(cut).trim();
+        }
+        if(p) out.push(p);
+      }
+    }
+    return out;
+  }
+
+  const N_FFT=1024, HOP=256, N_BINS=513, HANN=new Float32Array(N_FFT);
+  for(let n=0;n<N_FFT;n++) HANN[n]=0.5*(1-Math.cos(2*Math.PI*n/N_FFT));
+  function ifft1024(re,im){
+    let j=0;for(let i=1;i<N_FFT;i++){let b=N_FFT>>1;while(j&b){j^=b;b>>=1;}j^=b;if(i<j){let t=re[i];re[i]=re[j];re[j]=t;t=im[i];im[i]=im[j];im[j]=t;}}
+    for(let len=2;len<=N_FFT;len<<=1){const h=len>>1,a=2*Math.PI/len,wr=Math.cos(a),wi=Math.sin(a);for(let i=0;i<N_FFT;i+=len){let cr=1,ci=0;for(let k=0;k<h;k++){const ur=re[i+k],ui=im[i+k],vr=re[i+k+h],vi=im[i+k+h],tr=vr*cr-vi*ci,ti=vr*ci+vi*cr;re[i+k]=ur+tr;im[i+k]=ui+ti;re[i+k+h]=ur-tr;im[i+k+h]=ui-ti;const nr=cr*wr-ci*wi;ci=cr*wi+ci*wr;cr=nr;}}}
+    for(let i=0;i<N_FFT;i++) re[i]/=N_FFT;
+  }
+  function istft(mag,cp,sp,T){
+    const L=N_FFT+(T-1)*HOP, y=new Float64Array(L), ws=new Float64Array(L), re=new Float64Array(N_FFT), im=new Float64Array(N_FFT);
+    for(let t=0;t<T;t++){
+      for(let k=0;k<N_BINS;k++){const idx=k*T+t,m=mag[idx];re[k]=m*cp[idx];im[k]=m*sp[idx];}
+      for(let k=1;k<N_BINS-1;k++){re[N_FFT-k]=re[k];im[N_FFT-k]=-im[k];}
+      ifft1024(re,im);const off=t*HOP;for(let n=0;n<N_FFT;n++){const w=HANN[n];y[off+n]+=re[n]*w;ws[off+n]+=w*w;}
+    }
+    const pad=N_FFT>>1, fl=Math.max(L-2*pad,0), wav=new Float32Array(fl); let pk=0;
+    for(let i=0;i<fl;i++){const d=ws[i+pad],v=d>1e-8?y[i+pad]/d:0;wav[i]=v;if(Math.abs(v)>pk)pk=Math.abs(v);}
+    const g=pk>0.92?(0.92/pk):1, tn=Math.tanh(0.95);
+    for(let i=0;i<fl;i++) wav[i]=Math.tanh(wav[i]*g*0.95)/tn;
+    const fi=Math.min(140,fl>>2), fo=Math.min(260,fl>>2);
+    for(let i=0;i<fi;i++) wav[i]*=i/fi; for(let i=0;i<fo;i++) wav[fl-1-i]*=i/fo;
+    return wav;
+  }
+
+  function wavBlob(s, sr){
+    const b=new ArrayBuffer(44+s.length*2), v=new DataView(b), ws=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i));};
+    ws(0,"RIFF");v.setUint32(4,36+s.length*2,true);ws(8,"WAVE");ws(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+    v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);ws(36,"data");v.setUint32(40,s.length*2,true);
+    for(let i=0,o=44;i<s.length;i++,o+=2){const c=Math.max(-1,Math.min(1,s[i]));v.setInt16(o,c<0?c*0x8000:c*0x7FFF,true);}
+    return new Blob([b],{type:"audio/wav"});
+  }
+  function randn(len, sc){
+    const a=new Float32Array(len);
+    for(let i=0;i<len;i+=2){const r=Math.sqrt(-2*Math.log(Math.max(1e-7,Math.random())))*sc, th=2*Math.PI*Math.random();a[i]=r*Math.cos(th);if(i+1<len)a[i+1]=r*Math.sin(th);}
+    return a;
+  }
+
+  async function synthChunk(eng, txt, spkId, steps, cfgScale, speed, onStep){
+    let norm = normTr(txt);
+    const lt = norm.replace(/[^a-zçğıöşüâîû ]/g,"").trim();
+    if(lt.length>0 && lt.length<18 && !lt.includes(" ")){ norm = ", " + norm.replace(/^[,.\s]+/,""); if(!/[.!?]$/.test(norm)) norm += "."; }
+    const ids=[]; for(const ch of norm) if(eng.stoi[ch]!==undefined) ids.push(eng.stoi[ch]);
+    if(!ids.length) return new Float32Array(0);
+    const encOut = await eng.enc.run({
+      tokens: new ort.Tensor("int64", BigInt64Array.from(ids.map(BigInt)), [1, ids.length]),
+      spk_id: new ort.Tensor("int64", BigInt64Array.from([BigInt(spkId)]), [1]),
+    });
+    const muX=encOut.mu_x.data, logD=encOut.log_dur.data, spkD=new Float32Array(encOut.spk_dec.data), spkDims=encOut.spk_dec.dims;
+    const durs=new Int32Array(ids.length); let Ty=0;
+    for(let i=0;i<ids.length;i++){const d=Math.max(1,Math.round(Math.exp(logD[i])/Math.max(speed,0.5)));durs[i]=d;Ty+=d;}
+    const nM=100, muY=new Float32Array(nM*Ty); let tp=0;
+    for(let i=0;i<ids.length;i++){const d=durs[i],bx=i*nM;for(let r=0;r<d;r++){for(let c=0;c<nM;c++)muY[c*Ty+tp]=muX[bx+c];tp++;}}
+
+    const muT=new ort.Tensor("float32",muY,[1,nM,Ty]), zMu=new ort.Tensor("float32",new Float32Array(nM*Ty),[1,nM,Ty]);
+    const spT=new ort.Tensor("float32",spkD,spkDims), zSp=new ort.Tensor("float32",new Float32Array(spkD.length),spkDims);
+    const swayS = eng.cfg.sway_s !== undefined ? Number(eng.cfg.sway_s) : -0.7;
+    const ts=new Float32Array(steps+1);
+    for(let i=0;i<=steps;i++){const u=i/steps;ts[i]=u+swayS*(Math.cos(0.5*Math.PI*u)-1+u);}
+    ts[0]=0; ts[steps]=1;
+
+    let x = randn(nM*Ty, 0.667);
+    for(let s=0;s<steps;s++){
+      onStep(s+1, steps); await tick();
+      const tT=new ort.Tensor("float32",new Float32Array([ts[s]]),[1]), dt=ts[s+1]-ts[s];
+      const xT=new ort.Tensor("float32",x,[1,nM,Ty]);
+      const vc=(await eng.dec.run({x_t:xT,mu_y:muT,t:tT,spk_dec:spT})).vel.data;
+      if(cfgScale===1.0){ for(let i=0;i<x.length;i++) x[i]+=dt*vc[i]; }
+      else {
+        const vu=(await eng.dec.run({x_t:xT,mu_y:zMu,t:tT,spk_dec:zSp})).vel.data;
+        for(let i=0;i<x.length;i++) x[i]+=dt*(vu[i]+cfgScale*(vc[i]-vu[i]));
+      }
+    }
+    const mel=new Float32Array(nM*Ty);
+    for(let c=0;c<nM;c++){const m=eng.mean[c],sd=eng.std[c],row=c*Ty;for(let t=0;t<Ty;t++){let v=x[row+t];if(v>4.5)v=4.5;else if(v<-4.5)v=-4.5;mel[row+t]=v*sd+m;}}
+    const vo=await eng.voc.run({mel:new ort.Tensor("float32",mel,[1,nM,Ty])});
+    return istft(vo.mag.data, vo.cos_p.data, vo.sin_p.data, Ty);
+  }
+
+
+async function setup(){
+ st.textContent="ONNX çalışma zamanı hazırlanıyor…";await ensureORT();
+ ort.env.wasm.wasmPaths="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/";ort.env.wasm.numThreads=1;ort.env.wasm.proxy=false;
+ const eng=await loadEngine("onnx_studio");if(Number(eng.cfg.voice_map?.erkek_4)!==435||Number(eng.cfg.sample_rate)!==24000)throw Error("Erkek 4 (435) veya 24 kHz yapılandırması doğrulanamadı.");return eng;
+}
+function update(){
+ $("count").textContent=records.size+" / 26 paragraf · "+[...records.values()].reduce((a,r)=>a+r.duration,0).toFixed(1)+" sn kayıt";
+ $("overall").value=records.size;$("all").disabled=running||records.size===PARTS.length;$("single").disabled=running;$("stop").disabled=!running||stopRequested;$("zip").disabled=!records.size;$("picker").disabled=running;
+ const p=PARTS[activeIndex],r=records.get(p.id);$("transcript").textContent=p.text;$("picker").value=String(activeIndex);
+ $("clipState").textContent=r?"Gerçek kayıt oluşturuldu · "+r.duration.toFixed(1)+" sn · dinleme kabulü bekleniyor":"Henüz kayıt yok.";
+ if(audioURL){player.pause();URL.revokeObjectURL(audioURL);audioURL=null}player.removeAttribute("src");player.load();
+ if(r){audioURL=URL.createObjectURL(r.blob);player.src=audioURL}
+}
+async function makeParagraph(eng,p,i){
+ const sents=splitSents(p.text,165),chunks=[];
+ if(!sents.length)throw Error("Boş paragraf.");
+ for(let j=0;j<sents.length;j++){
+  const normalized=normTr(sents[j]);const unknown=[...new Set([...normalized].filter(c=>eng.stoi[c]===undefined))];if(unknown.length)throw Error("Model sözlüğünde olmayan karakterler: "+unknown.join(" "));
+  const w=await synthChunk(eng,sents[j],435,16,1.65,1,(cur,tot)=>{
+   pFill.style.width=(100*(j+cur/tot)/sents.length).toFixed(1)+"%";
+   st.textContent=`Paragraf ${i+1}/26 · cümle ${j+1}/${sents.length} · Studio adım ${cur}/${tot}`;
+  });
+  if(!w.length)throw Error("Cümle için ses üretilmedi.");let peak=0;for(const x of w){if(!Number.isFinite(x))throw Error("Geçersiz ses örneği.");peak=Math.max(peak,Math.abs(x))}if(peak<.001)throw Error("Sessiz çıktı; tekrar üretim gerekiyor.");chunks.push(w);
+ }
+ const sr=24000,lead=Math.round(sr*.20),tail=Math.round(sr*.25),gap=Math.round(sr*.22),n=lead+tail+chunks.reduce((a,c)=>a+c.length,0)+(chunks.length-1)*gap;
+ const wav=new Float32Array(n);let at=lead;for(const c of chunks){wav.set(c,at);at+=c.length+gap}
+ const duration=n/sr,words=p.text.trim().split(/\s+/).length;if(duration<words/4.5||duration>Math.max(12,words/.7))throw Error("Kayıt süresi metinle uyumsuz: "+duration.toFixed(1)+" sn.");
+ const blob=wavBlob(wav,sr);let sha256=null;if(globalThis.crypto?.subtle){const hash=await crypto.subtle.digest("SHA-256",await blob.arrayBuffer());sha256=Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,"0")).join("")}
+ return {blob,duration,sha256,sentenceCount:sents.length};
+}
+async function run(indices){
+ if(running)return;if(!globalThis.crypto?.subtle){$("errors").textContent="Bu tarayıcıda güvenli SHA-256 doğrulaması kullanılamıyor; üretim başlatılmadı.";return}running=true;stopRequested=false;$("errors").textContent="";update();
+ try{
+  const eng=await setup();pBar.style.display="block";
+  for(const i of indices){if(stopRequested)break;activeIndex=i;update();const p=PARTS[i];const r=await makeParagraph(eng,p,i);records.set(p.id,r);update();await tick()}
+  st.textContent=records.size===26?"26/26 kayıt oluşturuldu. ZIP indir ve bana gönder.":stopRequested?"Üretim durduruldu. Tamamlanan kayıtlar korunuyor; devam edebilir veya ZIP alabilirsin.":"Seçili kayıt üretildi. Ön dinleme yapabilir veya kalan paragrafları üretebilirsin.";
+ }catch(e){$("errors").textContent="Üretim durdu: "+(e.message||e)+". Tamamlanan kayıtlar korunuyor.";st.textContent="Hata giderildiğinde aynı düğmeyle devam edebilirsin.";console.error(e)}
+ finally{running=false;stopRequested=false;pBar.style.display="none";update()}
+}
+function crc32(b){let c=0xffffffff;for(const x of b){c^=x;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(c^0xffffffff)>>>0}
+function zipStore(entries){
+ const local=[],central=[];let offset=0,total=0;
+ for(const {name,bytes} of entries){const n=new TextEncoder().encode(name),crc=crc32(bytes),l=new Uint8Array(30+n.length),lv=new DataView(l.buffer);lv.setUint32(0,0x04034b50,true);lv.setUint16(4,20,true);lv.setUint32(14,crc,true);lv.setUint32(18,bytes.length,true);lv.setUint32(22,bytes.length,true);lv.setUint16(26,n.length,true);l.set(n,30);
+ const c=new Uint8Array(46+n.length),cv=new DataView(c.buffer);cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint32(16,crc,true);cv.setUint32(20,bytes.length,true);cv.setUint32(24,bytes.length,true);cv.setUint16(28,n.length,true);cv.setUint32(42,offset,true);c.set(n,46);central.push(c);local.push(l,bytes);offset+=l.length+bytes.length;total+=c.length}
+ const end=new Uint8Array(22),v=new DataView(end.buffer);v.setUint32(0,0x06054b50,true);v.setUint16(8,entries.length,true);v.setUint16(10,entries.length,true);v.setUint32(12,total,true);v.setUint32(16,offset,true);return new Blob([...local,...central,end],{type:"application/zip"});
+}
+async function exportZip(){
+ const entries=[],clips=[];const snapshot=new Map(records);
+ try{for(const p of PARTS){const r=snapshot.get(p.id);if(!r)continue;entries.push({name:p.id+".wav",bytes:new Uint8Array(await r.blob.arrayBuffer())});clips.push({...p,duration:r.duration,bytes:r.blob.size,sha256:r.sha256,sentenceCount:r.sentenceCount})}
+ const intake={schema:1,status:"UNVERIFIED_INTAKE",topicId:"edu9-tee-1-1-1",sourceCommit:"7cd32564643487b76b98acb7caf2138fc1c53e66",model:"Enpeai/enpe-ai-tts",modelPath:"onnx_studio",voice:"Male 4",voiceKey:"erkek_4",speakerId:435,steps:16,cfgScale:1.65,speed:1,sampleRate:24000,expected:26,received:clips.length,clips,outputRights:"VERIFY_BEFORE_PUBLICATION",acousticAcceptance:"NOT_RUN"};entries.push({name:"intake.json",bytes:new TextEncoder().encode(JSON.stringify(intake,null,2))});const url=URL.createObjectURL(zipStore(entries)),a=document.createElement("a");a.href=url;a.download=`Elektrik_EDU_Erkek4_${clips.length}-26.zip`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}catch(e){$("errors").textContent="ZIP hazırlanamadı: "+e.message}
+}
+for(const [i,p] of PARTS.entries()){const o=document.createElement("option");o.value=String(i);o.textContent=`${i+1}. Bölüm ${p.lesson+1} · ${p.text.slice(0,65)}…`;$("picker").append(o)}
+$("picker").onchange=e=>{activeIndex=Number(e.target.value);update()};$("single").onclick=()=>run([activeIndex]);$("all").onclick=()=>run(PARTS.map((p,i)=>records.has(p.id)?-1:i).filter(i=>i>=0));$("stop").onclick=()=>{stopRequested=true;$("stop").disabled=true};$("zip").onclick=exportZip;
+window.addEventListener("beforeunload",e=>{if(running||records.size){e.preventDefault();e.returnValue=""}});update();
+</script></body></html>
