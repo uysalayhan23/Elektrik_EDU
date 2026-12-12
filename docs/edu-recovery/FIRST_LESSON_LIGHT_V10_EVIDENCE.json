@@ -1,0 +1,38 @@
+{
+  "base": "00d351dbb7210db1f35d69934a58b069f1e7e390",
+  "scope": "FIRST_LESSON_V10_LOCAL_LIGHT_AND_FAN_MOTION",
+  "production": {
+    "lighting": "Two bounded line-source approximations at the existing luminaires. Local surface-normal and distance response instead of only global darkening; lamp colour follows transition. Opt-in only for first workshop, legacy renderer branch retained.",
+    "motion": "Time-dependent light transition and illustrative fan acceleration/coast. Existing 3.4 rad/s target is teaching speed, not measured motor speed.",
+    "pedagogy": "Independent light/fan comparison controls, current focus, explicit no-lux/no-airflow measurement note. V7 controlled experiment and V9 paragraph sequence retained."
+  },
+  "checks": {
+    "localLight": {
+      "on": 0.4657543720980657,
+      "off": 0,
+      "far": 0.002280220786575184,
+      "down": 0
+    },
+    "fanAcceleration": true,
+    "fanCoast": true,
+    "threeMeshStates": [
+      23908,
+      23908,
+      23908
+    ],
+    "sharedLightingOptIn": true,
+    "syntax": true,
+    "method": "Source-level JS numerical and mesh checks; no actual shader compilation, native browser or acoustic replay.",
+    "actualGPU": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "Local illumination is a visual approximation, not calibrated photometry or ray tracing. Fan acceleration/coast is illustrative, not a measured motor model.",
+    "No natural professor recording was created; previous temporary TTS remains and recorded-audio manifest is still awaiting approved audio.",
+    "Chromium is installed in the execution environment but headless launch/DNS probe timed out. Actual Windows/Edge rendering and end-to-end user experience remain unverified."
+  ]
+}

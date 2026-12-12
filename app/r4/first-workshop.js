@@ -82,7 +82,7 @@ B(5.35,.93,-1.05,.86,1.86,1.1,c.navy);for(let j=0;j<2;j++){F(5.35,.48+j*.88,-.48
 fixed=o;return o}
 function mix(a,b,t){return a+(b-a)*t}
 function geometry(s,t){const base=staticRoom(),o=base.slice();o.normals=base.normals.slice();const {F,B,T,Y,E}=primitives(o),c=colors;
-for(const x of [-3.25,-.25]){F(x,2.207,-1.24,1.97,.018,.19,s.light?[.99,.98,.86]:c.metal)}
+for(const x of [-3.25,-.25]){F(x,2.207,-1.24,1.97,.018,.19,c.metal.map((v,i)=>v+([.99,.98,.86][i]-v)*(Number.isFinite(s.lightLevel)?Math.max(0,Math.min(1,s.lightLevel)):s.light?1:0)))}
 // rotor lies behind guard; rotation is illustrative, no flow calculation
 let ang=Number.isFinite(s.fanAngle)?s.fanAngle:0;for(let j=0;j<5;j++){let a=j*Math.PI*2/5+ang;B(-.2+.19*Math.cos(a),2.43+.19*Math.sin(a),-4.091,.31,.095,.033,c.silver,a+.24)}T([[-.2,2.43,-4.114],[-.2,2.43,-4.054]],.085,c.dark,32);
 let p=Math.max(0,Math.min(1,s.boxOpen??(s.blocked?0:1))),x=p<.5?mix(3.9,5.20,p*2):5.20,z=p<.5?-3.05:mix(-3.05,-2.1,(p-.5)*2);
@@ -93,6 +93,6 @@ for(let j=0;j<3;j++){let xx=mix(-2.5+j*.35,-4.20,q),yy=mix(.075,1.012,q)+lift,zz
 if(s.supervisor){const x=-4.80,z=.52;for(const dx of [-.105,.105]){T([[x+dx,.14,z],[x+dx,.72,z]],.085,c.dark);B(x+dx,.07,z+.065,.18,.13,.31,c.black)}E(x,.99,z,.22,.36,.15,c.navy);Y(x,1.365,z,.067,.095,[.73,.53,.40],24);E(x,1.56,z,.13,.18,.13,[.73,.53,.40]);T([[x-.19,1.17,z],[x-.27,.91,z+.04],[x-.24,.73,z+.09]],.073,c.navy);T([[x+.19,1.17,z],[x+.27,.91,z+.04],[x+.24,.73,z+.09]],.073,c.navy)}
 return o}
 function speechScene(i,j){const focus={ '0:3':'work','0:4':'measure','2:0':'exit','2:3':'fire','2:4':'aid' }[i+':'+j];if(focus)return {view:closeViews[focus]};if(i===1&&j===1)return {state:{light:true,air:true}};if(i===1&&j===4)return {view:{yaw:-.1,pitch:.22,distance:4.4,x:-3.25,y:1.68,z:-1.18},state:{light:true}};if(i===1&&j===5)return {view:{yaw:0,pitch:.12,distance:4.2,x:-.2,y:2.38,z:-4.02},state:{air:true}};if(i===3&&j===0)return {state:{tools:true,supervisor:true}};if(i===4&&j===1)return {state:{blocked:true}};return null}
-function create(canvas,onStatus){return C.create(canvas,onStatus,geometry,()=>({target:1.25,plane:0,x:6,z:4.5,room:true,shadow:true,stateOnly:true}))}
+function create(canvas,onStatus){return C.create(canvas,onStatus,geometry,()=>({target:1.25,plane:0,x:6,z:4.5,room:true,shadow:true,stateOnly:true,workshopLighting:true}))}
 window.EDU_FIRST={views,closeViews,presets,actions,narration,chunks,speechScene,narrationScene,focusViews,focusLabels,geometry,create};
 })();
