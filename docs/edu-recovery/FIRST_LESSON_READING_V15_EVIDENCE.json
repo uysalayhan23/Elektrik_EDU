@@ -1,0 +1,29 @@
+{
+  "base": "6b5b87dd5eab6f311f2672e44f6eec6798bee3e2",
+  "scope": "FIRST_LESSON_V15_READING_MODE_AND_RECORDED_SPEECH_INTERVALS",
+  "production": {
+    "reading": "Visible quiet-reading toggle retains all 26 paragraphs and virtual exercises. Caption preference hides text only during active voice playback, not while idle, muted, paused or interrupted. Voice actions disabled when muted; no autoplay.",
+    "recorded": "Optional measured speech interval metadata within existing cue timeline. Validated chronological bounds and text offsets; gestures and sentence emphasis activate only within supplied measured intervals; quiet and pause clear emphasis. Without interval metadata no fabricated sentence timing or talking gesture. Pending recording manifest unchanged."
+  },
+  "checks": {
+    "syntax": true,
+    "validIntervals": true,
+    "overlapRejected": true,
+    "invalidOffsetRejected": true,
+    "silentLeadIn": true,
+    "quietIntervals": true,
+    "pauseIgnored": true,
+    "recordedTimelineComplete": true,
+    "method": "Mock HTML media events and JS validation, no actual recording",
+    "actualAudio": "NOT_RUN",
+    "native": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "No natural professor voice produced. No new recorded bytes or measured real interval data; test fixture only. Current local speech engine unchanged.",
+    "Reading UI source changes are not verified in actual browser. No new CGI model or photorealistic acceptance."
+  ]
+}

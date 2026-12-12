@@ -1,22 +1,24 @@
 'use strict';
 (function(){
+function validateIntervals(c){if(c.speech===undefined)return true;if(!Array.isArray(c.speech)||!c.speech.length)return false;let last=c.start,offset=-1;for(const s of c.speech){if(!Number.isFinite(s.start)||!Number.isFinite(s.end)||s.start<last||s.end<=s.start||s.end>c.end||!Number.isInteger(s.charIndex)||s.charIndex<=offset||s.charIndex>=c.text.length)return false;last=s.end;offset=s.charIndex}return c.speech[0].charIndex===0}
 function validate(m,parts){
  if(!m||m.schema!==1||m.status!=='READY'||m.topicId!=='edu9-tee-1-1-1')return false;
  const a=m.asset,r=m.rights;if(!a||!r||r.redistributionApproved!==true||typeof r.license!=='string'||!r.license.trim()||typeof r.source!=='string'||!r.source.trim()||typeof a.voiceId!=='string'||!a.voiceId.trim()||!/^audio\/[a-zA-Z0-9_-]+\.(mp3|wav|ogg)$/.test(a.path)||!(/^[a-f0-9]{64}$/).test(a.sha256)||!Number.isSafeInteger(a.bytes)||a.bytes<=0||!Number.isFinite(a.duration)||a.duration<=0)return false;
  if(!Array.isArray(m.cues)||m.cues.length!==parts.length)return false;
- let last=0;for(let i=0;i<parts.length;i++){let c=m.cues[i],p=parts[i];if(c.id!==p.id||c.text!==p.text||c.lesson!==p.lesson||c.chunk!==p.chunk||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.start<last||c.end<=c.start||c.end>a.duration)return false;last=c.end}
+ let last=0;for(let i=0;i<parts.length;i++){let c=m.cues[i],p=parts[i];if(c.id!==p.id||c.text!==p.text||c.lesson!==p.lesson||c.chunk!==p.chunk||!Number.isFinite(c.start)||!Number.isFinite(c.end)||c.start<last||c.end<=c.start||c.end>a.duration||!validateIntervals(c))return false;last=c.end}
  return m.cues[0].start>=.65&&a.duration-last>=.25;
 }
-function create({media,manifest,schedule,unschedule,onState,onStatus,onPart,onDone}){
- let epoch=0,state='idle',parts=[],first=-1,last=-1,active=-1,timer=null,from=0,to=0,desiredRate=1,desiredVolume=1,handlers=null,ready=false;
- function set(s){state=s;onState(s)}
+function create({media,manifest,schedule,unschedule,onState,onStatus,onPart,onDone,onBoundary=()=>{},onQuiet=()=>{},onSpeaking=()=>{}}){
+ let epoch=0,state='idle',parts=[],first=-1,last=-1,active=-1,timer=null,from=0,to=0,desiredRate=1,desiredVolume=1,handlers=null,ready=false,speaking=false,boundary=-1;
+ function quiet(){if(speaking){speaking=false;onQuiet()}boundary=-1}
+ function set(s){state=s;if(s!=='playing')quiet();onState(s)}
  function clear(){if(timer!==null)unschedule(timer);timer=null}
  function unbind(){if(handlers){for(const [name,fn] of Object.entries(handlers))media.removeEventListener(name,fn);handlers=null}}
  function stop(){epoch++;clear();unbind();media.pause();ready=false;set('idle')}
  function fail(s){epoch++;clear();unbind();media.pause();ready=false;set('interrupted');onStatus(s+' Kaldığı anlatım parçasından sürdürebilir veya metinle ilerleyebilirsin.')}
  function finish(){epoch++;clear();unbind();media.pause();set('idle');ready=false;onDone()}
  function locate(t){let found=first-1;for(let i=first;i<=last;i++){if(t>=manifest.cues[i].start)found=i;else break}return found}
- function update(){if(state!=='playing'&&state!=='paused')return;let t=media.currentTime;if(!Number.isFinite(t))return;if(t>=to-.015){if(active!==last)fail('Ses kaydı bütün anlatım işaretlerinden geçmedi.');else finish();return}let i=locate(t);if(i>=first&&i!==active){if(i>active+1){fail('Ses zaman çizgisi bir anlatım bölümünü atladı.');return}active=i;onPart(parts[i-first],i-first,parts.length);onStatus((i-first+1)+' / '+parts.length+' anlatım parçası · kayıtlı ses')}}
+ function update(){if(state!=='playing')return;let t=media.currentTime;if(!Number.isFinite(t))return;if(t>=to-.015){if(active!==last)fail('Ses kaydı bütün anlatım işaretlerinden geçmedi.');else finish();return}let i=locate(t);if(i>=first&&i!==active){if(i>active+1){fail('Ses zaman çizgisi bir anlatım bölümünü atladı.');return}quiet();active=i;onPart(parts[i-first],i-first,parts.length);onStatus((i-first+1)+' / '+parts.length+' anlatım parçası · kayıtlı ses')}if(active<first)return;const c=manifest.cues[active],p=parts[active-first];if(t<c.start||t>=c.end){quiet();return}if(!c.speech){quiet();return}const s=c.speech.find(x=>t>=x.start&&t<x.end);if(!s){quiet();return}if(!speaking){speaking=true;onSpeaking(p)}if(boundary!==s.charIndex){boundary=s.charIndex;onBoundary(p,{charIndex:boundary})}}
  function watchdog(e,ms){clear();timer=schedule(()=>{timer=null;if(e===epoch&&state==='playing')fail('Ses dosyası zamanında açılamadı.')},ms)}
  function begin(e){
  if(e!==epoch||state!=='playing'||ready)return;const duration=Number(media.duration);
