@@ -1,0 +1,32 @@
+{
+  "base": "5d924637d3d307cfc93d4d074a572a93bc9696da",
+  "scope": "R18_R19_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-2-6",
+      "title": "Desibelmetre Ölçümleri",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 14
+    },
+    {
+      "id": "edu9-tee-2-7",
+      "title": "Termometre Ölçümleri",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 14
+    }
+  ],
+  "checks": {
+    "runtimeSyntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "requiredControls": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Existing measurement calculations, content, questions and scene files unchanged; no new CGI or acoustic acceptance."
+}
