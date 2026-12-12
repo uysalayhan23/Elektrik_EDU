@@ -45,3 +45,5 @@ body:not(.first-pilot) .reading{display:contents}body:not(.first-pilot) .visual-
 @media(max-width:700px){.first-pilot .shell{grid-template-columns:1fr}.first-pilot .rail{position:static}.first-pilot .top{padding:12px}.first-pilot .reading{max-height:none}}
 
 .first-pilot .narration-part{display:block;margin:0 0 12px;padding:6px 8px;border-left:3px solid transparent;border-radius:5px}.first-pilot .spoken-current{background:#e7f3ed;border-left-color:#20816f}.first-pilot #taskSpeech,.first-pilot #quizSpeech{display:block;margin-top:5px}.first-pilot #listenTask,.first-pilot #listenQuestion{font-size:15px}
+
+.first-pilot #firstVoiceSelect{max-width:100%;min-height:44px;padding:6px}.first-pilot #voiceQualityNote{font-size:15px}.first-pilot #resumeVoice{white-space:normal}

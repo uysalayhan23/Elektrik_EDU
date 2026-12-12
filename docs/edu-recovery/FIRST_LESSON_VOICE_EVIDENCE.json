@@ -1,0 +1,42 @@
+{
+  "base": "9e0f7a7d113b8c5194981a66a9116a017665aa74",
+  "scope": "FIRST_LESSON_ONLY_VOICE_RELIABILITY",
+  "findings": [
+    "Full lesson action previously started at selected cue rather than cue zero.",
+    "No retry or resume position on speech engine error; reentrant speak calls from onend and cancellation during lesson transitions.",
+    "Voice was first available local Turkish voice, no selection; synthetic quality dependent on browser and operating system."
+  ],
+  "changes": {
+    "text": "All 641 words and existing 5 sections/28 scene chunks unchanged, subdivided into 68 complete sentences.",
+    "engine": "Deferred sentence sequencing, explicit early end heuristics, start/completion watchdog, one retry of same sentence then visible interruption and resume at same sentence; no acoustic verification; cancellation and pause/resume controls. End only after list traversal.",
+    "voice": "Local Turkish only; prefer voice name advertising natural/neural/premium as heuristic, offer available voice selector, default rate 0.9 on first lesson; no claim about voice identity or quality.",
+    "flow": "Start-to-finish action always starts first cue, retains original scene events and text highlight, stops for task; task/question speech controls included."
+  },
+  "checks": {
+    "sentenceCount": 68,
+    "words": 641,
+    "exactTextCoverage": true,
+    "retrySame": true,
+    "resumeSame": true,
+    "explicitEarlyEndRejected": true,
+    "pauseResume": true,
+    "cancelTimer": true,
+    "startFromThirdRestartsFirst": true,
+    "all68SentencesExactAfterRetry": true,
+    "taskQuestionVoice": true,
+    "finish100": true,
+    "otherRoutes": true,
+    "method": "V8 simulated utterances, timers and minimal DOM",
+    "realSpeech": "NOT_RUN",
+    "realBrowser": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limitations": [
+    "Silent acoustic truncation that reports normal end cannot reliably be detected by Web Speech API. Heuristics can also flag legitimate end events on some engines.",
+    "No locally available natural Turkish neural voice model or actual recordings verified in execution environment. No new audio files, remote voices, paid service or installation. Natural speech remains open.",
+    "Original visual geometry and dashboard unchanged. User acceptance of first lesson required before migration."
+  ]
+}

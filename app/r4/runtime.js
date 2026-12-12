@@ -28,19 +28,19 @@ const $=id=>document.getElementById(id),requested=new URLSearchParams(location.s
 if(!lesson){$('status').textContent='Ders kaynağı yüklenemedi.';return}
 const synth=window.speechSynthesis,first=key==='1'?window.EDU_FIRST:null;
 if(first)document.body.classList.add('first-pilot');
-let index=0,state={...lesson.cues[0][2]},view={yaw:-.35,pitch:.55,distance:15.5,x:0,y:1.3,z:0},playing=true,closed=false,lastTime=0,elapsed=0,raf=0,utterance=null,voiceEpoch=0,voicePhase='idle';
+let index=0,state={...lesson.cues[0][2]},view={yaw:-.35,pitch:.55,distance:15.5,x:0,y:1.3,z:0},playing=true,closed=false,lastTime=0,elapsed=0,raf=0,utterance=null,voiceEpoch=0,voicePhase='idle',firstPlayer=null,firstVoiceTarget='voiceStatus',firstVoiceAll=false;
 const fields=[['blocked','Çıkışın önü kapalı',true],['light','Aydınlatma açık',false],['air','Havalandırma açık',false],['tools','Araçlar düzenli',false],['supervisor','Öğretmen denetimi var',false],['cableHazard','Yerde kablo engeli var',true],['damaged','Hasarlı araç işaretlendi',true],['running','Öğrenci koşuyor',true],['notice','Uyarı levhası var',false],['cleanup','İş sonu temizlik düzeni hazır',false],['energyOff','Enerji kapalı (sanal gösterge)',false],['panelClosed','Pano güvenli kapalı durumda (sanal)',false],['inspectionCurrent','Periyodik kontrol kaydı mevcut (sanal)',false],['ppe','İşe uygun KKD seçildi (sanal)',false],['riskReview','İş öncesi riskler değerlendirildi (sanal)',false]];
 const controls=new Map();
 function el(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n}
 function loadPreference(){try{return JSON.parse(localStorage.getItem('ElektrikEDU.voice.v1')||'{}')||{}}catch{return {}}}
 const pref=loadPreference();
 $('voiceEnabled').checked=pref.enabled!==false;$('captionsEnabled').checked=pref.captions!==false;
-if([.75,1,1.25,1.5].includes(pref.rate))$('rate').value=String(pref.rate);
+if([.75,.9,1,1.25,1.5].includes(pref.rate))$('rate').value=String(pref.rate);if(first&&pref.firstRateV2!==true)$('rate').value='.9';
 if(Number.isFinite(pref.volume)&&pref.volume>=0&&pref.volume<=1)$('volume').value=String(pref.volume);
-function savePreference(){try{localStorage.setItem('ElektrikEDU.voice.v1',JSON.stringify({enabled:$('voiceEnabled').checked,captions:$('captionsEnabled').checked,rate:Number($('rate').value),volume:Number($('volume').value)}))}catch{}}
+function savePreference(){try{localStorage.setItem('ElektrikEDU.voice.v1',JSON.stringify({enabled:$('voiceEnabled').checked,captions:$('captionsEnabled').checked,rate:Number($('rate').value),volume:Number($('volume').value),...(first?{firstRateV2:true,firstVoiceURI:$('firstVoiceSelect').value}:{firstRateV2:pref.firstRateV2,firstVoiceURI:pref.firstVoiceURI})}))}catch{}}
 function voiceStatus(t){$('voiceStatus').textContent=t}
-function stopVoice(message){if(first){for(const n of $('caption').children)n.className='narration-part';$('taskSpeech').textContent='';$('quizSpeech').textContent=''}voiceEpoch++;const had=!!utterance;utterance=null;voicePhase='idle';if(had&&synth)try{synth.cancel()}catch{};updateVoiceButtons();if(message)voiceStatus(message)}
-function updateVoiceButtons(){if(first)$('listenAll').disabled=voicePhase!=='idle';$('speak').disabled=voicePhase!=='idle';$('pauseVoice').disabled=voicePhase!=='playing';$('resumeVoice').disabled=voicePhase!=='paused';$('stopVoice').disabled=voicePhase==='idle'}
+function stopVoice(message){if(firstPlayer)firstPlayer.stop();if(first){for(const n of $('caption').children)n.className='narration-part';$('taskSpeech').textContent='';$('quizSpeech').textContent=''}voiceEpoch++;const had=!!utterance;utterance=null;voicePhase='idle';if(had&&synth)try{synth.cancel()}catch{};updateVoiceButtons();if(message)voiceStatus(message)}
+function updateVoiceButtons(){if(first){const busy=['playing','paused'].includes(voicePhase);$('listenAll').disabled=busy;$('speak').disabled=busy;$('pauseVoice').disabled=voicePhase!=='playing';$('resumeVoice').disabled=!['paused','interrupted'].includes(voicePhase);$('resumeVoice').textContent=voicePhase==='interrupted'?'Kaldığı cümleden devam':'Sürdür';$('stopVoice').disabled=voicePhase==='idle';return}$('speak').disabled=voicePhase!=='idle';$('pauseVoice').disabled=voicePhase!=='playing';$('resumeVoice').disabled=voicePhase!=='paused';$('stopVoice').disabled=voicePhase==='idle'}
 function manual(){stopVoice('Serbest inceleme: öğretmen anlatımı durduruldu.')}
 let boxZ=null,boxOpen=null,toolOpen=null,fanAngle=0,lastAnimation=0,camera=null;function redraw(){if(renderer&&phase!=='welcome'&&phase!=='quiz'&&phase!=='finish'){const target=state.blocked?-3:2.7;if(boxZ===null||!playing)boxZ=target;else boxZ+=(target-boxZ)*.19;if(first){const ease=(v,t)=>v===null||!playing?t:Math.abs(t-v)<.002?t:v+(t-v)*.18;boxOpen=ease(boxOpen,state.blocked?0:1);toolOpen=ease(toolOpen,state.tools?1:0);const dt=Math.max(0,Math.min(.15,elapsed-lastAnimation));lastAnimation=elapsed;if(playing&&state.air)fanAngle=(fanAngle+dt*3.4)%(2*Math.PI);if(!camera||!playing)camera={...view};else for(const k of ['yaw','pitch','distance','x','y','z'])camera[k]=ease(camera[k],view[k]);renderer.draw({...state,boxOpen,toolOpen,fanAngle},{...camera,pitch:-Math.abs(camera.pitch)},elapsed)}else renderer.draw({...state,boxZ},{...view,pitch:-Math.abs(view.pitch)},elapsed)}}
 function updateInspection(){
@@ -50,10 +50,10 @@ function updateInspection(){
  $('inspectionCount').textContent=issues.length+' sanal uyarı';
 }
 function syncControls(){for(const [field,input] of controls)input.checked=!!state[field];$('yaw').value=String(view.yaw);$('pitch').value=String(view.pitch);$('distance').value=String(view.distance);updateInspection();redraw()}
-function showCue(i){
- stopVoice();index=clampCue(i,lesson.cues.length);const [title,script,scene,yaw]=lesson.cues[index];state={...(key==='1'?{}:{energyOff:true,panelClosed:true,inspectionCurrent:true,ppe:true,riskReview:true}),...scene};const p=window.EDU_GUIDE_R4.plans[key][index];view={yaw:-.32,pitch:.57,distance:p[5],x:p[2],y:p[3],z:p[4]};boxZ=null;elapsed=0;if(first){Object.assign(state,first.presets[index]);view={...first.views[index]};boxOpen=toolOpen=null;lastAnimation=0;}
+function showCue(i,keepVoice=false){
+ if(!keepVoice)stopVoice();index=clampCue(i,lesson.cues.length);const [title,script,scene,yaw]=lesson.cues[index];state={...(key==='1'?{}:{energyOff:true,panelClosed:true,inspectionCurrent:true,ppe:true,riskReview:true}),...scene};const p=window.EDU_GUIDE_R4.plans[key][index];view={yaw:-.32,pitch:.57,distance:p[5],x:p[2],y:p[3],z:p[4]};boxZ=null;elapsed=0;if(first){Object.assign(state,first.presets[index]);view={...first.views[index]};boxOpen=toolOpen=null;lastAnimation=0;}
  $('cueTitle').textContent=(index+1)+' / '+lesson.cues.length+' — '+title;if(first){$('caption').replaceChildren();for(const chunk of first.chunks(first.narration(lesson,window.EDU_GUIDE_R4.plans[key],index))){const p=el('span',chunk);p.className='narration-part';$('caption').append(p)}$('caption').parentElement.scrollTop=0}else $('caption').textContent=script;$('caption').hidden=!$('captionsEnabled').checked;
- $('previous').disabled=index===0;$('next').disabled=index===lesson.cues.length-1;syncControls();refreshGuide();voiceStatus('Metni oku veya Dinle düğmesini kullan.');
+ $('previous').disabled=index===0;$('next').disabled=index===lesson.cues.length-1;syncControls();refreshGuide();if(!keepVoice)voiceStatus('Metni oku veya Dinle düğmesini kullan.');
 }
 function speak(){if(first){startFirstVoice(false);return}
  if(!$('voiceEnabled').checked){voiceStatus('Ses kapalı. Metinden devam edebilirsin.');return}
@@ -82,8 +82,8 @@ let renderer=null;
 try{renderer=(first?first.create:window.EDU_WORKSHOP?.createWorkshop)?.($('scene'),t=>{ $('status').textContent=t; if(first)$('visualHealth').textContent=t.startsWith('CGI kalite')?'3D görünüm · sanal eğitim modeli':t;})||null}catch(e){$('status').textContent='3D başlatılamadı; açıklamalar kullanılabilir.'}
 for(const k of ['yaw','pitch','distance'])$(k).addEventListener('input',()=>{manual();view[k]=Number($(k).value);redraw()});
 $('previous').onclick=()=>showCue(index-1);$('next').onclick=()=>showCue(index+1);$('speak').onclick=speak;
-$('pauseVoice').onclick=()=>{if(utterance&&voicePhase==='playing'){try{synth.pause();voicePhase='paused';updateVoiceButtons();voiceStatus('Anlatım duraklatıldı.')}catch{stopVoice('Ses duraklatılamadı.')}}};
-$('resumeVoice').onclick=()=>{if(utterance&&voicePhase==='paused'){try{synth.resume();voicePhase='playing';updateVoiceButtons();voiceStatus('Anlatım sürüyor.')}catch{stopVoice('Ses sürdürülemedi.')}}};
+$('pauseVoice').onclick=()=>{if(first){firstPlayer?.pause();return}if(utterance&&voicePhase==='playing'){try{synth.pause();voicePhase='paused';updateVoiceButtons();voiceStatus('Anlatım duraklatıldı.')}catch{stopVoice('Ses duraklatılamadı.')}}};
+$('resumeVoice').onclick=()=>{if(first){firstPlayer?.resume();return}if(utterance&&voicePhase==='paused'){try{synth.resume();voicePhase='playing';updateVoiceButtons();voiceStatus('Anlatım sürüyor.')}catch{stopVoice('Ses sürdürülemedi.')}}};
 $('stopVoice').onclick=()=>stopVoice('Anlatım durduruldu.');$('repeat').onclick=speak;
 for(const id of ['voiceEnabled','rate','volume'])$(id).addEventListener('change',()=>{savePreference();stopVoice('Ses tercihi değişti. İstersen yeniden başlat.')});
 $('captionsEnabled').onchange=()=>{savePreference();$('caption').hidden=!$('captionsEnabled').checked};
@@ -98,30 +98,36 @@ if(key==='3'){for(const [name,patch] of [['Kontrol kaydı eksik',{inspectionCurr
 function frame(now){if(closed)return;const dt=lastTime?Math.min(.05,(now-lastTime)/1000):0;lastTime=now;if(playing&&!document.hidden&&renderer&&['learn','practice'].includes(phase)){elapsed+=dt;if(now-lastDraw>=65){lastDraw=now;redraw()}}raf=requestAnimationFrame(frame)}
 window.addEventListener('pagehide',()=>{closed=true;cancelAnimationFrame(raf);stopVoice();renderer?.dispose()},{once:true});
 document.addEventListener('visibilitychange',()=>{lastTime=0;if(document.hidden)stopVoice('Sekme gizlendiği için anlatım durdu.')});
-if(synth?.addEventListener)synth.addEventListener('voiceschanged',()=>{if(voicePhase==='idle')voiceStatus(selectLocalTurkish(synth.getVoices())?'Yerel Türkçe ses bulundu; başlatmak için oynat.':'Yerel Türkçe ses bulunamadı.')});
+if(synth?.addEventListener)synth.addEventListener('voiceschanged',()=>{if(first){refreshVoiceChoices();return}if(voicePhase==='idle')voiceStatus(selectLocalTurkish(synth.getVoices())?'Yerel Türkçe ses bulundu; başlatmak için oynat.':'Yerel Türkçe ses bulunamadı.')});
 $('otherLesson').href='lesson.html?lesson='+(key==='3'?'2':String(Number(key)+1));$('otherLesson').textContent=key==='3'?'Önceki konu: Atölye ve Laboratuvar Kuralları':'Sonraki konu adayı: '+window.EDU_R4_LESSONS[String(Number(key)+1)].title;
 
 const plan=window.EDU_GUIDE_R4.plans[key],ex=window.EDU_GUIDE_R4.exercise[key];
 let phase='welcome',question=0,quizAnswers={},quizChoices={},completedCue=-1,practiceDone=false,lastDraw=0;
 const progressKey='Elektrik_EDU:guided:r4:'+key;
 
-function startFirstVoice(all){
- if(!$('voiceEnabled').checked){voiceStatus('Ses kapalı; metinle devam edebilirsin.');return}
- if(!synth||typeof SpeechSynthesisUtterance!=='function'){voiceStatus('Bu tarayıcıda ses motoru yok.');return}
- const selected=selectLocalTurkish(synth.getVoices());if(!selected){voiceStatus('Yerel Türkçe ses bulunamadı; anlatım metni kullanılabilir.');return}
- if(phase!=='learn')return;
- stopVoice();const token=++voiceEpoch,parts=first.chunks(first.narration(lesson,plan,index));let at=0;
- function play(){if(token!==voiceEpoch)return;const u=new SpeechSynthesisUtterance(parts[at]);u.voice=selected;u.lang='tr-TR';u.rate=Number($('rate').value);u.volume=Number($('volume').value);utterance=u;voicePhase='playing';updateVoiceButtons();voiceStatus('Bölüm '+(index+1)+' · anlatım '+(at+1)+'/'+parts.length);
- u.onstart=()=>{if(token!==voiceEpoch)return;for(const [i,n] of Array.from($('caption').children).entries())n.className='narration-part'+(i===at?' spoken-current':'');const p=$('caption').children[at],reading=$('caption').parentElement;if(p?.getBoundingClientRect&&reading?.getBoundingClientRect){reading.scrollTop+=p.getBoundingClientRect().top-reading.getBoundingClientRect().top-8}const event=first.speechScene(index,at);if(event){if(event.view)view={...event.view};if(event.state)Object.assign(state,event.state);syncControls();refreshGuide()}};
- u.onend=()=>{if(token!==voiceEpoch)return;at++;if(at<parts.length){play();return}utterance=null;voicePhase='idle';updateVoiceButtons();if(all&&index+1<lesson.cues.length){completedCue=Math.max(completedCue,index);showCue(index+1);startFirstVoice(true)}else if(all){completedCue=Math.max(completedCue,index);startPractice();voiceStatus('Anlatım tamamlandı. Şimdi sanal görev seni bekliyor.')}else voiceStatus('Bu bölümün tam anlatımı tamamlandı.')};
- u.onerror=()=>{if(token!==voiceEpoch)return;utterance=null;voicePhase='idle';updateVoiceButtons();voiceStatus('Ses kesildi; bu bölümün metni kullanılabilir.');};
- try{synth.speak(u)}catch{stopVoice('Ses motoru başlatılamadı.')}
- }play()
+function refreshVoiceChoices(){
+ if(!first)return;const s=$('firstVoiceSelect'),old=s.value||pref.firstVoiceURI||'',vs=window.EDU_FIRST_VOICE.voices(synth?.getVoices?.());s.replaceChildren();for(const v of vs){const o=el('option',v.name);o.value=v.voiceURI||v.name;s.append(o)}if(vs.some(v=>(v.voiceURI||v.name)===old))s.value=old;else if(vs.length)s.value=vs[0].voiceURI||vs[0].name;s.disabled=!vs.length;
+ $('voiceQualityNote').textContent=vs.length?'Cihazdaki yerel Türkçe sesler. Sesin doğallığı seçilen motora bağlıdır.':'Bu cihazda yerel Türkçe ses bulunamadı. Metin kullanılabilir.';
 }
-function speakExtra(text,id){const status=$(id);if(!$('voiceEnabled').checked||!synth||typeof SpeechSynthesisUtterance!=='function'){status.textContent='Ses kullanılamıyor; metinden devam edebilirsin.';return}const selected=selectLocalTurkish(synth.getVoices());if(!selected){status.textContent='Yerel Türkçe ses bulunamadı.';return}stopVoice();const token=++voiceEpoch,parts=first.chunks(text);let i=0;function play(){if(token!==voiceEpoch)return;const u=new SpeechSynthesisUtterance(parts[i]);u.voice=selected;u.lang='tr-TR';u.rate=Number($('rate').value);u.volume=Number($('volume').value);utterance=u;voicePhase='playing';updateVoiceButtons();status.textContent='Anlatım sürüyor.';u.onend=()=>{if(token!==voiceEpoch)return;if(++i<parts.length)play();else{utterance=null;voicePhase='idle';updateVoiceButtons();status.textContent='Anlatım tamamlandı.'}};u.onerror=()=>{if(token!==voiceEpoch)return;utterance=null;voicePhase='idle';updateVoiceButtons();status.textContent='Ses kesildi; metin kullanılabilir.'};try{synth.speak(u)}catch{stopVoice();status.textContent='Ses başlatılamadı.'}}play()}
+function voicePrefs(){
+ if(!$('voiceEnabled').checked||!synth||typeof SpeechSynthesisUtterance!=='function')return null;
+ const vs=window.EDU_FIRST_VOICE.voices(synth.getVoices()),selected=vs.find(v=>(v.voiceURI||v.name)===$('firstVoiceSelect').value)||vs[0];return selected?{voice:selected,rate:Number($('rate').value),volume:Number($('volume').value),pitch:1}:null
+}
+function initFirstPlayer(){if(firstPlayer)return;firstPlayer=window.EDU_FIRST_VOICE.create({synth,Utterance:SpeechSynthesisUtterance,schedule:(f,ms)=>setTimeout(f,ms),unschedule:id=>clearTimeout(id),now:()=>performance.now(),onState:s=>{voicePhase=s;updateVoiceButtons();for(const id of ['taskVoicePause','quizVoicePause']){$(id).textContent=s==='paused'?'Sürdür':s==='interrupted'?'Kaldığı cümleden devam':'Duraklat';$(id).disabled=s==='idle'}},onStatus:t=>{$(firstVoiceTarget).textContent=t},onPart:p=>{
+ if(p.lesson===undefined)return;if(p.lesson!==index){completedCue=Math.max(completedCue,p.lesson-1);showCue(p.lesson,true)}for(const [i,n] of Array.from($('caption').children).entries())n.className='narration-part'+(i===p.chunk?' spoken-current':'');const node=$('caption').children[p.chunk],reading=$('caption').parentElement;if(node?.getBoundingClientRect&&reading?.getBoundingClientRect)reading.scrollTop+=node.getBoundingClientRect().top-reading.getBoundingClientRect().top-8;
+ if(p.startChunk){const event=first.speechScene(index,p.chunk);if(event){if(event.view)view={...event.view};if(event.state)Object.assign(state,event.state);syncControls();refreshGuide()}}
+ },onDone:()=>{if(firstVoiceTarget==='voiceStatus'&&firstVoiceAll){completedCue=lesson.cues.length-1;startPractice();voiceStatus('Tam öğretmen anlatımı tamamlandı. Sanal görev seni bekliyor.');$('taskSpeech').textContent='Beş bölümün tamamı ses motoruna iletildi.'}else $(firstVoiceTarget).textContent='Anlatım tamamlandı.'}})}
+function startFirstVoice(all){
+ const p=voicePrefs();if(!p){voiceStatus('Yerel Türkçe ses kullanılamıyor; metinle devam edebilirsin.');return}if(phase!=='learn')return;
+ stopVoice();if(all)showCue(0);firstVoiceTarget='voiceStatus';firstVoiceAll=all;let parts=[];
+ for(const i of all?lesson.cues.map((_,i)=>i):[index])first.chunks(first.narration(lesson,plan,i)).forEach((chunk,j)=>{const ss=window.EDU_FIRST_VOICE.sentences(chunk);ss.forEach((text,k)=>parts.push({text,lesson:i,chunk:j,startChunk:k===0,endChunk:k===ss.length-1}))});
+ initFirstPlayer();firstPlayer.start(parts,p)
+}
+function speakExtra(text,id){const p=voicePrefs();if(!p){$(id).textContent='Yerel Türkçe ses kullanılamıyor.';return}stopVoice();firstVoiceTarget=id;firstVoiceAll=false;initFirstPlayer();firstPlayer.start(window.EDU_FIRST_VOICE.sentences(text).map(text=>({text,endChunk:true})),p)}
 function firstActions(){if(!first)return;const root=$('focusActions');root.replaceChildren();if(phase!=='learn')return;for(const [k,label] of first.actions[index]){const labels={light:state.light?'Işığı kapat':'Işığı aç',air:state.air?'Fanı durdur':'Fanı çalıştır',tools:state.tools?'Araçları dağıt':'Araçları topla',supervisor:state.supervisor?'Denetimi kaldır':'Öğretmen denetimini göster',blocked:state.blocked?'Kutuyu kaldır':'Çıkışa kutu koy'};let b=el('button',labels[k]||label);b.type='button';if(k in labels)b.setAttribute('aria-pressed',String(!!state[k]));b.onclick=()=>{manual();if(first.closeViews[k])view={...first.closeViews[k]};else state[k]=!state[k];syncControls();refreshGuide()};root.append(b)}}
 if(first){
- $('listenAll').hidden=false;$('listenAll').onclick=()=>startFirstVoice(true);$('focusActions').hidden=false;$('visualHealth').hidden=false;$('distance').min='3';$('pitch').min='.1';$('listenTask').hidden=false;$('listenQuestion').hidden=false;
+ refreshVoiceChoices();$('voiceChoiceBox').hidden=false;$('firstVoiceSelect').onchange=()=>{stopVoice();savePreference()};for(const id of ['taskVoicePause','quizVoicePause']){$(id).hidden=false;$(id).disabled=true;$(id).onclick=()=>{if(firstPlayer?.state==='playing')firstPlayer.pause();else firstPlayer?.resume()}}for(const id of ['taskVoiceStop','quizVoiceStop']){$(id).hidden=false;$(id).onclick=()=>stopVoice()}
+ $('listenAll').hidden=false;$('listenAll').textContent='▶ Baştan sona dinle';$('listenAll').onclick=()=>startFirstVoice(true);$('focusActions').hidden=false;$('visualHealth').hidden=false;$('distance').min='3';$('pitch').min='.1';$('listenTask').hidden=false;$('listenQuestion').hidden=false;
  $('listenTask').onclick=()=>speakExtra(ex.prompt+(state[ex.field]===ex.target?' '+ex.why:''),'taskSpeech');$('listenQuestion').onclick=()=>{const q=lesson.questions[question];let msg=q.q+' '+q.answers.map((a,i)=>'Seçenek '+(i+1)+'. '+a[0]).join('. ');if(Number.isInteger(quizChoices[question]))msg+=' '+q.answers[quizChoices[question]][2];speakExtra(msg,'quizSpeech')};
  for(const [id,buttonId] of [['cameraDialog','openCamera'],['transcriptDialog','openTranscript'],['voiceDialog','openVoice'],['detailDialog','openDetails']]){
  const box=$(id);$(buttonId).hidden=false;$(buttonId).onclick=()=>{box.showModal()};box.querySelector('button.close-dialog').onclick=()=>box.close();
