@@ -221,3 +221,6 @@ BİRİNCİ DERS — SES KAYIT ATÖLYESİ (yarı otomatik hazırlık): b4c2ad5a2e
 
 
 2026-12-12 — MEVCUT DERSLER GRUP04A: R21–R22 ölçme/kesme/kontrol ve uzunluk ortak ses/paragraf rehberine bağlandı. Gerçek ses, native ve Q2 açık. Sırada R23–R28. Yeni konu yok, diğer ayarlar en son. AGENTS.md,PROJECT_MANIFESTO.md V3.0 LOCKED §7 §18–23,MIGRATION.json,NEXT_TASK.md ve görsel üretim öncesi §23 ile docs/VISUAL_STANDARD_V1.0.md V1.0 tüm19 bölüm eksiksiz okunacak; Q1–Q4. WORK,Codex,Actions,PR,yeni dal,force-push,ücretli hizmet,kurulum yasak; GitHub'da ses üretimi/model ağırlığı/otomatik ses yükleme yok; expected-HEAD force:false,[skip ci],uzak readback.
+
+
+2026-12-12 — MEVCUT DERSLER GRUP04B: R23–R24 mengene ve el testeresi ortak ses/paragraf rehberine bağlandı. Gerçek ses, native ve Q2 açık. Sırada R25–R28. Yeni konu yok, diğer ayarlar en son. AGENTS.md,PROJECT_MANIFESTO.md V3.0 LOCKED §7 §18–23,MIGRATION.json,NEXT_TASK.md ve görsel üretim öncesi §23 ile docs/VISUAL_STANDARD_V1.0.md V1.0 tüm19 bölüm eksiksiz okunacak; Q1–Q4. WORK,Codex,Actions,PR,yeni dal,force-push,ücretli hizmet,kurulum yasak; GitHub'da ses üretimi/model ağırlığı/otomatik ses yükleme yok; expected-HEAD force:false,[skip ci],uzak readback.
