@@ -1,0 +1,27 @@
+{
+  "base": "3dd30f4502c8f524543832167e73708d5e946e18",
+  "scope": "FIRST_LESSON_INLINE_CAMERA_DOCK",
+  "userAcceptance": {
+    "voice": "PASS_USER: sesler ve anlatım gayet iyi",
+    "generationAndFolder": "USER_SCREENSHOT: 26/26, 330.9 seconds, central file saved",
+    "playback": "USER_REPORTED_GOOD; offline internet-disconnected acceptance not independently established"
+  },
+  "issue": "User screenshot shows camera modal obscuring live scene.",
+  "changes": "Inline expandable compact panel immediately below canvas; reuses same actual sliders and conditions, no modal/backdrop, same camera and scene model logic. Other dialogs and saved audio untouched.",
+  "checks": {
+    "syntax": true,
+    "uniqueIds": true,
+    "noCameraModal": true,
+    "initial": true,
+    "opened": true,
+    "closed": true,
+    "tour": true,
+    "practice": true,
+    "task": true,
+    "originalHandlers": true,
+    "sameVoiceLogic": true,
+    "normalFlow": true
+  },
+  "nativeWindowsVisual": "NOT_RUN",
+  "limitations": "Mock DOM lifecycle and static checks only; real Edge screen layout needs user observation. First lesson only. Existing manual camera/condition interaction behavior that stops narration preserved."
+}
