@@ -1,0 +1,67 @@
+{
+  "base": "c6c11cf2a7585c0cdac6112513ce89069e5a238c",
+  "source": {
+    "book": "book-b55537962563",
+    "isbn": "978-625-5498-80-9",
+    "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+    "read": [
+      37,
+      57
+    ],
+    "priorActivityPages": [
+      30,
+      35,
+      36
+    ],
+    "figureInspected": 41,
+    "produced": [
+      30,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      44,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55
+    ],
+    "rights": "RESTRICTIVE_NOTICE"
+  },
+  "counts": {
+    "topics": 1,
+    "activities": 3,
+    "assessment": 1,
+    "applications": 1,
+    "sections": 25,
+    "cues": 18,
+    "questions": 30,
+    "treeNodes": 7,
+    "glyphs": 7
+  },
+  "targeted": {
+    "h": 10,
+    "c1": 7,
+    "d": 1,
+    "b1": 19,
+    "b2": 15,
+    "b3": 13,
+    "slant": 2.6794919243112267,
+    "wrongRejected": true,
+    "complete": true,
+    "points": 5,
+    "tree": 10,
+    "treeErrors": 0,
+    "mesh": 18,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Original assessment and self-checks not source rubric. Seven sample glyphs only, not complete alphabet, six source worksheets or physical writing. c2/c3 source values not independently interpreted as extension lengths; no current ISO verification. Reuses paper9 geometry for assessment context. Native/render/listening/student/storage NOT_RUN; Q1–Q4 REVIEW. PDF/cover not published."
+  ]
+}
