@@ -1,0 +1,17 @@
+{
+  "base": "3db43144f63dce4a804d776892ae9c1bb6d96cae",
+  "scope": "USER_OBSERVED_DIRECTORY_PICKER_ABORT",
+  "userEvidence": "Screenshot shows file:// local Edge workshop with showDirectoryPicker abort message, and paragraph 26/26 sentence 4/5 step 10/16. Indicates inference progress, not completed audio or permission grant.",
+  "checks": {
+    "abort": true,
+    "permission": true,
+    "security": true,
+    "startDocuments": true,
+    "rememberedStart": true,
+    "rebuildProgress": true,
+    "backupStillPresent": true
+  },
+  "nativeFolder": "NOT_RUN",
+  "cause": "AbortError can be cancellation, denied permission or a directory deemed sensitive; screenshot cannot distinguish. Browser permission cannot be overridden.",
+  "changes": "Turkish error classification, documents as initial picker hint, prior handle retained, full rebuild progress counts staged clips instead of old records. ZIP fallback preserved."
+}
