@@ -1,0 +1,52 @@
+{
+  "base": "18aab0454fd22a0e47b9fd1743bdb8a49764245e",
+  "scope": "R15_R17_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-2-4",
+      "title": "Lüksmetre Ölçümleri",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "voiceIds": {},
+      "paragraphs": 21
+    },
+    {
+      "id": "edu9-tee-2-5-1",
+      "title": "Dijital Takometrenin Yapısı ve Çalışması",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "voiceIds": {
+        "pause": "pauseVoice",
+        "resume": "resumeVoice",
+        "stop": "stopVoice"
+      },
+      "paragraphs": 16
+    },
+    {
+      "id": "edu9-tee-2-5-2",
+      "title": "Dijital Takometreyle Devir Ölçümleri",
+      "cues": 14,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "voiceIds": {
+        "pause": "pauseVoice",
+        "resume": "resumeVoice",
+        "stop": "stopVoice"
+      },
+      "paragraphs": 14
+    }
+  ],
+  "checks": {
+    "runtimeSyntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "requiredControls": true,
+    "explicitVoiceIdAliases": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Existing measurement calculations, content, questions and scene files unchanged; no new CGI or acoustic acceptance."
+}

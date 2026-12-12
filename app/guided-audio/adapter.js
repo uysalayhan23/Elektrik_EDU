@@ -1,6 +1,6 @@
 'use strict';
 (function(){
-const ctx=window.EDU_AUDIO_CONTEXT,parts=ctx.groups.flatMap((g,lesson)=>g.map((p,chunk)=>({...p,lesson,chunk}))),$=id=>document.getElementById(id);
+const ctx=window.EDU_AUDIO_CONTEXT,parts=ctx.groups.flatMap((g,lesson)=>g.map((p,chunk)=>({...p,lesson,chunk}))),$=id=>document.getElementById(cfg?.voiceIds?.[id]||id);
 let cfg=null,player=null,manifest=null,url=null,paragraph=0,transition=false,closed=false,busy=false;
 const storageKey='Elektrik_EDU:'+ctx.topicId+':narration:v1';
 const valid=m=>!!(m&&window.EDU_RECORDED_VOICE.validateLocal(m,parts)&&/^audio\/local-[a-f0-9]{64}\.wav$/.test(m.asset.path)&&m.asset.path==='audio/local-'+m.asset.sha256+'.wav');
