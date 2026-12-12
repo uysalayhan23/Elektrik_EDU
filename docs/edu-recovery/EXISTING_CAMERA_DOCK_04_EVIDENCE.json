@@ -1,0 +1,100 @@
+{
+  "baseHead": "f23e420e98c749c070e32999d26644a74aa33613",
+  "baseTree": "fbb03f4cdda73e01e3a49ab1e9a6c12b9b86bdfc",
+  "scope": "6 shared lesson templates and R3 archival lesson page",
+  "results": [
+    {
+      "path": "app/draw9/lesson.html",
+      "originalBlob": "5d82e07e18b751f5c53cae8f4a5812cd66a8e38f",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/tools9/lesson.html",
+      "originalBlob": "e8d03105dd745332e49ff05fba41fba397be8ba9",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/paper9/lesson.html",
+      "originalBlob": "421b2920b6602709c7f8b990fd8f9a84cfb3addd",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/review9/lesson.html",
+      "originalBlob": "2c6f6f90a4ebf73064141bddd01afa81b6d6a925",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/install-apps/lesson.html",
+      "originalBlob": "9fd1659b8ad0e227a17b5351d23cbbb7170280ad",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/book-end/lesson.html",
+      "originalBlob": "1df5651d06207d15fb412815864f39f682bffe88",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r3/lesson.html",
+      "originalBlob": "fccc4b0bed820d28cdb3a0b0a207e551a1438e18",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    }
+  ],
+  "sourceChecks": 42,
+  "windows": "NOT_RUN",
+  "visualAcceptance": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "Q1": "UNCHANGED / NOT_RUN",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "SOURCE CHECKS ONLY",
+  "preservation": "Exact reversal; no runtime, CGI, audio, experiment or safety-control changes."
+}
