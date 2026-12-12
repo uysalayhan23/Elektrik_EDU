@@ -5681,6 +5681,305 @@
       "prerequisites": [
         "edu9-tr-1-3-1-3"
       ]
+    },
+    {
+      "id": "edu9-tr-1-5",
+      "title": "Teknik resimde kullanılan pergel ve şablonlar",
+      "pageStart": 26,
+      "pageEnd": 26,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=intro",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          26
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Pergel ve Şablonlar",
+      "order": [
+        1,
+        5
+      ],
+      "prerequisites": [
+        "edu9-tr-1-4"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-5-1",
+      "title": "Teknik resme özgü pergeller, şablonlar ve özellikleri",
+      "pageStart": 26,
+      "pageEnd": 26,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=features",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          26
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Pergel ve Şablonlar",
+      "order": [
+        1,
+        5,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tr-1-5"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-5-1-1",
+      "title": "Pergeller",
+      "pageStart": 26,
+      "pageEnd": 26,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=compass",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          26
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Pergel ve Şablonlar",
+      "order": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tr-1-5-1"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-5-1-2",
+      "title": "Şablonlar",
+      "pageStart": 26,
+      "pageEnd": 29,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=templates",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          26,
+          27,
+          28,
+          29
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Pergel ve Şablonlar",
+      "order": [
+        1,
+        5,
+        1,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tr-1-5-1-1"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-6",
+      "title": "Teknik resimde kullanılan resim kâğıtları",
+      "pageStart": 31,
+      "pageEnd": 32,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=paper",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          31,
+          32
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Resim Kâğıtları",
+      "order": [
+        1,
+        6
+      ],
+      "prerequisites": [
+        "edu9-tr-1-5-1-2"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-6-1",
+      "title": "Teknik resme özgü resim kâğıtlarının temel özellikleri",
+      "pageStart": 31,
+      "pageEnd": 31,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=properties",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          31
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Resim Kâğıtları",
+      "order": [
+        1,
+        6,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tr-1-6"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-6-1-1",
+      "title": "Teknik resimde kullanılan kâğıt çeşitleri",
+      "pageStart": 31,
+      "pageEnd": 32,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=types",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          31,
+          32
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Resim Kâğıtları",
+      "order": [
+        1,
+        6,
+        1,
+        1
+      ],
+      "prerequisites": [
+        "edu9-tr-1-6-1"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-6-1-2",
+      "title": "Teknik resimde kullanılan kâğıtların ölçüleri",
+      "pageStart": 33,
+      "pageEnd": 33,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=sizes",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          33
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Resim Kâğıtları",
+      "order": [
+        1,
+        6,
+        1,
+        2
+      ],
+      "prerequisites": [
+        "edu9-tr-1-6-1-1"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-6-1-3",
+      "title": "Teknik resimde kullanılan kâğıtlarda antet kullanımı",
+      "pageStart": 33,
+      "pageEnd": 34,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=title",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          33,
+          34
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Resim Kâğıtları",
+      "order": [
+        1,
+        6,
+        1,
+        3
+      ],
+      "prerequisites": [
+        "edu9-tr-1-6-1-2"
+      ]
+    },
+    {
+      "id": "edu9-tr-1-7",
+      "title": "Teknik resimde kullanılan çizim araçlarının saklanması",
+      "pageStart": 35,
+      "pageEnd": 36,
+      "status": "IN_PROGRESS",
+      "candidatePath": "app/paper9/lesson.html?lesson=storage",
+      "sourceReview": {
+        "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+        "printedPages": [
+          35,
+          36
+        ],
+        "status": "PAGE_TEXT_INSPECTED",
+        "note": "ISBN 978-625-5498-80-9 pp26–36; figures p33–34 inspected. Original teaching models, not physical paper or source graphics."
+      },
+      "bookId": "book-b55537962563",
+      "grade": 9,
+      "familyId": "book-b55537962563",
+      "unitTitle": "Teknik Resim Temel Kavramları",
+      "sectionTitle": "Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+      "order": [
+        1,
+        7
+      ],
+      "prerequisites": [
+        "edu9-tr-1-6-1-3"
+      ]
     }
   ],
   "unitIndexes": {
@@ -7362,9 +7661,7 @@
           ]
         },
         "remainingSections": [
-          "Pergel ve şablonlar",
-          "Resim kâğıtları",
-          "Çizim araçlarının saklanması",
+          "2. ve 3. etkinlik tam değerlendirme adayları",
           "Ölçme ve değerlendirme"
         ]
       },

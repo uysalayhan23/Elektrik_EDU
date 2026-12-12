@@ -1,0 +1,47 @@
+{
+  "base": "dbd6402ac6722768cbf69bbfd7fd2679efe26936",
+  "source": {
+    "book": "book-b55537962563",
+    "isbn": "978-625-5498-80-9",
+    "fileId": "file_00000000ce5081f4ac44bfe71e8ee697",
+    "read": [
+      26,
+      36
+    ],
+    "produced": [
+      26,
+      36
+    ],
+    "figuresInspected": [
+      33,
+      34
+    ],
+    "rights": "RESTRICTIVE_NOTICE"
+  },
+  "counts": {
+    "topics": 10,
+    "sections": 40,
+    "cues": 30,
+    "questions": 30
+  },
+  "targeted": {
+    "arc": 31.41592653589793,
+    "end": 360,
+    "closed": true,
+    "minor": 20.000000000000004,
+    "a0": 0.999949,
+    "a4": [
+      210,
+      297
+    ],
+    "fold": 210,
+    "block": true,
+    "risks": 2,
+    "mesh": 44,
+    "syntax": true,
+    "dashboardSyntax": true
+  },
+  "limits": [
+    "Activities 2/3 and p30 grouping addressed as notes, not full evaluation candidates. Source p33 nominal A0 area distinguished from rounded dimensions. A3 fold illustrative staged outer envelope, not verified crease mechanics. Template and material layer models illustrative, no manufacturer CAD, physical optics or ISO approval. Render/native/listening/student/storage NOT_RUN; Q1–Q4 REVIEW. PDF/cover not published."
+  ]
+}
