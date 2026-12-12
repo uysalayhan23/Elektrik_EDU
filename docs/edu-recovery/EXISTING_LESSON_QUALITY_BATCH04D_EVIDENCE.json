@@ -1,0 +1,21 @@
+{
+  "base": "2d776bf6043826a3ca14318d8105b79a807349aa",
+  "id": "edu9-tee-3-2-2",
+  "paragraphs": 15,
+  "cues": 13,
+  "checks": {
+    "syntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "explicitLegacyTopicIdentity": true,
+    "independentMotionPause": true,
+    "recordedVoiceControl": true,
+    "notebookPreserved": true,
+    "noLegacyTTS": true,
+    "allControls": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Content, model, PBR, notebook and reference modules unchanged. Shared narration integration only; no new CGI or real audio."
+}
