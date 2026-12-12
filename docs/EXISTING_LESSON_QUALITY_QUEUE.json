@@ -164,119 +164,119 @@
       "title": "Eğeleme İşlemleri",
       "grade": 9,
       "path": "app/mechanics/lesson.html?lesson=file",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-4-1-1",
       "title": "Zımparalama İşlemleri",
       "grade": 9,
       "path": "app/mechanics/lesson.html?lesson=sand",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-4-1-2",
       "title": "Taşlama İşlemleri",
       "grade": 9,
       "path": "app/mechanics/lesson.html?lesson=grind",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-4-2",
       "title": "Bükme ve Kıvırma İşlemleri",
       "grade": 9,
       "path": "app/mechanics/lesson.html?lesson=bend",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-1-1",
       "title": "Elektrik devre elemanları",
       "grade": 9,
       "path": "app/batch/lesson.html?lesson=elements",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-1-2",
       "title": "Elektrik devre çeşitleri",
       "grade": 9,
       "path": "app/batch/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-2-1",
       "title": "Elektriksel büyüklükler",
       "grade": 9,
       "path": "app/batch/lesson.html?lesson=quantities",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-2-2",
       "title": "Elektriksel ölçü aleti çeşitleri",
       "grade": 9,
       "path": "app/batch/lesson.html?lesson=meters",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-2-3",
       "title": "Ölçü aletlerine ait terimler",
       "grade": 9,
       "path": "app/batch/lesson.html?lesson=terms",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-3",
       "title": "Voltmetreyle Gerilim Ölçümleri",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=volt",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-4",
       "title": "Ampermetreyle Akım Ölçümleri",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=amp",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-4-1",
       "title": "Akım Birim Dönüşümleri",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=units",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-4-2",
       "title": "Pens Ampermetreyle Akım Ölçümü",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=clamp",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-5",
       "title": "Frekansmetreyle Frekans Ölçümü",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=freq",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-6-1",
       "title": "Wattmetreyle Güç Ölçme",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=watt",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-6-2",
       "title": "Kosinüsfimetreyle Güç Katsayısı Ölçme",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=cos",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-4-7",
       "title": "Elektrik Sayacıyla Enerji Ölçümleri",
       "grade": 9,
       "path": "app/measurement/lesson.html?lesson=energy",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-1-1",

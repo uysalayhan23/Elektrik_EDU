@@ -1,0 +1,225 @@
+{
+  "base": "c38f0885ee51f93804b7f922c731095b0c5f727e",
+  "scope": "MECHANICS_BATCH_MEASUREMENT_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-3-3",
+      "title": "Eğeleme İşlemleri",
+      "dir": "mechanics",
+      "paragraphs": 11,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-3-4-1-1",
+      "title": "Zımparalama İşlemleri",
+      "dir": "mechanics",
+      "paragraphs": 11,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-3-4-1-2",
+      "title": "Taşlama İşlemleri",
+      "dir": "mechanics",
+      "paragraphs": 10,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-3-4-2",
+      "title": "Bükme ve Kıvırma İşlemleri",
+      "dir": "mechanics",
+      "paragraphs": 10,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u3-app1",
+      "title": "Metal kablo askısı",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u3-app2",
+      "title": "Kablo sıkıştırma aparatı",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u3-app3",
+      "title": "Havya altlığı",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u3-assessment",
+      "title": "Temel Mekanik Uygulamaları — Ölçme ve değerlendirme",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-1-1",
+      "title": "Elektrik devre elemanları",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-1-2",
+      "title": "Elektrik devre çeşitleri",
+      "dir": "batch",
+      "paragraphs": 9,
+      "sections": 8,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u4-app1",
+      "title": "Beş lambalı karışık devre deneyi",
+      "dir": "batch",
+      "paragraphs": 9,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-2-1",
+      "title": "Elektriksel büyüklükler",
+      "dir": "batch",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-2-2",
+      "title": "Elektriksel ölçü aleti çeşitleri",
+      "dir": "batch",
+      "paragraphs": 9,
+      "sections": 8,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-2-3",
+      "title": "Ölçü aletlerine ait terimler",
+      "dir": "batch",
+      "paragraphs": 9,
+      "sections": 8,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-3",
+      "title": "Voltmetreyle Gerilim Ölçümleri",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-4",
+      "title": "Ampermetreyle Akım Ölçümleri",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-4-1",
+      "title": "Akım Birim Dönüşümleri",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-4-2",
+      "title": "Pens Ampermetreyle Akım Ölçümü",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-5",
+      "title": "Frekansmetreyle Frekans Ölçümü",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-6-1",
+      "title": "Wattmetreyle Güç Ölçme",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-6-2",
+      "title": "Kosinüsfimetreyle Güç Katsayısı Ölçme",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-4-7",
+      "title": "Elektrik Sayacıyla Enerji Ölçümleri",
+      "dir": "measurement",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 41,
+    "PENDING_QUALITY_MIGRATION": 114
+  },
+  "totalParagraphs": 166,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Existing model, questions, simulation, study state and content source files unchanged. Narration order is bridge, existing short cues, then existing detailed sections; exact duplicate strings omitted only within one lesson. No new CGI or real audio. UI controls added in normal document flow; native browser acceptance open."
+}
