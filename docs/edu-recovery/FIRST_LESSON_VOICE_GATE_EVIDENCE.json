@@ -1,0 +1,24 @@
+{
+  "base": "617d6c0f106a138c02910539d90d195eccdb3bb5",
+  "scope": "FIRST_LESSON_EXPLICIT_LOCAL_PREVIEW_GATE",
+  "checks": {
+    "syntax": true,
+    "defaultBlocked": true,
+    "recordedPreferred": true,
+    "recordedWithoutPreview": true,
+    "blockedLabel": true,
+    "oldPreferenceNotUsed": true,
+    "otherLessonsNotOptedIn": true,
+    "explicitPreview": true,
+    "revokedPreview": true,
+    "markupUnchecked": true,
+    "unchangedManifest": true
+  },
+  "actualAudio": "BLOCKED",
+  "nativeBrowser": "NOT_RUN",
+  "limitations": [
+    "No new audio bytes or improvement in acoustic quality. Actual recorded narration is still unavailable.",
+    "Model candidate Piper fahrettin; HTTPS DNS resolution failed for Hugging Face, GitHub, PyPI in execution environment; binary download also failed.",
+    "This is a source selection protection, not an audio-quality solution. Optional local preview consent is session-only; first lesson task/question device audio is also opt-in. Other lessons' runtime path unchanged."
+  ]
+}
