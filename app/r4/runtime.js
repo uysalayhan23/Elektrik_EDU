@@ -102,6 +102,7 @@ if(synth?.addEventListener)synth.addEventListener('voiceschanged',()=>{if(first)
 $('otherLesson').href='lesson.html?lesson='+(key==='3'?'2':String(Number(key)+1));$('otherLesson').textContent=key==='3'?'Önceki konu: Atölye ve Laboratuvar Kuralları':'Sonraki konu adayı: '+window.EDU_R4_LESSONS[String(Number(key)+1)].title;
 
 const plan=window.EDU_GUIDE_R4.plans[key],ex=window.EDU_GUIDE_R4.exercise[key];
+let firstExperiment=null;const experiment=window.EDU_FIRST_EXPERIMENT;
 let phase='welcome',question=0,quizAnswers={},quizChoices={},completedCue=-1,practiceDone=false,lastDraw=0;
 const progressKey='Elektrik_EDU:guided:r4:'+key;
 
@@ -138,15 +139,34 @@ if(first){
 }
 
 function persist(){try{localStorage.setItem(progressKey,JSON.stringify({completedCue,practiceDone,quizChoices,phase,question,index}))}catch{}}
+function refreshFirstExperiment(){
+if(!first)return;const box=$('sceneConditions');box.hidden=false;box.replaceChildren();
+for(const c of experiment.conditions(state)){const n=el('div');n.className='condition '+(c.ok?'condition-ok':'condition-risk');n.append(el('strong',c.title),el('span',(c.ok?'✓ ':'! ')+c.label));box.append(n)}
+const root=$('experimentSteps');root.hidden=phase!=='practice';root.replaceChildren();if(phase!=='practice'||!firstExperiment)return;
+const e=firstExperiment,cmp=experiment.compare(e,state);
+function choice(t,fn,selected){const b=el('button',t);b.type='button';b.className='experiment-choice';b.setAttribute('aria-pressed',String(selected));b.onclick=fn;return b}
+const p=el('section');p.append(el('h3','1 · Tahmin et'),el('p','Işık ve fan açıkken kutuyu kaldırırsak geçiş yolunun durumu ne olur?'));
+['Geçiş yolu açılır.','Hiçbir şey değişmez.'].forEach((t,i)=>p.append(choice(t,()=>{manual();e.prediction=i;refreshGuide()},e.prediction===i)));root.append(p);if(e.prediction===null)return;
+const q=el('section');q.append(el('h3','2 · Gözlemle'),el('p','Diğer koşulları değiştirmeden kutuyu kaldır. Sonuçları karşılaştır.'));
+const table=el('table'),hr=el('tr');['Koşul','Önce','Şimdi'].forEach(t=>hr.append(el('th',t)));table.append(hr);
+cmp.before.forEach((c,i)=>{const tr=el('tr');tr.append(el('th',c.title),el('td',c.label),el('td',cmp.after[i].label));if(cmp.changed.includes(c.key))tr.className='condition-changed';table.append(tr)});q.append(table);root.append(q);
+if(!e.observed){if(!state.blocked)q.append(el('p','Kutuyu başka bir kontrolle kaldırdın. Yeniden dene düğmesiyle deney koşullarını sıfırla.'));return}
+if(!cmp.controlled){q.append(el('p','Deneyde yalnız geçiş yolu değişmeli. Yeniden dene ve diğer koşulları değiştirme.'));return}
+q.append(el('p',e.prediction===0?'Tahminin gözlemle uyuştu.':'Tahminin farklıydı; kutu kaldırılınca yol açıldı.'));
+const z=el('section');z.append(el('h3','3 · Nedenini açıkla'),el('p','Neden yalnızca geçiş yolu değişti?'));
+['Kutu fiziksel engeldi; ışık ve fan onu kaldırmaz.','Işık açıkken çıkış her durumda güvenlidir.'].forEach((t,i)=>z.append(choice(t,()=>{manual();e.reason=i;refreshGuide()},e.reason===i)));
+if(e.reason!==null)z.append(el('p',e.reason===0?'Doğru. Her çevresel önlemin ayrı görevi vardır.':'Bir daha düşün: ışık ve fan çalışsa bile kutu geçişi engelleyebilir.'));root.append(z)
+}
 function refreshGuide(){if(!$('phaseLabel'))return;const learn=phase==='learn',practice=phase==='practice',quiz=phase==='quiz',finish=phase==='finish';$('welcome').hidden=phase!=='welcome';$('learning').hidden=!(learn||practice);$('teachBody').hidden=!learn;$('task').hidden=!practice;$('assessment').hidden=!quiz;$('finish').hidden=!finish;
 const total=lesson.cues.length+2,done=Math.max(0,completedCue+1)+(practiceDone?1:0)+(lesson.questions.every((_,i)=>quizAnswers[i]===true)?1:0);$('progress').value=Math.round(100*done/total);$('progressText').textContent=done+' / '+total+' öğrenme adımı';$('phaseLabel').textContent=phase==='welcome'?'BAŞLANGIÇ':learn?'KEŞFET · '+(index+1)+' / '+lesson.cues.length:practice?'UYGULA':quiz?'PEKİŞTİR · '+(question+1)+' / '+lesson.questions.length:'DERS SONU';
 $('stageTitle').textContent=phase==='welcome'?'Derse hoş geldin':learn?lesson.cues[index][0]:practice?ex.title:quiz?'Bilgini kontrol et':'Bir sonraki konuya hazırsın';
 $('stageHint').textContent=phase==='welcome'?'Önce konuyu keşfet, sonra tek bir sanal görev yap, en son bilgini kontrol et.':learn?'Sahneyi gözlemle, kısa açıklamayı oku veya dinle. Hazır olduğunda ilerle.':practice?'Bu görevde yalnız ilgili güvenlik koşulunu değiştir.':quiz?'Her soruda gerekçeyi okuyup doğru cevaba ulaş.':'Tamamladığın adımları gözden geçirebilirsin.';
 $('focusName').textContent=practice?ex.title:plan[index][0];$('deep').textContent=first?'Bu bölümde gördüğün değişiklikleri aşağıdaki düğmelerle inceleyebilirsin.':plan[index][1];if(first){firstActions();$('focusActions').hidden=!learn;$('visualHint').textContent=practice?'Kutuyu güvenli depolama alanına taşı.':index===1?'Işık ve fanı ayrı ayrı deneyebilirsin.':index===3?'Araç düzenini değiştir ve farkı gözle.':index===4?'Geçiş yolunu açık ve kapalı durumlarda karşılaştır.':'İncelemek istediğin alanı seç.'}$('taskTitle').textContent=ex.title;$('taskPrompt').textContent=ex.prompt;$('taskAction').textContent=ex.action;
-if(practice){const ok=state[ex.field]===ex.target;$('taskAction').disabled=ok;$('taskResult').textContent=ok?ex.why:'Önce görevdeki güvenlik durumunu düzelt.';$('taskResult').className=ok?'good':'warn'}
+if(first)refreshFirstExperiment();
+if(practice){const ok=state[ex.field]===ex.target;$('taskAction').disabled=ok||(first&&firstExperiment?.prediction==null);$('taskResult').textContent=first&&firstExperiment?.prediction==null?'Önce tahminini seç.':ok?ex.why:'Önce görevdeki güvenlik durumunu düzelt.';$('taskResult').className=ok?'good':'warn'}
 for(const node of $('quiz').children)node.hidden=Number(node.dataset.question)!==question;
 $('quizHint').textContent=quizAnswers[question]===true?'Doğru! Gerekçeyi inceleyip ilerleyebilirsin.':'Bir yanıt seç; gerekçeyi oku ve gerektiğinde yeniden dene.';
-$('backStep').disabled=phase==='welcome';$('advance').hidden=finish;$('advance').disabled=practice?state[ex.field]!==ex.target:quiz?quizAnswers[question]!==true:false;
+$('backStep').disabled=phase==='welcome';$('advance').hidden=finish;$('advance').disabled=practice?(first?!experiment.complete(firstExperiment,state):state[ex.field]!==ex.target):quiz?quizAnswers[question]!==true:false;
 $('advance').textContent=phase==='welcome'?'Derse başla →':learn?(index===lesson.cues.length-1?'Uygulamaya geç →':'Sonraki bölüm →'):practice?'Sorulara geç →':quiz?(question===lesson.questions.length-1?'Dersi tamamla ✓':'Sonraki soru →'):'';
 $('stepCount').textContent=learn?'Bölüm '+(index+1)+' / '+lesson.cues.length:quiz?'Soru '+(question+1)+' / '+lesson.questions.length:'';
 $('finishSummary').textContent=lesson.questions.filter((_,i)=>quizAnswers[i]===true).length+' / '+lesson.questions.length+' soru doğru tamamlandı.';
@@ -155,10 +175,10 @@ add('Başlangıç',phase==='welcome',completedCue>=0,true,()=>setPhase('welcome'
 lesson.cues.forEach((c,i)=>add((i+1)+'. '+c[0],learn&&i===index,i<=completedCue,i<=completedCue+1,()=>{phase='learn';showCue(i);refreshGuide()}));
 add('Sanal görev',practice,practiceDone,completedCue===lesson.cues.length-1,()=>startPractice());add('Konu soruları',quiz,lesson.questions.every((_,i)=>quizAnswers[i]===true),practiceDone,()=>{question=0;setPhase('quiz')});persist()}
 function setPhase(p){stopVoice();phase=p;refreshGuide();if(['learn','practice'].includes(p))redraw();window.scrollTo(0,0)}
-function startPractice(){phase='practice';showCue(lesson.cues.length-1);state[ex.field]=ex.initial;if(first){boxOpen=0;camera=null}if(key==='2')state.deviceRemoved=false;boxZ=null;syncControls();refreshGuide();window.scrollTo(0,0)}
-$('taskAction').onclick=()=>{manual();state[ex.field]=ex.target;if(key==='2')state.deviceRemoved=true;syncControls();refreshGuide()};
+function startPractice(){phase='practice';firstExperiment=null;showCue(lesson.cues.length-1);state[ex.field]=ex.initial;if(first){boxOpen=0;camera=null;firstExperiment=experiment.initial(state)}if(key==='2')state.deviceRemoved=false;boxZ=null;syncControls();refreshGuide();window.scrollTo(0,0)}
+$('taskAction').onclick=()=>{if(first&&firstExperiment?.prediction==null)return;manual();state[ex.field]=ex.target;if(first&&firstExperiment)firstExperiment.observed=true;if(key==='2')state.deviceRemoved=true;syncControls();refreshGuide()};
 $('taskReset').onclick=startPractice;
-$('advance').onclick=()=>{if(first)stopVoice();if(phase==='welcome'){phase='learn';showCue(0)}else if(phase==='learn'){completedCue=Math.max(completedCue,index);if(index+1<lesson.cues.length)showCue(index+1);else startPractice()}else if(phase==='practice'&&state[ex.field]===ex.target){practiceDone=true;question=0;setPhase('quiz')}else if(phase==='quiz'&&quizAnswers[question]===true){if(question+1<lesson.questions.length){question++;refreshGuide()}else if(lesson.questions.every((_,i)=>quizAnswers[i]===true))setPhase('finish');else{question=lesson.questions.findIndex((_,i)=>quizAnswers[i]!==true);refreshGuide()}}refreshGuide()};
+$('advance').onclick=()=>{if(first)stopVoice();if(phase==='welcome'){phase='learn';showCue(0)}else if(phase==='learn'){completedCue=Math.max(completedCue,index);if(index+1<lesson.cues.length)showCue(index+1);else startPractice()}else if(phase==='practice'&&state[ex.field]===ex.target&&(!first||experiment.complete(firstExperiment,state))){practiceDone=true;question=0;setPhase('quiz')}else if(phase==='quiz'&&quizAnswers[question]===true){if(question+1<lesson.questions.length){question++;refreshGuide()}else if(lesson.questions.every((_,i)=>quizAnswers[i]===true))setPhase('finish');else{question=lesson.questions.findIndex((_,i)=>quizAnswers[i]!==true);refreshGuide()}}refreshGuide()};
 $('backStep').onclick=()=>{if(first)stopVoice();if(phase==='learn'){if(index>0)showCue(index-1);else setPhase('welcome')}else if(phase==='practice'){phase='learn';showCue(lesson.cues.length-1)}else if(phase==='quiz'){if(question>0){question--;refreshGuide()}else startPractice()}else if(phase==='finish'){question=lesson.questions.length-1;setPhase('quiz')}refreshGuide()};
 $('nextCourse').href=key==='3'?'../r5/lesson.html':'lesson.html?lesson='+String(Number(key)+1);$('nextCourse').textContent=key==='3'?'Sıradaki ders: Riskler ve kazalar →':'Sıradaki ders: '+window.EDU_R4_LESSONS[String(Number(key)+1)].title+' →';
 try{const saved=JSON.parse(localStorage.getItem(progressKey)||'null');if(saved&&Number.isInteger(saved.completedCue)){completedCue=Math.max(-1,Math.min(lesson.cues.length-1,saved.completedCue));practiceDone=completedCue===lesson.cues.length-1&&saved.practiceDone===true;if(practiceDone&&saved.quizChoices){for(let j=0;j<lesson.questions.length;j++){const i=saved.quizChoices[j];if(Number.isInteger(i)&&i>=0&&i<lesson.questions[j].answers.length){$('quiz').children[j].querySelectorAll('button')[i].click()}}}}}catch{}

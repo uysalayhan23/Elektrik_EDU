@@ -1,0 +1,19 @@
+{
+  "base": "90afef4644dc89aa71daf769b884f4a3df7411e1",
+  "scope": "FIRST_LESSON_PREDICT_OBSERVE_EXPLAIN",
+  "checks": {
+    "conditions": 5,
+    "controlledComparison": true,
+    "predictionRequired": true,
+    "reasonRequired": true,
+    "wrongReasonRejected": true,
+    "confoundingRejected": true,
+    "syntax": true,
+    "native": "NOT_RUN"
+  },
+  "limitations": [
+    "Pure model and syntax checks only; not real Edge or student acceptance.",
+    "Existing representative mesh and narration preserved; no actual audio or new photorealistic render.",
+    "New three-step practice only in first lesson. Existing recorded completion not revoked."
+  ]
+}
