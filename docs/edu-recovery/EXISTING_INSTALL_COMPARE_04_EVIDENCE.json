@@ -1,0 +1,201 @@
+{
+  "baseHead": "f5751c1e600349a4640e0a791da21d3558588581",
+  "results": [
+    {
+      "group": "installation",
+      "key": "review",
+      "a": 0.25,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "installation",
+      "key": "structure",
+      "a": 0.11493333333333333,
+      "b": 0.057466666666666666,
+      "unit": "Ω"
+    },
+    {
+      "group": "installation",
+      "key": "types",
+      "a": 0.11493333333333333,
+      "b": 0.11493333333333333,
+      "unit": "Ω"
+    },
+    {
+      "group": "installation",
+      "key": "tools",
+      "a": 0.11493333333333333,
+      "b": 0.14366666666666664,
+      "unit": "Ω"
+    },
+    {
+      "group": "installation",
+      "key": "joints",
+      "a": 0.04,
+      "b": 0.4,
+      "unit": "W"
+    },
+    {
+      "group": "bell",
+      "key": "weak",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "trafo",
+      "a": 0.5,
+      "b": 0.25,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "fuse",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "button",
+      "a": 0.5,
+      "b": 0.5,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "bell",
+      "a": 2,
+      "b": 0,
+      "unit": "adet"
+    },
+    {
+      "group": "bell",
+      "key": "lock",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "intercom",
+      "a": 1,
+      "b": 0,
+      "unit": "adet"
+    },
+    {
+      "group": "bell",
+      "key": "mount",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "drawing",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "basic",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "bell",
+      "key": "building",
+      "a": 1,
+      "b": 0,
+      "unit": "adet"
+    },
+    {
+      "group": "lighting",
+      "key": "video",
+      "a": 1,
+      "b": 0,
+      "unit": "daire (0: yok)"
+    },
+    {
+      "group": "lighting",
+      "key": "distribution",
+      "a": 0.5,
+      "b": 1,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "breaker",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: yok, 1: uyarı)"
+    },
+    {
+      "group": "lighting",
+      "key": "rcd",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "switches",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "plug",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: kopuk, 1: var)"
+    },
+    {
+      "group": "lighting",
+      "key": "socket",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: kopuk, 1: var)"
+    },
+    {
+      "group": "lighting",
+      "key": "holder",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "fixture",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "led",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "lighting",
+      "key": "impulse",
+      "a": 0,
+      "b": 0.5,
+      "unit": "A"
+    }
+  ],
+  "geometry": "Socket face replaced raised contact discs with two recessed blind well meshes; representative dimensions; PE continuity not visually inferred.",
+  "checks": "27 model calculations and PBR mesh packing; 3 exact HTML reversals. GPU/browser NOT_RUN.",
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED"
+}

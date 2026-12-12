@@ -19,7 +19,20 @@ function panel(x,z,active){box(x,.38,z,1.4,.74,1.15,m.white);box(x,.765,z-.15,1.
 if(s.key==='video'){panel(-2.3,0,r.call>0);panel(1.65,-1.25,r.call===1);panel(1.65,1.25,r.call===2);box(-.25,.25,0,1.0,.48,.7,m.dark);for(const z of [-1.25,1.25])tube([[-1.6,.14,0],[-.25,.14,0],[-.25,.14,z],[.95,.14,z]],.06,m.blue);return o}
 if(['plug','socket','holder','fixture','led'].includes(s.key)){
  if(s.key==='plug'){box(-.5,.45,0,2.2,.85,1.4,m.dark);for(const z of [-.3,.3])tube([[.60,.46,z],[1.65,.46,z]],.12,m.metal);tube([[-1.6,.40,0],[-2.8,.40,0]],.20,m.dark);if(s.cut){box(-.5,.91,0,1.6,.05,1.0,m.copper);box(-1.35,.96,0,.25,.12,.9,m.metal)}}
- else if(s.key==='socket'){box(0,.36,0,2.0,.7,2.0,m.white);cyl(0,.73,0,.74,.06,m.dark);for(const z of [-.3,.3])cyl(0,.78,z,.13,.07,m.metal);for(const x of [-.67,.67])box(x,.79,0,.12,.12,.38,m.metal)}
+ else if(s.key==='socket'){
+ // Representative recessed socket face, two blind contact wells; no manufacturer dimensions.
+ box(0,.30,0,2.0,.60,2.0,m.white);
+ const R=.74,h=.13,top=.74,bottom=top-h,radius=.13,N=96;
+ function tri(A,B,C,k){const u=B.map((v,i)=>v-A[i]),v=C.map((v,i)=>v-A[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=Math.hypot(...n);if(l<1e-10)return;for(const p of [A,B,C]){o.push(...p,...k.slice(0,3));o.normals.push(...n.map(v=>v/l));o.material.push(k[3],k[4])}}
+ const q=(a,b,c,d,k)=>{tri(a,b,c,k);tri(a,c,d,k)};
+ for(const sign of [-1,1]){
+ const z0=sign*.30,angles=[...Array.from({length:N},(_,i)=>i*2*Math.PI/N),...[-R,R].map(x=>(Math.atan2(-z0,x)+2*Math.PI)%(2*Math.PI))].sort((a,b)=>a-b);
+ const p=(a,y,inner)=>{const x=Math.cos(a),z=Math.sin(a),circle=-z0*z+Math.sqrt(R*R-z0*z0*x*x),edge=z*sign< -1e-9?-z0/z:Infinity,l=inner?radius:Math.min(circle,edge);return [l*x,y,z0+l*z]};
+ for(let i=0;i<angles.length;i++){const a=angles[i],b=angles[(i+1)%angles.length];q(p(a,top,false),p(a,top,true),p(b,top,true),p(b,top,false),m.dark);q(p(a,bottom,true),p(b,bottom,true),p(b,top,true),p(a,top,true),m.metal);tri([0,bottom,z0],p(b,bottom,true),p(a,bottom,true),m.dark)}
+ }
+ for(let i=0;i<N;i++){const a=i*2*Math.PI/N,b=(i+1)*2*Math.PI/N,p=(u,r,y)=>[r*Math.cos(u),y,r*Math.sin(u)];q(p(a,R,top),p(b,R,top),p(b,.91,top),p(a,.91,top),m.white);q(p(a,.91,.60),p(a,.91,top),p(b,.91,top),p(b,.91,.60),m.white)}
+ for(const x of [-.67,.67])box(x,.79,0,.12,.12,.38,m.metal)
+}
  else{cyl(0,.3,0,.70,.56,m.dark);if(s.cut){for(let j=0;j<5;j++){const pts=Array.from({length:65},(_,i)=>{const a=i*Math.PI/32;return [.53*Math.cos(a),.41+j*.055,.53*Math.sin(a)]});tube(pts,.035,m.metal)}cyl(0,.68,0,.14,.07,m.copper);cyl(0,.61,0,.32,.05,m.white)}else{cyl(0,.74,0,.52,.31,m.metal);ell(0,1.29,0,.63,.65,.63,r.actual>0?m.yellow:m.white)}if(s.key==='fixture')box(0,.06,0,2.6,.12,2.25,m.metal)}
  return o}
  if(s.key==='rcd'){box(-1.9,.35,0,1.45,.68,1.8,m.white);const pts=Array.from({length:81},(_,j)=>{const t=j*Math.PI/40;return [0,.8+.48*Math.cos(t),.48*Math.sin(t)]});tube(pts,.13,m.metal);for(const z of [-.17,.17])tube([[-2.6,.8,z],[2.6,.8,z]],.065,z<0?m.red:m.blue);for(let j=0;j<9;j++)cyl(0,.28+j*.05,.7,.13,.025,m.copper);box(-1.9,.78,0,.4,.16,.55,r.trip?m.red:m.green);return o}
