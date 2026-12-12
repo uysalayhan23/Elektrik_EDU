@@ -1,0 +1,78 @@
+{
+  "baseHead": "25c7ac0ed62ad7ed1b209e70c5adff15c94c1572",
+  "scope": "R16–R19",
+  "outcomes": [
+    {
+      "n": 16,
+      "title": "Takometre: darbe/tur",
+      "a": 1200,
+      "b": 2400,
+      "unit": "dev/dak",
+      "motion": true
+    },
+    {
+      "n": 16,
+      "title": "Takometre: başlık kayması",
+      "a": 1200,
+      "b": 1080,
+      "unit": "dev/dak",
+      "motion": true
+    },
+    {
+      "n": 17,
+      "title": "Optik ölçüm: yanlış işaret",
+      "a": 1200,
+      "b": 2400,
+      "unit": "dev/dak",
+      "motion": false
+    },
+    {
+      "n": 17,
+      "title": "Temaslı ölçüm: kayma",
+      "a": 1200,
+      "b": 1080,
+      "unit": "dev/dak",
+      "motion": false
+    },
+    {
+      "n": 18,
+      "title": "Desibelmetre: mesafe",
+      "a": 60,
+      "b": 53.979400086720375,
+      "unit": "dB",
+      "motion": true
+    },
+    {
+      "n": 18,
+      "title": "Desibelmetre: kısa olay",
+      "a": 79.37526953730806,
+      "b": 73.59811253644244,
+      "unit": "dB",
+      "motion": true
+    },
+    {
+      "n": 19,
+      "title": "IR termometre: spot",
+      "a": 60,
+      "b": 33.030700056703495,
+      "unit": "°C",
+      "motion": true
+    },
+    {
+      "n": 19,
+      "title": "Temaslı termometre: bekleme",
+      "a": 45.2848223531423,
+      "b": 59.26737444445063,
+      "unit": "°C",
+      "motion": true
+    }
+  ],
+  "mesh": "Existing model geometry evaluated, not rendered",
+  "windows": "NOT_RUN",
+  "visual": "NOT_RUN",
+  "audio": "UNCHANGED",
+  "Q1": "Model checks only",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only"
+}
