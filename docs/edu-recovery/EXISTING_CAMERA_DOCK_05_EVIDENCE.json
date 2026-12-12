@@ -1,0 +1,27 @@
+{
+  "baseHead": "05d0e97b3032d3f08bec2d714dcdd28e5cfbcd08",
+  "baseTree": "2fa2f7b8efec943d13b4b4970b0b708bcd2f5707",
+  "scope": "R28 three independent scene docks",
+  "tests": {
+    "threeDocks": true,
+    "oldIds": true,
+    "uniqueIds": true,
+    "exactReversal": true,
+    "physicalOutside": true,
+    "measurementOutside": true,
+    "runtimeMinimal": true,
+    "runtimeSyntax": true
+  },
+  "executedMockTests": {
+    "camera-readability.test.cjs": "{\n  \"initial\": {\n    \"yaw\": 0.4,\n    \"pitch\": -0.35,\n    \"distance\": 7.4,\n    \"ortho\": false\n  },\n  \"initialTarget\": 2.3,\n  \"manual\": {\n    \"yaw\": 0.4,\n    \"pitch\": -0.35,\n    \"distance\": 10.5,\n    \"ortho\": false\n  },\n  \"iso\": {\n    \"yaw\": 0.7853981633974483,\n    \"pitch\": -0.6154797086703873,\n    \"ortho\": true,\n    \"distance\": 10.5\n  },\n  \"reset\": {\n    \"yaw\": 0.4,\n    \"pitch\": -0.35,\n    \"distance\": 7.4,\n    \"ortho\": false\n  },\n  \"resetZoom\": \"7.4\",\n  \"resetMode\": \"perspective\",\n  \"resetTarget\": 2.3,\n  \"drawCalls\": 4\n}",
+    "experiment-record.test.cjs": "{\n  \"duplicateBlocked\": true,\n  \"partialBlocked\": true,\n  \"secondEnabled\": true,\n  \"second\": true,\n  \"secondCount\": 2,\n  \"secondText\": \"bolt/hexsocket: 4.000 tur, 6.000 mm | bolt/hexsocket: 1.500 tur, 3.000 mm (oturum belleği)\",\n  \"afterReset\": true,\n  \"finalCount\": 3,\n  \"pass\": true\n}"
+  },
+  "windows": "NOT_RUN",
+  "visualAcceptance": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "Q1": "UNCHANGED / NOT_RUN",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "MOCK ONLY",
+  "note": "Prior test mocks updated with guided-audio stub and attribute support; camera test follows new mount. Comparison scenes unchanged."
+}
