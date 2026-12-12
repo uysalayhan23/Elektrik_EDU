@@ -1,0 +1,23 @@
+{
+  "base": "44c23150b6718b12a9f582ec0b8c5c51fb1364dc",
+  "scope": "FIRST_LESSON_CONTINUOUS_RECORDED_AUDIO_ROUTE",
+  "checks": {
+    "placeholderRejected": true,
+    "rightsRejected": true,
+    "textMismatchRejected": true,
+    "fullTimeline": 26,
+    "sectionTimeline": 6,
+    "pauseResume": true,
+    "errorDoesNotComplete": true,
+    "syntax": true,
+    "actualAudio": "NOT_RUN",
+    "skippedTimelineRejected": true,
+    "resumeCurrentCue": true
+  },
+  "limitations": [
+    "No approved audio exists. Manifest is AWAITING_APPROVED_AUDIO and cannot select recorded playback. Actual user audio remains previous local TTS.",
+    "Mock media duration/timing fixture is not an audio asset and is not shipped. Runtime checks manifest metadata and duration; SHA256 must be independently verified at release; no actual acoustic or native acceptance.",
+    "External voice-generation plugins discovered but not connected. No paid service, installation, or Actions used. Container lacks Turkish neural model and DNS lookup failed.",
+    "No new graphics, lessons or curriculum changes."
+  ]
+}
