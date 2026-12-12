@@ -1,0 +1,33 @@
+{
+  "base": "aeeda00e8ae94fffa862cceaa73c3ba14ec36637",
+  "scope": "FIRST_LESSON_V14_FOCUSED_LISTENING",
+  "production": {
+    "controls": "Primary voice action reads selected paragraph without restarting section. Separate section and entire lesson playback; replay and pause/resume retained.",
+    "caption": "93 sentence spans preserve all original 26 paragraph texts exactly. Highlight only actual speech-engine boundary callbacks, no fabricated word timing. Recorded route retains paragraph cues; no claimed sentence alignment without real timing.",
+    "gestures": "Teacher gestures activate during voice cue, settle to rest in pause or quiet interval; still a procedural mannequin, not a speaking photorealistic avatar."
+  },
+  "checks": {
+    "sentenceSpans": 93,
+    "exactText": true,
+    "paragraphSelection": true,
+    "sectionCount": 6,
+    "allCount": 26,
+    "boundaryHighlightSimulated": true,
+    "pauseBoundaryIgnored": true,
+    "quietClears": true,
+    "otherRoutes": true,
+    "syntax": true,
+    "method": "JS and minimal DOM with simulated voice and renderer",
+    "actualAudio": "NOT_RUN",
+    "actualRender": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "No new native Turkish voice produced. Local Turkish speech remains temporary; no guarantee of natural phonemes, emotional performance, age or clipping correction.",
+    "Rechecked container: Piper, ONNX Runtime and transformers unavailable; Hugging Face DNS failed; Chromium launch did not complete in 12-second probe. No installation, paid service or Actions used.",
+    "No real browser/GPU/student acceptance. No changes to other lessons or existing assessment and task content."
+  ]
+}
