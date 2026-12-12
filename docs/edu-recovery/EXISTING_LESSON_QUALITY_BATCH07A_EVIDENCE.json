@@ -1,0 +1,270 @@
+{
+  "base": "11b9065aa1a8cd5a9e1023d23ca57d5422c26c13",
+  "scope": "CAPACITORS_COIL_DIODE_TRANS_SCOPE_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-u6-assessment",
+      "title": "Elektronik devrelerde temel ölçümler — değerlendirme",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-1",
+      "title": "Elektronik Devre Çizimleri",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app1",
+      "title": "Elektronik devre çizimi — uygulama",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-2",
+      "title": "Kondansatör Devreleri",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-2-1",
+      "title": "Kondansatör Çeşitleri",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-2-2",
+      "title": "Kondansatör Değerlerinin Okunması",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-2-3",
+      "title": "Kondansatör Bağlantıları",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-2-4",
+      "title": "Kondansatör Kapasite Değerinin Ölçülmesi",
+      "dir": "capacitors",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app2",
+      "title": "Kondansatörlerin bağlantısı ve ölçümleri",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-3",
+      "title": "Bobinli devreler",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-3-1",
+      "title": "Bobin çeşitleri",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-3-2",
+      "title": "Bobin bağlantıları",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-3-3",
+      "title": "Bobin endüktans değerinin ölçülmesi",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app3",
+      "title": "Bobin bağlantıları ve ölçümleri",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-4",
+      "title": "Diyotlu devreler",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-4-1",
+      "title": "Diyot çeşitleri",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-4-2",
+      "title": "Diyotların okunması ve sağlamlık kontrolü",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app4",
+      "title": "Diyot uygulamaları",
+      "dir": "coil-diode",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-5",
+      "title": "Transistörlü devreler",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-5-1",
+      "title": "Transistörlerin yapısı ve çalışması",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-5-2",
+      "title": "BJT transistör değerlerinin okunması",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-5-3",
+      "title": "BJT transistörün uçlarının belirlenmesi ve sağlamlık kontrolü",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-6",
+      "title": "Röleli devreler",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u7-app5",
+      "title": "Transistörlü röle devresi",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-7",
+      "title": "Osiloskop ile sinyal ölçümleri",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-7-1",
+      "title": "Osiloskop ayar düğmeleri",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-7-7-2",
+      "title": "Osiloskopla sinyal ölçümleri",
+      "dir": "trans-scope",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 102,
+    "PENDING_QUALITY_MIGRATION": 53
+  },
+  "totalParagraphs": 135,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Model, questions, simulation and study storage unchanged. Shared audio and full text integration only. No new CGI or real audio."
+}

@@ -563,147 +563,147 @@
       "title": "Elektronik Devre Çizimleri",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=drawing",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-2",
       "title": "Kondansatör Devreleri",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=cap",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-2-1",
       "title": "Kondansatör Çeşitleri",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-2-2",
       "title": "Kondansatör Değerlerinin Okunması",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=codes",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-2-3",
       "title": "Kondansatör Bağlantıları",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=connections",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-2-4",
       "title": "Kondansatör Kapasite Değerinin Ölçülmesi",
       "grade": 9,
       "path": "app/capacitors/lesson.html?lesson=measure",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-3",
       "title": "Bobinli devreler",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=coil",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-3-1",
       "title": "Bobin çeşitleri",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-3-2",
       "title": "Bobin bağlantıları",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=connect",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-3-3",
       "title": "Bobin endüktans değerinin ölçülmesi",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=measure",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-4",
       "title": "Diyotlu devreler",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=diode",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-4-1",
       "title": "Diyot çeşitleri",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=diotypes",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-4-2",
       "title": "Diyotların okunması ve sağlamlık kontrolü",
       "grade": 9,
       "path": "app/coil-diode/lesson.html?lesson=diocheck",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-5",
       "title": "Transistörlü devreler",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=trans",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-5-1",
       "title": "Transistörlerin yapısı ve çalışması",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=structure",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-5-2",
       "title": "BJT transistör değerlerinin okunması",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=rating",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-5-3",
       "title": "BJT transistörün uçlarının belirlenmesi ve sağlamlık kontrolü",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=check",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-6",
       "title": "Röleli devreler",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=relay",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-7",
       "title": "Osiloskop ile sinyal ölçümleri",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=scope",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-7-1",
       "title": "Osiloskop ayar düğmeleri",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=controls",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-7-2",
       "title": "Osiloskopla sinyal ölçümleri",
       "grade": 9,
       "path": "app/trans-scope/lesson.html?lesson=signal",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-7-8",
