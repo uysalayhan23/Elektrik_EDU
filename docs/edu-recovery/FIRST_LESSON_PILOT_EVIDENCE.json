@@ -1,0 +1,51 @@
+{
+  "base": "fe35f66d101ee87beeb0acea0cca9cf2901cc2c2",
+  "scope": "R4_LESSON_1_ONLY_ACCEPTANCE_PILOT",
+  "userReview": "User screenshot showed expanded controls and full transcript pushing the main scene out of view. User reported partial voice playback, insufficient CGI, and explicitly requested no migration to other lessons until first lesson approved.",
+  "production": {
+    "voice": "Full original introduction, five cue texts, all three written explanation sections, five contextual explanations and new teaching bridges combined; 641 words, 28 bounded utterance chunks; individual/full sequential listening, current chunk highlighting, local Turkish voice only; auto advancement stops at practice; task and question/selected-feedback read aloud on request.",
+    "ui": "Larger scene, bounded reading pane, audio controls first, focused action buttons, separate camera/transcript/settings/source dialogs, fixed lesson pathway and navigation. First-lesson scoped styles.",
+    "cgi": "Dedicated workshop mesh source, two distinct workstations, unpowered sample PCB, instrument panels, workbench details, floor and wall services, emergency equipment, guarded fan, storage cabinet, lighting, stationary teacher model. Camera interpolation and close views; animated obstruction transfer along two segments, tool gathering with lift, fan spin and scene changes linked to speech. Illustrative dimensions, no certified industrial geometry or airflow calculation.",
+    "preservation": "Original lessons.js, guide-content.js, shared renderer, legacy workshop.js, dashboard and launcher unchanged. Shared R4 markup/runtime changes scoped to first lesson; other lessons' initial route checked."
+  },
+  "checks": {
+    "originalWrittenSectionsCovered": 3,
+    "originalCuesCovered": 5,
+    "whyExplanationsCovered": 5,
+    "words": 641,
+    "chunkCounts": [
+      6,
+      7,
+      5,
+      4,
+      6
+    ],
+    "continuousChunks": 28,
+    "fullNarrationMatch": true,
+    "taskAndQuestionVoiceStub": true,
+    "dialogOpenClose": true,
+    "practiceGate": true,
+    "wrongAnswerGate": true,
+    "finished100": true,
+    "otherR4InitialRoute": true,
+    "cameraAbove": true,
+    "sceneEvents": true,
+    "meshContract": "Five candidate states checked before final small geometry adjustments; final module syntax and mocked scene event flow checked. Real final render not checked.",
+    "syntax": true,
+    "actualBrowser": "NOT_RUN",
+    "actualGPU": "NOT_RUN",
+    "actualSpeech": "NOT_RUN",
+    "nativeStorage": "NOT_RUN",
+    "student": "NOT_RUN",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "limits": [
+    "No actual local audio produced or heard; speech event harness simulated utterance completion. The user reported partial audio on previous build, not final build.",
+    "No real GPU or Edge replay; final geometry is detailed illustrative mesh, not claimed photorealistic or manufacturer CAD.",
+    "Container direct GitHub DNS lookup failed; pinned source ZIP is GitHub distribution route, not locally downloaded and verified.",
+    "First lesson is acceptance pilot; user approval required before other lesson migration. No user screenshot or identifying path uploaded."
+  ]
+}

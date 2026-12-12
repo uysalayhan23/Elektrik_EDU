@@ -1,0 +1,84 @@
+'use strict';
+(function(){
+const C=window.EDU_CGI;
+const views=[
+{yaw:-.22,pitch:.49,distance:11.2,x:0,y:1.12,z:-.75},
+{yaw:-.12,pitch:.28,distance:6.2,x:-1.85,y:1.62,z:-1.35},
+{yaw:.12,pitch:.22,distance:6.9,x:3.35,y:1.45,z:-3.75},
+{yaw:-.19,pitch:.35,distance:6.6,x:-2.9,y:1.15,z:-.5},
+{yaw:.12,pitch:.40,distance:7.5,x:3.75,y:.87,z:-2.75}
+];
+const extra=[
+'Burada sol taraftaki montaj tezgâhını ve sağındaki ölçüm tezgâhını görüyoruz. Montajda parçaların doğru konumlandırılması ve bir ürünün ortaya çıkması önemlidir. Ölçümde ise bir soruya cevap ararız. Örneğin bir devrenin gerilimi değişince sonucunun nasıl değiştiğini araştırabiliriz. Bu modelde örnek eğitim devresi enerjisizdir; gerçek bağlantı yapmıyoruz. İki ortamın da ortak noktası güvenli hazırlıktır.',
+'Önce tezgâh aydınlatmasına bakalım. Yeterli ışık, küçük parçaların işaretlerini ayırt etmemizi kolaylaştırır. Sonra duvardaki havalandırma fanını inceleyeceğiz. Düğmelerle ışığı ve fanı ayrı ayrı çalıştırabilirsin. Fanın dönüşü yalnız havalandırma fikrini gösteriyor; gerçek hava debisini ya da duman emişini ölçmüyor. Elektrik tesisatı ve ölçü aletinin uygunluğu da öğretmen tarafından kontrol edilir.',
+'Acil durumda herkesin güvenli bir yoldan ortamı terk edebilmesi gerekir. Çıkışın önünde malzeme depolamıyoruz. Yangın söndürücünün yeri ve ilk yardım dolabının yeri ayrı ayrı bilinir. Bu malzemelerin bulunması, öğrencinin tek başına müdahale etmesi gerektiği anlamına gelmez. Gerçek durumda öğretmenin ve acil durum planının yönlendirmesine uyulur.',
+'Bir işi bitirdiğimizde, bir sonraki kişinin de güvenli bir ortam bulmasını isteriz. Yerdeki aleti fark etmeyen biri takılabilir. Aletin belirlenen yere dönmesi yalnız düzen değil, güvenlik açısından da önemlidir. Öğretmen denetimi ayrıca gereklidir; düzgün görünen bir tezgâh, elektrikli çalışmaya başlamak için yeterli izin değildir.',
+'Şimdi küçük bir neden sonuç deneyi yapalım. Diğer koşulları aynı tutup geçiş yolunu değiştireceğiz. Sence kutu geçişe konulursa açık ışık ve çalışan fan bu engeli ortadan kaldırabilir mi? Kutunun konumunu değiştir ve uyarının nasıl değiştiğini incele. Ardından sanal görevde çıkışı yeniden açık duruma getirip öğrendiklerini sorularla pekiştireceksin.'
+];
+const sectionMap=[[0],[1],[],[],[2]];
+function narration(lesson,plan,i){return [i===0?lesson.intro:'',lesson.cues[i][1],plan[i][1],...sectionMap[i].map(j=>lesson.sections[j][1]),extra[i]].filter(Boolean).join(' ')}
+function chunks(s){const sentences=s.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[s],out=[];let p='';for(const x of sentences){let t=x.trim();if(p&&p.length+t.length>235){out.push(p);p=''}p+=(p?' ':'')+t}if(p)out.push(p);return out}
+const presets=[
+{blocked:false,light:true,air:true,tools:true,supervisor:true},
+{blocked:false,light:false,air:false,tools:true,supervisor:true},
+{blocked:false,light:true,air:true,tools:true,supervisor:true},
+{blocked:false,light:true,air:true,tools:false,supervisor:false},
+{blocked:false,light:true,air:true,tools:true,supervisor:true}
+];
+const actions=[
+[['wide','Genel görünüm'],['work','Montaj tezgâhı'],['measure','Ölçüm tezgâhı']],
+[['light','Aydınlatmayı aç / kapat'],['air','Fanı çalıştır / durdur']],
+[['exit','Acil çıkış'],['fire','Yangın söndürücü'],['aid','İlk yardım dolabı']],
+[['tools','Araçları topla / dağıt'],['supervisor','Öğretmen denetimini değiştir']],
+[['blocked','Çıkışın önüne kutu koy / kaldır']]
+];
+const closeViews={wide:views[0],work:{yaw:-.22,pitch:.32,distance:4.6,x:-3.25,y:1.03,z:-.72},measure:{yaw:.06,pitch:.27,distance:4.8,x:-.25,y:1.18,z:-.78},exit:{yaw:.10,pitch:.26,distance:4.6,x:3.9,y:1.35,z:-3.8},fire:{yaw:.08,pitch:.14,distance:3.8,x:1.95,y:1.05,z:-4.03},aid:{yaw:.06,pitch:.12,distance:3.7,x:2.72,y:1.70,z:-4.08}};
+const colors={wall:[.84,.86,.84],floor:[.66,.68,.66],joint:[.53,.56,.55],metal:[.54,.59,.60],dark:[.14,.19,.21],navy:[.13,.27,.34],wood:[.59,.40,.24],white:[.92,.93,.89],green:[.12,.48,.29],red:[.72,.12,.10],yellow:[.86,.65,.20],black:[.10,.12,.13],copper:[.73,.43,.22],pcb:[.12,.40,.29],silver:[.70,.72,.71],screen:[.12,.32,.29]};
+function flat(o,x,y,z,w,h,d,col){let p=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]].map(([a,b,c])=>[x+a*w/2,y+b*h/2,z+c*d/2]);for(const [f,n] of [[[0,3,2,1],[0,0,-1]],[[4,5,6,7],[0,0,1]],[[0,4,7,3],[-1,0,0]],[[1,2,6,5],[1,0,0]],[[3,7,6,2],[0,1,0]],[[0,1,5,4],[0,-1,0]]])for(const i of [f[0],f[1],f[2],f[0],f[2],f[3]]){o.push(...p[i],...col);o.normals.push(...n)}}
+function primitives(o){return {F:(...v)=>flat(o,...v),B:(...v)=>C.box(o,...v),T:(p,r,c,n=12)=>C.tube(o,p,r,c,n),Y:(...v)=>C.cylinder(o,...v),E:(...v)=>C.ellipsoid(o,...v)}}
+let fixed;
+function staticRoom(){if(fixed)return fixed;const o=[];o.normals=[];let {F,B,T,Y,E}=primitives(o),c=colors;
+F(0,-.12,0,12,.24,9,c.floor);F(-1.5,1.65,-4.45,9,3.3,.20,c.wall);F(5.4,1.65,-4.45,1.2,3.3,.2,c.wall);F(3.9,3,-4.45,1.8,.60,.2,c.wall);F(-5.9,1.65,0,.2,3.3,9,c.wall);
+for(let x=-5.5;x<6;x+=1)F(x,.003,0,.015,.006,9,c.joint);for(let z=-4;z<4.5;z+=1)F(0,.004,z,12,.006,.015,c.joint);
+for(const [x,w] of [[-1.5,9],[5.4,1.2]])F(x,.11,-4.32,w,.22,.08,c.dark);F(-5.77,.11,0,.07,.22,9,c.dark);
+for(const x of [2.93,4.87])B(x,1.22,-4.27,.13,2.44,.2,c.green);B(3.9,2.49,-4.27,2.05,.16,.20,c.green);F(3.9,2.79,-4.28,1.15,.32,.10,c.green);
+// pictogram constructed from simple solid relief, not a certified safety sign
+F(3.74,2.79,-4.218,.15,.16,.015,c.white);F(3.89,2.79,-4.217,.25,.045,.015,c.white);B(4.03,2.83,-4.217,.12,.035,.015,c.white,-.65);B(4.03,2.75,-4.217,.12,.035,.015,c.white,.65);
+for(let z=-3.9;z<.8;z+=.55)for(const x of [3.03,4.77])F(x,.011,z,.065,.018,.37,c.green);
+F(3.9,.008,-3.90,1.66,.01,.8,[.31,.53,.36]);
+for(const x of [-3.25,-.25]){B(x,.91,-.8,2.65,.11,1.5,c.wood);F(x,.84,-.8,2.6,.08,1.45,c.dark);for(const dx of [-1.14,1.14])for(const dz of [-.62,.62]){B(x+dx,.41,-.8+dz,.09,.82,.09,c.metal);F(x+dx,.035,-.8+dz,.14,.07,.15,c.black)}F(x,.25,-1.4,2.27,.065,.08,c.metal);F(x,.60,-1.4,2.27,.055,.07,c.metal);
+B(x-.76,.62,-.8,.65,.38,1.24,c.navy);for(let j=0;j<2;j++){F(x-.76,.68-j*.17,-.158,.60,.145,.035,c.metal);B(x-.76,.69-j*.17,-.123,.29,.038,.055,c.dark)}
+F(x,1.77,-1.46,2.55,1.18,.06,[.46,.52,.52]);for(let i=0;i<21;i++)for(let j=0;j<9;j++)F(x-1.18+i*.118,1.25+j*.12,-1.424,.024,.024,.009,c.dark);B(x,2.40,-1.45,2.65,.07,.26,c.metal);for(let i=0;i<5;i++){F(x-1.02+i*.51,1.25,-1.39,.33,.14,.05,c.navy);F(x-1.02+i*.51,1.27,-1.355,.20,.045,.015,c.white)}
+}
+// assembly work surface and unpowered training board
+B(-3.25,.987,-.73,1.45,.035,.80,[.20,.37,.36]);B(-3.13,1.035,-.78,.73,.035,.48,c.pcb);for(let j=0;j<6;j++){F(-3.43+j*.12,1.06,-.94,.065,.014,.07,c.copper);F(-3.43+j*.12,1.06,-.62,.065,.014,.07,c.copper)}B(-3.13,1.095,-.79,.25,.07,.15,c.black);for(let j=0;j<4;j++)for(const z of [-.89,-.69])F(-3.23+j*.067,1.07,z,.028,.018,.06,c.silver);
+B(-2.68,1.05,-.95,.29,.14,.24,c.navy);B(-2.68,1.13,-.95,.23,.027,.18,c.metal);B(-3.94,1.08,-1.02,.34,.19,.28,c.metal);B(-3.94,1.185,-.94,.34,.06,.09,c.dark);B(-3.94,1.185,-1.10,.34,.06,.09,c.dark);B(-3.69,1.08,-1.02,.12,.05,.05,c.silver);
+// separate measuring instruments: screen and controls, no real live circuit
+for(const [x,w] of [[-.76,.85],[.35,.76]]){B(x,1.21,-1.02,w,.45,.57,c.navy);B(x,1.21,-.72,w-.08,.37,.035,c.dark);F(x-.1,1.27,-.697,w*.62,.21,.018,c.screen);for(let i=0;i<4;i++)F(x-.30+i*.12,1.19,-.683,.065,.017,.012,[.43,.75,.62]);for(let j=0;j<3;j++)Y(x+w*.28,1.18+j*.075,-.678,.035,.028,c.silver,32);for(const dx of [-.17,.17])B(x+dx,.985,-.95,.10,.05,.2,c.black)}
+B(-.1,1.025,-.36,.47,.07,.31,c.yellow);F(-.1,1.069,-.45,.33,.012,.09,c.screen);Y(-.1,1.082,-.32,.07,.025,c.dark);T([[-.32,1.03,-.25],[-.50,1.01,-.12],[-.76,1.01,-.19],[-.96,1.01,-.32]],.014,c.black);T([[.12,1.03,-.25],[.32,1.01,-.09],[.55,1.01,-.17],[.77,1.01,-.32]],.014,c.red);
+// wall services and windows
+for(const x of [-4.4,-2.5,-.6]){F(x,2.88,-4.31,1.48,.64,.07,c.navy);F(x,2.88,-4.264,1.37,.53,.025,[.64,.78,.82]);F(x,2.88,-4.243,.045,.53,.02,c.white)}
+F(-2.2,1.1,-4.28,4.8,.10,.08,c.white);for(const x of [-4.05,-2.55,-1.05,.45]){B(x,1.10,-4.21,.20,.19,.07,c.white);for(const dx of [-.035,.035])F(x+dx,1.1,-4.165,.02,.045,.01,c.dark)}
+B(-.2,2.43,-4.24,.91,.91,.17,c.metal);F(-.2,2.43,-4.136,.75,.75,.045,c.dark);for(let i=0;i<8;i++)F(-.2,2.09+i*.096,-4.028,.80,.023,.02,c.metal);
+for(const x of [-3.25,-.25]){B(x,2.28,-1.24,2.1,.12,.26,c.white);F(x,2.213,-1.24,1.97,.014,.20,c.metal)}
+// extinguisher and first aid cabinet near exit, mounted to wall
+B(1.96,.69,-4.2,.34,.64,.09,c.dark);Y(1.96,.82,-4.03,.165,.58,c.red,40);E(1.96,1.095,-4.03,.16,.11,.16,c.red);Y(1.96,1.23,-4.03,.06,.16,c.metal,32);B(1.96,1.34,-4.03,.29,.055,.085,c.dark);T([[2.04,1.25,-4.03],[2.21,1.18,-4.03],[2.23,.88,-4.03],[2.10,.66,-3.95]],.024,c.black);F(1.96,.82,-3.86,.16,.22,.013,c.white);
+B(2.70,1.66,-4.23,.70,.61,.22,c.white);B(2.70,1.66,-4.103,.65,.56,.035,c.white);F(2.7,1.66,-4.078,.115,.36,.014,c.red);F(2.7,1.66,-4.078,.36,.115,.014,c.red);B(2.96,1.66,-4.061,.04,.13,.03,c.metal);
+B(5.35,.93,-1.05,.86,1.86,1.1,c.navy);for(let j=0;j<2;j++){F(5.35,.48+j*.88,-.48,.80,.81,.045,c.metal);B(5.08,.48+j*.88,-.435,.08,.23,.05,c.dark)}
+fixed=o;return o}
+function mix(a,b,t){return a+(b-a)*t}
+function geometry(s,t){const base=staticRoom(),o=base.slice();o.normals=base.normals.slice();const {F,B,T,Y,E}=primitives(o),c=colors;
+for(const x of [-3.25,-.25]){F(x,2.207,-1.24,1.97,.018,.19,s.light?[.99,.98,.86]:c.metal)}
+// rotor lies behind guard; rotation is illustrative, no flow calculation
+let ang=Number.isFinite(s.fanAngle)?s.fanAngle:0;for(let j=0;j<5;j++){let a=j*Math.PI*2/5+ang;B(-.2+.20*Math.cos(a),2.43+.20*Math.sin(a),-4.091,.35,.11,.033,c.silver,a)}T([[-.2,2.43,-4.114],[-.2,2.43,-4.054]],.085,c.dark,32);
+let p=Math.max(0,Math.min(1,s.boxOpen??(s.blocked?0:1))),x=p<.5?mix(3.9,5.20,p*2):5.20,z=p<.5?-3.05:mix(-3.05,-2.1,(p-.5)*2);
+B(x,.32,z,.80,.64,.68,c.wood);F(x,.643,z,.80,.025,.68,[.70,.52,.34]);F(x,.657,z,.075,.015,.68,[.80,.66,.44]);F(x,.42,z+.347,.29,.14,.015,c.white);
+let q=Math.max(0,Math.min(1,s.toolOpen??(s.tools?1:0))),lift=.45*Math.sin(Math.PI*q);
+for(let j=0;j<3;j++){let xx=mix(-2.5+j*.35,-4.20,q),yy=mix(.075,1.012,q)+lift,zz=mix(.70+j*.09,-.25-j*.15,q);T([[xx-.22,yy,zz],[xx+.06,yy,zz]],.024,c.silver);T([[xx+.06,yy,zz],[xx+.28,yy,zz]],.043,j===1?c.red:c.navy)}
+// teacher is represented by a stationary human-scale mannequin, not a live instructor
+if(s.supervisor){const x=-4.80,z=.52;for(const dx of [-.105,.105]){T([[x+dx,.14,z],[x+dx,.72,z]],.085,c.dark);B(x+dx,.07,z+.065,.18,.13,.31,c.black)}E(x,.99,z,.22,.36,.15,c.navy);E(x,1.56,z,.13,.18,.13,[.73,.53,.40]);T([[x-.19,1.17,z],[x-.27,.91,z+.04],[x-.24,.73,z+.09]],.073,c.navy);T([[x+.19,1.17,z],[x+.27,.91,z+.04],[x+.24,.73,z+.09]],.073,c.navy)}
+return o}
+function speechScene(i,j){const focus={ '0:3':'work','0:4':'measure','2:0':'exit','2:3':'fire','2:4':'aid' }[i+':'+j];if(focus)return {view:closeViews[focus]};if(i===1&&j===1)return {state:{light:true,air:true}};if(i===1&&j===4)return {view:{yaw:-.1,pitch:.22,distance:4.4,x:-3.25,y:1.68,z:-1.18},state:{light:true}};if(i===1&&j===5)return {view:{yaw:0,pitch:.12,distance:4.2,x:-.2,y:2.38,z:-4.02},state:{air:true}};if(i===3&&j===0)return {state:{tools:true,supervisor:true}};if(i===4&&j===1)return {state:{blocked:true}};return null}
+function create(canvas,onStatus){return C.create(canvas,onStatus,geometry,()=>({target:1.25,plane:0,x:6,z:4.5,room:true,shadow:true}))}
+window.EDU_FIRST={views,closeViews,presets,actions,narration,chunks,speechScene,geometry,create};
+})();

@@ -1,0 +1,47 @@
+/* First lesson only. Other R4 lessons keep their original presentation. */
+.first-pilot .shell{max-width:1720px;grid-template-columns:232px minmax(0,1fr);gap:18px;padding:18px 22px}
+.first-pilot .top{min-height:60px;padding:10px 25px}
+.first-pilot .rail{padding:16px;top:12px}
+.first-pilot .rail h2{font-size:19px}
+.first-pilot .rail nav{gap:6px;margin:13px 0}
+.first-pilot .rail nav button{font-size:14px;min-height:38px;padding:7px 9px}
+.first-pilot #openDetails{font-size:14px;width:100%}
+.first-pilot .stagehead{padding-bottom:10px}
+.first-pilot .stagehead h1{font-size:clamp(23px,2.3vw,32px);margin-bottom:6px}
+.first-pilot .stagehead p{font-size:16px}
+.first-pilot .columns{grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:14px}
+.first-pilot .visual{padding:12px}
+.first-pilot .visual canvas{aspect-ratio:5/3;max-height:48vh;object-fit:contain;background:#dbe4e5}
+.first-pilot .visualhead{font-size:14px;padding-bottom:8px}
+.first-pilot .visualfoot{padding:6px 1px 2px}
+.first-pilot .visual-hint{font-size:15px;color:#526a75;margin:6px 0}
+.first-pilot .focus-actions{display:flex;gap:6px;flex-wrap:wrap}
+.first-pilot .focus-actions button{background:#e5f4ef;border-color:#87b4aa;color:#185e53;font-size:14px;min-height:38px;padding:6px 10px}
+.first-pilot #status{display:none}
+.first-pilot #visualHealth{display:block;font-size:13px;color:#526a75}
+.first-pilot .teach{padding:17px;display:flex;flex-direction:column;gap:6px}
+.first-pilot #teachBody{display:flex;flex-direction:column}
+.first-pilot .audio{order:-2;padding-bottom:8px;border-bottom:1px solid #d6e2e4;gap:4px}
+.first-pilot .audio button{font-size:14px;padding:6px 9px;min-height:37px;margin:0}
+.first-pilot #listenAll{background:#e4f4ed;color:#17675e;border-color:#92bdb3}
+.first-pilot #voiceStatus{order:-1;min-height:28px;margin:5px 0}
+.first-pilot .reading{max-height:clamp(145px,30vh,320px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px}
+.first-pilot .teach #caption{font-size:18px;line-height:1.6;margin:5px 0 10px}
+.first-pilot .keypoint{margin:8px 0;padding:10px;font-size:15px}
+.first-pilot .keypoint strong{display:none}
+.first-pilot #openVoice,.first-pilot #openTranscript{font-size:14px;min-height:36px;margin-top:6px}
+.first-pilot .bottom{margin-top:12px;padding:10px 14px;bottom:5px}
+.first-pilot .fine{font-size:12px;margin:8px 0}
+.first-pilot dialog{width:min(740px,calc(100vw - 28px));max-height:86vh;border:1px solid #b9ccce;border-radius:16px;padding:20px;color:#19343e;background:white;overflow:auto;box-shadow:0 15px 45px #102f3c40}
+.first-pilot dialog::backdrop{background:#153c4266}
+.first-pilot .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-20px;background:white;z-index:1;padding:9px 0}
+.first-pilot .dialog-head h2{margin:0}
+.first-pilot dialog .details{font-size:18px}
+.first-pilot dialog .details>summary{display:none}
+.first-pilot dialog .details label{display:block;margin:8px 0}
+.first-pilot dialog ol li{margin:0 0 15px}
+body:not(.first-pilot) .reading{display:contents}body:not(.first-pilot) .visual-hint{display:none}
+@media(max-width:1080px){.first-pilot .shell{grid-template-columns:200px minmax(0,1fr);padding:13px}.first-pilot .columns{grid-template-columns:1fr}.first-pilot .visual canvas{max-height:none}.first-pilot .reading{max-height:none}}
+@media(max-width:700px){.first-pilot .shell{grid-template-columns:1fr}.first-pilot .rail{position:static}.first-pilot .top{padding:12px}.first-pilot .reading{max-height:none}}
+
+.first-pilot .narration-part{display:block;margin:0 0 12px;padding:6px 8px;border-left:3px solid transparent;border-radius:5px}.first-pilot .spoken-current{background:#e7f3ed;border-left-color:#20816f}.first-pilot #taskSpeech,.first-pilot #quizSpeech{display:block;margin-top:5px}.first-pilot #listenTask,.first-pilot #listenQuestion{font-size:15px}
