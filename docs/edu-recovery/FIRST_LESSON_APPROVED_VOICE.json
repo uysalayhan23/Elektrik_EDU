@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-12",
+  "model": "Enpeai/enpe-ai-tts",
+  "voice": "Male 4",
+  "speakerId": 435,
+  "userSamplePreference": "APPROVED",
+  "lessonAudio": "NOT_GENERATED",
+  "acousticAcceptance": "BLOCKED",
+  "modelCard": "https://huggingface.co/Enpeai/enpe-ai-tts",
+  "modelLicenseReported": "Apache-2.0",
+  "outputRights": "VERIFY_BEFORE_PUBLICATION",
+  "syntheticSpeechDisclosure": true,
+  "githubModelWeights": false,
+  "githubActions": false,
+  "blocker": "DNS resolution unavailable for model and demo hosts; ONNX Runtime unavailable in container"
+}
