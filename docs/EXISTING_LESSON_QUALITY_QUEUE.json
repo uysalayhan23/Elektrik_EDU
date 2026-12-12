@@ -108,14 +108,14 @@
       "title": "Ölçme, Kesme ve Kontrol Kavramları",
       "grade": 9,
       "path": "app/r21/lesson.html",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-1-2",
       "title": "Uzunluk Ölçümü",
       "grade": 9,
       "path": "app/r22/lesson.html",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-3-1-3",

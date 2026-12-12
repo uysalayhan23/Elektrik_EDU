@@ -1,0 +1,31 @@
+{
+  "base": "5d79cad498444a0db039a3973f2d503268684fd1",
+  "scope": "R21_R22_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-3-1-1",
+      "title": "Ölçme, Kesme ve Kontrol Kavramları",
+      "cues": 12,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 12
+    },
+    {
+      "id": "edu9-tee-3-1-2",
+      "title": "Uzunluk Ölçümü — Çekiç Ölçüm Atölyesi",
+      "cues": 12,
+      "sourcePreserved": true,
+      "simulationPreserved": true,
+      "paragraphs": 12
+    }
+  ],
+  "checks": {
+    "runtimeSyntax": true,
+    "sourceTextRoundTrip": true,
+    "uniqueParagraphIds": true,
+    "requiredControls": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN"
+}
