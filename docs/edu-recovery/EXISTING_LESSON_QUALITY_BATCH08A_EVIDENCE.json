@@ -1,0 +1,260 @@
+{
+  "base": "f83b61c18594b5434deab63d0ff08dfe3ec48893",
+  "scope": "EARTH10_DRAW9_TOOLS9_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu10-ta-1-1",
+      "title": "Topraklama ve önemi",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-1"
+    },
+    {
+      "id": "edu10-ta-1-1-1",
+      "title": "Topraklamanın tanımı ve gerekliliği",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-1-1"
+    },
+    {
+      "id": "edu10-ta-1-1-2",
+      "title": "Topraklama çeşitleri",
+      "dir": "earth10",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-1-2"
+    },
+    {
+      "id": "edu10-ta-1-2",
+      "title": "Bina temel topraklama sistemleri",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-2"
+    },
+    {
+      "id": "edu10-ta-1-2-1",
+      "title": "Bina temel topraklaması",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-2-1"
+    },
+    {
+      "id": "edu10-ta-1-2-2",
+      "title": "Bina temel topraklama ekipmanları",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-2-2"
+    },
+    {
+      "id": "edu10-ta-1-2-3",
+      "title": "Temel topraklamasında dikkat edilecek hususlar",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-1-2-3"
+    },
+    {
+      "id": "edu10-ta-u1-app1",
+      "title": "Temrin: topraklama iletkeninin topraklayıcıya bağlanması",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": false,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-u1-app1"
+    },
+    {
+      "id": "edu10-ta-u1-app2",
+      "title": "Temrin: galvanizli şerit ve inşaat demiri montajı",
+      "dir": "earth10",
+      "paragraphs": 5,
+      "indexed": false,
+      "centralPath": "audio/10/tesisat-atolyesi/edu10-ta-u1-app2"
+    },
+    {
+      "id": "edu9-tr-1-1",
+      "title": "Teknik resim ve önemi",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-1"
+    },
+    {
+      "id": "edu9-tr-1-1-1",
+      "title": "Teknik resmin sektörel önemi",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-1-1"
+    },
+    {
+      "id": "edu9-tr-1-1-1-1",
+      "title": "Teknik resmin tarihteki önemi",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-1-1-1"
+    },
+    {
+      "id": "edu9-tr-1-1-1-2",
+      "title": "Teknik resim ve standardizasyon",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-1-1-2"
+    },
+    {
+      "id": "edu9-tr-1-1-1-3",
+      "title": "Teknik resmin haberleşmedeki yeri",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-1-1-3"
+    },
+    {
+      "id": "edu9-tr-u1-activity1",
+      "title": "Etkinlik: teknik resim tarihi araştırma panosu",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u1-activity1"
+    },
+    {
+      "id": "edu9-tr-1-2",
+      "title": "Teknik resimde kullanılan kalemler ve silgiler",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2"
+    },
+    {
+      "id": "edu9-tr-1-2-1",
+      "title": "Teknik resme özgü kalemler, silgiler ve özellikleri",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2-1"
+    },
+    {
+      "id": "edu9-tr-1-2-1-1",
+      "title": "Kurşun kalemler",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2-1-1"
+    },
+    {
+      "id": "edu9-tr-1-2-1-2",
+      "title": "Mürekkepli kalemler",
+      "dir": "draw9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2-1-2"
+    },
+    {
+      "id": "edu9-tr-1-2-1-3",
+      "title": "Silgiler",
+      "dir": "tools9",
+      "paragraphs": 7,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2-1-3"
+    },
+    {
+      "id": "edu9-tr-1-2-1-4",
+      "title": "Silmeye yardımcı araçlar",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-2-1-4"
+    },
+    {
+      "id": "edu9-tr-1-3",
+      "title": "Teknik resimde kullanılan cetveller",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3"
+    },
+    {
+      "id": "edu9-tr-1-3-1",
+      "title": "Teknik resme özgü cetveller ve özellikleri",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1"
+    },
+    {
+      "id": "edu9-tr-1-3-1-1",
+      "title": "Düz cetveller",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1-1"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2",
+      "title": "Ölçek cetvelleri",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1-2"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2-tee",
+      "title": "T cetveli — uygulamalı araç incelemesi",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1-2-tee"
+    },
+    {
+      "id": "edu9-tr-1-3-1-2-curve",
+      "title": "Pistole — uygulamalı araç incelemesi",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1-2-curve"
+    },
+    {
+      "id": "edu9-tr-1-3-1-3",
+      "title": "İletkiler",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-3-1-3"
+    },
+    {
+      "id": "edu9-tr-1-4",
+      "title": "Teknik resimde kullanılan gönyeler",
+      "dir": "tools9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-4"
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 144,
+    "PENDING_QUALITY_MIGRATION": 11
+  },
+  "totalParagraphs": 148,
+  "checks": {
+    "syntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true,
+    "oldGrade9PrefixPreserved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "No new CGI or real audio. Existing content/model sources unchanged. Grade10 and technical drawing audio paths added. Wrong tab titles for earth10 and draw9 corrected."
+}

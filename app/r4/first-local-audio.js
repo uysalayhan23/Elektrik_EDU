@@ -1,6 +1,6 @@
 'use strict';
 (function(){
-const TOPIC=window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1',ID=new RegExp('^'+TOPIC.slice(5)+'-[0-9]+-[0-9]+$'),RATE=24000,LIMIT=96*1024*1024;
+const TOPIC=window.EDU_AUDIO_CONTEXT?.topicId||'edu9-tee-1-1-1',ID=new RegExp('^'+TOPIC.replace(/^edu[0-9]+-/,'')+'-[0-9]+-[0-9]+$'),RATE=24000,LIMIT=96*1024*1024;
 function fail(m){throw Error(m)}
 const table=Uint32Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0});
 function crc32(b){let c=0xffffffff;for(const x of b)c=(c>>>8)^table[(c^x)&255];return(c^0xffffffff)>>>0}

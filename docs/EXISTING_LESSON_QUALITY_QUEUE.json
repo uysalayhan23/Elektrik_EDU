@@ -822,182 +822,182 @@
       "title": "Topraklama ve önemi",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=importance",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-1-1",
       "title": "Topraklamanın tanımı ve gerekliliği",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=definition",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-1-2",
       "title": "Topraklama çeşitleri",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-2",
       "title": "Bina temel topraklama sistemleri",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=foundation",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-2-1",
       "title": "Bina temel topraklaması",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=ring",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-2-2",
       "title": "Bina temel topraklama ekipmanları",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=equipment",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu10-ta-1-2-3",
       "title": "Temel topraklamasında dikkat edilecek hususlar",
       "grade": 10,
       "path": "app/earth10/lesson.html?lesson=care",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-1",
       "title": "Teknik resim ve önemi",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=meaning",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-1-1",
       "title": "Teknik resmin sektörel önemi",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=sector",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-1-1-1",
       "title": "Teknik resmin tarihteki önemi",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=history",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-1-1-2",
       "title": "Teknik resim ve standardizasyon",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=standards",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-1-1-3",
       "title": "Teknik resmin haberleşmedeki yeri",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=communication",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2",
       "title": "Teknik resimde kullanılan kalemler ve silgiler",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=pens",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2-1",
       "title": "Teknik resme özgü kalemler, silgiler ve özellikleri",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=features",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2-1-1",
       "title": "Kurşun kalemler",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=graphite",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2-1-2",
       "title": "Mürekkepli kalemler",
       "grade": 9,
       "path": "app/draw9/lesson.html?lesson=ink",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2-1-3",
       "title": "Silgiler",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=erasers",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-2-1-4",
       "title": "Silmeye yardımcı araçlar",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=helpers",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3",
       "title": "Teknik resimde kullanılan cetveller",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=group",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1",
       "title": "Teknik resme özgü cetveller ve özellikleri",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=features",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1-1",
       "title": "Düz cetveller",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=straight",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1-2",
       "title": "Ölçek cetvelleri",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=scale",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1-2-tee",
       "title": "T cetveli — uygulamalı araç incelemesi",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=tee",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1-2-curve",
       "title": "Pistole — uygulamalı araç incelemesi",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=curve",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-3-1-3",
       "title": "İletkiler",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=angle",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-4",
       "title": "Teknik resimde kullanılan gönyeler",
       "grade": 9,
       "path": "app/tools9/lesson.html?lesson=square",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-5",
