@@ -1,0 +1,220 @@
+{
+  "baseHead": "02a00e473e67952ac6271649d91a1518ef04700b",
+  "baseTree": "d52b38877444b712ea517bac9d5ff67345e3bb91",
+  "scope": "17 shared lesson templates, view/zoom only",
+  "results": [
+    {
+      "path": "app/mechanics/lesson.html",
+      "originalBlob": "eeed3887683069c8d082c1ae3cb74fac4c08bbde",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/batch/lesson.html",
+      "originalBlob": "9a063c25513113272ffb727e6a32a8042106c335",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/measurement/lesson.html",
+      "originalBlob": "84983eab6d873a8edcfd5506e281405b8e119413",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/installation/lesson.html",
+      "originalBlob": "651dfd6049161553c446434a571dfd2cefea38a0",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/bell/lesson.html",
+      "originalBlob": "7e0ae658d0eea719ddb8ad69269e213f05b7405f",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/lighting/lesson.html",
+      "originalBlob": "2549e9bd1e1da8a7daf71f4eba052db2b61e2c93",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/light-lab/lesson.html",
+      "originalBlob": "aa7e9af88f59078c86f5f15ccef8b804baed7c87",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/transition/lesson.html",
+      "originalBlob": "155e7ee315a682493b63657e31d0a7ecb8f6d676",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/resistors/lesson.html",
+      "originalBlob": "e2a3308d1e65d3b34d6afdb427cfbc54300eced6",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/meters/lesson.html",
+      "originalBlob": "aacbe12f1022d73f9d2fe7b813041fa85b561faf",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/capacitors/lesson.html",
+      "originalBlob": "4dde8d0e88629f699d7f11c6c086e0e4691156a5",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/coil-diode/lesson.html",
+      "originalBlob": "fda6156871545b5843c040b552f0e4c871c9fd70",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/trans-scope/lesson.html",
+      "originalBlob": "debaedff268ed0e1315fa765e6650bc3c80cbd03",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/power-supply/lesson.html",
+      "originalBlob": "720cdfd595d00e7f467000a5bf5b1717755dbc9a",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/reg-solder/lesson.html",
+      "originalBlob": "e276efbb2cb7b5ba3bc51cd66432e408409cd832",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/pcb/lesson.html",
+      "originalBlob": "ef7fa8f9b82ab2309027bfb15ba848d3f828263f",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/earth10/lesson.html",
+      "originalBlob": "673d2b8b49bf4d2c1e4d8c438f73deec5fbac46c",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    }
+  ],
+  "sourceChecks": 102,
+  "windows": "NOT_RUN",
+  "visualAcceptance": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "Q1": "UNCHANGED / NOT_RUN",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "SOURCE CHECKS ONLY",
+  "preservation": "Exact reversal; no runtime, CGI, audio, experiment or safety-control changes."
+}
