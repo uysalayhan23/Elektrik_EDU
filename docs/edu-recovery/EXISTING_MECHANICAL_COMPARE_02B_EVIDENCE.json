@@ -1,0 +1,76 @@
+{
+  "baseHead": "a83029cd72b5b2c95e51f63f54ec142e1110cade",
+  "scope": "R25–R28",
+  "results": [
+    {
+      "n": 25,
+      "title": "Matkap: ilerleme hızı",
+      "a": 2,
+      "b": 4,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 25,
+      "title": "Matkap: aktarma oranı",
+      "a": 600,
+      "b": 300,
+      "unit": "dev/dak",
+      "motion": true
+    },
+    {
+      "n": 26,
+      "title": "Merkez işaretleme: konum sapması",
+      "a": 0,
+      "b": 3,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 26,
+      "title": "Kenar payı",
+      "a": 5,
+      "b": 2,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 27,
+      "title": "Panç: kesme halkası",
+      "a": 122.52211349000193,
+      "b": 238.76104167282426,
+      "unit": "mm²",
+      "motion": true
+    },
+    {
+      "n": 27,
+      "title": "Panç: ayrılan parça çapı",
+      "a": 38,
+      "b": 36,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 28,
+      "title": "Vida: aynı ilerleme, farklı adım",
+      "a": 6,
+      "b": 3,
+      "unit": "tur",
+      "motion": true
+    },
+    {
+      "n": 28,
+      "title": "Vida: aynı tur, farklı ilerleme",
+      "a": 2,
+      "b": 4,
+      "unit": "mm",
+      "motion": true
+    }
+  ],
+  "rendering": "Existing R28 GGX PBR renderer reused in independent scenes; palette materials representative, original R28 surface data retained. PBR mesh pack executed; no new geometry or actual GPU render.",
+  "Q1": "Model-level",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model-level",
+  "audio": "UNCHANGED"
+}

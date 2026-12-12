@@ -1,0 +1,76 @@
+{
+  "baseHead": "a83029cd72b5b2c95e51f63f54ec142e1110cade",
+  "scope": "R21–R24",
+  "results": [
+    {
+      "n": 21,
+      "title": "Kesme payı: telafi etkisi",
+      "a": 100,
+      "b": 99.5,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 21,
+      "title": "Markalama sapması",
+      "a": 100,
+      "b": 101,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 22,
+      "title": "Cetvel: başlangıç değeri",
+      "a": 150,
+      "b": 170,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 22,
+      "title": "Kumpas: sıfır düzeltmesi",
+      "a": 38.4,
+      "b": 38.6,
+      "unit": "mm",
+      "motion": false
+    },
+    {
+      "n": 23,
+      "title": "Mengenede vida adımı",
+      "a": 72,
+      "b": 68,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 23,
+      "title": "Parça ve takoz teması",
+      "a": 0,
+      "b": 10,
+      "unit": "mm",
+      "motion": true
+    },
+    {
+      "n": 24,
+      "title": "Testere: strok uzunluğu",
+      "a": 10,
+      "b": 20,
+      "unit": "çevrim",
+      "motion": true
+    },
+    {
+      "n": 24,
+      "title": "Testere: kesme genişliği",
+      "a": 99.5,
+      "b": 99,
+      "unit": "mm",
+      "motion": true
+    }
+  ],
+  "rendering": "Existing R28 GGX PBR renderer reused in independent scene; explicit palette materials for known metal colors; unknown matte; no measured material data or new geometry; PBR mesh pack executed; actual GPU rendering NOT_RUN",
+  "Q1": "Model-level",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model-level",
+  "audio": "UNCHANGED"
+}

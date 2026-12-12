@@ -31,7 +31,7 @@ function definitions(id){
  case 19:{const s={...I(),power:true,checked:true,safe:true,aim:true};return {M,view:{yaw:-.35,pitch:.12,distance:12},cases:[
  make('IR termometre: spot','Spot hedefi aştığında arka plan da ideal ölçüm modeline katılır.','°C',s,{...s,dist:90},x=>M.infrared(x).temp,['30 cm','90 cm'],(x,t)=>({...x,dist:30+(x.dist-30)*t})),
  make('Temaslı termometre: bekleme','Sensör sıcaklığı hedefe zamanla yaklaşır; bunlar ideal anlık sensör değerleridir.','°C',{...s,mode:'contact',scene:'contact',t:3},{...s,mode:'contact',scene:'contact',t:12},x=>M.contact(x).temp,['3 saniye','12 saniye'],(x,t)=>({...x,t:x.t*t}))]};}
- default:return null;
+ default:return W.EDU_MECHANICAL_COMPARE?.definitions(id)||null;
  }
 }
 function mount(root,id){
