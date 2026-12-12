@@ -14,6 +14,12 @@ box(0,-.17,0,7.6,.28,4.8,mat.board);box(-1.9,.29,0,2.3,.55,3.7,mat.rubber);box(-
 cyl(-1.9,.87,.17,.57,.22,mat.black);const a={V:-1.2,I:.7,R:2.2,L:-2.2,C:1.5}[s.mode];tube([[-1.9,1,.17],[-1.9+.45*Math.cos(a),1,.17+.45*Math.sin(a)]],.035,mat.metal);
 for(let j=0;j<3;j++)cyl(-2.52+j*.62,.79,1.25,.15,.07,j===0?mat.black:mat.red);
 const r=calc(s),n=s.key==='lcr'?1:Math.max(1,r.loads.length);
+ // Live calculated display, rounded to fit; never claims physical meter accuracy.
+ const factor=s.mode==='I'||s.mode==='L'?1000:s.mode==='C'?1e6:1;
+ const str=r.invalid||r.value===null?'--':r.over||!Number.isFinite(r.value)?'OL':String(Number((r.value*factor).toFixed(5)));
+ const glyph={'0':'abcdef','1':'bc','2':'abdeg','3':'abcdg','4':'bcfg','5':'acdfg','6':'acdefg','7':'abc','8':'abcdefg','9':'abcdfg','O':'abcdef','L':'def','-':'g','.':'p','e':'adeg','+':'gbc'},ink=[.075,.12,.08,0,.85],step=1.36/(str.length+1),H=Math.min(.50,step*1.6),S=step*.70,K=Math.min(H,S)*.14,seg={a:[0,-H/2,S,K],b:[S/2,-H/4,K,H/2-K],c:[S/2,H/4,K,H/2-K],d:[0,H/2,S,K],e:[-S/2,H/4,K,H/2-K],f:[-S/2,-H/4,K,H/2-K],g:[0,0,S,K],p:[S*.43,H/2,K,K]};
+ for(let i=0;i<str.length;i++)for(const k of glyph[str[i]]||''){const [dx,dz,ww,dd]=seg[k];box(-1.9+(i-(str.length-1)/2)*step+dx,.793,-1.03+dz,ww,.004,dd,ink)}
+
 for(let j=0;j<n;j++){const z=(j-(n-1)/2)*Math.min(.64,3.0/n);tube([[.55,.20,z],[3.05,.20,z]],.042,mat.metal);if(s.key==='lcr'&&s.part==='L'){const p=Array.from({length:161},(_,i)=>[1.1+1.35*i/160,.23+.18*Math.cos(i*Math.PI/10),z+.18*Math.sin(i*Math.PI/10)]);tube(p,.035,mat.metal)}else if(s.key==='lcr'&&s.part==='C'){cyl(1.8,.42,z,.27,.6,mat.face)}else tube([[1.13,.20,z],[2.47,.20,z]],.16,mat.ceramic)}
 tube([[-2.52,.85,1.25],[-2.52,.27,2],[-.15,.27,2],[.05,.3,.32]],.055,mat.black);tube([[s.port==='I'?-1.28:-1.9,.85,1.25],[-1.1,.26,1.95],[3.3,.26,1.95],[3.3,.31,-.32]],.055,mat.red);return o}
 return {initial,values,ranges,calc,network,geometry};

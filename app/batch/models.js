@@ -17,6 +17,7 @@ window.EDU_BATCH_MODEL=(function(C){
  }
  function simple(s){const u=Number(s.voltage),r=Number(s.resistance),on=s.enabled&&s.mode!=='open';if(s.mode==='short')return {warning:'Kısa devre arızası: ideal kaynak ve sıfır direnç için sonlu akım hesaplanamaz. Sayısal model enerjiyi engeller.',u:0,i:0,p:0,loads:[]};const req=s.mode==='series'?2*r:s.mode==='parallel'?r/2:r,i=on?u/req:0,ul=on?(s.mode==='series'?u/2:u):0,il=ul/r;const loads=Array.from({length:['series','parallel'].includes(s.mode)?2:1},(_,k)=>({id:'L'+(k+1),u:ul,i:il,p:ul*il}));return {u:on?u:0,i,p:on?u*i:0,loads}}
  const mats={steel:[.72,.75,.79,1,.33],wood:[.55,.34,.19,0,.76],dark:[.17,.21,.24,0,.65],mark:[.89,.42,.09,0,.6],blue:[.1,.28,.50,0,.43],red:[.65,.12,.10,0,.45],black:[.12,.14,.16,0,.58],green:[.15,.5,.3,0,.62],floor:[.76,.79,.81,0,.8]};
+ function projectHoles(key,stage){if(stage!==2)return [];return key==='hook'?[[-48,-18]]:key==='clamp'?[[-30,30],[-20,20]]:key==='stand'?[[-75,-45]]:[]}
  function geometry(s){
   const out=[];out.normals=[];out.material=[];
   function add(fn,mat,rot){const tmp=[];tmp.normals=[];fn(tmp,mat.slice(0,3));for(let i=0;i<tmp.length;i+=6){let p=tmp.slice(i,i+3),n=tmp.normals.slice(i/2,i/2+3);if(rot)[p,n]=rot(p,n);out.push(...p,...mat.slice(0,3));out.normals.push(...n);out.material.push(mat[3],mat[4])}}
@@ -37,9 +38,15 @@ window.EDU_BATCH_MODEL=(function(C){
   function strip(points,W,T,mat){const w=W*scale/2,t=T*scale/2;function ring(p,i){const a=points[Math.max(0,i-1)],b=points[Math.min(points.length-1,i+1)],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1,nx=-dy/l*t,ny=dx/l*t;return [[p[0]+nx,p[1]+ny,p[2]-w],[p[0]+nx,p[1]+ny,p[2]+w],[p[0]-nx,p[1]-ny,p[2]+w],[p[0]-nx,p[1]-ny,p[2]-w]]}const rings=points.map(ring);for(let i=0;i<rings.length-1;i++)for(let j=0;j<4;j++)quad(rings[i][j],rings[i+1][j],rings[i+1][(j+1)%4],rings[i][(j+1)%4],mat);quad(...rings[0],mat);quad(...rings.at(-1).slice().reverse(),mat)}
   if(s.kind==='project'){
    box(0,-.22,0,7.6,.3,4.4,mats.floor);const stage=s.stage;
-   if(s.key==='hook'){if(stage<3){plate(0,.18,0,120,20,3,stage===2?[-48,-18]:[],mats.steel);if(stage===1)for(const x of [-48,-18])cyl(x*scale,.223,0,.035,.009,mats.mark)}else{const x=-.64,y=.18;strip([[x,y+1.65,0],[x,y+.12,0],[x+.12,y,0],[x+1.10,y,0],[x+1.22,y+.12,0],[x+1.22,y+.43,0]],20,3,mats.steel);/* final form illustrative, holes only in flat verified-stage model */}}
-   if(s.key==='clamp'){if(stage===0)plate(0,.18,0,140,20,2,[],mats.steel);else if(stage<3){plate(0,.19,-.55,80,20,2,stage===2?[-30,30]:[],mats.steel);plate(0,.19,.55,60,20,2,stage===2?[-20,20]:[],mats.steel)}else{plate(0,.19,0,60,20,2,[-20,20],mats.steel);strip([[-.75,.28,0],[-.43,.28,0],[-.43,.62,0],[.43,.62,0],[.43,.28,0],[.75,.28,0]],20,2,mats.steel);for(const x of [-.50,.50]){cyl(x,.25,0,.05,.30,mats.steel);cyl(x,.43,0,.10,.06,mats.steel);cyl(x,.09,0,.09,.06,mats.steel)}}}
-   if(s.key==='stand'){if(stage<3){plate(0,.25,-.25,250,120,20,[],mats.wood);plate(-1.6,.55,-.25,100,100,1,[],mats.steel);plate(.45,.60,1.40,180,20,3,stage===2?[-75,-45]:[],mats.steel);if(stage===1)for(const x of [-1.425,-.675])cyl(x,.65,1.4,.035,.01,mats.mark)}else{plate(0,.25,0,250,120,20,[],mats.wood);plate(-1.65,.52,0,100,100,1,[],mats.steel);strip([[-2.15,.56,0],[-.95,.56,0],[-1.85,2.35,0]],20,3,mats.steel);for(const x of [-2.65,-.65])for(const z of [-1,1])cyl(x,.56,z,.07,.055,mats.steel);for(const x of [-2.05,-1.05])cyl(x,.61,0,.07,.055,mats.steel);tube([[-2.35,2.25,0],[-1.65,2.02,0],[-.8,1.75,0]],.085,mats.steel);tube([[-.8,1.75,0],[1.65,.94,0]],.19,mats.blue);ell(1.65,.94,0,.20,.18,.18,mats.black);tube([[1.65,.94,0],[2.25,.75,0],[2.70,.45,.35]],.065,mats.black)}}
+   if(s.key==='hook'){if(stage<3){plate(0,.18,0,120,20,3,projectHoles(s.key,stage)[0]||[],mats.steel);if(stage===1)for(const x of [-48,-18])cyl(x*scale,.223,0,.035,.009,mats.mark)}else{// Representative final bend, 120 mm neutral centreline. Both holes remain in the straight leg.
+ const x=-.8,y=.18,R=4*scale,L=60*scale,F=35*scale,tail=(120-60-35-4*Math.PI)*scale;
+ const start=out.length;plate(0,0,0,60,20,3,projectHoles('hook',2)[0].map(v=>v+30),mats.steel);
+ for(let i=start;i<out.length;i+=6){const px=out[i],py=out[i+1],nx=out.normals[i/2],ny=out.normals[i/2+1];out[i]=x+py;out[i+1]=y+R+L/2-px;out.normals[i/2]=ny;out.normals[i/2+1]=-nx}
+ const pts=[[x,y+R,0]];for(let j=1;j<=24;j++){const a=j*Math.PI/48;pts.push([x+R*(1-Math.cos(a)),y+R-R*Math.sin(a),0])}
+ pts.push([x+R+F,y,0]);for(let j=1;j<=24;j++){const a=j*Math.PI/48;pts.push([x+R+F+R*Math.sin(a),y+R*(1-Math.cos(a)),0])}
+ pts.push([x+2*R+F,y+R+tail,0]);strip(pts,20,3,mats.steel);}}
+   if(s.key==='clamp'){if(stage===0)plate(0,.18,0,140,20,2,[],mats.steel);else if(stage<3){plate(0,.19,-.55,80,20,2,projectHoles(s.key,stage)[0]||[],mats.steel);plate(0,.19,.55,60,20,2,projectHoles(s.key,stage)[1]||[],mats.steel)}else{plate(0,.19,0,60,20,2,[-20,20],mats.steel);strip([[-.75,.28,0],[-.43,.28,0],[-.43,.62,0],[.43,.62,0],[.43,.28,0],[.75,.28,0]],20,2,mats.steel);for(const x of [-.50,.50]){cyl(x,.25,0,.05,.30,mats.steel);cyl(x,.43,0,.10,.06,mats.steel);cyl(x,.09,0,.09,.06,mats.steel)}}}
+   if(s.key==='stand'){if(stage<3){plate(0,.25,-.25,250,120,20,[],mats.wood);plate(-1.6,.55,-.25,100,100,1,[],mats.steel);plate(.45,.60,1.40,180,20,3,projectHoles(s.key,stage)[0]||[],mats.steel);if(stage===1)for(const x of [-1.425,-.675])cyl(x,.65,1.4,.035,.01,mats.mark)}else{plate(0,.25,0,250,120,20,[],mats.wood);plate(-1.65,.52,0,100,100,1,[],mats.steel);strip([[-2.15,.56,0],[-.95,.56,0],[-1.85,2.35,0]],20,3,mats.steel);for(const x of [-2.65,-.65])for(const z of [-1,1])cyl(x,.56,z,.07,.055,mats.steel);for(const x of [-2.05,-1.05])cyl(x,.61,0,.07,.055,mats.steel);tube([[-2.35,2.25,0],[-1.65,2.02,0],[-.8,1.75,0]],.085,mats.steel);tube([[-.8,1.75,0],[1.65,.94,0]],.19,mats.blue);ell(1.65,.94,0,.20,.18,.18,mats.black);tube([[1.65,.94,0],[2.25,.75,0],[2.70,.45,.35]],.065,mats.black)}}
    return out;
   }
   // 3D teaching bench: nodes and physical wire routing use the same edge table as solver.
@@ -53,5 +60,5 @@ window.EDU_BATCH_MODEL=(function(C){
   if(['meters','terms','quantities'].includes(s.key)){box(.1,.42,0,1.12,.75,.84,mats.dark);box(.1,.81,0,.80,.035,.50,mats.green);cyl(.1,.85,.29,.12,.055,mats.steel)}
   return out;
  }
- return {network,simple,geometry};
+ return {network,simple,geometry,projectHoles};
 })(window.EDU_CGI);

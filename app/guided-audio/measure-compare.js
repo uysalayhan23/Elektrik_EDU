@@ -57,5 +57,5 @@ function mount(root,id){
  controls.append(a,b,open,play,pause,label,cameraLabel);root.append(tabs,title,desc,controls,canvas,status,prediction,answers,reveal,table,result,feedback);select(0);
  W.addEventListener('pagehide',dispose);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});W.addEventListener('resize',()=>{if(active)draw()});return true;
 }
-W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z]+$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
+W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z]+(?:-[a-z]+)*$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
 })();

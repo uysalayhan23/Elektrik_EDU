@@ -1,0 +1,240 @@
+{
+  "baseHead": "368dc5f1a46c3b7fcf914a81b2c52ff3eaeeb1bc",
+  "results": [
+    {
+      "group": "light-lab",
+      "key": "earth",
+      "a": 2.0689655172413794,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "light-lab",
+      "key": "drawing",
+      "a": 6,
+      "b": 0,
+      "unit": "W"
+    },
+    {
+      "group": "light-lab",
+      "key": "symbols",
+      "a": 0,
+      "b": 0,
+      "unit": "adet"
+    },
+    {
+      "group": "light-lab",
+      "key": "single",
+      "a": 0.5,
+      "b": 1,
+      "unit": "A"
+    },
+    {
+      "group": "light-lab",
+      "key": "dual",
+      "a": 6,
+      "b": 12,
+      "unit": "W"
+    },
+    {
+      "group": "light-lab",
+      "key": "twoWay",
+      "a": 6,
+      "b": 0,
+      "unit": "W"
+    },
+    {
+      "group": "light-lab",
+      "key": "dimmer",
+      "a": 1.5,
+      "b": 4.5,
+      "unit": "W"
+    },
+    {
+      "group": "light-lab",
+      "key": "pulse",
+      "a": 0,
+      "b": 18,
+      "unit": "W"
+    },
+    {
+      "group": "transition",
+      "key": "led",
+      "a": 0.39999999999999997,
+      "b": 0.7999999999999999,
+      "unit": "A"
+    },
+    {
+      "group": "transition",
+      "key": "socket",
+      "a": 0.5,
+      "b": 1,
+      "unit": "A"
+    },
+    {
+      "group": "transition",
+      "key": "distribution",
+      "a": 0.1,
+      "b": 1,
+      "unit": "Wh"
+    },
+    {
+      "group": "transition",
+      "key": "meter",
+      "a": 0.2,
+      "b": 2,
+      "unit": "Wh"
+    },
+    {
+      "group": "transition",
+      "key": "review",
+      "a": 0.5,
+      "b": 0,
+      "unit": "A"
+    },
+    {
+      "group": "transition",
+      "key": "bread",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: ayrı, 1: bağlı)"
+    },
+    {
+      "group": "resistors",
+      "key": "fixed",
+      "a": 27.27272727272727,
+      "b": 12.76595744680851,
+      "unit": "mA"
+    },
+    {
+      "group": "resistors",
+      "key": "adjust",
+      "a": 1.5,
+      "b": 4.5,
+      "unit": "V"
+    },
+    {
+      "group": "resistors",
+      "key": "sensor",
+      "a": 10000,
+      "b": 3588.182581929083,
+      "unit": "Ω"
+    },
+    {
+      "group": "resistors",
+      "key": "units",
+      "a": 1000,
+      "b": 2200,
+      "unit": "Ω"
+    },
+    {
+      "group": "resistors",
+      "key": "bands",
+      "a": 1000,
+      "b": 10000,
+      "unit": "Ω"
+    },
+    {
+      "group": "resistors",
+      "key": "ohm",
+      "a": 27.27272727272727,
+      "b": 12.76595744680851,
+      "unit": "mA"
+    },
+    {
+      "group": "resistors",
+      "key": "kvl",
+      "a": 1.2941176470588243,
+      "b": 0.781065088757396,
+      "unit": "V"
+    },
+    {
+      "group": "resistors",
+      "key": "kcl",
+      "a": 14.497130776200544,
+      "b": 12.817218117571477,
+      "unit": "mA"
+    },
+    {
+      "group": "meters",
+      "key": "dmm",
+      "a": 6,
+      "b": -6,
+      "unit": "V"
+    },
+    {
+      "group": "meters",
+      "key": "lcr",
+      "a": 6.283185307179586,
+      "b": 62.83185307179586,
+      "unit": "Ω"
+    },
+    {
+      "group": "meters",
+      "key": "res",
+      "a": 1000,
+      "b": 1050,
+      "unit": "Ω"
+    },
+    {
+      "group": "meters",
+      "key": "volt",
+      "a": 6,
+      "b": -6,
+      "unit": "V"
+    },
+    {
+      "group": "meters",
+      "key": "amp",
+      "a": 6,
+      "b": 2.7272727272727275,
+      "unit": "mA"
+    },
+    {
+      "group": "meters",
+      "key": "equiv",
+      "a": 16800,
+      "b": 465.35152106126037,
+      "unit": "Ω"
+    },
+    {
+      "group": "meters",
+      "key": "single",
+      "a": 6,
+      "b": 12,
+      "unit": "mA"
+    },
+    {
+      "group": "meters",
+      "key": "multi",
+      "a": 8.727272727272728,
+      "b": 6,
+      "unit": "mA"
+    }
+  ],
+  "geometry": "Live calculated seven-segment LCD mesh on meters model; scaled units, OL and invalid indication; no physical calibration; display not a HOLD or safety-state authority.",
+  "checks": "30 numeric model comparisons and 60 PBR mesh packs; 4 exact HTML reversals; GPU/browser NOT_RUN.; three project cases, nine project meshes and four meter display states packed, corrected meter case computed.",
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED",
+  "projects": [
+    {
+      "key": "hook",
+      "a": 0,
+      "b": 2
+    },
+    {
+      "key": "clamp",
+      "a": 0,
+      "b": 4
+    },
+    {
+      "key": "stand",
+      "a": 0,
+      "b": 2
+    }
+  ],
+  "projectGeometry": "Hook final form preserves two actual Ø4 mm holes in 60 mm straight leg; neutral centreline nominal 120 mm with representative R4 bends, not an approved drawing. Clamp and stand preparation use shared hole inventory; final forms unchanged."
+}
