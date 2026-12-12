@@ -1,0 +1,34 @@
+{
+  "base": "14e42d07df1482861ea39958a7cddc24105403cd",
+  "scope": "FIRST_LESSON_V13_TEACHER_DELIVERY_AND_PLAYBACK",
+  "production": {
+    "profile": "Desired native Turkey Turkish older male professor, age impression 55–65, warmth, calm, emphasis, question and caution. Twenty-six existing paragraphs unchanged; delivery directions for all, seven semantic modes and six gesture styles. Target age range chosen in response to user request for older tone.",
+    "temporarySpeech": "Small paragraph-specific pitch/rate multipliers in existing local speech engine; not a voice transformation, not actual native speaker evidence, not a guarantee of age, emotion or acoustic integrity.",
+    "gesture": "Existing supervision mannequin gains fixed-length articulated arms, joint transitions, hands, grey hair and clothing detail. Gestures appear when instructor is present in wide and supervisor-focused teaching scenes. Not an actual speaking avatar, motion capture, facial animation, or lip synchronization.",
+    "interface": "Single primary play/pause/resume action with state label, secondary full lesson/repeat/stop and settings/transcript retained. Explicit temporary voice notice; ready recorded audio remains preferred. Other lessons unchanged."
+  },
+  "checks": {
+    "paragraphDirections": 26,
+    "gestureStyles": 6,
+    "constantArmLengths": true,
+    "meshTriangles": 36592,
+    "meshMoves": true,
+    "playPauseResumeStop": true,
+    "completeText26": 26,
+    "pitchVariations": 6,
+    "otherRoutes": true,
+    "syntax": true,
+    "method": "JS numerical/mesh checks and minimal DOM with simulated speech and renderer",
+    "actualRender": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "nativeSpeaker": "BLOCKED",
+    "Q1": "REVIEW",
+    "Q2": "REVIEW",
+    "Q3": "REVIEW",
+    "Q4": "REVIEW"
+  },
+  "blockers": [
+    "No audio-generation tool in current connector set. Local environment has espeak and gTTS but no installed Turkish neural model, Piper/ONNX/transformers, and Hugging Face DNS lookup failed. No external paid service or installation permitted. No new actual audio files, native speaker or older professor voice generated.",
+    "No real browser/GPU or listening acceptance, no photographic character or lip sync. The new model remains illustrative and local TTS remains temporary."
+  ]
+}

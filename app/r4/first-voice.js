@@ -16,7 +16,7 @@ function create({synth,Utterance,schedule,unschedule,now,onStatus,onPart,onDone,
  function play(){
  if(at>=list.length){clear();active=null;change('idle');onDone();return}
  if(state!=='playing')return;
- const e=++epoch,p=list[at],u=new Utterance(p.text);active=u;u.voice=prefs.voice;u.lang='tr-TR';u.rate=prefs.rate;u.pitch=prefs.pitch;u.volume=prefs.volume;started=0;pausedTotal=0;seenBoundary=0;
+ const e=++epoch,p=list[at],u=new Utterance(p.text);active=u;u.voice=prefs.voice;u.lang='tr-TR';u.rate=Math.max(.5,Math.min(2,prefs.rate*(p.delivery?.rate??1)));u.pitch=Math.max(.8,Math.min(1.2,prefs.pitch*(p.delivery?.pitch??1)));u.volume=prefs.volume;started=0;pausedTotal=0;seenBoundary=0;
  onStatus((at+1)+' / '+list.length+' anlatım parçası · '+prefs.voice.name);
  arm(e,12000);
  const valid=()=>e===epoch&&active===u;
