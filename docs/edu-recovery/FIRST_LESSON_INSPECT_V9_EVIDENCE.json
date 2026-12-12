@@ -1,0 +1,32 @@
+{
+  "base": "8bfa635cc9411ed099bda1b86b6bdb4ef0020abc",
+  "scope": "FIRST_LESSON_V9_PARAGRAPH_GUIDED_VISUAL_INSPECTION",
+  "production": {
+    "flow": "One complete narration paragraph visible per step, 26 paragraphs/5 sections, previous/next arrows and main navigation, complete original transcript retained separately. Full voice playback uses the same paragraph-state replay; no new text or audio.",
+    "scene": "13 contextual component explanations, optional projected marker using existing WebGL camera math, dynamic tool/box anchors, no marker for overview or absent teacher. Marker is a teaching focus hint, not depth-tested visibility or certified object detection.",
+    "state": "Every paragraph reconstructs its conditions from the section preset plus all prior events in the section; going backwards restores the state, not a stale later condition. Existing controlled V7 experiment retained."
+  },
+  "checks": {
+    "paragraphScenes": 26,
+    "projectedAnchors": 18,
+    "deterministicReplay": true,
+    "unknownParagraphRejected": true,
+    "behindCameraRejected": true,
+    "manualAllParagraphs": 26,
+    "backReplay": true,
+    "practiceReasonGate": true,
+    "finish100": true,
+    "allVoiceParagraphs": 26,
+    "otherRoutesPreserved": true,
+    "syntax": true,
+    "method": "V8 source and minimal DOM with simulated renderer/speech",
+    "native": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "actualGPU": "NOT_RUN"
+  },
+  "limits": [
+    "No actual new professor recording; prior local TTS still temporary, manifest pending. No audio generation claim.",
+    "Geometry and photorealism acceptance remain open. Marker does not perform occlusion testing; projected focus is advisory. Actual browser layout/GPU and audio not tested.",
+    "Only first lesson presentation changed, other R4 routes retain previous controls. Q1–Q4 REVIEW."
+  ]
+}
