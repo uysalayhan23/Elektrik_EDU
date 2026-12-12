@@ -283,161 +283,161 @@
       "title": "İletken ve Kabloların Özellikleri",
       "grade": 9,
       "path": "app/installation/lesson.html?lesson=structure",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-1-2",
       "title": "Kablo Çeşitleri",
       "grade": 9,
       "path": "app/installation/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-1-3",
       "title": "İletken Bağlantılarında Kullanılan Araç Gereç",
       "grade": 9,
       "path": "app/installation/lesson.html?lesson=tools",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-1-4",
       "title": "İletken Ekleme Yöntemleri ve Bağlantı Elemanları",
       "grade": 9,
       "path": "app/installation/lesson.html?lesson=joints",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-1",
       "title": "Zayıf Akım Tesisatları",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=weak",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-1",
       "title": "Zil Trafosu",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=trafo",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-2",
       "title": "Sigortalar",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=fuse",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-3",
       "title": "Zil Butonu",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=button",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-4",
       "title": "Elektronik (Melodili) Ziller",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=bell",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-5",
       "title": "Kapı Otomatiği",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=lock",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-2-6",
       "title": "Diyafon Sistemi",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=intercom",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-3",
       "title": "Zil ve Diyafon Tesisatlarında Montaj Elemanları",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=mount",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-2-4",
       "title": "Zil ve Diyafon Tesisatı Çizim Aşamaları",
       "grade": 9,
       "path": "app/bell/lesson.html?lesson=drawing",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-1",
       "title": "Kuvvetli Akım Tesisatları",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=distribution",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-1",
       "title": "Otomatik Sigortalar",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=breaker",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-2",
       "title": "Kaçak Akım Koruma Rölesi",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=rcd",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-3",
       "title": "Elektrik Anahtarları",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=switches",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-4",
       "title": "Fişler",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=plug",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-5",
       "title": "Elektrik Prizleri",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=socket",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-6",
       "title": "Duylar",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=holder",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-6-armatur",
       "title": "Armatürler",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=fixture",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-7",
       "title": "LED Lambalar (LED Ampuller)",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=led",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-2-8",
       "title": "İmpuls Röle",
       "grade": 9,
       "path": "app/lighting/lesson.html?lesson=impulse",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tee-5-3-3",

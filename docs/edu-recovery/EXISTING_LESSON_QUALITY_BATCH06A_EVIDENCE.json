@@ -1,0 +1,270 @@
+{
+  "base": "ce88fe23862a9d8912133dcdf9a03ee0479eabee",
+  "scope": "INSTALLATION_BELL_LIGHTING_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tee-u4-assessment",
+      "title": "Elektriksel ölçme — ünite değerlendirmesi",
+      "dir": "installation",
+      "paragraphs": 8,
+      "sections": 8,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-1-1",
+      "title": "İletken ve Kabloların Özellikleri",
+      "dir": "installation",
+      "paragraphs": 9,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-1-2",
+      "title": "Kablo Çeşitleri",
+      "dir": "installation",
+      "paragraphs": 9,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-1-3",
+      "title": "İletken Bağlantılarında Kullanılan Araç Gereç",
+      "dir": "installation",
+      "paragraphs": 9,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-1-4",
+      "title": "İletken Ekleme Yöntemleri ve Bağlantı Elemanları",
+      "dir": "installation",
+      "paragraphs": 9,
+      "sections": 9,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-1",
+      "title": "Zayıf Akım Tesisatları",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-1",
+      "title": "Zil Trafosu",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-2",
+      "title": "Sigortalar",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-3",
+      "title": "Zil Butonu",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-4",
+      "title": "Elektronik (Melodili) Ziller",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-5",
+      "title": "Kapı Otomatiği",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-2-6",
+      "title": "Diyafon Sistemi",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-3",
+      "title": "Zil ve Diyafon Tesisatlarında Montaj Elemanları",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-2-4",
+      "title": "Zil ve Diyafon Tesisatı Çizim Aşamaları",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app8",
+      "title": "Zil ve Kapı Otomatiği Tesisatları",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app9",
+      "title": "Aşağıdan Çağırmalı Zil ve Kapı Otomatiği Tesisatları",
+      "dir": "bell",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-u5-app10",
+      "title": "İki katlı iki daireli görüntülü diyafon tesisatı",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": false,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-1",
+      "title": "Kuvvetli Akım Tesisatları",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-1",
+      "title": "Otomatik Sigortalar",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-2",
+      "title": "Kaçak Akım Koruma Rölesi",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-3",
+      "title": "Elektrik Anahtarları",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-4",
+      "title": "Fişler",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-5",
+      "title": "Elektrik Prizleri",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-6",
+      "title": "Duylar",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-6-armatur",
+      "title": "Armatürler",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-7",
+      "title": "LED Lambalar (LED Ampuller)",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    },
+    {
+      "id": "edu9-tee-5-3-2-8",
+      "title": "İmpuls Röle",
+      "dir": "lighting",
+      "paragraphs": 5,
+      "sections": 5,
+      "indexed": true,
+      "sourceTextPreserved": true
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 64,
+    "PENDING_QUALITY_MIGRATION": 91
+  },
+  "totalParagraphs": 154,
+  "checks": {
+    "runtimeAndInlineSyntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "Model, questions, simulation and study storage unchanged. Shared audio and full text integration only. No new CGI or real audio."
+}
