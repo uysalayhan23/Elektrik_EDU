@@ -1,0 +1,12 @@
+/* Inline camera dock: no overlay, absolute positioning or modal. */
+.edu-camera-dock{display:block;min-width:0;margin:10px 0 12px;border:1px solid #b9d4cc;border-radius:10px;background:#f3f8f6;color:#193f38;padding:0}
+.edu-camera-dock>summary{box-sizing:border-box;cursor:pointer;min-height:44px;padding:10px 14px;font-size:16px;font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+.edu-camera-dock>summary:focus-visible{outline:3px solid #b87424;outline-offset:2px;border-radius:8px}
+.edu-camera-dock[open]>summary{border-bottom:1px solid #c6ded5}
+.edu-camera-dock>.edu-camera-body{min-width:0;padding:10px 14px}
+.edu-camera-dock .edu-camera-hint{font-size:14px;line-height:1.5;margin:0 0 8px;color:#365d55}
+.edu-camera-dock .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:6px 14px;min-width:0}
+.edu-camera-dock label{min-width:0;overflow-wrap:anywhere}
+.edu-camera-dock input[type=range]{display:block;width:100%;max-width:100%;min-height:28px;accent-color:#17675e}
+.edu-camera-dock select{max-width:100%}
+@media(max-width:600px){.edu-camera-dock .grid{grid-template-columns:minmax(0,1fr)}}

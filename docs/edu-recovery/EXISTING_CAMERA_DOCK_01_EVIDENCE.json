@@ -1,0 +1,82 @@
+{
+  "baseHead": "0e9eeef3d118fdadd96370ec156a24c2053a3735",
+  "baseTree": "b9bf5cbb1771bab548b61f19695d98d9c660a9ee",
+  "scope": "R5–R9 existing lessons, inline camera dock; no new topic or CGI",
+  "results": [
+    {
+      "path": "app/r5/lesson.html",
+      "originalBlob": "96bf844fa934ed287475446d6ce3430973523b77",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "beforeMotion": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r6/lesson.html",
+      "originalBlob": "00279ce4645dbd73c1663261626baf5b7dc6d418",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "beforeMotion": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r7/lesson.html",
+      "originalBlob": "71896e6c45eccaa1f841fd5d936bea70a47a2386",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "beforeMotion": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r8/lesson.html",
+      "originalBlob": "7a581e1c1f25ab719d8df40f30350e5dd6622679",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "beforeMotion": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    },
+    {
+      "path": "app/r9/lesson.html",
+      "originalBlob": "7f6d25c9712d39de6f463502a93cd7c0039fb345",
+      "tests": {
+        "oneDock": true,
+        "afterCanvas": true,
+        "beforeMotion": true,
+        "idsPreserved": true,
+        "exactReversal": true,
+        "controlsPreserved": true,
+        "collapsedDefault": true
+      }
+    }
+  ],
+  "cssNoOverlay": true,
+  "sourceChecks": 36,
+  "nativeWindows": "NOT_RUN",
+  "visualAcceptance": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "Q1": "UNCHANGED / NOT_RUN",
+  "Q2": "REVIEW",
+  "Q3": "REVIEW",
+  "Q4": "SOURCE CHECKS ONLY",
+  "preservation": "Exact reversal of all HTML changes; model, narration, runtime and IDs not edited."
+}
