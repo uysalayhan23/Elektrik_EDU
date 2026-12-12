@@ -1004,77 +1004,77 @@
       "title": "Teknik resimde kullanılan pergel ve şablonlar",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=intro",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-5-1",
       "title": "Teknik resme özgü pergeller, şablonlar ve özellikleri",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=features",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-5-1-1",
       "title": "Pergeller",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=compass",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-5-1-2",
       "title": "Şablonlar",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=templates",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-6",
       "title": "Teknik resimde kullanılan resim kâğıtları",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=paper",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-6-1",
       "title": "Teknik resme özgü resim kâğıtlarının temel özellikleri",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=properties",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-6-1-1",
       "title": "Teknik resimde kullanılan kâğıt çeşitleri",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=types",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-6-1-2",
       "title": "Teknik resimde kullanılan kâğıtların ölçüleri",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=sizes",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-6-1-3",
       "title": "Teknik resimde kullanılan kâğıtlarda antet kullanımı",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=title",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-1-7",
       "title": "Teknik resimde kullanılan çizim araçlarının saklanması",
       "grade": 9,
       "path": "app/paper9/lesson.html?lesson=storage",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     },
     {
       "id": "edu9-tr-2-1",
       "title": "Eğik ve dik standart yazı",
       "grade": 9,
       "path": "app/review9/lesson.html?lesson=letter",
-      "status": "PENDING_QUALITY_MIGRATION"
+      "status": "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN"
     }
   ]
 }

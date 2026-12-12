@@ -1,0 +1,157 @@
+{
+  "base": "7ab0caedb76d7ec0865539c63b2c6bf5cd04c7a4",
+  "scope": "PAPER9_REVIEW9_SHARED_AUDIO",
+  "report": [
+    {
+      "id": "edu9-tr-1-5",
+      "title": "Teknik resimde kullanılan pergel ve şablonlar",
+      "dir": "paper9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-5"
+    },
+    {
+      "id": "edu9-tr-1-5-1",
+      "title": "Teknik resme özgü pergeller, şablonlar ve özellikleri",
+      "dir": "paper9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-5-1"
+    },
+    {
+      "id": "edu9-tr-1-5-1-1",
+      "title": "Pergeller",
+      "dir": "paper9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-5-1-1"
+    },
+    {
+      "id": "edu9-tr-1-5-1-2",
+      "title": "Şablonlar",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-5-1-2"
+    },
+    {
+      "id": "edu9-tr-1-6",
+      "title": "Teknik resimde kullanılan resim kâğıtları",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-6"
+    },
+    {
+      "id": "edu9-tr-1-6-1",
+      "title": "Teknik resme özgü resim kâğıtlarının temel özellikleri",
+      "dir": "paper9",
+      "paragraphs": 5,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-6-1"
+    },
+    {
+      "id": "edu9-tr-1-6-1-1",
+      "title": "Teknik resimde kullanılan kâğıt çeşitleri",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-6-1-1"
+    },
+    {
+      "id": "edu9-tr-1-6-1-2",
+      "title": "Teknik resimde kullanılan kâğıtların ölçüleri",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-6-1-2"
+    },
+    {
+      "id": "edu9-tr-1-6-1-3",
+      "title": "Teknik resimde kullanılan kâğıtlarda antet kullanımı",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-6-1-3"
+    },
+    {
+      "id": "edu9-tr-1-7",
+      "title": "Teknik resimde kullanılan çizim araçlarının saklanması",
+      "dir": "paper9",
+      "paragraphs": 6,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-1-7"
+    },
+    {
+      "id": "edu9-tr-u1-classify",
+      "title": "Çizim araçlarını sınıflandırma",
+      "dir": "review9",
+      "paragraphs": 8,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u1-classify"
+    },
+    {
+      "id": "edu9-tr-u1-activity2",
+      "title": "Resim kâğıtları araştırma panosu",
+      "dir": "review9",
+      "paragraphs": 8,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u1-activity2"
+    },
+    {
+      "id": "edu9-tr-u1-activity3",
+      "title": "Çizim araçlarının bakımı ve saklanması araştırma panosu",
+      "dir": "review9",
+      "paragraphs": 8,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u1-activity3"
+    },
+    {
+      "id": "edu9-tr-u1-assessment",
+      "title": "Teknik resim temel kavramları — ölçme ve değerlendirme",
+      "dir": "review9",
+      "paragraphs": 8,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u1-assessment"
+    },
+    {
+      "id": "edu9-tr-2-1",
+      "title": "Eğik ve dik standart yazı",
+      "dir": "review9",
+      "paragraphs": 9,
+      "indexed": true,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-2-1"
+    },
+    {
+      "id": "edu9-tr-u2-app1",
+      "title": "Standart yazı yazma — kılavuzlu örnek çalışma",
+      "dir": "review9",
+      "paragraphs": 9,
+      "indexed": false,
+      "centralPath": "audio/9/teknik-resim/edu9-tr-u2-app1"
+    }
+  ],
+  "counts": {
+    "PILOT_USER_ACCEPTED": 1,
+    "SHARED_GUIDED_AUDIO_MIGRATED_NATIVE_OPEN": 155
+  },
+  "totalParagraphs": 106,
+  "registryCount": 198,
+  "registeredIncludingR4": 201,
+  "checks": {
+    "syntax": true,
+    "sourceTextRoundTrip": true,
+    "allOriginalCueAndSectionTexts": true,
+    "uniqueParagraphIds": true,
+    "uniqueAudioDirectories": true,
+    "explicitTopicSelection": true,
+    "sourceLiteralCompatibility": true,
+    "requiredControls": true,
+    "legacyTTSRemoved": true,
+    "indexedTopicCoverage": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "visualQuality": "NOT_RUN",
+  "limitations": "All indexed topics mapped to shared narration infrastructure; not final lesson quality acceptance. Existing content/model sources unchanged. No new CGI or real audio. Other application/assessment coverage must be compared with catalog separately."
+}
