@@ -9,7 +9,7 @@ let state={risk:null,reviewed:false},view={yaw:.45,pitch:.35,distance:13},cue=0,
 const solved=new Set(),quizSolved=new Set();
 function status(msg){$('voiceStatus').textContent=msg}
 function voiceControls(){$('speak').disabled=phase==='playing';$('pause').disabled=phase!=='playing';$('resume').disabled=phase!=='paused';$('stop').disabled=phase==='idle'}
-function cancel(msg){epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};voiceControls();if(msg)status(msg)}
+function cancel(msg){window.EDU_GUIDED_AUDIO.stop();epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};voiceControls();if(msg)status(msg)}
 function draw(){renderer?.draw(state,view,time);if(state.risk==='direction')$('direction').textContent='Soyut yön modeli: mavi DC →; sarı AC '+(Math.sin(time*2)>=0?'→':'←')+' (yavaşlatılmış gösterim, gerçek şebeke frekansı değil).';else $('direction').textContent=''}
 function tally(){$('progress').textContent=solved.size+' / '+risks.length+' risk kararı doğru; '+quizSolved.size+' / '+lesson.questions.length+' değerlendirme sorusu doğru.'}
 function renderRisk(){
@@ -20,7 +20,7 @@ function renderRisk(){
  if(r){const options=risks.indexOf(r)%2?[['wrong',r.wrong],['safe',r.action]]:[['safe',r.action],['wrong',r.wrong]];for(const [k,label] of options){const b=el('button',label);b.type='button';b.onclick=()=>{cancel('Öğrenci karar uygulaması.');const out=reviewDecision(r,k);state.reviewed=out.correct;if(out.correct)solved.add(r.id);else solved.delete(r.id);$('feedback').textContent=out.feedback;$('feedback').className=out.correct?'good':'warn';for(const x of $('decision').children)x.setAttribute('aria-pressed',String(x===b));tally();draw()};b.setAttribute('aria-pressed','false');$('decision').append(b)}}
  for(const b of $('riskList').children)b.setAttribute('aria-pressed',String(b.dataset.risk===state.risk));draw()
 }
-function showCue(n){cancel();cue=cueIndex(n,lesson.cues.length);const [title,script,risk]=lesson.cues[cue];state={risk,reviewed:false};time=0;$('cueTitle').textContent=(cue+1)+' / '+lesson.cues.length+' — '+title;$('caption').textContent=script;$('caption').hidden=!$('captions').checked;$('prev').disabled=cue===0;$('next').disabled=cue===lesson.cues.length-1;$('feedback').className='';renderRisk();status('Bölüm hazır; anlatım isteğe bağlıdır.')}
+function showCue(n){cancel();cue=cueIndex(n,lesson.cues.length);const [title,script,risk]=lesson.cues[cue];state={risk,reviewed:false};time=0;$('cueTitle').textContent=(cue+1)+' / '+lesson.cues.length+' — '+title;$('caption').textContent=script;window.EDU_GUIDED_AUDIO.afterCue();$('caption').hidden=!$('captions').checked;$('prev').disabled=cue===0;$('next').disabled=cue===lesson.cues.length-1;$('feedback').className='';renderRisk();status('Bölüm hazır; anlatım isteğe bağlıdır.')}
 function start(){if(!$('voiceEnabled').checked){status('Ses kapalı; metinden devam et.');return}const voice=synth&&chooseVoice(synth.getVoices());if(!voice||typeof SpeechSynthesisUtterance!=='function'){status('Yerel Türkçe ses bulunamadı. Uzak veya yabancı ses kullanılmaz.');return}
  showCue(cue);const id=++epoch,u=new SpeechSynthesisUtterance(lesson.cues[cue][1]);u.voice=voice;u.lang='tr-TR';u.rate=Number($('rate').value);u.volume=Number($('volume').value);utterance=u;phase='playing';voiceControls();status('Yerel ses hazırlanıyor.');
  u.onstart=()=>{if(epoch===id)status('Yerel Türkçe ses: '+voice.name+' — dinleme kabulü bekliyor.')};u.onend=()=>{if(epoch===id){utterance=null;phase='idle';voiceControls();status('Bölüm bitti. Sonraki bölümü seç.')}};u.onerror=()=>{if(epoch===id){utterance=null;phase='idle';voiceControls();status('Ses oynatılamadı; metin kullanılabilir.')}};try{synth.speak(u)}catch{cancel('Ses başlatılamadı.')}
@@ -43,4 +43,5 @@ try{renderer=window.EDU_R5_3D.createWorkshop($('scene'),msg=>$('sceneStatus').te
 function frame(now){if(closed)return;const dt=last?Math.min(.05,(now-last)/1000):0;last=now;if(playing&&!document.hidden){time+=dt;draw()}raf=requestAnimationFrame(frame)}
 document.addEventListener('visibilitychange',()=>{last=0;if(document.hidden)cancel('Sekme gizlendi; anlatım durdu.')});window.addEventListener('pagehide',()=>{closed=true;cancelAnimationFrame(raf);cancel();renderer?.dispose()},{once:true});
 if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){playing=false;$('motion').textContent='Hareketi sürdür'}showCue(0);tally();raf=requestAnimationFrame(frame);
+window.EDU_GUIDED_AUDIO.attach({show:showCue,current:()=>cue,cancel});
 })();

@@ -10,7 +10,7 @@ let state={mode:'room',...healthy()},view={yaw:.42,pitch:.42,distance:17},cue=0,
 const fields=new Map(),answers=new Map();
 function status(t){$('voiceStatus').textContent=t}
 function buttons(){$('speak').disabled=phase==='playing';$('pause').disabled=phase!=='playing';$('resume').disabled=phase!=='paused';$('stop').disabled=phase==='idle'}
-function cancel(t){epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};buttons();if(t)status(t)}
+function cancel(t){window.EDU_GUIDED_AUDIO.stop();epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};buttons();if(t)status(t)}
 function draw(){renderer?.draw(state,view,elapsed)}
 function inspect(){
  const issues=conditionIssues(L.controls,state);$('issues').replaceChildren();
@@ -21,7 +21,7 @@ function inspect(){
  $('roomState').hidden=state.mode!=='room';$('mockState').hidden=state.mode==='room';
 }
 function show(i){cancel();cue=Math.max(0,Math.min(L.cues.length-1,i));const [id,title,script,mode,patch,yaw]=L.cues[cue];state={mode,...healthy(),...patch};elapsed=0;view={yaw,pitch:.42,distance:mode==='room'?17:9};for(const k of ['yaw','pitch','distance'])$(k).value=String(view[k]);
- $('cueTitle').textContent=(cue+1)+' / '+L.cues.length+' — '+title;$('caption').textContent=script;$('caption').hidden=!$('captions').checked;$('prev').disabled=cue===0;$('next').disabled=cue===L.cues.length-1;
+ $('cueTitle').textContent=(cue+1)+' / '+L.cues.length+' — '+title;$('caption').textContent=script;window.EDU_GUIDED_AUDIO.afterCue();$('caption').hidden=!$('captions').checked;$('prev').disabled=cue===0;$('next').disabled=cue===L.cues.length-1;
  for(const [n,b] of [...$('chapters').children].entries())b.setAttribute('aria-pressed',String(n===cue));
  inspect();draw();status('Bu bölümü okuyabilir veya öğretmenin anlatımını dinleyebilirsin.')}
 function start(){if(!$('voiceEnabled').checked){status('Ses kapalı; metin kullanılabilir.');return}const v=synth&&pickVoice(synth.getVoices());if(!v||typeof SpeechSynthesisUtterance!=='function'){status('Yerel Türkçe ses bulunamadı. Metinle devam edebilirsin.');return}
@@ -48,4 +48,5 @@ try{renderer=window.EDU_R7_3D.createWorkshop($('scene'),msg=>$('sceneStatus').te
 function frame(now){if(closed)return;const dt=last?Math.min(.05,(now-last)/1000):0;last=now;if(playing&&!document.hidden&&renderer){elapsed+=dt*Number($('sceneSpeed').value);draw()}raf=requestAnimationFrame(frame)}
 document.addEventListener('visibilitychange',()=>{last=0;if(document.hidden)cancel('Sekme gizlendi; anlatım durdu.')});window.addEventListener('pagehide',()=>{closed=true;cancelAnimationFrame(raf);cancel();renderer?.dispose()},{once:true});
 if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){playing=false;$('motion').textContent='Hareketi sürdür'}show(0);refreshSequence();raf=requestAnimationFrame(frame);
+window.EDU_GUIDED_AUDIO.attach({show:show,current:()=>cue,cancel});
 })();

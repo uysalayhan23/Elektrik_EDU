@@ -9,11 +9,11 @@ let current=0,state={step:L.steps[0].id,reviewed:false},view={yaw:.35,pitch:.42,
 const answers=new Map(),callSelected=new Set();
 function voiceStatus(t){$('voiceStatus').textContent=t}
 function buttons(){$('speak').disabled=phase==='playing';$('pause').disabled=phase!=='playing';$('resume').disabled=phase!=='paused';$('stop').disabled=phase==='idle'}
-function cancel(t){epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};buttons();if(t)voiceStatus(t)}
+function cancel(t){window.EDU_GUIDED_AUDIO.stop();epoch++;const had=utterance;utterance=null;phase='idle';if(had&&synth)try{synth.cancel()}catch{};buttons();if(t)voiceStatus(t)}
 function draw(){renderer?.draw(state,view,time)}
 function tally(){$('progress').textContent=[...answers.values()].filter(Boolean).length+' / '+L.steps.length+' doğru karar — eğitim değerlendirmesi, yetki belgesi değildir.'}
 function show(n){cancel();current=Math.max(0,Math.min(L.steps.length-1,n));const s=L.steps[current];state={step:s.id,reviewed:answers.get(s.id)===true};time=0;
- $('cueTitle').textContent=(current+1)+' / '+L.steps.length+' — '+s.title;$('caption').textContent=s.script;$('caption').hidden=!$('captions').checked;$('why').textContent=s.why;$('question').textContent=s.question;$('choice').replaceChildren();$('feedback').textContent='Bir karar seç.';$('feedback').className='';
+ $('cueTitle').textContent=(current+1)+' / '+L.steps.length+' — '+s.title;$('caption').textContent=s.script;window.EDU_GUIDED_AUDIO.afterCue();$('caption').hidden=!$('captions').checked;$('why').textContent=s.why;$('question').textContent=s.question;$('choice').replaceChildren();$('feedback').textContent='Bir karar seç.';$('feedback').className='';
  for(const [i,c] of s.choices.entries()){const b=el('button',c[0]);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{cancel('Öğrenci karar uygulaması.');const result=evaluate(s,i);answers.set(s.id,result.correct);state.reviewed=result.correct;$('feedback').textContent=result.message;$('feedback').className=result.correct?'good':'warn';for(const x of $('choice').children)x.setAttribute('aria-pressed',String(x===b));tally();draw()};$('choice').append(b)}
  for(const [i,b] of [...$('steps').children].entries())b.setAttribute('aria-pressed',String(i===current));$('prev').disabled=current===0;$('next').disabled=current===L.steps.length-1;voiceStatus('Bölüm hazır; ses isteğe bağlıdır.');draw();tally()
 }
@@ -35,4 +35,5 @@ try{renderer=window.EDU_R6_3D.createWorkshop($('scene'),msg=>$('sceneStatus').te
 function frame(now){if(closed)return;const dt=last?Math.min(.05,(now-last)/1000):0;last=now;if(playing&&!document.hidden&&renderer){time+=dt;draw()}raf=requestAnimationFrame(frame)}
 document.addEventListener('visibilitychange',()=>{last=0;if(document.hidden)cancel('Sekme gizlendi; anlatım durdu.')});window.addEventListener('pagehide',()=>{closed=true;cancelAnimationFrame(raf);cancel();renderer?.dispose()},{once:true});
 if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){playing=false;$('motion').textContent='Hareketi sürdür'}show(0);raf=requestAnimationFrame(frame);
+window.EDU_GUIDED_AUDIO.attach({show:show,current:()=>current,cancel});
 })();

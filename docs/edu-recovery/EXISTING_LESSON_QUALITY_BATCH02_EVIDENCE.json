@@ -1,0 +1,67 @@
+{
+  "base": "a0d23ee27f4743df8a392184972e9511cf4fb70f",
+  "scope": "EXISTING_LESSONS_SHARED_GUIDED_AUDIO_BATCH02",
+  "topics": [
+    {
+      "id": "edu9-tee-1-1-4",
+      "runtime": "risk-runtime.js",
+      "source": "risk-content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    },
+    {
+      "id": "edu9-tee-1-1-5",
+      "runtime": "aid-runtime.js",
+      "source": "aid-content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    },
+    {
+      "id": "edu9-tee-1-1-6",
+      "runtime": "runtime.js",
+      "source": "content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    },
+    {
+      "id": "edu9-tee-1-2-1",
+      "runtime": "runtime.js",
+      "source": "content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    },
+    {
+      "id": "edu9-tee-1-2-2",
+      "runtime": "runtime.js",
+      "source": "content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    },
+    {
+      "id": "edu9-tee-u1-assessment",
+      "runtime": "runtime.js",
+      "source": "content.js",
+      "originalSceneCodeUnchanged": true,
+      "originalRuntimePreservedExceptThreeHooks": true
+    }
+  ],
+  "checks": {
+    "syntax": true,
+    "sixTopicRoutes": true,
+    "uniquePaths": true,
+    "chunkPreservesText": true,
+    "allAdapters": true,
+    "firstPilotRoute": true,
+    "separateDiskSource": true,
+    "noExternalAudioUpload": true,
+    "oldTtsDisabled": true,
+    "topicIsolation": true
+  },
+  "native": "NOT_RUN",
+  "actualAudio": "NOT_GENERATED",
+  "limitations": [
+    "Five indexed topics plus one existing unit assessment. Existing narration cue text segmented; section and model assets not rewritten. New audio interface reuses original scene transitions, no generated speech yet.",
+    "Existing camera sliders are already inline on these pages; not changed. No new CGI or photorealism upgrade, no native end-to-end acceptance.",
+    "Original task logic and models unchanged. Shared playback uses topic-separated manifest and archive; ordinary local TTS buttons now play recorded audio only. Existing section explanations and quizzes preserved. Source and exact cue mapping require actual content verification before main update."
+  ]
+}
