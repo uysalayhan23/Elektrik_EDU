@@ -1,0 +1,42 @@
+{
+  "baseHead": "181da00f8fe2653398d81dc3d9d62cea63dc8d36",
+  "baseTree": "6445796a137ded576904a33dd0011bb97d323c48",
+  "scope": "R5–R9: 15 observation/inference cases, 30 linked decisions",
+  "sourceBasis": "Existing lesson content R5–R9; original supplemental examples",
+  "mockChecks": 100,
+  "htmlChecks": [
+    {
+      "path": "app/r5/lesson.html",
+      "originalBlob": "3ce017b17283d5a650034de9b44fb370bbb430e9",
+      "exactReversal": true
+    },
+    {
+      "path": "app/r6/lesson.html",
+      "originalBlob": "47a1ecb14797415c45bdad07182a021703231236",
+      "exactReversal": true
+    },
+    {
+      "path": "app/r7/lesson.html",
+      "originalBlob": "dad7607e05e5ed0fc21e41d8b03697470ac75d06",
+      "exactReversal": true
+    },
+    {
+      "path": "app/r8/lesson.html",
+      "originalBlob": "13c2b092be91f694a32d89287eac3ecfb68a0a82",
+      "exactReversal": true
+    },
+    {
+      "path": "app/r9/lesson.html",
+      "originalBlob": "3fd55c401276c54463b6f955657dc2d05be104bb",
+      "exactReversal": true
+    }
+  ],
+  "nativeWindows": "NOT_RUN",
+  "audio": "UNCHANGED / NOT_RUN",
+  "CGI": "UNCHANGED",
+  "Q1": "REVIEW",
+  "Q2": "N/A new CGI not produced",
+  "Q3": "REVIEW",
+  "Q4": "V8 mock checks only",
+  "note": "No existing narration, score, model, student storage or safety gate changed; cases are session-only text supplements."
+}
