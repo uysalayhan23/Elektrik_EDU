@@ -1,0 +1,30 @@
+{
+  "base": "64bd41b3a6570369751cb41418f20de8d159a451",
+  "scope": "PARTIAL_AUDIO_RESUME_AND_RESELECT_SAFETY",
+  "checks": {
+    "syntax": true,
+    "partialTwo": true,
+    "voicePreserved": true,
+    "changedSkipped": true,
+    "removedSkipped": true,
+    "corruptReject": true,
+    "wrongDigestReject": true,
+    "duplicateReject": true,
+    "partialLessonRejected": true,
+    "fullLessonStillAccepted": true,
+    "legacyPartial": true,
+    "onlyDirtyReapplied": true,
+    "noOverwriteOnResume": true,
+    "dirtyCleared": true
+  },
+  "fixture": "Actual ZIP writer, synthetic PCM, digest stub; no actual speech.",
+  "nativeBrowser": "BLOCKED",
+  "nativeProbe": "Container Chromium file:// navigation to previous supplied workshop returned net::ERR_BLOCKED_BY_ADMINISTRATOR. HF and jsDelivr DNS both unavailable. This is not a Windows acceptance result.",
+  "actualModel": "NOT_RUN",
+  "acousticAcceptance": "BLOCKED",
+  "limitations": [
+    "Only first lesson. Partial ZIP is an explicit recovery action, not a playable complete lesson. Old/removed text skipped. Existing active records never overwritten by resume.",
+    "Folder reselect overlays only dirty records; prior disk-loaded records do not silently override external changes. User confirmation on changed token with dirty records.",
+    "No native folder or model inference test. No new audio or public publication."
+  ]
+}

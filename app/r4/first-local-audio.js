@@ -4,12 +4,12 @@ const TOPIC='edu9-tee-1-1-1',RATE=24000,LIMIT=96*1024*1024;
 function fail(m){throw Error(m)}
 const table=Uint32Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0});
 function crc32(b){let c=0xffffffff;for(const x of b)c=(c>>>8)^table[(c^x)&255];return(c^0xffffffff)>>>0}
-function readZip(bytes,parts){
+function readZip(bytes,parts,partial=false){
  if(!(bytes instanceof Uint8Array)||bytes.length<22||bytes.length>LIMIT)fail('ZIP boyutu geçersiz.');
  const v=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength),u16=i=>v.getUint16(i,true),u32=i=>v.getUint32(i,true),end=bytes.length-22;
  if(u32(end)!==0x06054b50||u16(end+4)||u16(end+6)||u16(end+20))fail('Atölyenin özgün ZIP dosyası gerekli.');
  const count=u16(end+10),size=u32(end+12),start=u32(end+16);
- if(count!==parts.length+1||u16(end+8)!==count||start+size!==end)fail('Paket eksik veya bozuk. Önce tüm güncel paragrafları üret.');
+ if((partial?count<2||count>501:count!==parts.length+1)||u16(end+8)!==count||start+size!==end)fail('Paket eksik veya bozuk. Önce tüm güncel paragrafları üret.');
  const expected=new Set(['intake.json',...parts.map(p=>p.id+'.wav')]),files=new Map(),spans=[];
  const ascii=(a,b)=>String.fromCharCode(...bytes.subarray(a,b));
  for(let i=start,k=0;k<count;k++){
@@ -17,7 +17,7 @@ function readZip(bytes,parts){
   const crc=u32(i+16),n=u32(i+20),nn=u16(i+28),extra=u16(i+30),comment=u16(i+32),off=u32(i+42),next=i+46+nn+extra+comment;
   if(!nn||nn>100||next>end||n!==u32(i+24)||off+30>start)fail('ZIP sınırı geçersiz.');
   const name=ascii(i+46,i+46+nn);
-  if(!expected.has(name)||files.has(name)||u32(off)!==0x04034b50||u16(off+6)||u16(off+8)||u32(off+14)!==crc||u32(off+18)!==n||u32(off+22)!==n||u16(off+26)!==nn)fail('ZIP adı veya başlığı geçersiz.');
+  if(!(expected.has(name)||partial&&/^tee-1-1-1-[0-9]+-[0-9]+\.wav$/.test(name))||files.has(name)||u32(off)!==0x04034b50||u16(off+6)||u16(off+8)||u32(off+14)!==crc||u32(off+18)!==n||u32(off+22)!==n||u16(off+26)!==nn)fail('ZIP adı veya başlığı geçersiz.');
   const data=off+30+nn+u16(off+28);
   if(data+n>start||ascii(off+30,off+30+nn)!==name||!n)fail('ZIP dosya sınırı geçersiz.');
   if(name==='intake.json'?n>200000:n>120*RATE*2+4096)fail('ZIP girdi boyutu aşırı.');
@@ -62,7 +62,21 @@ async function prepare(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8'
  const audio=makeWav(chunks),single=profiles.size===1?[...profiles.values()][0]:null;
  return {audio,manifest:{schema:1,status:'LOCAL_PREVIEW',topicId:TOPIC,asset:{path:'audio/first-professor.wav',sha256:await digest(audio),bytes:audio.length,duration:frames/RATE,voiceId:single?'Enpe '+single.voice+' ('+single.speakerId+')':'Enpe · karma anlatıcılar ('+new Set([...profiles.values()].map(p=>p.voiceKey)).size+' ses)',...(single?{profile:single}:{})},cues}};
 }
+async function recover(bytes,parts,digest=hash,decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b)){
+ const f=readZip(bytes,parts,true);if(!f.has('intake.json'))fail('Paket manifesti yok.');const m=JSON.parse(decode(f.get('intake.json')));
+ if(![1,2].includes(m.schema)||m.status!=='UNVERIFIED_INTAKE'||m.topicId!==TOPIC||m.model!=='Enpeai/enpe-ai-tts'||m.sampleRate!==RATE||!Number.isInteger(m.expected)||m.expected<1||m.expected>500||!Number.isInteger(m.received)||m.received<1||m.received>m.expected||!Array.isArray(m.clips)||m.clips.length!==m.received||f.size!==m.received+1)fail('Yedek paket tanınmıyor.');
+ const legacy=m.schema===1?window.EDU_VOICE_PROFILES.fromIntake(m):null,byId=new Map(parts.map(p=>[p.id,p])),result=new Map(),seen=new Set();let stale=0;
+ for(const r of m.clips){
+  if(!r||typeof r.id!=='string'||!/^tee-1-1-1-[0-9]+-[0-9]+$/.test(r.id)||seen.has(r.id)||typeof r.text!=='string'||!r.text.trim()||r.text.length>12000)fail('Yedek paragraf kimliği geçersiz.');seen.add(r.id);
+  const b=f.get(r.id+'.wav');if(!b||r.bytes!==b.length||!(/^[a-f0-9]{64}$/).test(r.sha256)||await digest(b)!==r.sha256)fail('Yedek kayıt SHA-256 uyuşmuyor: '+r.id);
+  const profile=legacy||window.EDU_VOICE_PROFILES.fromIntake(r.profile||{}),w=wav(b),duration=w.frames/RATE,words=r.text.trim().split(/\s+/).length;
+  if(!Number.isFinite(r.duration)||Math.abs(r.duration-duration)>.005||duration<words/4.5||duration>Math.max(12,words/.7))fail('Yedek kayıt süresi uyuşmuyor: '+r.id);
+  const part=byId.get(r.id);if(!part||part.text!==r.text){stale++;continue}
+  result.set(r.id,{text:part.text,bytes:b.slice(),duration,sha256:r.sha256,profile,sentenceCount:Number.isSafeInteger(r.sentenceCount)?r.sentenceCount:null});
+ }
+ return {records:result,stale};
+}
 function openDb(){return new Promise((resolve,reject)=>{let req,settled=false;const end=(err,db)=>{if(settled){db?.close();return}settled=true;clearTimeout(timer);err?reject(err):resolve(db)};const timer=setTimeout(()=>end(Error('Yerel depolama zaman aşımı.')),3500);try{req=indexedDB.open('ElektrikEDU.firstAudio.v1',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('packs'))req.result.createObjectStore('packs')};req.onsuccess=()=>end(null,req.result);req.onerror=()=>end(req.error);req.onblocked=()=>end(Error('Yerel depolama engellendi.'))}catch(e){end(e)}})}
 async function dbOp(mode,op){const db=await openDb();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('packs',mode),req=op(tx.objectStore('packs'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error||req.error||Error('Yerel depolama hatası.'));tx.onabort=()=>reject(tx.error||Error('Yerel işlem kesildi.'));})}finally{db.close()}}
-window.EDU_LOCAL_AUDIO={prepare,readZip,wav,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC))};
+window.EDU_LOCAL_AUDIO={prepare,recover,readZip,wav,makeWav,crc32,load:()=>dbOp('readonly',s=>s.get(TOPIC)),save:blob=>dbOp('readwrite',s=>s.put(blob,TOPIC)),clear:()=>dbOp('readwrite',s=>s.delete(TOPIC))};
 })();
