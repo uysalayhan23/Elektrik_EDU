@@ -1,0 +1,24 @@
+{
+  "base": "de2bb43694feab87cf424d8b05e6e632ff530669",
+  "results": [
+    {
+      "module": "r7",
+      "checks": 41,
+      "source": "dc8112e5fa8b8d67e56dcaf156d9646b480e0cfa",
+      "content": "4041bfecaadb0cc426a0d1442c5c3caab3850d20"
+    },
+    {
+      "module": "r8",
+      "checks": 58,
+      "source": "8e153916ff4b081b131a3d96d57a3de9384ad3ec",
+      "content": "8c92704ae7b21cb4043fd268951ee290981e2cb8"
+    },
+    {
+      "module": "r9",
+      "checks": 20,
+      "source": "dff16f3d611f254c1bf7cc3fd48505e0503e20d7",
+      "content": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b"
+    }
+  ],
+  "scope": "Actual lesson definitions, extracted sequence/region/task feedback, JavaScript syntax. Native DOM/browser/GPU/audio NOT_RUN."
+}
