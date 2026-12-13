@@ -1,0 +1,18 @@
+{
+  "base": "6a8a270f2d2eea7f0728ac661954e3a9daf8310f",
+  "results": [
+    {
+      "module": "r5",
+      "checks": 21,
+      "source": "8c8c6c7aba65c772e5727816a6b73956980088a3",
+      "content": "7ebb1c1a22148ae04a9c338cafb5b559f87f9d40"
+    },
+    {
+      "module": "r6",
+      "checks": 13,
+      "source": "7d1f56097d3a9e8cac57e80009626123c2ced857",
+      "content": "ed8e726dc28ad911710a7d0cc3f15b06089bbd21"
+    }
+  ],
+  "scope": "Actual lesson data, extracted feedback helpers and syntax; answer restoration source wiring not yet browser-tested; medical/safety content unchanged. Native NOT_RUN."
+}
