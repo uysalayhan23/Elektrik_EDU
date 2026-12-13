@@ -330,3 +330,17 @@ Delta:
 - app/r20/runtime.js | c2554ac87c67bdc3155afb4a9a3c622b08a58fdc -> ee4e61ea2f39bb43d8825fb1cfa43a10016ef810
 - docs/edu-recovery/BATCH_35_DEPENDENT_MEASUREMENT_AND_MINILAB_EVIDENCE.json | NEW -> cac354734bf82334e5c5fa911d268196ae191342
 Kanıt: docs/edu-recovery/BATCH_35_DEPENDENT_MEASUREMENT_AND_MINILAB_EVIDENCE.json. R14/R20/R21/R22/R24 mevcut bağımlı modeller, gerçek ders örnekleri ve sayısal regresyon: 23.814 tolerans/kesim kombinasyonu, 156 geçerli ölçüm girişi; üç tel örneği ve yedi karşılaştırma, altı R24 malzeme/strok birleşimi. R20 mini deneylerin koşul/tahmini oturum içinde ayrı korunur; değerlendirme/doğru tahmin sayıları ayrılır. 1 RED/42 GREEN V8 model/işleyici kontrolü; gerçek Windows/file://, GPU, ses ve fiziksel ölçüm NOT_RUN. Model/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Geçmiş kapsam PARTIAL. Sonraki toplu tur yüksek etkili mevcut ders eksiklerine.
+
+
+## Teslim 36 — takometre penceresi ve sıcaklık uygulaması doğruluğu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 03c116f65d5f06cdf2c0cf4480ba1eba516dee2f, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: d96dfc82dff030bfbf39041a8aebd7e9bfd7b2ee
+Tree: c3f57d4a3515563f2ef149b11fcc485d664c6bbb
+Parent: f3b6e4b095f74b608f89dac2482e164b5c58e1a7
+Delta:
+- NEXT_TASK.md | 53947826de9947875ff1c13a1ffc0100e34619c0 -> 25ab983dfc333820d01309dfcb9c4deeb23369c2
+- app/r17/model.js | 96ea3dd7816cfc943a5413188889cb267f228771 -> 33fdf0c03e91f6f9bdb6210051633d5c9a81f9e9
+- app/r19/model.js | 572ab93be650ef087f1ad50bb02c2796a7a5923f -> 4fe6d362fcd4ba488c2730f63887edf893eb4601
+- app/r19/runtime.js | 83ca332c0f0aadd350e9b555f0762999233eb839 -> 240f13cf78c5426f024fee58b2234c936571a551
+- docs/edu-recovery/BATCH_36_DIAGNOSTIC_WINDOW_AND_CLOSURE_EVIDENCE.json | NEW -> 33f6c6b1063b7462c49c0d669775051240e3ed99
+Kanıt: docs/edu-recovery/BATCH_36_DIAGNOSTIC_WINDOW_AND_CLOSURE_EVIDENCE.json. R17 erken ölçüm penceresi tamamlanması engellendi; makine hassasiyetindeki sınır yuvarlaması dışında tam süre şartı. Beş gerçek ders senaryosu; 1200,1200,2400,1080 RPM ve optik sinyal yok; yanlış ayar/kayma tanı örnekleridir. R19 duruş ve doğrulanmış izolasyon ayrılır; tek tetik mükerrer kaydedilmez, yeni eşit değerli ölçüm kabul. R18 ses ve R19 sıcaklık matematiksel regresyonu. 3 RED/35 GREEN V8 model/işleyici kontrolleri; gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. İlk ders, 245 vaka, 45 değerlendirme şablonu ve CGI korunur. Geçmiş kapsam PARTIAL; diğer yüksek etkili model ve pedagojik eksikler.
