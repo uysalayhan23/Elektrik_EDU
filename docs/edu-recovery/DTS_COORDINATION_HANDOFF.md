@@ -129,3 +129,15 @@ Delta:
 - app/guided-audio/adapter.js | 4f292527017ca56a65ad32038b8b2cd13d33628a -> 667eade7a7b7c8fb16e5d8350bfccc8f7b62072b
 - docs/edu-recovery/GUIDED_AUDIO_CONTROL_SYNC_23_EVIDENCE.json | NEW -> d0f020d70e3e30f53bda210bd6924fbdd5ddc1df
 Kanıt: docs/edu-recovery/GUIDED_AUDIO_CONTROL_SYNC_23_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Eski ders iptali sonrası ses düğmeleri eşzamanlanır; ZIP içe aktarım ve kapanan sayfa korumaları. İlk ders ve ses varlıkları değiştirilmedi. 1 RED/10 GREEN V8 mock DOM/player ve kaynak kontrolleri; gerçek ses/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 24 — saklanan ses kaynağını yeniden seçme
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 3ac775f157a0f62ffa8fd72ce8001becc06860d0, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: c24f349c84372d63d3ea6b20b33807b586aa3766
+Tree: c0baabe154d55ae921d3081d14095b024e5dd5dd
+Parent: 8a92066359e0a5d55f31f3281e2229fd92d24b0d
+Delta:
+- NEXT_TASK.md | c620e5058fc97fbb37d13f49e00ab9548006b41c -> 24718bf2f4d3e7c5c1e41d4b5c4cd4061615ee09
+- app/guided-audio/adapter.js | 667eade7a7b7c8fb16e5d8350bfccc8f7b62072b -> fa93cdcaf953033b8839466b4966b43dc2f7cff4
+- docs/edu-recovery/GUIDED_AUDIO_SOURCE_SELECTION_24_EVIDENCE.json | NEW -> efd6e83a81c8faac8f3ebf32d64bca0c247ce568
+Kanıt: docs/edu-recovery/GUIDED_AUDIO_SOURCE_SELECTION_24_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Merkezi klasör varsayılanı korunur; daha önce kaydedilmiş ZIP ses kaydı açık kullanıcı seçimiyle yüklenir, merkezi sese dönüş ve eşzamanlı yükleme koruması. İki kaynak da saklanır; ilk ders ve ses varlıkları değiştirilmedi. 1 RED/12 GREEN V8 mock DOM/depolama/Blob/URL ve kaynak kontrolü; gerçek ses/IndexedDB/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
