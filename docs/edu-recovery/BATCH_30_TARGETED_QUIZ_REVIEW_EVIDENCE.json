@@ -1,0 +1,95 @@
+{
+  "baseHead": "5dfff7709bcdc032c55c3a9c9382c810294c08a9",
+  "baseTree": "b881390ac136f26f5e24dab34d4d291618464062",
+  "scope": "Batch pedagogical improvements in existing group runtime templates; no new topics, model or narration changes.",
+  "groups": [
+    {
+      "dir": "batch",
+      "old": "76b7a2150f928926cad4fd578dd6dfcad881f1f4",
+      "checks": 8
+    },
+    {
+      "dir": "bell",
+      "old": "8fe539a7e0c4262145e07b7be82b04e043fcb0c9",
+      "checks": 8
+    },
+    {
+      "dir": "book-end",
+      "old": "cb4d5b34101cc81b858dc76af1b7b0656ce33404",
+      "checks": 8
+    },
+    {
+      "dir": "capacitors",
+      "old": "cece5cfdc86f6e115cc604fd69ff24635f95915a",
+      "checks": 8
+    },
+    {
+      "dir": "coil-diode",
+      "old": "5e9d3460e1901ec4de5484eb9b448877efc0e5b4",
+      "checks": 8
+    },
+    {
+      "dir": "draw9",
+      "old": "2f3f067bcee14f706bd108934fea3c7994465d3f",
+      "checks": 8
+    },
+    {
+      "dir": "earth10",
+      "old": "31e258de45502e5411e14cdce75821fc4352c317",
+      "checks": 8
+    },
+    {
+      "dir": "install-apps",
+      "old": "a3a6badfe00a77afe77eb32c548990f35833834a",
+      "checks": 8
+    },
+    {
+      "dir": "installation",
+      "old": "0b48494954d5b54f540b7c086e8f2ea679886afb",
+      "checks": 8
+    },
+    {
+      "dir": "light-lab",
+      "old": "763a551d64c11f95875070eaba58b6bb1b11b0a5",
+      "checks": 8
+    },
+    {
+      "dir": "lighting",
+      "old": "16c9a5eb2401c0b65a7c762ae03e8d8d7ba3498b",
+      "checks": 8
+    },
+    {
+      "dir": "measurement",
+      "old": "a6ee0235f5454eefbf40a54e5aee7a82f89ed414",
+      "checks": 8
+    },
+    {
+      "dir": "meters",
+      "old": "344ba6390983797ed3f3da9a8e644ee0ad8ee00f",
+      "checks": 8
+    },
+    {
+      "dir": "paper9",
+      "old": "d540140e3e7c02b8f7cfe6e1c208c26cd0a63380",
+      "checks": 8
+    },
+    {
+      "dir": "pcb",
+      "old": "b3e0028ee7d2304504ebf023ac245b126fa7ce8d",
+      "checks": 8
+    }
+  ],
+  "checksPerGroup": [
+    "restore progress counts",
+    "review only wrong and unanswered",
+    "corrected explanation retained",
+    "explicit refilter",
+    "completion message",
+    "all restored",
+    "review does not mutate records",
+    "whole file syntax"
+  ],
+  "native": "NOT_RUN",
+  "coverage": "Mock DOM and synthetic three-question fixture against exact changed quiz blocks, not whole browser runtime.",
+  "historicalCoverage": "PARTIAL"
+}
