@@ -34,8 +34,9 @@
       ],
       "old": "d8dfd9eaa6efbc43c8997a458bbe5ed75cbdb239",
       "model": "0931a5576fc951bc910e1b306d40ca8484c161d1",
-      "checks": 22
+      "checks": 23
     }
   ],
-  "scope": "Actual numerical model inputs and derived explanation functions; source wiring and syntax. Existing equations, geometry, lesson questions and narration preserved. Native NOT_RUN."
+  "scope": "Actual numerical model inputs and derived explanation functions; source wiring and syntax. Existing equations, geometry, lesson questions and narration preserved. Native NOT_RUN.",
+  "extraCheck": "OL overrides previous HOLD exactly as existing display precedence"
 }

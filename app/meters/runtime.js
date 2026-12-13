@@ -55,8 +55,8 @@
 const v=fmtValue;
 if(!ready)return 'Önce sanal hazırlık koşullarını tamamla; bu durumda ölçüm yorumu geçerli değildir.';
 if(r.invalid)return 'Ölçüm geçersiz: seçilen işlev, giriş kanalı veya bağlantı koşulu uyuşmuyor. Enerjili R/L/C ölçümü kabul edilmez.';
-if(heldValue!==null)return 'HOLD: önceki gösterge dondurulmuştur. Şu anki devre hesabı ile eski ölçüm aynı kabul edilmez; yeni okuma için HOLD bırakılır.';
 if(r.over)return 'OL: seçilen aralık aşıldı veya ideal direnç yolu açık. OL sonlu bir ölçüm değeri değildir.';
+if(heldValue!==null)return 'HOLD: önceki gösterge dondurulmuştur. Şu anki devre hesabı ile eski ölçüm aynı kabul edilmez; yeni okuma için HOLD bırakılır.';
 if(r.value===null)return 'Seçilen ölçüm noktası modelde etkin değil; bu nedenle sayısal sonuç yok.';
 if(s.mode==='L')return 'X_L = 2πfL = 2π × '+s.freq+' × '+(r.value)+' = '+v(r.reactance,'R')+'. LCR göstergesi '+v(r.value,'L')+'; ideal endüktans modelidir.';
 if(s.mode==='C')return 'X_C = −1/(2πfC); f = '+s.freq+' Hz, C = '+v(r.value,'C')+', X_C = '+v(r.reactance,'R')+'. Negatif işaret kapasitif reaktansı gösterir.';
