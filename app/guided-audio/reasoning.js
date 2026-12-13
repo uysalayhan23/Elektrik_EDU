@@ -286,20 +286,20 @@ function validate(c){return Array.isArray(c)&&c.length===10&&[0,1,2,5,6,9].every
 function mount(root,cases){
  if(!root||!cases?.length||!cases.every(validate))return false;
  const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};
- const states=cases.map(()=>({stage:0,answered:false}));let index=0,stored=false;
+ const states=cases.map(()=>({stage:0,answered:false}));let index=0,stored=false,observed=null,readable=false,conflict=false;
  // Scope the record to this lesson and panel; reject progress if case text or order changed.
  const key='Elektrik_EDU:reasoning:v1:'+JSON.stringify([root.id||'',root.dataset?.lesson||'',typeof location==='undefined'?'':location.search]);
  const signature=JSON.stringify(cases);
- try{const raw=localStorage.getItem(key),saved=raw?JSON.parse(raw):null;
+ try{observed=localStorage.getItem(key);readable=true;const saved=observed?JSON.parse(observed):null;
   if(saved?.version===1&&saved.signature===signature&&Array.isArray(saved.states)&&saved.states.length===states.length&&saved.states.every(s=>s&&(s.stage===0||s.stage===1)&&typeof s.answered==='boolean')&&Number.isInteger(saved.index)&&saved.index>=0&&saved.index<states.length){
    saved.states.forEach((s,i)=>{states[i]={stage:s.stage,answered:s.answered}});index=saved.index;stored=true;
   }
  }catch{}
- function persist(){try{localStorage.setItem(key,JSON.stringify({version:1,signature,states,index}));stored=true}catch{stored=false}}
+ function persist(){stored=false;if(conflict||!readable)return;try{if(localStorage.getItem(key)!==observed){conflict=true;return}const next=JSON.stringify({version:1,signature,states,index});if(next!==observed)localStorage.setItem(key,next);observed=next;stored=true}catch{readable=false}}
  const nav=el('div'),status=el('p'),title=el('h3'),observation=el('p'),question=el('p'),choices=el('div'),feedback=el('p'),evidence=el('p'),next=el('button'),retry=el('button');
  nav.className='edu-reason-nav';choices.className='edu-reason-choices';status.setAttribute('aria-live','polite');feedback.setAttribute('aria-live','polite');evidence.className='edu-reason-evidence';next.type=retry.type='button';retry.textContent='Bu vakayı yeniden düşün';
  const links=cases.map((c,i)=>{const b=el('button');b.type='button';b.onclick=()=>select(i,true);nav.append(b);return b});
- function progress(){status.textContent=states.filter(s=>s.stage===1&&s.answered).length+' / '+cases.length+' vaka tamamlandı · '+(stored?'yerel kayıt':'bu oturum');links.forEach((b,i)=>{const s=states[i];b.textContent=String(i+1)+' · '+cases[i][0]+(s.stage===1&&s.answered?' · Tamamlandı':s.stage===1||s.answered?' · Başlandı':'');b.setAttribute('aria-pressed',String(i===index))})}
+ function progress(){status.textContent=states.filter(s=>s.stage===1&&s.answered).length+' / '+cases.length+' vaka tamamlandı · '+(conflict?'Başka oturumdaki kayıt korundu; bu oturum kaydedilmiyor.':stored?'yerel kayıt':'bu oturum');links.forEach((b,i)=>{const s=states[i];b.textContent=String(i+1)+' · '+cases[i][0]+(s.stage===1&&s.answered?' · Tamamlandı':s.stage===1||s.answered?' · Başlandı':'');b.setAttribute('aria-pressed',String(i===index))})}
  function select(i,remember=false){index=i;title.textContent=cases[i][0];observation.textContent=cases[i][1];if(remember)persist();render()}
  function render(){
   const c=cases[index],s=states[index],stage=s.stage;
