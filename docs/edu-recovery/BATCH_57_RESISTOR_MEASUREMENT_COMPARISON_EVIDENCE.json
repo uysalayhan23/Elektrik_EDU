@@ -1,0 +1,17 @@
+{
+  "base": "b354f828f8651bcffd6a406c0390808affb130a0",
+  "results": [
+    {
+      "checks": 10,
+      "source": "9e9c46474a0a3b0f5292c6397e51ae9472d34016",
+      "model": "b9ef4fadffd1033b48604636c60246db9d977597"
+    },
+    {
+      "checks": 10,
+      "source": "32cc0ccbe80ee8a20f9fff5581ffa3b9efcfd86c",
+      "model": "6b72ab92fc120027960ba36480a58156e9afa5dc"
+    }
+  ],
+  "batchModel": "57f559ea3738400d1f2c6ff354641787b1343bc0",
+  "scope": "Actual models and extracted comparison/table functions; mock DOM, JS syntax. Preset A/B comparison retained; new feature compares saved observations. Native NOT_RUN."
+}
