@@ -384,3 +384,20 @@ Delta:
 - app/measurement/runtime.js | 0ed6c6c6ed458ad702da419b103fff0909b22a10 -> 32cc0ccbe80ee8a20f9fff5581ffa3b9efcfd86c
 - docs/edu-recovery/BATCH_39_MEASUREMENT_EXPLANATION_EVIDENCE.json | NEW -> cfcea80fdc21ab6c6704ec8603ed2964961b0bb3
 Kanıt: docs/edu-recovery/BATCH_39_MEASUREMENT_EXPLANATION_EVIDENCE.json. Sekiz mevcut elektriksel ölçme dersinde gerçek model çıktılarından anlık hesap/yorum, Türkçe virgül veya nokta ile sayı girişi, açıkça etiketlenmiş aktif güç ve tüketim farkı aktarımı. 6912 sayısal kombinasyon, 1 RED/28 GREEN V8 hedefli kontrol. Önceki formüller, soru, anlatım/ses ve CGI kaynakları değişmedi. Gerçek Windows/file://, GPU, ses, fiziksel cihaz NOT_RUN. Geçmiş kapsam PARTIAL; sonraki toplu tur mevcut derslerin yüksek etkili mühendislik/pedagoji eksiklerine.
+
+
+## Teslim 40 — 31 mevcut derste hesap açıklamaları
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 07c3c59c31440397270ed0f202356bea8746ba2a, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: da52659dff213b376ee5da9ee71090d0f8d7cfcc
+Tree: b0bf87c4df4f32553a8e426e0e9d6189cdc0c8ae
+Parent: 53bbf503415353a14cb97bb74abc32aaf6cd909f
+Başlangıç HEAD: 101d8047f278d68c6e83ae271a39a0332a1cbd5d
+Delta:
+- NEXT_TASK.md | 1b0b41255afe76e8f30adc5fb9916b6098421fcf -> 0ea42bb23d6d1816054e5af1b22b0578e6c99936
+- app/capacitors/runtime.js | a543f70b7047fc17926889cdc9745229f3f75be9 -> 65e6e6cb338c3dafee5fc43773f01c283bc67e42
+- app/coil-diode/runtime.js | 089fa4bd925d68f1ad54524b837c9d6717c34363 -> 045ebb4581dcff8981aec75ff446609d6bec5ebf
+- app/meters/runtime.js | d8dfd9eaa6efbc43c8997a458bbe5ed75cbdb239 -> 6e8e93886871803a34482688e1c6f53023873f6f
+- app/resistors/runtime.js | 6c576332ebcea103d3e7ddce38fa8ebb63ab2f8a -> 9e9c46474a0a3b0f5292c6397e51ae9472d34016
+- docs/edu-recovery/BATCH_40_COIL_METER_CALCULATION_EVIDENCE.json | NEW -> cab75f94c7a40e09c7d184b1ab100141460566ed
+- docs/edu-recovery/BATCH_40_COMPONENT_CALCULATION_EVIDENCE.json | NEW -> a69c9e60f31c12502c4b13bc1d01eeecf296992e
+Kanıt: docs/edu-recovery/BATCH_40_COMPONENT_CALCULATION_EVIDENCE.json ve BATCH_40_COIL_METER_CALCULATION_EVIDENCE.json. 8 direnç, 5 kondansatör, 10 bobin/diyot, 8 ölçü aleti dersi: anlık model değerlerinden formül ve işlem basamakları; açık devre, ölçüm koşulu, OL ve HOLD ayrımı. 78 hedefli açıklama/model/sözdizimi kontrolü, gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Üç kondansatör grubu çizim/değerlendirme dersi kapsam dışı. Formüller, soru, ses, CGI, ilk ders ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL. Sonraki toplu tur yüksek etkili mevcut ders eksikleri.
