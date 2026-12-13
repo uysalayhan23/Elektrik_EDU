@@ -117,3 +117,15 @@ Delta:
 - app/guided-audio/measure-compare.js | 02a1f642f4aedda36187f0f7426905e9e9369b72 -> 0b3cd058fc35d6c8e480b4d4f568fc55bf8fe9b1
 - docs/edu-recovery/EXISTING_COMPARE_PERSISTENCE_22_EVIDENCE.json | NEW -> 64fdbce0c6126f101fe9627de6ed2f1fe6c45867
 Kanıt: docs/edu-recovery/EXISTING_COMPARE_PERSISTENCE_22_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/measure-compare.js. Ders kapsamlı Elektrik_EDU:compare:v1 yerel kayıt; güncel hesapla geri bildirim, depolama engelinde oturum içi devam. Kamera/otomatik oynatma, DTS ortak depolama, modeller, CGI, ses ve ilk ders değişmedi. 1 RED/15 GREEN V8 mock DOM/depolama/R11 stub; Windows/file://, native/GPU NOT_RUN; çoklu sekme senkronizasyonu yok. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 23 — sesli anlatım düğmeleri
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 77c61487b8432899e9cf4f4c589b94cf63900151, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: a884660ea2272a58598b4622575cd5fe09e445ef
+Tree: b44835464d8a746c4f46c27812099d3bd7de0205
+Parent: 21e0416e7f0a5f9f0e83ff74718cdec81bfecf44
+Delta:
+- NEXT_TASK.md | e345955ad6c3bec177d7e5d20363470daacf08e9 -> c620e5058fc97fbb37d13f49e00ab9548006b41c
+- app/guided-audio/adapter.js | 4f292527017ca56a65ad32038b8b2cd13d33628a -> 667eade7a7b7c8fb16e5d8350bfccc8f7b62072b
+- docs/edu-recovery/GUIDED_AUDIO_CONTROL_SYNC_23_EVIDENCE.json | NEW -> d0f020d70e3e30f53bda210bd6924fbdd5ddc1df
+Kanıt: docs/edu-recovery/GUIDED_AUDIO_CONTROL_SYNC_23_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Eski ders iptali sonrası ses düğmeleri eşzamanlanır; ZIP içe aktarım ve kapanan sayfa korumaları. İlk ders ve ses varlıkları değiştirilmedi. 1 RED/10 GREEN V8 mock DOM/player ve kaynak kontrolleri; gerçek ses/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
