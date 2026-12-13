@@ -19,6 +19,8 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  }
  function step(s,min){if(s.key!=='energy'||![1,10].includes(min)||!s.enabled||gate(s))return s;return {...s,minutes:s.minutes+min,energy:s.energy+calc(s).P*min/60000}}
  const groups=[['V','mV','kV'],['A','mA','µA','kA'],['Hz','kHz','MHz','GHz'],['W','mW','kW','MW'],['Wh','kWh','MWh','GWh']],factors={V:1,mV:.001,kV:1000,A:1,mA:.001,'µA':.000001,kA:1000,Hz:1,kHz:1e3,MHz:1e6,GHz:1e9,W:1,mW:.001,kW:1e3,MW:1e6,Wh:1,kWh:1e3,MWh:1e6,GWh:1e9};
+ // Decimal point or Turkish decimal comma, optional scientific notation; no grouping or hexadecimal.
+ function parseDecimal(raw){const s=String(raw).trim();if(!/^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)(?:[eE][+-]?\d+)?$/.test(s))return null;const v=Number(s.replace(',','.'));return Number.isFinite(v)?v:null}
  function convert(v,a,b){if(!Number.isFinite(v)||!groups.some(g=>g.includes(a)&&g.includes(b)))return null;const n=v*factors[a]/factors[b];return Number.isFinite(n)?n:null}
  function diagram(s){const n={P:[-3,-1.65],N:[-3,1.65],A:[-1.3,-1.65],T:[0,-1.65],R:[0,1.65],B:[2.65,-1.65],C:[2.65,1.65],D:[1.2,-1.65],E:[1.2,1.65],D1:[1.2,-.7],B1:[2.65,-.7]},e=[];
  const add=(type,a,b,label='',closed=true)=>e.push({type,a:n[a],b:n[b],label,closed});const dual=['amp','units'].includes(s.key),two=['watt','cos','energy'].includes(s.key);
@@ -48,5 +50,5 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  return out}
  function snapshot(s){return Object.fromEntries(['key','voltage','resistance','source','frequency','xRatio','main','load1','load2','clamp','sensor','energy','minutes'].map(k=>[k,s[k]]))}
  function validSnapshot(x,key){if(!x||x.key!==key||!keys.includes(key)||![6,12,18].includes(x.voltage)||![12,24,48].includes(x.resistance)||!['AC','DC'].includes(x.source)||![20,50,60,100,400].includes(x.frequency)||![-.75,0,.75].includes(x.xRatio)||!['single','both'].includes(x.clamp)||!['hall','ct'].includes(x.sensor)||!['main','load1','load2'].every(k=>typeof x[k]==='boolean')||!Number.isFinite(x.energy)||x.energy<0||x.energy>10000||!Number.isInteger(x.minutes)||x.minutes<0||x.minutes>10000000)throw Error('Geçersiz deney kaydı');return snapshot(x)}
- return {initial,gate,calc,step,convert,groups,diagram,geometry,snapshot,validSnapshot};
+ return {initial,gate,calc,step,convert,parseDecimal,groups,diagram,geometry,snapshot,validSnapshot};
 })(window.EDU_CGI,window.EDU_BATCH_MODEL);
