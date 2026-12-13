@@ -448,3 +448,17 @@ Delta:
 - docs/edu-recovery/BATCH_43_MECHANICS_EXPLANATIONS_EVIDENCE.json | NEW -> 32e4838fb98ebff6c5196f829ca67f791e380a87
 - docs/edu-recovery/BATCH_43_WORKSHOP_DRAWING_EXPLANATIONS_EVIDENCE.json | NEW -> 634924ef54be52cc20ea6e17cb71ea4eee9df3a3
 Kanıt: docs/edu-recovery/BATCH_43_WORKSHOP_DRAWING_EXPLANATIONS_EVIDENCE.json ve BATCH_43_MECHANICS_EXPLANATIONS_EVIDENCE.json. 8 regüle/lehim, 8 PCB, 10 çizim aracı, 4 mekanik mevcut dersinde anlık hesap ve süreç açıklaması. 72 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut formüller, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer grup şablonları ve kazanım envanteri.
+
+
+## Teslim 44 — üretilmiş ses önceliği, Tolga geri dönüşü
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. DTS HEAD 8a7e69b2ae73388da7cb351283e614558ebcb9d6, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 4db19064f8f0c57fafcc47889efabcbece12716c
+Tree: d6d234776ffe3b616ccde1b8b180ca8db2bf42df
+Parent: 93d9ad0aac435ca0fb2c590263f252486a7a0b6d
+Delta:
+- NEXT_TASK.md | 7999d1bc86a7cb494da2774b6ae790d8db9f0bc1 -> 6f97700635a79eec9c6449acc7ad020e1e5ff32f
+- app/guided-audio/adapter.js | 1ee4e53553b5fa810d9289a34da58e53c5848d84 -> fbe3dab779c3bf4b8813b9df31a1bad55485e849
+- app/r4/first-voice.js | 9430b2b8eb613a8d4464c83fecc88ee0d8da2d23 -> e4ca9e561f1be1401274166ddc9621d8b620c7db
+- app/r4/runtime.js | 7dd11fa9096b01aae3185de407e6dcb3d31b2fd7 -> 319eb130833e7b79ec63428b495e5904736758c4
+- docs/edu-recovery/BATCH_44_RECORDED_FIRST_TOLGA_FALLBACK_EVIDENCE.json | NEW -> 152dd0c7e36ceb91bb3b7217468bdad4995cdbb8
+Kullanıcı talebi: üretilmiş kayıt öncelikli, kayıt yoksa yalnız yerel Türkçe Tolga. Ortak guided adapter ve r4 yolunda politika uygulanır. Kayıt araması sürerken erken fallback yok; bilinen geçerli manifestli fakat okunamayan medya hata bildirir, başka sese sessizce geçilmez. Eski WAV/ZIP ve kayıt doğrulaması, konum ve atölye korunur. Görev/soru için açık izin sürer. 1 RED/13 GREEN kaynak ve seçim kontrolleri, sözdizimi. Gerçek Windows/Edge, Tolga erişimi ve sesli dinleme NOT_RUN; kişisel kayıtlar depoda yok ve değişmedi. Kanıt docs/edu-recovery/BATCH_44_RECORDED_FIRST_TOLGA_FALLBACK_EVIDENCE.json. Geçmiş kapsam PARTIAL. Sonraki tur gerçek etkileşim regresyonu, kalan gruplar ve kazanım envanteri.
