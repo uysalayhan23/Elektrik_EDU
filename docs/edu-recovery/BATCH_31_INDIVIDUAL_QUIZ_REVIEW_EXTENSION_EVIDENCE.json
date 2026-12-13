@@ -1,0 +1,55 @@
+{
+  "baseHead": "6f59af52883d8b707636d74ae33a3c93101420ef",
+  "parent": "888256eff5f7c473286fa3dbeaf9938c4866e905",
+  "groups": [
+    {
+      "dir": "r18",
+      "old": "1e83986089f90c3aaaedb23854d00db525a62d5d",
+      "checks": 9
+    },
+    {
+      "dir": "r19",
+      "old": "48343c84c0abac06e8216c288b6485e6d4635068",
+      "checks": 9
+    },
+    {
+      "dir": "r21",
+      "old": "0d9df2a8ac3105f0ce2fccba0d8212558c6bf1a6",
+      "checks": 9
+    },
+    {
+      "dir": "r22",
+      "old": "b9cf046ffb5e75f763bb4457561e6d923d82fcaf",
+      "checks": 9
+    },
+    {
+      "dir": "r23",
+      "old": "89b2624d9d6b9bca47a0df4c2eb1edf673e8cb2e",
+      "checks": 9
+    },
+    {
+      "dir": "r24",
+      "old": "21f749712e832b49ea3d5f806ef73386510667bd",
+      "checks": 9
+    },
+    {
+      "dir": "r25",
+      "old": "f89824ae2a79a432413016ce3b07841930c2680a",
+      "checks": 9
+    },
+    {
+      "dir": "r26",
+      "old": "143a6de48d8290b45626b27383542f615434f6b6",
+      "checks": 9
+    },
+    {
+      "dir": "r27",
+      "old": "4101ebca27528a4aee11ae4f5882346cf650f76f",
+      "checks": 9
+    }
+  ],
+  "checks": 81,
+  "scope": "Exact individual quiz blocks, mock DOM and synthetic fixtures; whole-file syntax; model, question content and existing evaluation unchanged. No new persistence.",
+  "native": "NOT_RUN",
+  "historicalCoverage": "PARTIAL"
+}
