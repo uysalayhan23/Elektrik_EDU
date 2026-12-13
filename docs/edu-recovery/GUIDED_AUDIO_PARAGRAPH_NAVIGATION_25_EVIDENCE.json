@@ -1,0 +1,27 @@
+{
+  "baseHead": "65dce9d1ebefdb1c1418153a4295ed5be4eb1d1a",
+  "baseTree": "bbca918c894892981d32bcc0c3e2b6dab3313dee",
+  "oldAdapter": "fa93cdcaf953033b8839466b4966b43dc2f7cff4",
+  "defect": "Text navigation stops at section boundaries; programmatic section selection writes an intermediate checkpoint before the intended paragraph.",
+  "repair": "Use the existing flattened paragraph sequence for previous/next across sections, label boundary navigation explicitly, guard absolute ends, suppress intermediate afterCue writes during internal selection. Keep explicit external section changes and continuous audio behavior.",
+  "checks": [
+    "RED last paragraph of first section cannot advance",
+    "absolute start previous disabled",
+    "same section paragraph",
+    "boundary button label",
+    "cross section",
+    "single final checkpoint on cross section",
+    "absolute last next disabled",
+    "out of range callback no change",
+    "reverse crossing reaches preceding last paragraph",
+    "stored checkpoint survives mount",
+    "resume writes only selected paragraph",
+    "continuous audio transition does not stop player",
+    "audio transition stores only final paragraph",
+    "text navigation without recording",
+    "external section selection still resets paragraph",
+    "syntax"
+  ],
+  "scope": "V8 mock DOM, storage and recorded player with three sections. Real Windows/file://, native audio and GPU NOT_RUN. No narration text, registry, voice asset, approved first lesson or model changes.",
+  "historicalCoverage": "PARTIAL"
+}
