@@ -1,0 +1,27 @@
+{
+  "baseHead": "2af0553ab9b9bf228b5ab4e319414d6059730c2b",
+  "baseTree": "2d929839075b6b166cd61ec146a1ddabf9f5e7af",
+  "oldReasoning": "82cd74c6f7eccc2ee2e344ab0cec2f2133959068",
+  "defect": "Case state disappeared when the page was reopened.",
+  "repair": "Versioned lesson/panel/query-scoped localStorage record with exact case-content signature, validated state and selected index; graceful session-only fallback; no writes on initial mount.",
+  "checks": [
+    "RED reload loses stage",
+    "reload restores second stage",
+    "reload restores selected case",
+    "completed count restored",
+    "completed answer restored",
+    "retry persists",
+    "answered first stage restored",
+    "changed content rejects old record",
+    "distinct lesson isolated",
+    "distinct query isolated",
+    "distinct panel isolated",
+    "blocked storage keeps session",
+    "corrupt JSON ignored",
+    "invalid stage ignored",
+    "case content exact",
+    "syntax"
+  ],
+  "scope": "V8 mock DOM and storage, no native browser or file:// persistence acceptance. Whole set reset on content changes; simultaneous tabs not synchronized. No first lesson, audio, geometry or case content changes.",
+  "historicalCoverage": "PARTIAL"
+}

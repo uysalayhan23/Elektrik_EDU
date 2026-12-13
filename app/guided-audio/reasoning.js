@@ -286,25 +286,34 @@ function validate(c){return Array.isArray(c)&&c.length===10&&[0,1,2,5,6,9].every
 function mount(root,cases){
  if(!root||!cases?.length||!cases.every(validate))return false;
  const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};
- const states=cases.map(()=>({stage:0,answered:false}));let index=0;
+ const states=cases.map(()=>({stage:0,answered:false}));let index=0,stored=false;
+ // Scope the record to this lesson and panel; reject progress if case text or order changed.
+ const key='Elektrik_EDU:reasoning:v1:'+JSON.stringify([root.id||'',root.dataset?.lesson||'',typeof location==='undefined'?'':location.search]);
+ const signature=JSON.stringify(cases);
+ try{const raw=localStorage.getItem(key),saved=raw?JSON.parse(raw):null;
+  if(saved?.version===1&&saved.signature===signature&&Array.isArray(saved.states)&&saved.states.length===states.length&&saved.states.every(s=>s&&(s.stage===0||s.stage===1)&&typeof s.answered==='boolean')&&Number.isInteger(saved.index)&&saved.index>=0&&saved.index<states.length){
+   saved.states.forEach((s,i)=>{states[i]={stage:s.stage,answered:s.answered}});index=saved.index;stored=true;
+  }
+ }catch{}
+ function persist(){try{localStorage.setItem(key,JSON.stringify({version:1,signature,states,index}));stored=true}catch{stored=false}}
  const nav=el('div'),status=el('p'),title=el('h3'),observation=el('p'),question=el('p'),choices=el('div'),feedback=el('p'),evidence=el('p'),next=el('button'),retry=el('button');
  nav.className='edu-reason-nav';choices.className='edu-reason-choices';status.setAttribute('aria-live','polite');feedback.setAttribute('aria-live','polite');evidence.className='edu-reason-evidence';next.type=retry.type='button';retry.textContent='Bu vakayı yeniden düşün';
- const links=cases.map((c,i)=>{const b=el('button');b.type='button';b.onclick=()=>select(i);nav.append(b);return b});
- function progress(){status.textContent=states.filter(s=>s.stage===1&&s.answered).length+' / '+cases.length+' vaka tamamlandı · bu oturum';links.forEach((b,i)=>{const s=states[i];b.textContent=String(i+1)+' · '+cases[i][0]+(s.stage===1&&s.answered?' · Tamamlandı':s.stage===1||s.answered?' · Başlandı':'');b.setAttribute('aria-pressed',String(i===index))})}
- function select(i){index=i;title.textContent=cases[i][0];observation.textContent=cases[i][1];render()}
+ const links=cases.map((c,i)=>{const b=el('button');b.type='button';b.onclick=()=>select(i,true);nav.append(b);return b});
+ function progress(){status.textContent=states.filter(s=>s.stage===1&&s.answered).length+' / '+cases.length+' vaka tamamlandı · '+(stored?'yerel kayıt':'bu oturum');links.forEach((b,i)=>{const s=states[i];b.textContent=String(i+1)+' · '+cases[i][0]+(s.stage===1&&s.answered?' · Tamamlandı':s.stage===1||s.answered?' · Başlandı':'');b.setAttribute('aria-pressed',String(i===index))})}
+ function select(i,remember=false){index=i;title.textContent=cases[i][0];observation.textContent=cases[i][1];if(remember)persist();render()}
  function render(){
   const c=cases[index],s=states[index],stage=s.stage;
   question.textContent=(stage===0?'1 · Gözlem: ':'2 · Sonuç: ')+c[stage===0?2:6];choices.replaceChildren();next.hidden=true;retry.hidden=true;
   evidence.textContent=stage===1||s.answered?'Gözlemden çıkan bilgi: '+c[5]:'';
   feedback.textContent=s.answered?'Evet. '+c[stage===0?5:9]:'';
   const options=c[stage===0?3:7],correct=c[stage===0?4:8];
-  options.forEach((opt,i)=>{const b=el('button',opt);b.type='button';b.disabled=s.answered;b.onclick=()=>{if(states[index]!==s||s.stage!==stage||s.answered)return;if(i!==correct){feedback.textContent='Bir kez daha düşün. Gözlem ile sonucu birbirinden ayırmayı dene.';return}s.answered=true;render()};choices.append(b)});
+  options.forEach((opt,i)=>{const b=el('button',opt);b.type='button';b.disabled=s.answered;b.onclick=()=>{if(states[index]!==s||s.stage!==stage||s.answered)return;if(i!==correct){feedback.textContent='Bir kez daha düşün. Gözlem ile sonucu birbirinden ayırmayı dene.';return}s.answered=true;persist();render()};choices.append(b)});
   if(s.answered){next.textContent=stage===0?'Sonucu değerlendirelim':index===cases.length-1?'İlk vakaya dön':'Sonraki vaka';next.hidden=false;retry.hidden=stage!==1}
   progress();
  }
- next.onclick=()=>{const s=states[index];if(!s.answered)return;if(s.stage===0){s.stage=1;s.answered=false;render()}else select((index+1)%cases.length)};
- retry.onclick=()=>{const s=states[index];if(s.stage!==1||!s.answered)return;states[index]={stage:0,answered:false};render()};
- root.append(nav,status,title,observation,question,choices,evidence,feedback,next,retry);select(0);return true;
+ next.onclick=()=>{const s=states[index];if(!s.answered)return;if(s.stage===0){s.stage=1;s.answered=false;persist();render()}else select((index+1)%cases.length,true)};
+ retry.onclick=()=>{const s=states[index];if(s.stage!==1||!s.answered)return;states[index]={stage:0,answered:false};persist();render()};
+ root.append(nav,status,title,observation,question,choices,evidence,feedback,next,retry);select(index);return true;
 }
 window.EDU_REASONING={cases:CASES,mount,validate};
 const root=document.getElementById('eduReasoning');if(root)mount(root,CASES[root.dataset.lesson]);
