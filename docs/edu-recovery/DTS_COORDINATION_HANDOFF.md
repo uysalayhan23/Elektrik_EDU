@@ -431,3 +431,20 @@ Delta:
 - app/trans-scope/runtime.js | bd05ca5c5eff24b5dc85268494421e4cd97adece -> 52779bfb49d13c5b7ada4aed3e1a44f36ef7dc77
 - docs/edu-recovery/BATCH_42_DIAGNOSTIC_AND_CONTROL_EXPLANATIONS_EVIDENCE.json | NEW -> 2f52944ad9e62e7feb99bb31555513093fadeb86
 Kanıt: docs/edu-recovery/BATCH_42_DIAGNOSTIC_AND_CONTROL_EXPLANATIONS_EVIDENCE.json. 9 transistör/röle/osiloskop, 8 aydınlatma laboratuvarı, 9 topraklama, 11 zil/diyafon mevcut dersinde anlık model hesabı ve koşul açıklaması. 86 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut formüller, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur kalan ders eksikleri ve kazanım envanteri.
+
+
+## Teslim 43 — 30 mevcut ders/uygulamada atölye ve çizim açıklaması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 5d2997b24ab38752ecd565cd93bb04a85f292e61, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 3cdd92eeb9d550447e4e65929db4af44e8b3b94a
+Tree: 837a339b11b7959a32b2083c039fed31165f4331
+Parent: 22b83274546e9b5ad85837e5300296bd8d430cff
+Başlangıç HEAD: 75963ca34f85503a6389697d82305216121debda
+Delta:
+- NEXT_TASK.md | 0a7736327e068c7d051a269d2a84d3f41be0e407 -> 7999d1bc86a7cb494da2774b6ae790d8db9f0bc1
+- app/mechanics/runtime.js | 5a63d251ce665ea53ca177c268c1f112bac7035d -> cba5ea1f29a6259d9236ca30bc73560f6cfe20fe
+- app/pcb/runtime.js | 099fba704b969b4a0056e0537ebf88fa8dbc9585 -> a78cf69a6fabc55e9402d0977f4adde51d68e2ec
+- app/reg-solder/runtime.js | bcc5e287f1cfddf83f410ccd6d3fcfce2aaf13c1 -> 5ef4e7d9373d3b06379a43ac869f418fc51e0ac2
+- app/tools9/runtime.js | 252b4c3b859fee3cac1ef96e673d0cf3ba5db9c6 -> 201d9831b34fc0fe849eab9a2e695e407216f456
+- docs/edu-recovery/BATCH_43_MECHANICS_EXPLANATIONS_EVIDENCE.json | NEW -> 32e4838fb98ebff6c5196f829ca67f791e380a87
+- docs/edu-recovery/BATCH_43_WORKSHOP_DRAWING_EXPLANATIONS_EVIDENCE.json | NEW -> 634924ef54be52cc20ea6e17cb71ea4eee9df3a3
+Kanıt: docs/edu-recovery/BATCH_43_WORKSHOP_DRAWING_EXPLANATIONS_EVIDENCE.json ve BATCH_43_MECHANICS_EXPLANATIONS_EVIDENCE.json. 8 regüle/lehim, 8 PCB, 10 çizim aracı, 4 mekanik mevcut dersinde anlık hesap ve süreç açıklaması. 72 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut formüller, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer grup şablonları ve kazanım envanteri.
