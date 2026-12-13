@@ -1,0 +1,70 @@
+{
+  "baseHead": "2dcdb275ec522582fafa083d92321223d73c32eb",
+  "baseTree": "fb8ea2c1a55ac64fa3a6247e158963b0a473cc38",
+  "results": [
+    {
+      "dir": "installation",
+      "keys": [
+        "review",
+        "structure",
+        "types",
+        "tools",
+        "joints"
+      ],
+      "old": "81c121e9f74ab0d02d28f75dd5f16c7d9392ee53",
+      "model": "1659bc4b2645cfd553e73dee463516fc7c3c93c0",
+      "checks": 11
+    },
+    {
+      "dir": "lighting",
+      "keys": [
+        "video",
+        "distribution",
+        "breaker",
+        "rcd",
+        "switches",
+        "plug",
+        "socket",
+        "holder",
+        "fixture",
+        "led",
+        "impulse"
+      ],
+      "old": "99616c659dfa780685465973e5cf3892bf1a52e9",
+      "model": "f624145377715658ce719865467e11b73fc55681",
+      "checks": 25
+    },
+    {
+      "dir": "install-apps",
+      "keys": [
+        "splice",
+        "terminal",
+        "connector",
+        "extension",
+        "lamp"
+      ],
+      "old": "40562aeb8bd510e03cbb9a1b3272031673a45131",
+      "model": "ba3fb47334eaaf8cd8b8cf362f9729b0a409415f",
+      "checks": 14
+    },
+    {
+      "dir": "power-supply",
+      "keys": [
+        "chain",
+        "rect",
+        "rectapp",
+        "filter",
+        "filterapp",
+        "reg",
+        "series",
+        "ic"
+      ],
+      "old": "d54016c8c0f1b5cf502d960051bd44457c3440ef",
+      "model": "d617c22bc3939a9df40fc80fd85fba71dd25bc6f",
+      "checks": 18
+    }
+  ],
+  "total": 68,
+  "scope": "Exact new explanation functions evaluated against actual model outputs, initial and varied conditions; source wiring and full-file syntax. Review explanation only in revealed branch. Existing calculations, CGI, audio, question and record formats unchanged. Native NOT_RUN.",
+  "historicalCoverage": "PARTIAL"
+}
