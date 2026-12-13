@@ -9,6 +9,8 @@ window.EDU_R28_STUDY_COMPARE=(function(){
   const fast=a.pitch>b.pitch?a:b,slow=fast===a?b:a;
   return {a,b,delta:Math.abs(a.turns-b.turns),reduction:100*(1-fast.turns/slow.turns),fast:fast.pitch,target:a.target};
  }
+ // Turkish decimal input must work the same way in offline browsers.
+ function parsePrediction(raw){if(typeof raw!=='string')return NaN;const s=raw.trim();if(!/^\d+(?:[,.]\d+)?$/.test(s))return NaN;return Number(s.replace(',','.'))}
  function plan(M,pitch,target,prediction){
   if(!M.pitches.includes(pitch)||!M.targets.includes(target)||typeof prediction!=='number'||!Number.isFinite(prediction)||prediction<0||prediction>20)return null;
   return {pitch,target,prediction};
@@ -41,18 +43,18 @@ window.EDU_R28_STUDY_COMPARE=(function(){
   function refresh(records){
    const key=JSON.stringify(records);if(key===identity)return;identity=key;data=records.slice();
    for(const select of [A,B]){const prior=select.value;select.replaceChildren();const empty=el('option','Deney seç');empty.value='';select.append(empty);data.forEach((r,i)=>{const o=el('option',(i+1)+'. '+labels[r.type]+' / '+labels[r.head]+' · '+fmt(r.pitch)+' mm · hedef '+fmt(r.target)+' mm');o.value=String(i);select.append(o)});select.value=prior!==''&&data[Number(prior)]?prior:''}
-   if(pending){const found=data.slice(baseline).find(r=>match(pending,r));if(found){const error=Math.abs(found.turns-pending.prediction);$('inquiryFeedback').textContent='Tahminin '+fmt(pending.prediction)+' tur; kayıtlı deney '+fmt(found.turns)+' tur. '+(error<.001?'Tahminin ideal sonuçla örtüşüyor.':'Fark '+fmt(error)+' tur. Hedefi adıma bölerek nedenini incele.')+' Bu bir ideal simülasyon sonucudur.';pending=null}}
+   if(pending){const found=data.slice(baseline).find(r=>match(pending,r));if(found){const difference=pending.prediction-found.turns,error=Math.abs(difference);$('inquiryFeedback').textContent='Tahminin '+fmt(pending.prediction)+' tur; kayıtlı deney '+fmt(found.turns)+' tur. '+(error<.001?'Tahminin ideal sonuçla örtüşüyor.':'Tahminin '+fmt(error)+' tur '+(difference>0?'fazla':'eksik')+'.')+' İdeal hesap: '+fmt(found.target)+' mm ÷ '+fmt(found.pitch)+' mm/tur = '+fmt(found.turns)+' tur. Bu sonuç gerçek tork veya montaj güvenliği hesabı değildir.';pending=null}}
    update()
   }
   A.onchange=B.onchange=update;
   $('compareShow').onclick=()=>{if(!selected)return;visible=true;visual.hidden=false;draw()};
   $('compareHide').onclick=hide;
   $('compareCut').onchange=draw;$('compareView').onchange=draw;
-  $('inquiryPrepare').onclick=()=>{const raw=$('inquiryPrediction').value.trim(),p=plan(M,Number($('inquiryPitch').value),Number($('inquiryTarget').value),raw===''?NaN:Number(raw));if(!p){$('inquiryFeedback').textContent='Önce 0–20 arasında bir tur tahmini yaz.';return}if(!prepare(p)){$('inquiryFeedback').textContent='Önce mevcut deneyi durdur ve başlangıç konumuna dön; hareketli deney değiştirilmedi.';return}pending=p;baseline=data.length;$('inquiryFeedback').textContent='Tahminin bu oturum için alındı. Deney ayarlandı; altı hazırlık kontrolünü kendin değerlendir, ilerlet ve tamamlanınca Deney kaydet düğmesini kullan.'};
+  $('inquiryPrepare').onclick=()=>{const raw=$('inquiryPrediction').value.trim(),p=plan(M,Number($('inquiryPitch').value),Number($('inquiryTarget').value),parsePrediction(raw));if(!p){$('inquiryFeedback').textContent='Önce 0–20 arasında bir tur tahmini yaz (örneğin 1,5).';return}if(!prepare(p)){$('inquiryFeedback').textContent='Önce mevcut deneyi durdur ve başlangıç konumuna dön; hareketli deney değiştirilmedi.';return}pending=p;baseline=data.length;$('inquiryFeedback').textContent='Tahminin bu oturum için alındı. Deney ayarlandı; altı hazırlık kontrolünü kendin değerlendir, ilerlet ve tamamlanınca Deney kaydet düğmesini kullan.'};
   $('inquiryTeacher').onclick=()=>teacher(6);
   $('compareTeacher').onclick=()=>teacher(7);
   window.addEventListener('resize',draw);window.addEventListener('pagehide',e=>{if(!e.persisted){for(const r of renderers)r?.dispose();renderers=[]}});window.addEventListener('pageshow',e=>{if(e.persisted)draw()});
   return {refresh,reset(){pending=null;identity='';A.value=B.value='';hide();$('inquiryFeedback').textContent='Yeni çalışma defteri açıldı; tahminler oturumluk tutulur.'}};
  }
- return {compare,plan,match,attach};
+ return {compare,plan,match,parsePrediction,attach};
 })();

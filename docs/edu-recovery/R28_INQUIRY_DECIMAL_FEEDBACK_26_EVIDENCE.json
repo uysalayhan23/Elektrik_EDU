@@ -1,0 +1,26 @@
+{
+  "baseHead": "c8722eb5a94beeb8ef65860911de87d1cfc156eb",
+  "baseTree": "edcc446678a18c092382b37076dd5289d5051e0a",
+  "oldStudy": "917e6a2061c0a4904624c9df7631ae09cffb58fb",
+  "oldHtml": "977d93d28b9d120d0ba02e80de80fbaa0702ceb2",
+  "defect": "R28 prediction input uses Number(raw) and rejects Turkish decimal comma when passed to handler; browser number control behavior varies.",
+  "repair": "Explicit decimal text parser accepts comma or dot, rejects ambiguous nondecimal forms; retains 0–20 bounds and matching new experiment requirement; feedback states over/underestimate and ideal dimensional formula.",
+  "checks": [
+    "RED Turkish comma rejected",
+    "Turkish comma accepted",
+    "correct prediction and dimensional formula",
+    "decimal point accepted",
+    "overestimate explained",
+    "underestimate explained",
+    "invalid or out-of-range rejected",
+    "valid endpoints",
+    "existing record cannot complete new prediction",
+    "unmatched record cannot complete",
+    "matching new record completes",
+    "comparison equation retained",
+    "mobile decimal keyboard and accessible help",
+    "syntax"
+  ],
+  "scope": "V8 actual handler with mock DOM and representative notebook records; no native keyboard/browser/GPU tests, no model/geometry/audio modifications.",
+  "historicalCoverage": "PARTIAL"
+}
