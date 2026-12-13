@@ -286,3 +286,18 @@ Delta:
 - app/r28/runtime.js | e94639ae0ad833aa5647408097a14c6641faa074 -> cbf1bf195d17136413469ffe8e1adfe00e71e02d
 - docs/edu-recovery/BATCH_32_SPECIAL_ASSESSMENT_REVIEW_EVIDENCE.json | NEW -> 9c7a368e0c02dd60e92206b070079a5f24998d57
 Kanıt: docs/edu-recovery/BATCH_32_SPECIAL_ASSESSMENT_REVIEW_EVIDENCE.json. EDU index.html/BASLAT.bat → R10/R20/R28. Hedefli tekrar, açıklama görünürlüğü ve ilerleme; R10/R20 önceki kart sınıflandırma değerlendirmesi yeniden gösterilir, R28 yedek açılışında filtre sıfırlanır. Önceki 42 ders ve grup şablonu, ilk ders, soru içerikleri, puanlama, kayıt şeması ve modeller korunur. 35 hedefli mock DOM/sentetik soru/sözdizimi kontrolü; gerçek Windows/file://, GPU ve ses NOT_RUN. Geçmiş kapsam PARTIAL. Sonraki toplu tur mühendislik ve içerik eksiklerine yönelsin.
+
+
+## Teslim 33 — ölçüm ve temas model doğruluğu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 8904aa5f14871c90293e1f70f94ae62aa4cf5788, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 74a48a9979d27ced371b4895f2a9dd174469d7ec
+Tree: c78d48da3e745c71643b656ab825f53c395fecf8
+Parent: 5925af4fca316f4f29a1b95cff887a39b6bf7f57
+Delta:
+- NEXT_TASK.md | 61091f6bb010c97cbe4e23cc343bdd7e153aaced -> aa9b67b3a7e03fdbf9dea3ecbd1340642090cd28
+- app/r12/model.js | ca34b8023ad5546e0f54166bcd55616799bd135d -> 1b016a2ab1ebbcfa3dc1206c450f46261f4f393a
+- app/r13/model.js | 8c6d173e9d1947db02c4c2467317378a29464c3f -> 9e3969f23a6b9b5bb5f940a3c6746664458441dc
+- app/r25/model.js | 06246b92eb550a7176a7bfa1359389b2778b949e -> 7c6d51961675ba3eb19bc6a02097a0c00226a461
+- app/r25/runtime.js | 70904d93145a0fe5222c919b88fcf26d41ca4c9a -> aec62870498d269e5021365ffa077868438c8a2f
+- docs/edu-recovery/BATCH_33_ENGINEERING_MEASUREMENT_EVIDENCE.json | NEW -> 936c92942756a3b76fa17396cdf4742ac98e66d0
+Kanıt: docs/edu-recovery/BATCH_33_ENGINEERING_MEASUREMENT_EVIDENCE.json. EDU index.html/BASLAT.bat → R12/R13/R25. R12 kumpas yarım-adım kararlı yuvarlama, R13 açılma sonrası cırcır temas kanıtı temizliği, R25 güncel sanal hazırlık onaylarına göre kayıt kapısı ve düğme. 3 RED/20 GREEN model kontrolü, 193192 örneklenmiş ondalık kombinasyon. R12/R13 model bağımlıları aynı imzaları kullanır. Geometri/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Gerçek ölçüm, Windows/file://, GPU ve ses NOT_RUN. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer mühendislik/pedagoji eksikleri.
