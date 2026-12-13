@@ -358,3 +358,16 @@ Delta:
 - app/resistors/models.js | 5f3566f2fef76527aff5d5bb26998a5614db8a25 -> b9ef4fadffd1033b48604636c60246db9d977597
 - docs/edu-recovery/BATCH_37_ELECTRONICS_NETWORK_EVIDENCE.json | NEW -> 89b97a8b3f317c7711d1fab97f1f700431ca3ae5
 Kanıt: docs/edu-recovery/BATCH_37_ELECTRONICS_NETWORK_EVIDENCE.json. Direnç ağında birim gerilim çözümü ve gerçek kaynak ölçeklemesi; enerjisiz ağın eşdeğer direnci korunur, açık devre tanımsız. Çok dirençli seri ağda iki anahtardan herhangi biri açılınca akım kesilir; seri anahtar açıklaması. 11664 direnç, 360 ölçü aleti, 2000 kondansatör, 270 diyot kombinasyonu; toplam 14294. 2 RED/11 GREEN V8 model/kaynak kontrolü. Kondansatör ve diyot modelleri regresyonla doğrulandı, değiştirilmedi. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. İlk ders, CGI, soru, ses ve önceki kazanımlar korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur elektronik ve mühendislik/pedagoji eksikleri.
+
+
+## Teslim 38 — doğrultucu açık arıza ve tesisat regresyonu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 2836acb87c50f5f65c1c1136ae32b09903545046, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 5eea187fde176d25a64710baec36e2dd0689522b
+Tree: d1b7c0489a563475d5e8275fdab06a86ae84acfc
+Parent: 9735ab6903f8176f270e736480b963acd558b01d
+Delta:
+- NEXT_TASK.md | d6dbfd15fdcb5c3a19288ec6a1985aa6970775d0 -> 888d7dbcaf7d9e04666d09592d369df794127162
+- app/power-supply/models.js | f9b769c37834803bdb1cfedf1e1bd2d5caa8b0dc -> d617c22bc3939a9df40fc80fd85fba71dd25bc6f
+- app/power-supply/runtime.js | eac26b793077c17fa88557554e5f6fefe3185623 -> d54016c8c0f1b5cf502d960051bd44457c3440ef
+- docs/edu-recovery/BATCH_38_RECTIFIER_AND_INSTALLATION_EVIDENCE.json | NEW -> 4bf279661dbab0a83b89bcb12c62b3fd64dc25cf
+Kanıt: docs/edu-recovery/BATCH_38_RECTIFIER_AND_INSTALLATION_EVIDENCE.json. Yarım dalga açık diyot artık sıfır doğrultulmuş çıkış, enerjisiz/tek yol kopuk halde darbe yok; osiloskop interpolasyon sınır koruması, enerji kapalı regülasyon metni. 72 doğrultucu, 2048 tesisat, 1920 aydınlatma, 96 lamba kombinasyonu; 4136 toplam. 2 RED/87 GREEN. Tesisat/aydınlatma/lamba kaynakları değiştirilmedi. Gerçek Windows/file://, GPU, ses, fiziksel cihaz NOT_RUN. İlk ders, CGI, soru, ses ve önceki kazanımlar korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur elektriksel ölçme ve öğretici içerik eksikleri.
