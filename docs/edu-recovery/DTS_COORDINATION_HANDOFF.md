@@ -81,3 +81,15 @@ Delta:
 - app/guided-audio/reasoning.js | 7da0261b613ac999313ea44f44b41a1804085aba -> 82cd74c6f7eccc2ee2e344ab0cec2f2133959068
 - docs/edu-recovery/EXISTING_REASONING_PROGRESS_19_EVIDENCE.json | NEW -> ec03e30e8e00452c2c221c18b9257f36ea71b219
 Kanıt: docs/edu-recovery/EXISTING_REASONING_PROGRESS_19_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js ortak motoru. Oturum içi vaka aşaması ve tamamlanma durumu korunur; açık yeniden deneme o vakayı sıfırlar. Kalıcı depolama, içerik, ses, geometri ve DTS kaynakları değişmedi. 1 RED/10 GREEN V8 mock DOM ve kaynak kontrolleri. Windows/native NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 20 — mevcut gözlem ve sonuç vakalarında yerel kayıt
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 6c1191f1a9a23644c3ae42e55439647a4ef681b5, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 5dba5d434029b45f51b76eca1d1a138bca9a7efe
+Tree: cdfa4e6e1df55df30019cbd7abc26a8f4fa7b987
+Parent: 2af0553ab9b9bf228b5ab4e319414d6059730c2b
+Delta:
+- NEXT_TASK.md | 23a7ffb7d4164755dfd67bc99d51bbbee0f2a406 -> 34801a0226de6771666c8b73e55a08f274b2b205
+- app/guided-audio/reasoning.js | 82cd74c6f7eccc2ee2e344ab0cec2f2133959068 -> 47f39b2515ca893f8b5b2c73f425e9b11c72b2dc
+- docs/edu-recovery/EXISTING_REASONING_PERSISTENCE_20_EVIDENCE.json | NEW -> 91f665fe31e867dbb7529af8151321b600e866a9
+Kanıt: docs/edu-recovery/EXISTING_REASONING_PERSISTENCE_20_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js. Sürümlü, ders/panel/sorgu kapsamlı yerel ilerleme kaydı, tam içerik imzası doğrulaması, depolama engelinde oturum içi geri dönüş. Anahtar Elektrik_EDU:reasoning:v1; DTS ortak depolamasına yazma yok. İlk ders, içerik, ses ve geometri değişmedi. 1 RED/15 GREEN V8 mock DOM/depolama ve kaynak kontrolleri. Windows/file:// NOT_RUN, çoklu sekme senkronizasyonu yok. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
