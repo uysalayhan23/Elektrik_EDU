@@ -1,0 +1,19 @@
+{
+  "baseHead": "862a4f799b3f35a560610e1a605d663730ea6f4a",
+  "scope": [
+    "R4 lesson 2",
+    "R4 lesson 3",
+    "R10",
+    "R20"
+  ],
+  "cases": 12,
+  "stageChecks": 24,
+  "htmlReversals": 3,
+  "pilot": "R4 lesson 1 panel remains hidden; approved audio and geometry untouched",
+  "Q1": "Pedagogical examples; no new physical geometry",
+  "Q2": "NOT_RUN",
+  "Q3": "Source review",
+  "Q4": "Mock DOM only",
+  "native": "NOT_RUN",
+  "audio": "UNCHANGED"
+}
