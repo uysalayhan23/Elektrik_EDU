@@ -1,11 +1,13 @@
 'use strict';
 (function(){
 function reading(s){
- const n=s.digital?100:s.n,step=100/n;
- const raw=Math.round((s.gap+s.error-s.tare)*100/step)*step;
- const main=Math.floor(raw/100),k=Math.round((raw-main*100)/step);
- const closed=Math.round((s.error-s.tare)*100/step)*step;
- return {n,q:1/n,raw:raw/100,main,k,fraction:k/n,zero:closed/100,corrected:(raw-closed)/100,vernierPitch:(n-1)/n};
+ const n=s.digital?100:s.n;
+ // Stabilize decimal half-step ties against floating-point cancellation.
+ // Inputs can also come from other engineering models, so do not truncate them to 0.01 mm.
+ const quantize=(...terms)=>{const scaled=terms.reduce((sum,v)=>sum+v*n,0),bound=terms.reduce((sum,v)=>sum+Math.abs(v*n),1);return Math.round(scaled+8*Number.EPSILON*bound)};
+ const rawTicks=quantize(s.gap,s.error,-s.tare),zeroTicks=quantize(s.error,-s.tare);
+ const main=Math.floor(rawTicks/n),k=rawTicks-main*n;
+ return {n,q:1/n,raw:rawTicks/n,main,k,fraction:k/n,zero:zeroTicks/n,corrected:(rawTicks-zeroTicks)/n,vernierPitch:(n-1)/n};
 }
 function scaleData(s){
  const r=reading(s),ticks=Array.from({length:r.n+1},(_,i)=>({i,x:r.raw+i*r.vernierPitch,aligned:Math.abs(r.raw+i*r.vernierPitch-Math.round(r.raw+i*r.vernierPitch))<1e-8}));return {r,ticks};

@@ -1,7 +1,7 @@
 'use strict';
 (function(){
 function read(s){const t=s.steps;return {gap:t/100,turns:t/50,angle:t*2*Math.PI/50,main:Math.floor(t/50)*.5,division:t%50,display:(t+s.zero)/100}}
-function move(s,delta,ratchet=false){if(s.locked||!Number.isInteger(delta))return {...s};const limit=s.present?s.size:0,target=Math.max(limit,Math.min(2500,s.steps+delta));return {...s,steps:target,clicks:ratchet&&delta<0&&target===limit?s.clicks+Math.max(0,limit-(s.steps+delta)):s.clicks}}
+function move(s,delta,ratchet=false){if(s.locked||!Number.isInteger(delta))return {...s};const limit=s.present?s.size:0,target=Math.max(limit,Math.min(2500,s.steps+delta));return {...s,steps:target,clicks:target>limit?0:ratchet&&delta<0?s.clicks+Math.max(0,limit-(s.steps+delta)):s.clicks}}
 function axial(a,x1,x2,y,z,r,inner,col,start=0,end=2*Math.PI){
  const n=Math.max(12,Math.round((end-start)*16)),p=(x,rr,u)=>[x,y+rr*Math.sin(u),z+rr*Math.cos(u)],normal=u=>[0,Math.sin(u),Math.cos(u)];
  function q(ps,ns){for(const i of [0,1,2,0,2,3]){a.push(...ps[i],...col);(a.normals||(a.normals=[])).push(...ns[i])}}

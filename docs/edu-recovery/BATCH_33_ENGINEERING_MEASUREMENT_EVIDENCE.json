@@ -1,0 +1,40 @@
+{
+  "baseHead": "5925af4fca316f4f29a1b95cff887a39b6bf7f57",
+  "baseTree": "29d1166f4e7377f43db00981c8e3303e3a847711",
+  "originals": {
+    "r12": "ca34b8023ad5546e0f54166bcd55616799bd135d",
+    "r13": "8c6d173e9d1947db02c4c2467317378a29464c3f",
+    "r25": "06246b92eb550a7176a7bfa1359389b2778b949e",
+    "r25Runtime": "70904d93145a0fe5222c919b88fcf26d41ca4c9a"
+  },
+  "checks": [
+    "RED R12 0.30 + 0.15 incorrectly rounds to 0.4 mm",
+    "R12 exhaustive sampled decimal grid 193192 combinations",
+    "R12 just below half-step remains below",
+    "R12 just above half-step rounds above",
+    "R12 negative zero and digital tare",
+    "R12 graduation alignment",
+    "RED R13 opening retains obsolete ratchet clicks",
+    "R13 reopening clears contact evidence",
+    "R13 closing without ratchet cannot reuse old clicks",
+    "R13 new ratchet pressure counted",
+    "R13 lock protects state",
+    "R13 upper range preserved",
+    "RED R25 accepts record after safety confirmation revoked",
+    "R25 valid completed record accepted",
+    "R25 record blocked after safe withdrawn",
+    "R25 record blocked after clamped withdrawn",
+    "R25 record blocked after ppe withdrawn",
+    "R25 record blocked after toolOK withdrawn",
+    "R25 target outside thickness rejected",
+    "R25 unfinished record rejected",
+    "R25 exact endpoint depth and turns",
+    "R25 standard procedure record",
+    "R25 control matches model gate"
+  ],
+  "red": 3,
+  "green": 20,
+  "decimalGridCombinations": 193192,
+  "scope": "Exact source engineering model tests in V8. Caliper rounding stability at decimal half-step ties; micrometer ratchet contact evidence invalidated on opening; drill notebook gate consistent with current virtual confirmations. No geometry/CGI asset changes, native rendering and real measurements NOT_RUN. R12 preserves Math.round ties toward positive infinity; floating tolerance deliberately tiny, not a physical accuracy claim.",
+  "historicalCoverage": "PARTIAL"
+}
