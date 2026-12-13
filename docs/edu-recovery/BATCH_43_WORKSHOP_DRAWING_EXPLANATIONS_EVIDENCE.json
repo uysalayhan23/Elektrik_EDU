@@ -1,0 +1,58 @@
+{
+  "baseHead": "75963ca34f85503a6389697d82305216121debda",
+  "baseTree": "dec565c81490f3019b706b4449efd9fb0db46239",
+  "results": [
+    {
+      "dir": "reg-solder",
+      "keys": [
+        "fixed",
+        "adjust",
+        "review",
+        "solder",
+        "tools",
+        "process",
+        "faults",
+        "remove"
+      ],
+      "old": "bcc5e287f1cfddf83f410ccd6d3fcfce2aaf13c1",
+      "model": "9a6d2f162f426784bd70854561eaa8ae10402212",
+      "checks": 19
+    },
+    {
+      "dir": "pcb",
+      "keys": [
+        "solderapp",
+        "pattern",
+        "board",
+        "transfer",
+        "etch",
+        "assembly",
+        "ldr",
+        "flip"
+      ],
+      "old": "099fba704b969b4a0056e0537ebf88fa8dbc9585",
+      "model": "974f0d8a84d99c44f33acbac11c983fcb7b02ac6",
+      "checks": 19
+    },
+    {
+      "dir": "tools9",
+      "keys": [
+        "erasers",
+        "helpers",
+        "group",
+        "features",
+        "straight",
+        "scale",
+        "tee",
+        "curve",
+        "angle",
+        "square"
+      ],
+      "old": "252b4c3b859fee3cac1ef96e673d0cf3ba5db9c6",
+      "model": "7b0df7d8f3ce60ee142de357dbaa1210a2972143",
+      "checks": 23
+    }
+  ],
+  "total": 61,
+  "scope": "Actual model calculation functions and initial/varied/fault states, new explanation functions and source wiring/syntax. No existing question, geometry, audio, record schema or numerical model changes. Native NOT_RUN."
+}
