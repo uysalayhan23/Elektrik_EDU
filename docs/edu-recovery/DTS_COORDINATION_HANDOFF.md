@@ -22,3 +22,14 @@ Gerçek delta:
 - docs/edu-recovery/CONTINUATION_PROTOCOL.md | b1eac5642e29c5215dbb2ed81b7444de3e2a994d -> db1374a6b566375064ad3d4474e166029981d53d
 - docs/edu-recovery/EXISTING_COMPONENT_INSPECTION_14_EVIDENCE.json | NEW -> 042f3a8c5a63b7cdab6b43ecf0e536360e2b7779
 Kanıt: docs/edu-recovery/EXISTING_COMPONENT_INSPECTION_14_EVIDENCE.json. Bobin nüve kesiti, diyot jonksiyon temsili, röle iç görünümü ve kontak konumu; 28 ağ ve hesap kontrolü, native/GPU NOT_RUN. Bağımlılıklar mevcut CGI/PBR ve A/B laboratuvarı, girişler app/coil-diode/lesson.html ve app/trans-scope/lesson.html. Storage, dashboard, paket yapısı değişmedi. Sıradaki iş: gerçek katalog lesson eşleşmesi ve hedefli eksik model iyileştirmeleri. Geçmişin bütünü henüz bağımsız olarak envanterlenmiş sayılmaz.
+
+## Teslim 15 — katalog ve bağımsız EDU navigasyonu
+DTS V3 ANA koordinatördür. Merkezi Geliştirme ve Bütünleşme Sistemi V1.0 (LOCKED) ve Geçmiş Kazanımları Toparlama Programı V1.0 bağlayıcı. DTS gözlenen HEAD 1f27733d36244ca3721cca6b95b147a031b2e6c9; her tur canlı yeniden oku. ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 6f3f784924f8c6ce3bc76a7f77188299ef78d2a4
+Tree: eb4a4f8f9c04cf69c3ba24abaa5b63600fb32dd4
+Parent: befe506b661a0279ab4fe19e7ccdca4fa56f6e47
+Delta:
+- NEXT_TASK.md | a3a9f89899563991d39dc535975ca3b43226c6ce -> ba4d54e4acd6c5dfdfbf043640656df373e0cccb
+- app/dashboard.js | 4de78d45636cb7253adc9a3856de102efdb758d6 -> 16eeab14ddce6436df598268215d0b589c91d2d2
+- docs/edu-recovery/EXISTING_CATALOG_NAVIGATION_15_EVIDENCE.json | NEW -> 7e4d62a05375ac3378eb0924c49839f0df50cf13
+Kanıt: docs/edu-recovery/EXISTING_CATALOG_NAVIGATION_15_EVIDENCE.json. 218 katalog kimliği, 211 rota, 23 grup lesson key eşleşmesi; 7 alias için tam kimlikli son içerik kaydı, eski belirsiz kayıt seçim ekranı, birime dönüş ve sonraki içerik bağlantısı. Yerel dashboard mevcut v1 anahtarına isteğe bağlı id alanı eklendi; eski kayıt korunur, path çakışmasında tahmin edilmez. DTS dashboard/storage değişmedi. EDU giriş index.html ve BASLAT.bat file://. 23 mock kontrol; Windows/native NOT_RUN. Geçmişin tamamı arşiv/aday karşılaştırması PARTIAL. Sırada kaynak geçmişiyle karşılaştırma ve gerçek eksiklerin onarılması.
