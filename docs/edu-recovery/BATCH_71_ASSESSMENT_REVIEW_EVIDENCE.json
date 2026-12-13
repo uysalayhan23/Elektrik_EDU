@@ -1,0 +1,19 @@
+{
+  "base": "8d7663e3c11e088e53114a57c988805c8b47468e",
+  "results": [
+    {
+      "module": "r10",
+      "checks": 26,
+      "source": "5fcceec3b45f8f1382a0641717dbe32256deae11",
+      "content": "5f666d97708c965ea489c956570ec788128e3046"
+    },
+    {
+      "module": "r20",
+      "checks": 27,
+      "source": "aef4787084c88cd9ec87eeec3de2fa485451cec6",
+      "content": "3a062596f8ae4cb329accef371c4fd69bb107425"
+    }
+  ],
+  "decision": "R3 is historical, catalog routes first two lessons to R4; no duplicate R3 modification. Instead improve both unit assessment modules; preserve R69 mini experiment feedback.",
+  "scope": "Actual lesson definitions, extracted review helper, syntax; native NOT_RUN."
+}
