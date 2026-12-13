@@ -1,0 +1,61 @@
+{
+  "baseHead": "6f59af52883d8b707636d74ae33a3c93101420ef",
+  "baseTree": "11697a2b82148d4127f7b7d29a2a38877efb2696",
+  "groups": [
+    {
+      "dir": "r7",
+      "old": "7a80b4b5aa92e30ae0b08aed1c2efa94c415cc92",
+      "checks": 9
+    },
+    {
+      "dir": "r8",
+      "old": "1a840d46f031e1381c5fcd9dca6f075f03bf8089",
+      "checks": 9
+    },
+    {
+      "dir": "r9",
+      "old": "576b2ecfe56676a82ca587a1b71178196b9bc16f",
+      "checks": 9
+    },
+    {
+      "dir": "r11",
+      "old": "d57250ccfc809f7b7093c0bb4ec18d5cb1f0a3f4",
+      "checks": 9
+    },
+    {
+      "dir": "r12",
+      "old": "e9c42e6346ac9abe4f35905b1bcd21e211e87815",
+      "checks": 9
+    },
+    {
+      "dir": "r13",
+      "old": "ac2a53e1b93bdd1b9fbedb311a284f72844dc020",
+      "checks": 9
+    },
+    {
+      "dir": "r14",
+      "old": "bd85a73d47ecbb805c7cafea9d2eb8547d83c5c3",
+      "checks": 9
+    },
+    {
+      "dir": "r15",
+      "old": "fac9829798cfb7d3677a389fd30ad1a33035bffa",
+      "checks": 9
+    },
+    {
+      "dir": "r16",
+      "old": "8086b8589cc6e91d5a3a41bf9a57bb1b5e6c45bd",
+      "checks": 9
+    },
+    {
+      "dir": "r17",
+      "old": "1db15289b0cadbab52a632400ed10ad12517376b",
+      "checks": 9
+    }
+  ],
+  "checks": 90,
+  "scope": "Exact transformed quiz handlers; mock DOM and synthetic questions plus syntax. Original content and model unchanged.",
+  "initialFailure": "Inverted filter caught and corrected before candidate. First combined call exceeded tool call limit; split.",
+  "native": "NOT_RUN",
+  "historicalCoverage": "PARTIAL"
+}
