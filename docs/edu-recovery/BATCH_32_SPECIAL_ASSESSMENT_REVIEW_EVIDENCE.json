@@ -1,0 +1,60 @@
+{
+  "baseHead": "984f7eef75fccfea6c243d792a54807dc4933923",
+  "baseTree": "3a711839dbf783128b47e3be114530262b44f7f4",
+  "results": [
+    {
+      "dir": "r10",
+      "old": "bbdbc4e649b3bab5f20381d212807a05b7331474",
+      "checks": [
+        "initial count",
+        "mixed count",
+        "target filter",
+        "correct feedback remains visible",
+        "explicit refilter",
+        "completion",
+        "all visible",
+        "reset filter and counts",
+        "grid correct evaluated",
+        "grid false category prompt",
+        "grid restored evaluated feedback",
+        "changed selection invalidates score",
+        "syntax"
+      ]
+    },
+    {
+      "dir": "r20",
+      "old": "1a62621fcdab1dcb2a403623edb23bd65fc20229",
+      "checks": [
+        "initial count",
+        "mixed count",
+        "target filter",
+        "correct feedback remains visible",
+        "explicit refilter",
+        "completion",
+        "all visible",
+        "reset filter and counts",
+        "grid correct evaluated",
+        "grid false category prompt",
+        "grid restored evaluated feedback",
+        "changed selection invalidates score",
+        "syntax"
+      ]
+    },
+    {
+      "dir": "r28",
+      "old": "e94639ae0ad833aa5647408097a14c6641faa074",
+      "checks": [
+        "initial count",
+        "mixed count",
+        "target filter",
+        "correct feedback remains visible",
+        "explicit refilter",
+        "completion",
+        "all visible",
+        "reset filter and counts",
+        "syntax"
+      ]
+    }
+  ],
+  "scope": "Exact modified quiz/grid blocks with mock DOM and synthetic questions; actual full-runtime browser, GPU and audio NOT_RUN. Original scoring, question content and models preserved. R28 notebook restore resets filter; R10/R20 grid feedback restored."
+}
