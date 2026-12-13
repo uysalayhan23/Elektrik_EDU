@@ -37,6 +37,8 @@ function definitions(id){
 }
 // Inspection transforms only presentation state; comparison calculations use the untouched model state.
 const INSPECTIONS={
+ 'coil-diode':{modes:[['normal','Dış görünüş'],['cut','Nüve veya jonksiyon kesiti (temsilî)']],available:s=>['coil','types','connect','measure','coilapp','diode','diocheck','dioapp'].includes(s.key)&&s.part!=='led'&&(!['coil','types','connect','measure','coilapp'].includes(s.key)||s.core!=='air'),apply:(s,v)=>({...s,cut:v.mode==='cut'})},
+ 'trans-scope':{modes:[['normal','Röle dış görünüşü'],['cut','Bobin ve kontak iç düzeni (temsilî)']],available:s=>['relay','relayapp'].includes(s.key),apply:(s,v)=>({...s,cut:v.mode==='cut'})},
  23:{modes:[['normal','Birleşik mengene'],['cut','Vida ve sabit somun kesiti']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},
  25:{modes:[['normal','Matkap dış görünüşü'],['cut','Aktarma ve motor iç düzeni (temsilî)']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},
  27:{modes:[['normal','Birleşik panç'],['cut','Panç ve pilot uç kesiti']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},

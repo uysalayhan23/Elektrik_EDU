@@ -1,0 +1,32 @@
+{
+  "baseHead": "d636ff928952243632f27e2c3cb3811b6cb64bd0",
+  "results": [
+    {
+      "g": "coil-diode",
+      "key": "diode"
+    },
+    {
+      "g": "coil-diode",
+      "key": "diocheck"
+    },
+    {
+      "g": "coil-diode",
+      "key": "dioapp"
+    },
+    {
+      "g": "trans-scope",
+      "key": "relay"
+    },
+    {
+      "g": "trans-scope",
+      "key": "relayapp"
+    }
+  ],
+  "packs": 28,
+  "scope": "Core half section, representative axial diode junction and relay interior; relay contact geometry follows computed NO including welded fault. Existing model computations unchanged. No vendor dimensions verified.",
+  "Q1": "Source and numerical checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "Source review",
+  "Q4": "Mesh checks only; Windows/GPU NOT_RUN",
+  "audio": "UNCHANGED"
+}
