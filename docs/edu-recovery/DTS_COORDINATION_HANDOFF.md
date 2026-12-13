@@ -462,3 +462,15 @@ Delta:
 - app/r4/runtime.js | 7dd11fa9096b01aae3185de407e6dcb3d31b2fd7 -> 319eb130833e7b79ec63428b495e5904736758c4
 - docs/edu-recovery/BATCH_44_RECORDED_FIRST_TOLGA_FALLBACK_EVIDENCE.json | NEW -> 152dd0c7e36ceb91bb3b7217468bdad4995cdbb8
 Kullanıcı talebi: üretilmiş kayıt öncelikli, kayıt yoksa yalnız yerel Türkçe Tolga. Ortak guided adapter ve r4 yolunda politika uygulanır. Kayıt araması sürerken erken fallback yok; bilinen geçerli manifestli fakat okunamayan medya hata bildirir, başka sese sessizce geçilmez. Eski WAV/ZIP ve kayıt doğrulaması, konum ve atölye korunur. Görev/soru için açık izin sürer. 1 RED/13 GREEN kaynak ve seçim kontrolleri, sözdizimi. Gerçek Windows/Edge, Tolga erişimi ve sesli dinleme NOT_RUN; kişisel kayıtlar depoda yok ve değişmedi. Kanıt docs/edu-recovery/BATCH_44_RECORDED_FIRST_TOLGA_FALLBACK_EVIDENCE.json. Geçmiş kapsam PARTIAL. Sonraki tur gerçek etkileşim regresyonu, kalan gruplar ve kazanım envanteri.
+
+
+## Teslim 45 — ses önceliği gerçek işleyici regresyonu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. DTS HEAD b3f478deb574c8352fc66670ff6fb441cf191d24, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 93f98bd12db988819b627433e78a6200119880fb
+Tree: afe69bb325c352564f7dad767549d2c75aebe2fb
+Parent: 31d81dcfc27ce3ee31eb671a0d38a65da5ee083a
+Delta:
+- NEXT_TASK.md | 6f97700635a79eec9c6449acc7ad020e1e5ff32f -> 6cb1e2c991cc64cfe4a8fdcf7d3e5f5df83e723b
+- app/guided-audio/adapter.js | fbe3dab779c3bf4b8813b9df31a1bad55485e849 -> b8be65a67460ab75ef159a49b10ab1c02875d830
+- docs/edu-recovery/BATCH_45_VOICE_INTERACTION_EVIDENCE.json | NEW -> 5e5aa9e47a26c7fa1463050194841377fe0c9f5d
+Ortak adapter: sessiz mod düğmeleri, kapanış sonrası oynatma koruması, ses listesi hata yönetimi ve Tolga seçiminin tekrar kontrolü. Üretilmiş merkezi/ZIP kayıt önceliği, geç gelen ses listesi, geçersiz ZIP, kayıtlı ZIP otomatik açılış ve duraklat/sürdür/durdur işleyicileri 1 RED/23 GREEN. Gerçek adapter kaynak kodu, mock DOM ve oynatıcı uçları; gerçek Windows/Edge ses NOT_RUN. R4 özel yol değişmedi ve tam işleyici regresyonu açık. Kişisel sesler, konum, mevcut dersler ve CGI korunur. Kanıt docs/edu-recovery/BATCH_45_VOICE_INTERACTION_EVIDENCE.json. Geçmiş kapsam PARTIAL. Sonraki: kalan altı grup ve kazanım envanteri; R4 etkileşim doğrulaması.
