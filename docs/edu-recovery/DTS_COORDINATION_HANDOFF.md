@@ -105,3 +105,15 @@ Delta:
 - app/guided-audio/measure-compare.js | ebc66af120629470adcd5dac2a41de9cdc272a84 -> 02a1f642f4aedda36187f0f7426905e9e9369b72
 - docs/edu-recovery/EXISTING_COMPARE_PROGRESS_21_EVIDENCE.json | NEW -> 7be7846454a75c4bc83bacb1bcaac488fc72300f
 Kanıt: docs/edu-recovery/EXISTING_COMPARE_PROGRESS_21_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/measure-compare.js. Vaka başına oturum içi koşul/tahmin/sonuç/ilerleme; geçersiz sayısal değerde yön değerlendirmesi yapılmaz. Kalıcı depolama, gerçek model, CGI, ses ve ilk ders değişmedi. 1 RED/11 GREEN V8 mock DOM/kaynak; R11 model stub, geçersiz değer sentetik. Windows/native/GPU NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 22 — A/B laboratuvarı kalıcı inceleme ilerlemesi
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD ea4eb2555ee2d0a103c0c257c6d96a1710084da4, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 3b669e8384fd61e4393914fb87bc90c44eab5023
+Tree: c57a99c142e77d0b8f93203d3eefa85f03fca64d
+Parent: 6dcb26244e4fba095e0b445759de8bff38efc10b
+Delta:
+- NEXT_TASK.md | 26f7ebb54e57518df8f8c2d5b06f0db44ff3ffff -> e345955ad6c3bec177d7e5d20363470daacf08e9
+- app/guided-audio/measure-compare.js | 02a1f642f4aedda36187f0f7426905e9e9369b72 -> 0b3cd058fc35d6c8e480b4d4f568fc55bf8fe9b1
+- docs/edu-recovery/EXISTING_COMPARE_PERSISTENCE_22_EVIDENCE.json | NEW -> 64fdbce0c6126f101fe9627de6ed2f1fe6c45867
+Kanıt: docs/edu-recovery/EXISTING_COMPARE_PERSISTENCE_22_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/measure-compare.js. Ders kapsamlı Elektrik_EDU:compare:v1 yerel kayıt; güncel hesapla geri bildirim, depolama engelinde oturum içi devam. Kamera/otomatik oynatma, DTS ortak depolama, modeller, CGI, ses ve ilk ders değişmedi. 1 RED/15 GREEN V8 mock DOM/depolama/R11 stub; Windows/file://, native/GPU NOT_RUN; çoklu sekme senkronizasyonu yok. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
