@@ -30,7 +30,7 @@
       ],
       "old": "5e0cbd2e0c0dea3f7c44da6f9316790c0c024876",
       "model": "eb6283e87201a7613816178b9676f55bb8409b84",
-      "checks": 9
+      "checks": 10
     },
     {
       "dir": "draw9",
@@ -97,8 +97,9 @@
       "checks": 13
     }
   ],
-  "total": 98,
+  "total": 99,
   "count": 46,
   "scope": "Actual model initial and variant states, explanation functions, insertion and syntax guards; existing equations, CGI, audio, questions and records unchanged. No native rendering or physical acceptance.",
-  "historicalCoverage": "PARTIAL"
+  "historicalCoverage": "PARTIAL",
+  "extraCheck": "Book-end update reuses already calculated result; no second supply solve"
 }
