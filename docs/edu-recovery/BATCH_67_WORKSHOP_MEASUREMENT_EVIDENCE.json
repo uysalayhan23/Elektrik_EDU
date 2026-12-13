@@ -1,0 +1,24 @@
+{
+  "base": "10cea2cfdeb327b7e59a99e88fdcc0ab3daac879",
+  "results": [
+    {
+      "module": "r21",
+      "checks": 7,
+      "source": "b987d256841e0d397e29a986dbb45ed4a8a82c21",
+      "model": "82f7d398904a1db2565bf84c2d73b65bbdc1c999"
+    },
+    {
+      "module": "r22",
+      "checks": 7,
+      "source": "4111dec491addbbc168b20e76b2fe77d0a461a8b",
+      "model": "093ed5db6c9409e6168cd3103233292b5515da3b"
+    },
+    {
+      "module": "r23",
+      "checks": 8,
+      "source": "b4267a3ee4884e60f23ed9164b0850165a16d982",
+      "model": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da"
+    }
+  ],
+  "scope": "Real model-generated records, extracted feedback and Turkish number formatting, JS syntax; native NOT_RUN."
+}
