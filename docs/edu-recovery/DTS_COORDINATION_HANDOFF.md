@@ -318,3 +318,15 @@ Delta:
 - app/r27/runtime.js | b0537d85f61142a08cde8f596eb628bc578ce586 -> 7e8ac7f0a51638d254da88aa26327d06f321ce0f
 - docs/edu-recovery/BATCH_34_WORKSHOP_RECORD_CONSISTENCY_EVIDENCE.json | NEW -> d30d6094f4f69019dfe669b20626dfaf56cf1b33
 Kanıt: docs/edu-recovery/BATCH_34_WORKSHOP_RECORD_CONSISTENCY_EVIDENCE.json. EDU index.html/BASLAT.bat → R21/R23–R27. Açık tablo temizleme eylemi son deneyin tekrar kayıt iznini geri getirir; mükerrer kayıt engeli korunur. R21/R24 güncel sanal hazırlık kapıları kayıt düğmesi/işleyicisinde uygulanır. R23 etkisiz hareket kaydı/temizlik durumunu sıfırlamaz. 8 RED/34 GREEN gerçek işleyici parçaları, mock durum/kapı ve sözdizimi; gerçek Windows/file://, GPU ve ses NOT_RUN. Model/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur bağımlı ölçüm modeli regresyonu ve diğer mühendislik/pedagoji eksikleri.
+
+
+## Teslim 35 — bağımlı model regresyonu ve yedi mini deneyin ilerlemesi
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 7c8f4abef06400fdc03e78f572bb8b881775de52, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: fb7ce0a9f043749373be4eb4641a38a06172ded0
+Tree: c00201118f92f3eb6288319f69c2ad4edac3d4bf
+Parent: 94bcc76aa0bee53238eb5d6cfaf4aea7413a4ccd
+Delta:
+- NEXT_TASK.md | 71f1b17818bfe0824eb650c09b05c8b77c0285ef -> 53947826de9947875ff1c13a1ffc0100e34619c0
+- app/r20/runtime.js | c2554ac87c67bdc3155afb4a9a3c622b08a58fdc -> ee4e61ea2f39bb43d8825fb1cfa43a10016ef810
+- docs/edu-recovery/BATCH_35_DEPENDENT_MEASUREMENT_AND_MINILAB_EVIDENCE.json | NEW -> cac354734bf82334e5c5fa911d268196ae191342
+Kanıt: docs/edu-recovery/BATCH_35_DEPENDENT_MEASUREMENT_AND_MINILAB_EVIDENCE.json. R14/R20/R21/R22/R24 mevcut bağımlı modeller, gerçek ders örnekleri ve sayısal regresyon: 23.814 tolerans/kesim kombinasyonu, 156 geçerli ölçüm girişi; üç tel örneği ve yedi karşılaştırma, altı R24 malzeme/strok birleşimi. R20 mini deneylerin koşul/tahmini oturum içinde ayrı korunur; değerlendirme/doğru tahmin sayıları ayrılır. 1 RED/42 GREEN V8 model/işleyici kontrolü; gerçek Windows/file://, GPU, ses ve fiziksel ölçüm NOT_RUN. Model/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Geçmiş kapsam PARTIAL. Sonraki toplu tur yüksek etkili mevcut ders eksiklerine.
