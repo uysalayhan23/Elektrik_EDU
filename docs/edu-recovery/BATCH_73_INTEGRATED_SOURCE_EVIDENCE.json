@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-14",
+  "base": "e076669959fec6e7e4c49045f4dff2ebd7f97896",
+  "baseTree": "0f3ee2934d8280fb39ac09a395a8f345fa0a8d22",
+  "candidate": "19d32e7a41da87a098a3a869c4ed4987e4cc3cbe",
+  "candidateTree": "3f69e15ba9752e1a79d056dc6020f368f8b0c784",
+  "syntax": {
+    "passed": 49,
+    "total": 49,
+    "scope": "V8 new Function on every candidate blob read from GitHub",
+    "files": [
+      {
+        "path": "app/batch/runtime.js",
+        "sha": "6d515af11d3c3bf60119e2637871a534890787de"
+      },
+      {
+        "path": "app/bell/runtime.js",
+        "sha": "740505044d451c80661e0a67d1d6b7a3279dec4d"
+      },
+      {
+        "path": "app/book-end/runtime.js",
+        "sha": "ef7eb0a74f868d94e758cac871efce15b5377136"
+      },
+      {
+        "path": "app/capacitors/runtime.js",
+        "sha": "7076e185b6e8451ad607d6473473fdc0bed62da2"
+      },
+      {
+        "path": "app/coil-diode/runtime.js",
+        "sha": "6a0a779076b9ac741edbdbea9241451baad6a549"
+      },
+      {
+        "path": "app/draw9/runtime.js",
+        "sha": "6790980a13c640a98bf2e5ca7b0d907ffe8fea8c"
+      },
+      {
+        "path": "app/earth10/runtime.js",
+        "sha": "52f23265dee56386123736a975891c7af1d27a6c"
+      },
+      {
+        "path": "app/install-apps/runtime.js",
+        "sha": "c2f037c04c2726068ae8c9673ab07aab507ac33c"
+      },
+      {
+        "path": "app/installation/runtime.js",
+        "sha": "da2da80e6d7f182e2d03de457122593b39107195"
+      },
+      {
+        "path": "app/light-lab/models.js",
+        "sha": "67baaca4e8784caaeaeeee87ead6f1fdb2b18143"
+      },
+      {
+        "path": "app/light-lab/runtime.js",
+        "sha": "87db36a81dc707fe3ce4de6a8a8f49313ed24e51"
+      },
+      {
+        "path": "app/lighting/runtime.js",
+        "sha": "b8728e7d97065f542d4090bbd2a7e6430730d401"
+      },
+      {
+        "path": "app/measurement/runtime.js",
+        "sha": "b0eb8a3bc7b6406b4c79f3a204e1dfab81cde388"
+      },
+      {
+        "path": "app/mechanics/runtime.js",
+        "sha": "a561b88bf362d9f31a75913aa7b8b03b7b297d10"
+      },
+      {
+        "path": "app/meters/runtime.js",
+        "sha": "fa38dc7abe71a03ace5e303d4ee89c96eb874541"
+      },
+      {
+        "path": "app/paper9/runtime.js",
+        "sha": "7a6eaf504cc24cdd6934a26580714dd4c94230db"
+      },
+      {
+        "path": "app/pcb/runtime.js",
+        "sha": "d6e3b40b8afa5d420898f72962c61be38d8403e0"
+      },
+      {
+        "path": "app/power-supply/runtime.js",
+        "sha": "73ea23a4dde0651c88d585b172461945c48e4878"
+      },
+      {
+        "path": "app/r10/runtime.js",
+        "sha": "9822ccd5096209c57bb3008a0056d49184f1d10c"
+      },
+      {
+        "path": "app/r11/runtime.js",
+        "sha": "8ae18829bc3279b92e71d907d916d069d5272812"
+      },
+      {
+        "path": "app/r12/runtime.js",
+        "sha": "e29bba72775db566508def12006b9c384e79bc1f"
+      },
+      {
+        "path": "app/r13/runtime.js",
+        "sha": "44038141e8b92b9baedfc6ce4655b42be1b390d4"
+      },
+      {
+        "path": "app/r14/runtime.js",
+        "sha": "41f6cb4ec3a7301da466dd27cc5690cd7d9397f7"
+      },
+      {
+        "path": "app/r15/runtime.js",
+        "sha": "487f76a1388aa63de4fea89451f38f99eec7c28c"
+      },
+      {
+        "path": "app/r16/runtime.js",
+        "sha": "4a73d93b1d022498df99589e424369d2b926571d"
+      },
+      {
+        "path": "app/r17/runtime.js",
+        "sha": "9f5b1af21825d383f28bb3a85f2dafb63cd97754"
+      },
+      {
+        "path": "app/r18/runtime.js",
+        "sha": "0bcb5f59b41fca180892146df682afe3cabd512e"
+      },
+      {
+        "path": "app/r19/runtime.js",
+        "sha": "5d82f25a11c08afa9ee571a35e97eaef59615a09"
+      },
+      {
+        "path": "app/r20/runtime.js",
+        "sha": "21a1d32e7d4cb976bb2c0fcf3cf59296a132b96c"
+      },
+      {
+        "path": "app/r21/runtime.js",
+        "sha": "ca44ae10dfe68719dca3c7b1d4221bad2e81b5a4"
+      },
+      {
+        "path": "app/r22/runtime.js",
+        "sha": "7c8735cbaa5ba6d88a2f56a9a0fdc38560ded250"
+      },
+      {
+        "path": "app/r23/runtime.js",
+        "sha": "0fc9af01a5ceb35d245ab162d773363053b9296e"
+      },
+      {
+        "path": "app/r24/runtime.js",
+        "sha": "bd52d1e727cd094da7455f2400d474f0e86cd8a3"
+      },
+      {
+        "path": "app/r25/runtime.js",
+        "sha": "031b729aba9fe3fe4c47754906d9b4dd3dbd5721"
+      },
+      {
+        "path": "app/r26/runtime.js",
+        "sha": "f25478a17700a9860b5fa89c30e3287542c120e1"
+      },
+      {
+        "path": "app/r27/runtime.js",
+        "sha": "138abab008aa87c03680c4d4f56510de0a3abcb9"
+      },
+      {
+        "path": "app/r28/runtime.js",
+        "sha": "087aeee4f712a956fc493707907ac8f8433498a3"
+      },
+      {
+        "path": "app/r4/runtime.js",
+        "sha": "150ca2e8707615b31fca0f7059e5ccd8ddad2a67"
+      },
+      {
+        "path": "app/r5/risk-runtime.js",
+        "sha": "647b9bd4fbfe8504f2d2694af6463015e3a8b8af"
+      },
+      {
+        "path": "app/r6/aid-runtime.js",
+        "sha": "4a3a4668efa1942b8f11cbbb92d4a129cf146f28"
+      },
+      {
+        "path": "app/r7/runtime.js",
+        "sha": "4bdd9a6bf434e445f15d9f111194b808682ced3e"
+      },
+      {
+        "path": "app/r8/runtime.js",
+        "sha": "04d68b078646afc84404904c66e854d29e4c0279"
+      },
+      {
+        "path": "app/r9/runtime.js",
+        "sha": "2d74190a8c984a224259e9c6a6e7a3e83e3fd143"
+      },
+      {
+        "path": "app/reg-solder/runtime.js",
+        "sha": "4c4a910ec3c094c69574b9c59b7730c69fbe455c"
+      },
+      {
+        "path": "app/resistors/runtime.js",
+        "sha": "cfb6246743ef3e693e1105b88277a3b5502fbcf5"
+      },
+      {
+        "path": "app/review9/runtime.js",
+        "sha": "b7072f8640031cec8a3f9059df574c843b4ea78e"
+      },
+      {
+        "path": "app/tools9/runtime.js",
+        "sha": "2317405ee14e4450f2389cbfbce323b8d292b5c3"
+      },
+      {
+        "path": "app/trans-scope/runtime.js",
+        "sha": "c69a13c69dfe8e2c528502f53eab2a538a8241d8"
+      },
+      {
+        "path": "app/transition/runtime.js",
+        "sha": "f4e470d47eb53076784cb7480e655476ddc037c0"
+      }
+    ]
+  },
+  "preservation": {
+    "matched": 49,
+    "total": 49
+  },
+  "routes": {
+    "catalogBlob": "68506d502c61be93005050d72a455e56952aa654",
+    "candidatePathsPresent": 218,
+    "total": 218,
+    "uniqueIds": 218,
+    "routedDirectories": 48,
+    "scope": "catalog path existence, not a real navigation test"
+  },
+  "regression": {
+    "testPath": "docs/edu-recovery/tests/R73_DECISION_RESTORE_MOCK.js",
+    "testSha": "2bbe42007f3f0fc988f02308721fc5f3c0617435",
+    "modules": [
+      {
+        "module": "R5",
+        "baseline": "8c8c6c7aba65c772e5727816a6b73956980088a3",
+        "candidate": "647b9bd4fbfe8504f2d2694af6463015e3a8b8af",
+        "content": "7ebb1c1a22148ae04a9c338cafb5b559f87f9d40",
+        "baselinePassed": 30,
+        "total": 50,
+        "candidatePassed": 50
+      },
+      {
+        "module": "R6",
+        "baseline": "7d1f56097d3a9e8cac57e80009626123c2ced857",
+        "candidate": "4a3a4668efa1942b8f11cbbb92d4a129cf146f28",
+        "content": "ed8e726dc28ad911710a7d0cc3f15b06089bbd21",
+        "baselinePassed": 18,
+        "total": 30,
+        "candidatePassed": 30
+      }
+    ],
+    "scope": "Full runtime executed against minimal mock DOM; every risk/first aid decision: wrong and correct feedback, revisit restores selection and feedback, progress."
+  },
+  "native": "NOT_RUN",
+  "activeRuntimeChanged": false,
+  "anaIntake": "UNVERIFIED",
+  "historicalCoverage": "PARTIAL"
+}
