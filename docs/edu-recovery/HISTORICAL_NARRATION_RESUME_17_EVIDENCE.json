@@ -1,0 +1,12 @@
+{
+  "baseHead": "c10862aa5c5f8ef642b04fe97650c24cd79f4678",
+  "historicalPilot": "1a2d97c28326a46607e7d60ea3653d72cb2540a9",
+  "historicalStudyExact": true,
+  "defect": "Old adapter render overwrote saved cue/paragraph on attach, even before explicit resume; reproduced with actual old source.",
+  "repair": "Pending checkpoint survives initial render and async audio install; explicit selection clears pending; checkpoint now includes paragraph id/text, rejects changed text/id; legacy path accepted.",
+  "checks": 10,
+  "scope": "Shared guided adapter; 47 candidate page templates from tree; not individual native browser acceptance.",
+  "native": "NOT_RUN",
+  "audio": "No audio generated or modified",
+  "historicalCoverage": "PARTIAL: pilot source comparison, not all changed historical files or archives"
+}
