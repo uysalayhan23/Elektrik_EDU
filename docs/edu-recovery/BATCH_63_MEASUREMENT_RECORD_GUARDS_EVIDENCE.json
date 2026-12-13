@@ -1,0 +1,19 @@
+{
+  "base": "40f07431aff85de129da76312d71a9cc1b89b6df",
+  "results": [
+    {
+      "module": "r11",
+      "checks": 14,
+      "source": "60e42eede8d39b64c8bb211125687d7807865423",
+      "model": "ac1d4521539c41077ed6441c866cf931baf4d1d5"
+    },
+    {
+      "module": "r14",
+      "checks": 12,
+      "source": "49e7512d34fb6b5e48bcd233da64de9bde8c0ab0",
+      "model": "96fb6d74996b5b59351fdf840f814cf1c2b52472",
+      "content": "9fd7836bcc472a891db60c191d758edaa3f63af3"
+    }
+  ],
+  "scope": "R11 extracted record state transitions and old length-first defect reproduction; R14 real model and content eligibility and extracted scene guard; source syntax, native NOT_RUN."
+}
