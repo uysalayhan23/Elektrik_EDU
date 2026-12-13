@@ -1,0 +1,29 @@
+{
+  "baseHead": "e634fe6cc40b3abbd7bb7267d08b0283777c127d",
+  "baseTree": "eade33bfed55e6b753a97bc5e7ccb06403090162",
+  "oldAdapter": "0d3fd93616e2dd3d498b12b07c911d1c6c39ff11",
+  "defect": "Initial rendering writes an unsolicited checkpoint; stale tabs overwrite newer narration positions.",
+  "repair": "Read-only initial and source rendering; checkpoint writes only on actual navigation or playback. Compare observed value before saving, latch session-only mode on conflict, preserve external deletion, display status.",
+  "checks": [
+    "RED initial render creates checkpoint without navigation",
+    "RED stale resume overwrites newer checkpoint",
+    "initial render read only",
+    "actual navigation persists",
+    "existing checkpoint offered",
+    "stale resume retains newer checkpoint",
+    "conflict visibly explained",
+    "conflicted tab still navigates",
+    "fresh tab can save",
+    "source switching does not write position",
+    "external removal not resurrected",
+    "blocked storage preserves session navigation",
+    "explicit paragraph playback saves position",
+    "audio progression saves target",
+    "external lesson section selection saved",
+    "syntax"
+  ],
+  "red": 2,
+  "green": 14,
+  "scope": "V8 mock DOM/storage/player, no actual audio, Windows/file:// or GPU acceptance. Check/write not atomic across simultaneous processes. First lesson, audio assets, models and text unchanged.",
+  "historicalCoverage": "PARTIAL"
+}
