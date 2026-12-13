@@ -416,3 +416,18 @@ Delta:
 - app/power-supply/runtime.js | d54016c8c0f1b5cf502d960051bd44457c3440ef -> bc11f97eeb8f98f98878831bd0fa1a0dd4ac2ff8
 - docs/edu-recovery/BATCH_41_INSTALLATION_SUPPLY_EXPLANATIONS_EVIDENCE.json | NEW -> 0901aadfe525cf903b68fcd33c2aec2ff4617864
 Kanıt: docs/edu-recovery/BATCH_41_INSTALLATION_SUPPLY_EXPLANATIONS_EVIDENCE.json. 5 tesisat/iletken, 11 aydınlatma/koruma, 5 bağlantı, 8 güç kaynağı mevcut dersinde anlık hesap ve model koşulu açıklaması. Ünite değerlendirmesinde açıklama yalnız tahmin açıldıktan sonra gösterilir. 68 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü; gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut hesaplar, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer mevcut ders gruplarının yüksek etkili mühendislik/pedagoji eksikleri.
+
+
+## Teslim 42 — 37 mevcut ders/uygulamada tanı ve hesap açıklaması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD e9ffd0e0566c1700353ae704a8e4547080cccbfc, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 680d248ebc3ae520a1152a9605bf19cdc5062075
+Tree: ade8305ec12eadb194b704b3def3a696aeaec760
+Parent: fc6712b6408eda55aad32423f7005afe1e813c3a
+Delta:
+- NEXT_TASK.md | 2bd1cfc0081aefcc356922e6cf7621c86da95e72 -> 0a7736327e068c7d051a269d2a84d3f41be0e407
+- app/bell/runtime.js | 6c916e27d9322ec217005564a53614fac8f28e89 -> 8ec64c602a2bddebe810b8cdbaac68a6c2a0bb73
+- app/earth10/runtime.js | b0cea78f14fb2ab60d9ee810f2846318b67b1eb3 -> 4aeacc98fa7e11aafdcd12834a914b56742f38d3
+- app/light-lab/runtime.js | 11e111517ec7b7a07f19d5c1532ca75af4c54f2d -> 86309c1a29a86bbe41bbee18bf0f7f4efdbe1860
+- app/trans-scope/runtime.js | bd05ca5c5eff24b5dc85268494421e4cd97adece -> 52779bfb49d13c5b7ada4aed3e1a44f36ef7dc77
+- docs/edu-recovery/BATCH_42_DIAGNOSTIC_AND_CONTROL_EXPLANATIONS_EVIDENCE.json | NEW -> 2f52944ad9e62e7feb99bb31555513093fadeb86
+Kanıt: docs/edu-recovery/BATCH_42_DIAGNOSTIC_AND_CONTROL_EXPLANATIONS_EVIDENCE.json. 9 transistör/röle/osiloskop, 8 aydınlatma laboratuvarı, 9 topraklama, 11 zil/diyafon mevcut dersinde anlık model hesabı ve koşul açıklaması. 86 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut formüller, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur kalan ders eksikleri ve kazanım envanteri.
