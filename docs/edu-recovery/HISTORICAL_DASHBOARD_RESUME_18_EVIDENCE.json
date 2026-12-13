@@ -1,0 +1,25 @@
+{
+  "baseHead": "71d74a72ca8cddedf4ed2c10b5d6b4024e56b2ef",
+  "baseTree": "9e484b86f3b5b6e4d4cb6ca26c85a38fa123aea9",
+  "historicalDashboard": "4de78d45636cb7253adc9a3856de102efdb758d6",
+  "oldDashboard": "16eeab14ddce6436df598268215d0b589c91d2d2",
+  "defects": [
+    "Saved all-books filter was ignored by chooseGrade and toggle did not persist it.",
+    "Known catalog id could not recover after route relocation; stale id fallback mislabeled as legacy path-only."
+  ],
+  "checks": [
+    "RED moved id lost",
+    "GREEN moved id recovered",
+    "GREEN valid id",
+    "GREEN stale id no guess",
+    "GREEN legacy unique",
+    "GREEN legacy ambiguous",
+    "GREEN legacy missing",
+    "syntax",
+    "RED persisted all lost",
+    "GREEN persisted all restored"
+  ],
+  "limitations": "Executed exact extracted functions and syntax in V8; moved-route fixture is simulated future migration, not a currently observed catalog relocation. UI toggle handler and stale fallback rendering source changes not native-tested. Windows/browser/audio/GPU NOT_RUN.",
+  "historicalCoverage": "PARTIAL",
+  "firstLesson": "unchanged"
+}
