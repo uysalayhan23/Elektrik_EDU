@@ -1,0 +1,67 @@
+{
+  "candidate": "0a5b78a04f549cf8ad1ec118ff4e1062b3ceec47",
+  "results": [
+    {
+      "dir": "batch",
+      "checks": 2
+    },
+    {
+      "dir": "bell",
+      "checks": 2
+    },
+    {
+      "dir": "book-end",
+      "checks": 2
+    },
+    {
+      "dir": "capacitors",
+      "checks": 2
+    },
+    {
+      "dir": "coil-diode",
+      "checks": 2
+    },
+    {
+      "dir": "draw9",
+      "checks": 2
+    },
+    {
+      "dir": "earth10",
+      "checks": 2
+    },
+    {
+      "dir": "install-apps",
+      "checks": 2
+    },
+    {
+      "dir": "installation",
+      "checks": 2
+    },
+    {
+      "dir": "light-lab",
+      "checks": 2
+    },
+    {
+      "dir": "lighting",
+      "checks": 2
+    },
+    {
+      "dir": "measurement",
+      "checks": 2
+    },
+    {
+      "dir": "meters",
+      "checks": 2
+    },
+    {
+      "dir": "paper9",
+      "checks": 2
+    },
+    {
+      "dir": "pcb",
+      "checks": 2
+    }
+  ],
+  "checks": "Import review reset mock and whole-file syntax per group",
+  "native": "NOT_RUN"
+}
