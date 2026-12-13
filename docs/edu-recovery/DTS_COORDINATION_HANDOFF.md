@@ -179,3 +179,15 @@ Delta:
 - app/guided-audio/reasoning.js | 47f39b2515ca893f8b5b2c73f425e9b11c72b2dc -> 0bf55198792037a47542004c6a69d7d6a420f729
 - docs/edu-recovery/EXISTING_PROGRESS_CONFLICT_GUARD_27_EVIDENCE.json | NEW -> c791fe4d86e7023415dbceda45a31c8ca02f9dc6
 Kanıt: docs/edu-recovery/EXISTING_PROGRESS_CONFLICT_GUARD_27_EVIDENCE.json. EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js ve measure-compare.js. Gözlenen değer değişirse eski sekmenin yazmasını engelle, oturum içi çalışmayı sürdür ve uyar. Dışarıdan silinen kayıt canlandırılmaz; boşta A/B sayfa kapanışı yeniden yazmaz. Mevcut v1 anahtarları ve şeması korunur, DTS ortak depolamasına yazılmaz. Kontrol/yazma atomik değildir, tam çoklu sekme eşzamanlaması yok. 2 RED/22 GREEN V8 mock DOM/depolama/R11 stub ve kaynak kontrolü; Windows/file:// ve GPU NOT_RUN. Model, CGI, içerik, ilk ders ve sesler değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 28 — anlatım konumu çakışma koruması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD e002af6bd7e35df4afbec4fa4017115952721bcf, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: a7dfff4611b9289cba35e34061c057a9132ec293
+Tree: 304a30edff730364c0fb271f2ceefc86baaad08f
+Parent: e634fe6cc40b3abbd7bb7267d08b0283777c127d
+Delta:
+- NEXT_TASK.md | aae255027976da84e36bbfda513c39870ed80b8b -> d50c73b0d25ec8a9e08852d8c5acf8cbcfef7411
+- app/guided-audio/adapter.js | 0d3fd93616e2dd3d498b12b07c911d1c6c39ff11 -> 1ee4e53553b5fa810d9289a34da58e53c5848d84
+- docs/edu-recovery/GUIDED_AUDIO_CHECKPOINT_CONFLICT_28_EVIDENCE.json | NEW -> 2a907dd12a30530d315fd0ebb53963a13a0015ef
+Kanıt: docs/edu-recovery/GUIDED_AUDIO_CHECKPOINT_CONFLICT_28_EVIDENCE.json. EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/adapter.js. Başlangıç ve kaynak gösterimi salt okunur, gerçek navigasyon/oynatma konumu kaydedilir. Gözlenen değer değişirse eski oturum yeni kaydın üzerine yazmaz, açık uyarı verir. Mevcut v1 anahtar ve biçim korunur, DTS ortak depolamasına yazılmaz. Kontrol/yazma atomik değildir. 2 RED/14 GREEN V8 mock DOM/depolama/player ve kaynak kontrolü; Windows/file://, gerçek ses ve GPU NOT_RUN. İlk ders, içerik, sesler ve modeller değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
