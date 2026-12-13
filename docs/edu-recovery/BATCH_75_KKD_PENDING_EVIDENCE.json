@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik 1.2.2 Kişisel Koruyucu Donanım (KKD) Türleri",
+  "base": "6bdb1a9dcca22ea113d76617d912659132e12a01",
+  "previousCandidate": "2af57f6a5f441e719aca77e006a3b0f1842cde2e",
+  "candidate": "6b60281e2844077b774a4b2cea6f0013458f5bf9",
+  "tree": "1358a1cf7528f0de82d5655eda30717af96e472c",
+  "parent": "6bdb1a9dcca22ea113d76617d912659132e12a01",
+  "oldRuntime": "10b652f01d24145567e6293a5567bb9c06f49ff9",
+  "newRuntime": "e850e84be9972dd71a6cc6df95d7fa81da0c080d",
+  "content": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "checks": {
+    "oldPassed": 64,
+    "newPassed": 80,
+    "total": 80,
+    "previousR74Regression": 40,
+    "failedBefore": [
+      "0: pending wrong",
+      "0: empty neutral",
+      "1: pending wrong",
+      "1: empty neutral",
+      "2: pending wrong",
+      "2: empty neutral",
+      "3: pending wrong",
+      "3: empty neutral",
+      "4: pending wrong",
+      "4: empty neutral",
+      "5: pending wrong",
+      "5: empty neutral",
+      "6: pending wrong",
+      "6: empty neutral",
+      "7: pending wrong",
+      "7: empty neutral"
+    ],
+    "catalogRoutes": 218,
+    "registrySpecs": 208,
+    "registryAliases": 7,
+    "r4SpecialRoutes": 3,
+    "registryContextSourcePass": 208
+  },
+  "scope": "V8 full runtime with mock DOM; source registry context calls, no native playback or navigation. Existing graded score remains until new choice is submitted. No safety content, CGI, voice or storage changes.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
