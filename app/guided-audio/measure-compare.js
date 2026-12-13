@@ -37,13 +37,17 @@ function definitions(id){
 }
 // Inspection transforms only presentation state; comparison calculations use the untouched model state.
 const INSPECTIONS={
+ 23:{modes:[['normal','Birleşik mengene'],['cut','Vida ve sabit somun kesiti']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},
+ 25:{modes:[['normal','Matkap dış görünüşü'],['cut','Aktarma ve motor iç düzeni (temsilî)']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},
+ 27:{modes:[['normal','Birleşik panç'],['cut','Panç ve pilot uç kesiti']],apply:(s,v)=>({...s,cut:v.mode==='cut'})},
+ capacitors:{modes:[['normal','Dış görünüş'],['cut','Sargı ve dielektrik kesiti']],available:s=>['types','codes','connections','measure'].includes(s.key),apply:(s,v)=>({...s,cut:v.mode==='cut'})},
  12:{modes:[['normal','Birleşik'],['scale','Ayrılmış verniyer plakası']],apply:(s,v)=>({...s,exploded:v.mode==='scale'})},
  13:{modes:[['normal','Birleşik'],['cut','Boyuna kesit'],['explode','Eksen boyunca ayrılmış kesit']],parts:[['none','Tüm parçalar'],['frame','Gövde'],['anvil','Sabit örs'],['spindle','Mil'],['sleeve','Kovan'],['thimble','Tambur'],['screw','Vida ve somun'],['ratchet','Cırcır'],['lock','Kilit'],['adjust','Ayar bölgesi']],apply:(s,v)=>({...s,view:v.mode==='explode'?'exploded':v.mode==='cut'||v.part==='screw'?'cutaway':'assembled',part:v.part,separation:v.separation})},
  14:{modes:[['normal','Mikrometre ve numune'],['cut','Boyuna kesit'],['explode','Eksen boyunca ayrılmış kesit'],['section','Büyütülmüş bakır ve emaye kesitleri']],parts:[['none','Tüm parçalar'],['spindle','Mil'],['sleeve','Kovan'],['thimble','Tambur'],['screw','Vida'],['ratchet','Cırcır']],apply:(s,v)=>({...s,scene:v.mode==='section'?'section':'example',view:v.mode==='explode'?'exploded':v.mode==='cut'||v.part==='screw'?'cutaway':'assembled',part:v.part,separation:v.separation})},
  16:{modes:[['normal','Ölçüm maketi'],['device','Cihaz dış görünüşü'],['cut','Cihaz iç düzeni (temsilî)']],apply:(s,v)=>({...s,scene:v.mode==='normal'?'lab':'device',cut:v.mode==='cut'})},
  19:{modes:[['normal','Ölçüm maketi'],['device','IR cihaz dış görünüşü'],['cut','IR cihaz iç düzeni (temsilî)']],allowed:(s,v)=>s.mode==='ir'||v.mode==='normal',apply:(s,v)=>({...s,scene:v.mode==='normal'?s.scene:'device',cut:v.mode==='cut'})}
 };
-function inspectionState(id,s,v){const d=INSPECTIONS[id];return d&&(!d.allowed||d.allowed(s,v))?d.apply(s,v):s}
+function inspectionState(id,s,v){const d=INSPECTIONS[id];return d&&(!d.available||d.available(s))&&(!d.allowed||d.allowed(s,v))?d.apply(s,v):s}
 // Shared camera and playback are independent of the original lesson state.
 const radians=d=>d*Math.PI/180, degrees=r=>r*180/Math.PI,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 const VIEWS={
@@ -71,7 +75,7 @@ function mount(root,id){
  const inspectPart=inspection?.parts?selectBox('Vurgulanan parça',inspection.parts,v=>{inspect.part=v;draw()}):null;
  const spacing=inspection?.parts?range('Eksen boyunca ayırma (%)',0,100,1,100,v=>{inspect.separation=v/100;draw()}):null;
  const note=e('p','İnceleme yalnız görünümü değiştirir. Ayrılmış kesit, temsili kısmi montaj incelemesidir; gerçek sökme talimatı değildir. R14 kesit büyütmesi iki numuneyi aynı ölçekle gösterir.');
- function syncInspect(){if(!inspection)return;const valid=!inspection.allowed||inspection.allowed(selected(),inspect);if(!valid){inspect.mode='normal';inspectMode.input.value='normal'}if(spacing)spacing.label.hidden=inspect.mode!=='explode';if(inspectPart)inspectPart.label.hidden=inspect.mode==='section';note.textContent=id===19&&selected().mode!=='ir'?'Temaslı ölçümde IR cihaz görünüşü kullanılmaz.':id===14&&inspect.mode==='section'?'İki telin büyütülmüş kesiti yan yana; aynı ölçek. Ölçüm hesabı seçili koşula aittir.':'İnceleme yalnız görünümü değiştirir; temsilî model gerçek sökme veya kalibrasyon talimatı değildir.'}
+ function syncInspect(){if(!inspection)return;const available=!inspection.available||inspection.available(selected());inspectMode.label.hidden=!available;note.hidden=!available;const valid=!inspection.allowed||inspection.allowed(selected(),inspect);if(!valid){inspect.mode='normal';inspectMode.input.value='normal'}if(spacing)spacing.label.hidden=inspect.mode!=='explode';if(inspectPart)inspectPart.label.hidden=inspect.mode==='section';note.textContent=id==='capacitors'?'İki folyo ve iki ayırıcı tabaka, büyütülmüş temsilî sargı geometrisidir. Gerçek üretim ölçüleri veya iç bağlantı şeması değildir.':id===19&&selected().mode!=='ir'?'Temaslı ölçümde IR cihaz görünüşü kullanılmaz.':id===14&&inspect.mode==='section'?'İki telin büyütülmüş kesiti yan yana; aynı ölçek. Ölçüm hesabı seçili koşula aittir.':'İnceleme yalnız görünümü değiştirir; temsilî model gerçek sökme veya kalibrasyon talimatı değildir.'}
  function syncCamera(){az.input.value=degrees(view.yaw);tilt.input.value=degrees(view.pitch);zoom.input.value=view.distance;projection.input.value=view.ortho?'ortho':'perspective';cameraStatus.textContent='Yön '+Math.round(degrees(view.yaw))+'° · eğim '+Math.round(degrees(view.pitch))+'° · yakınlık '+(initial.distance/view.distance).toFixed(2)+'×'}
  function custom(){preset.input.value='custom';syncCamera();draw()}
  const scrub=range('Hareket ilerlemesi',0,100,1,100,v=>{stop();t=v/100;draw()});

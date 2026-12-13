@@ -1,0 +1,44 @@
+{
+  "baseHead": "40530062d1c7c3769350e3204a16c246e7e166e6",
+  "results": [
+    {
+      "id": 23,
+      "cases": 2
+    },
+    {
+      "id": 25,
+      "cases": 2
+    },
+    {
+      "id": 27,
+      "cases": 2
+    },
+    {
+      "key": "types",
+      "cases": 1
+    },
+    {
+      "key": "codes",
+      "cases": 1
+    },
+    {
+      "key": "connections",
+      "cases": 1
+    },
+    {
+      "key": "measure",
+      "cases": 1
+    }
+  ],
+  "packs": 40,
+  "capacitorVertices": {
+    "normal": 5868,
+    "cut": 52128
+  },
+  "geometry": "Four volumetric spiral ribbons and partial rear shell; magnified representative dimensions, electrochemistry and actual pin wiring not verified.",
+  "Q1": "Source geometry/numeric checks",
+  "Q2": "NOT_RUN",
+  "Q3": "Source review",
+  "Q4": "Mesh/numeric only; native UI/GPU NOT_RUN",
+  "audio": "UNCHANGED"
+}
