@@ -1,0 +1,18 @@
+{
+  "base": "e8edd03c4e468d9e24789278c1a61b67dc9f8f5d",
+  "results": [
+    {
+      "checks": 9,
+      "module": "review9",
+      "source": "8503424ba37941b0e9e37d46dbb511604c45c137",
+      "model": "4194fbeceea8e4d2fe0f74cefb15e1439f106fdf"
+    },
+    {
+      "checks": 12,
+      "module": "book-end",
+      "source": "da2c2eb46a970978bd266a87a87058c4597db64a",
+      "model": "eb6283e87201a7613816178b9676f55bb8409b84"
+    }
+  ],
+  "scope": "Actual models, extracted comparison and table functions, mock DOM, full JS syntax. Native NOT_RUN."
+}
