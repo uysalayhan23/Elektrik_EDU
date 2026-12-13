@@ -1,0 +1,20 @@
+{
+  "base": "e2d98b2bcaad1647454dd2919ee643858507f0f8",
+  "results": [
+    {
+      "module": "r12",
+      "checks": 6,
+      "source": "506f24b126afed54e03678f77664c7233f47f4f5",
+      "model": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a"
+    },
+    {
+      "module": "r13",
+      "checks": 121,
+      "source": "656842db2294c81a747e2402ff0c7df9e7ca32e9",
+      "model": "9e3969f23a6b9b5bb5f940a3c6746664458441dc",
+      "content": "ba44a699f4c80c5923afc29a35daf9528df73294"
+    }
+  ],
+  "scope": "Actual models, extracted repeat feedback and cue transitions with mock DOM; source assertions and JS syntax. Native NOT_RUN.",
+  "r13OldOverlapCases": 30
+}
