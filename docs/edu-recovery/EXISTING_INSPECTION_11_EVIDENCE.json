@@ -1,0 +1,14 @@
+{
+  "baseHead": "5998688a4c7baa4f227b4dd1d17a86ff1efe9e3e",
+  "features": "Eight actual camera presets, projection, independent zoom, reset, pause/resume, +/-5% step, four playback speeds; legacy renderer ortho uniform defaults off. Camera and animation separate from main lesson.",
+  "checks": 23,
+  "routeCount": 218,
+  "uniqueRoutes": 211,
+  "topicMatches": 156,
+  "routeScope": "Registry-derived path existence and topic candidatePath equality; grouped lesson content parameter and unit index entries not yet independently checked.",
+  "Q1": "Projection math source",
+  "Q2": "NOT_RUN",
+  "Q3": "Source review",
+  "Q4": "Mock DOM and model state only; GPU/native NOT_RUN",
+  "audio": "UNCHANGED"
+}

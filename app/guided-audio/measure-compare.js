@@ -35,26 +35,50 @@ function definitions(id){
  default:return W.EDU_MECHANICAL_COMPARE?.definitions(id)||null;
  }
 }
+// Shared camera and playback are independent of the original lesson state.
+const radians=d=>d*Math.PI/180, degrees=r=>r*180/Math.PI,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const VIEWS={
+ perspective:{yaw:.55,pitch:-.30,ortho:false},
+ iso:{yaw:Math.PI/4,pitch:-Math.atan(1/Math.sqrt(2)),ortho:true},
+ front:{yaw:0,pitch:0,ortho:true},rear:{yaw:Math.PI,pitch:0,ortho:true},
+ right:{yaw:-Math.PI/2,pitch:0,ortho:true},left:{yaw:Math.PI/2,pitch:0,ortho:true},
+ top:{yaw:0,pitch:-Math.PI/2,ortho:true},bottom:{yaw:0,pitch:Math.PI/2,ortho:true}
+};
 function mount(root,id){
  const D=definitions(id);if(!D||!root)return false;
  const e=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x},button=(text,action)=>{const b=e('button',text);b.type='button';b.onclick=action;return b};
- let idx=0,side=0,t=1,renderer=null,raf=0,start=null,active=false,revealed=false;
- const cur=()=>D.cases[idx],selected=()=>side?cur().b:cur().a,stop=()=>{if(raf)cancelAnimationFrame(raf);raf=0;start=null};
- const title=e('h3'),desc=e('p'),tabs=e('div'),controls=e('div'),status=e('p'),canvas=e('canvas'),result=e('p'),feedback=e('p'),prediction=e('p','B koşulunda sonuç nasıl değişir?'),answers=e('div'),table=e('table'),body=e('tbody'),scrub=e('input'),label=e('label','Hareket ilerlemesi '),camera=e('input'),cameraLabel=e('label','Kamera yönü ');
- const view={...D.view};
- const a=button('A',()=>choose(0)),b=button('B',()=>choose(1)),play=button('Oynat',()=>{stop();t=0;raf=requestAnimationFrame(frame)}),pause=button('Duraklat',stop),open=button('3D incelemeyi aç',()=>{if(active){dispose();return}active=true;canvas.hidden=false;try{renderer=D.M.create(canvas,v=>status.textContent=v)}catch(err){status.textContent='3D başlatılamadı.'}if(!renderer)status.textContent='3D erişilemiyor; sayısal inceleme kullanılabilir.';open.textContent='3D incelemeyi kapat';draw()}),reveal=button('Sonuçları göster',showResult);
- tabs.className=controls.className=answers.className='edu-compare-controls';status.setAttribute('role','status');feedback.setAttribute('aria-live','polite');canvas.setAttribute('aria-label','Seçili ölçüm koşulunun mevcut 3D modeli');canvas.hidden=true;canvas.width=900;canvas.height=540;canvas.className='edu-compare-canvas';
- scrub.type=camera.type='range';scrub.min=0;scrub.max=100;scrub.value=100;camera.min=-180;camera.max=180;camera.value=D.view.yaw*180/Math.PI;label.append(scrub);cameraLabel.append(camera);scrub.oninput=()=>{stop();t=Number(scrub.value)/100;draw()};camera.oninput=()=>{view.yaw=Number(camera.value)*Math.PI/180;draw()};
+ let idx=0,side=0,t=1,renderer=null,raf=0,last=null,active=false,revealed=false,speed=1,displayKey='',modelState=null,modelValue=null,valueKey='';
+ const cur=()=>D.cases[idx],selected=()=>side?cur().b:cur().a;
+ const title=e('h3'),desc=e('p'),tabs=e('div'),controls=e('div'),status=e('p'),canvas=e('canvas'),result=e('p'),feedback=e('p'),prediction=e('p','B koşulunda sonuç nasıl değişir?'),answers=e('div'),table=e('table'),body=e('tbody'),motion=e('div'),cameraDock=e('details'),cameraBody=e('div'),cameraStatus=e('p'),motionStatus=e('p');
+ const view={...D.view,ortho:D.view.ortho===true},initial={...view};
+ const minDistance=Math.max(2,initial.distance*.4),maxDistance=Math.min(60,initial.distance*2.4);
+ function range(name,min,max,step,value,action){const label=e('label',name+' '),input=e('input');input.type='range';input.min=min;input.max=max;input.step=step;input.value=value;input.oninput=()=>action(Number(input.value));label.append(input);return {label,input}}
+ function selectBox(name,options,action){const label=e('label',name+' '),input=e('select');for(const [value,title] of options){const o=e('option',title);o.value=value;input.append(o)}input.onchange=()=>action(input.value);label.append(input);return {label,input}}
+ const az=range('Yön',-180,180,.5,degrees(view.yaw),v=>{view.yaw=radians(v);custom()}),tilt=range('Bakış eğimi',-90,90,.5,degrees(view.pitch),v=>{view.pitch=radians(v);custom()}),zoom=range('Yakınlaştırma',minDistance,maxDistance,.1,view.distance,v=>{view.distance=v;syncCamera();draw()});
+ const preset=selectBox('Teknik görünüş',[['custom','Serbest görünüş'],['perspective','Üç çeyrek perspektif'],['iso','İzometrik'],['front','Ön (+Z)'],['rear','Arka (−Z)'],['right','Sağ (+X)'],['left','Sol (−X)'],['top','Üst (+Y)'],['bottom','Alt (−Y)']],v=>{if(VIEWS[v])Object.assign(view,VIEWS[v]);syncCamera();draw()});
+ const projection=selectBox('İzdüşüm',[['perspective','Perspektif'],['ortho','Ortografik']],v=>{view.ortho=v==='ortho';custom()});
+ const reset=button('Başlangıç görünümü',()=>{Object.assign(view,initial);custom()});
+ function syncCamera(){az.input.value=degrees(view.yaw);tilt.input.value=degrees(view.pitch);zoom.input.value=view.distance;projection.input.value=view.ortho?'ortho':'perspective';cameraStatus.textContent='Yön '+Math.round(degrees(view.yaw))+'° · eğim '+Math.round(degrees(view.pitch))+'° · yakınlık '+(initial.distance/view.distance).toFixed(2)+'×'}
+ function custom(){preset.input.value='custom';syncCamera();draw()}
+ const scrub=range('Hareket ilerlemesi',0,100,1,100,v=>{stop();t=v/100;draw()});
+ const rate=selectBox('Öğretim hızı',[['0.25','¼×'],['0.5','½×'],['1','1×'],['2','2×']],v=>{speed=Number(v);last=null;syncMotion()});rate.input.value='1';
+ const play=button('Oynat',()=>{if(!cur().motion||raf)return;if(t>=1)t=0;last=null;draw();raf=requestAnimationFrame(frame);syncMotion()}),pause=button('Duraklat',()=>stop()),restart=button('Başa dön',()=>{stop();t=0;draw()}),back=button('− %5',()=>step(-.05)),forward=button('+ %5',()=>step(.05));
+ function step(delta){stop();t=clamp(Math.round((t+delta)*100)/100,0,1);draw()}
+ function syncMotion(){scrub.input.value=Math.round(t*100);play.disabled=!!raf;pause.disabled=!raf;back.disabled=t<=0;forward.disabled=t>=1;motionStatus.textContent='İlerleme %'+Math.round(t*100)+' · '+(raf?'oynatılıyor':'duraklatıldı')+' · '+speed.toLocaleString('tr-TR')+'× eğitim hızı (gerçek işlem süresi değildir).'}
+ function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=null;syncMotion()}
+ function frame(now){if(last!==null)t=clamp(t+Math.max(0,now-last)*speed/2200,0,1);last=now;draw();if(t<1)raf=requestAnimationFrame(frame);else stop()}
+ const a=button('A',()=>choose(0)),b=button('B',()=>choose(1)),open=button('3D incelemeyi aç',()=>{if(active){dispose();return}active=true;canvas.hidden=false;cameraDock.hidden=false;try{renderer=D.M.create(canvas,v=>status.textContent=v)}catch(err){status.textContent='3D başlatılamadı.'}if(!renderer){status.textContent='3D erişilemiyor; sayısal inceleme kullanılabilir.';canvas.hidden=true;cameraDock.hidden=true;active=false;return}open.textContent='3D incelemeyi kapat';draw()}),reveal=button('Sonuçları göster',showResult);
+ tabs.className=controls.className=answers.className=motion.className=cameraBody.className='edu-compare-controls';cameraDock.className='edu-compare-camera';cameraDock.hidden=true;cameraDock.append(e('summary','3D kamera ve teknik görünüşler'),cameraBody,cameraStatus);cameraBody.append(preset.label,projection.label,az.label,tilt.label,zoom.label,reset);
+ motion.append(play,pause,restart,back,forward,rate.label,scrub.label,motionStatus);status.setAttribute('role','status');feedback.setAttribute('aria-live','polite');canvas.setAttribute('aria-label','Seçili ölçüm koşulunun mevcut 3D modeli');canvas.hidden=true;canvas.width=900;canvas.height=540;canvas.className='edu-compare-canvas';
  const header=e('thead'),row=e('tr');for(const h of ['Koşul','Modelin son değeri'])row.append(e('th',h));header.append(row);table.append(header,body);table.hidden=true;
- function dispose(){stop();renderer?.dispose();renderer=null;active=false;canvas.hidden=true;open.textContent='3D incelemeyi aç';status.textContent=''}
- function draw(){const c=cur(),x=c.motion?c.motion(selected(),t):selected(),v=c.value(x);result.textContent=c.labels[side]+(c.motion?' · %'+Math.round(t*100):'')+(revealed?' · '+(v===null?'Ölçüm penceresi tamamlanmadı':fmt(v)+' '+c.unit):' · önce tahminini yap');if(renderer)try{renderer.draw(x,view,0)}catch(err){status.textContent='3D çizilemedi; sayısal sonuç korunuyor.'}}
- function frame(now){if(start===null)start=now;t=Math.min(1,(now-start)/2200);scrub.value=Math.round(t*100);draw();if(t<1)raf=requestAnimationFrame(frame);else stop()}
- function choose(i){stop();side=i;t=1;scrub.value=100;a.setAttribute('aria-pressed',String(!i));b.setAttribute('aria-pressed',String(!!i));draw()}
+ function dispose(){stop();renderer?.dispose();renderer=null;active=false;canvas.hidden=true;cameraDock.hidden=true;open.textContent='3D incelemeyi aç';status.textContent=''}
+ function draw(){const c=cur(),key=idx+':'+side+':'+(c.motion?t:1);if(displayKey!==key){modelState=c.motion?c.motion(selected(),t):selected();displayKey=key;valueKey=''}if(revealed&&valueKey!==key){modelValue=c.value(modelState);valueKey=key}result.textContent=c.labels[side]+(c.motion?' · %'+Math.round(t*100):'')+(revealed?' · '+(modelValue===null?'Ölçüm penceresi tamamlanmadı':fmt(modelValue)+' '+c.unit):' · önce tahminini yap');syncMotion();if(renderer)try{renderer.draw(modelState,view,0)}catch(err){status.textContent='3D çizilemedi; sayısal sonuç korunuyor.'}}
+ function choose(i){stop();side=i;t=1;a.setAttribute('aria-pressed',String(!i));b.setAttribute('aria-pressed',String(!!i));draw()}
  function showResult(){const c=cur();revealed=true;body.replaceChildren();for(const [i,v] of [c.value(c.a),c.value(c.b)].entries()){const row=e('tr');row.append(e('td',c.labels[i]),e('td',v===null?'Ölçüm yok':fmt(v)+' '+c.unit));body.append(row)}table.hidden=false;desc.textContent=c.explain;draw()}
  for(const [i,c] of D.cases.entries())tabs.append(button((i+1)+' · '+c.title,()=>select(i)));
  for(const [i,name] of ['Azalır','Aynı kalır','Artar'].entries())answers.append(button(name,()=>{const c=cur(),delta=c.value(c.b)-c.value(c.a),correct=Math.abs(delta)<1e-8?1:delta<0?0:2;feedback.textContent=i===correct?'Evet, model de bunu gösteriyor.':'İki sonucu inceleyip nedeni birlikte düşünelim.';showResult()}));
- function select(i){stop();idx=i;revealed=false;title.textContent=cur().title;desc.textContent='A ve B koşullarını incele; önce değişimin yönünü tahmin et.';feedback.textContent='';table.hidden=true;label.hidden=play.hidden=pause.hidden=!cur().motion;Array.from(tabs.children).forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));a.textContent='A · '+cur().labels[0];b.textContent='B · '+cur().labels[1];choose(0)}
- controls.append(a,b,open,play,pause,label,cameraLabel);root.append(tabs,title,desc,controls,canvas,status,prediction,answers,reveal,table,result,feedback);select(0);
+ function select(i){stop();idx=i;revealed=false;title.textContent=cur().title;desc.textContent='A ve B koşullarını incele; önce değişimin yönünü tahmin et.';feedback.textContent='';table.hidden=true;motion.hidden=!cur().motion;Array.from(tabs.children).forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));a.textContent='A · '+cur().labels[0];b.textContent='B · '+cur().labels[1];choose(0)}
+ controls.append(a,b,open);root.append(tabs,title,desc,controls,canvas,cameraDock,motion,status,prediction,answers,reveal,table,result,feedback);syncCamera();select(0);
  W.addEventListener('pagehide',dispose);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});W.addEventListener('resize',()=>{if(active)draw()});return true;
 }
 W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
