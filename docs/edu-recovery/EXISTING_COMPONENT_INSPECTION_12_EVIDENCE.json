@@ -1,0 +1,38 @@
+{
+  "baseHead": "16ef5faa7ea60beb5fdf5ff83e93e72bfd432404",
+  "results": [
+    {
+      "id": 12,
+      "cases": 2,
+      "modes": 2
+    },
+    {
+      "id": 13,
+      "cases": 2,
+      "modes": 3
+    },
+    {
+      "id": 14,
+      "cases": 2,
+      "modes": 4
+    },
+    {
+      "id": 16,
+      "cases": 2,
+      "modes": 3
+    },
+    {
+      "id": 19,
+      "cases": 2,
+      "modes": 3
+    }
+  ],
+  "packs": 76,
+  "axialMovedVertices": 14412,
+  "scope": "Five lessons, ten existing A/B cases; presentation-state controls; R13 partial axial separation; R14 coated/bare sample now present and annular enamel surface with copper core. No new physical dimensions or full disassembly claim.",
+  "Q1": "Existing model dimensions; source/numeric/axis checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "Source review",
+  "Q4": "Mesh and numeric checks only; native UI/GPU NOT_RUN",
+  "audio": "UNCHANGED"
+}

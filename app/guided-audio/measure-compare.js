@@ -15,7 +15,7 @@ function definitions(id){
  make('Mikrometre: bir tam tur','50 tambur bölüntüsü bir tur ve 0,50 mm ideal ilerleme demektir.','mm',s,{...s,steps:300},x=>M.read(x).gap,['2,50 mm','Bir tur açık'],(x,t)=>({...x,steps:250+Math.round((x.steps-250)*t)})),
  make('Mikrometre: tek bölüntü','Bir bölüntü 0,01 mm ideal mil ilerlemesine karşılık gelir.','mm',s,{...s,steps:251},x=>M.read(x).gap,['Başlangıç','Bir bölüntü açık'])]};}
  case 14:{const s=I();return {M,view:{yaw:0,pitch:.12,distance:12},cases:[
- make('Emaye ve bakır çapı','Dairesel kesitte tek taraf kaplama kalınlığı iki çap arasındaki farkın yarısıdır.','mm',{...s,scene:'example',present:false,steps:M.diameter(0,true)},{...s,scene:'example',present:false,steps:M.diameter(0,false)},x=>M.read(x).raw/100,['Emayeli','Çıplak']),
+ make('Emaye ve bakır çapı','Dairesel kesitte tek taraf kaplama kalınlığı iki çap arasındaki farkın yarısıdır.','mm',{...s,scene:'example',coated:true,present:true,size:M.diameter(0,true),steps:M.diameter(0,true)},{...s,scene:'example',coated:false,present:true,size:M.diameter(0,false),steps:M.diameter(0,false)},x=>M.read(x).raw/100,['Emayeli','Çıplak']),
  make('Ham okuma ve sıfır hatası','Mekanik açıklık değişmez; sıfır sapması ham okumayı değiştirir.','mm',{...s,scene:'example',present:false,steps:103,zero:0},{...s,scene:'example',present:false,steps:103,zero:2},x=>M.read(x).raw/100,['Sapma yok','+0,02 mm'])]};}
  case 15:{const s={...I(),lamp:true,warm:true,power:true,ready:true,safe:true,checked:true};return {M,view:{yaw:0,pitch:.08,distance:12},cases:[
  make('Lüksmetre: mesafe','İdeal noktasal kaynakta mesafe iki katına çıktığında doğrudan aydınlık dörtte bire iner.','lx',s,{...s,cm:40},x=>M.physics(x).total,['20 cm','40 cm'],(x,t)=>({...x,cm:20+(x.cm-20)*t})),
@@ -35,6 +35,15 @@ function definitions(id){
  default:return W.EDU_MECHANICAL_COMPARE?.definitions(id)||null;
  }
 }
+// Inspection transforms only presentation state; comparison calculations use the untouched model state.
+const INSPECTIONS={
+ 12:{modes:[['normal','Birleşik'],['scale','Ayrılmış verniyer plakası']],apply:(s,v)=>({...s,exploded:v.mode==='scale'})},
+ 13:{modes:[['normal','Birleşik'],['cut','Boyuna kesit'],['explode','Eksen boyunca ayrılmış kesit']],parts:[['none','Tüm parçalar'],['frame','Gövde'],['anvil','Sabit örs'],['spindle','Mil'],['sleeve','Kovan'],['thimble','Tambur'],['screw','Vida ve somun'],['ratchet','Cırcır'],['lock','Kilit'],['adjust','Ayar bölgesi']],apply:(s,v)=>({...s,view:v.mode==='explode'?'exploded':v.mode==='cut'||v.part==='screw'?'cutaway':'assembled',part:v.part,separation:v.separation})},
+ 14:{modes:[['normal','Mikrometre ve numune'],['cut','Boyuna kesit'],['explode','Eksen boyunca ayrılmış kesit'],['section','Büyütülmüş bakır ve emaye kesitleri']],parts:[['none','Tüm parçalar'],['spindle','Mil'],['sleeve','Kovan'],['thimble','Tambur'],['screw','Vida'],['ratchet','Cırcır']],apply:(s,v)=>({...s,scene:v.mode==='section'?'section':'example',view:v.mode==='explode'?'exploded':v.mode==='cut'||v.part==='screw'?'cutaway':'assembled',part:v.part,separation:v.separation})},
+ 16:{modes:[['normal','Ölçüm maketi'],['device','Cihaz dış görünüşü'],['cut','Cihaz iç düzeni (temsilî)']],apply:(s,v)=>({...s,scene:v.mode==='normal'?'lab':'device',cut:v.mode==='cut'})},
+ 19:{modes:[['normal','Ölçüm maketi'],['device','IR cihaz dış görünüşü'],['cut','IR cihaz iç düzeni (temsilî)']],allowed:(s,v)=>s.mode==='ir'||v.mode==='normal',apply:(s,v)=>({...s,scene:v.mode==='normal'?s.scene:'device',cut:v.mode==='cut'})}
+};
+function inspectionState(id,s,v){const d=INSPECTIONS[id];return d&&(!d.allowed||d.allowed(s,v))?d.apply(s,v):s}
 // Shared camera and playback are independent of the original lesson state.
 const radians=d=>d*Math.PI/180, degrees=r=>r*180/Math.PI,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 const VIEWS={
@@ -50,7 +59,7 @@ function mount(root,id){
  let idx=0,side=0,t=1,renderer=null,raf=0,last=null,active=false,revealed=false,speed=1,displayKey='',modelState=null,modelValue=null,valueKey='';
  const cur=()=>D.cases[idx],selected=()=>side?cur().b:cur().a;
  const title=e('h3'),desc=e('p'),tabs=e('div'),controls=e('div'),status=e('p'),canvas=e('canvas'),result=e('p'),feedback=e('p'),prediction=e('p','B koşulunda sonuç nasıl değişir?'),answers=e('div'),table=e('table'),body=e('tbody'),motion=e('div'),cameraDock=e('details'),cameraBody=e('div'),cameraStatus=e('p'),motionStatus=e('p');
- const view={...D.view,ortho:D.view.ortho===true},initial={...view};
+ const view={...D.view,ortho:D.view.ortho===true},initial={...view},inspection=INSPECTIONS[id],inspect={mode:'normal',part:'none',separation:1};
  const minDistance=Math.max(2,initial.distance*.4),maxDistance=Math.min(60,initial.distance*2.4);
  function range(name,min,max,step,value,action){const label=e('label',name+' '),input=e('input');input.type='range';input.min=min;input.max=max;input.step=step;input.value=value;input.oninput=()=>action(Number(input.value));label.append(input);return {label,input}}
  function selectBox(name,options,action){const label=e('label',name+' '),input=e('select');for(const [value,title] of options){const o=e('option',title);o.value=value;input.append(o)}input.onchange=()=>action(input.value);label.append(input);return {label,input}}
@@ -58,6 +67,11 @@ function mount(root,id){
  const preset=selectBox('Teknik görünüş',[['custom','Serbest görünüş'],['perspective','Üç çeyrek perspektif'],['iso','İzometrik'],['front','Ön (+Z)'],['rear','Arka (−Z)'],['right','Sağ (+X)'],['left','Sol (−X)'],['top','Üst (+Y)'],['bottom','Alt (−Y)']],v=>{if(VIEWS[v])Object.assign(view,VIEWS[v]);syncCamera();draw()});
  const projection=selectBox('İzdüşüm',[['perspective','Perspektif'],['ortho','Ortografik']],v=>{view.ortho=v==='ortho';custom()});
  const reset=button('Başlangıç görünümü',()=>{Object.assign(view,initial);custom()});
+ const inspectMode=inspection?selectBox('Model incelemesi',inspection.modes,v=>{inspect.mode=v;syncInspect();draw()}):null;
+ const inspectPart=inspection?.parts?selectBox('Vurgulanan parça',inspection.parts,v=>{inspect.part=v;draw()}):null;
+ const spacing=inspection?.parts?range('Eksen boyunca ayırma (%)',0,100,1,100,v=>{inspect.separation=v/100;draw()}):null;
+ const note=e('p','İnceleme yalnız görünümü değiştirir. Ayrılmış kesit, temsili kısmi montaj incelemesidir; gerçek sökme talimatı değildir. R14 kesit büyütmesi iki numuneyi aynı ölçekle gösterir.');
+ function syncInspect(){if(!inspection)return;const valid=!inspection.allowed||inspection.allowed(selected(),inspect);if(!valid){inspect.mode='normal';inspectMode.input.value='normal'}if(spacing)spacing.label.hidden=inspect.mode!=='explode';if(inspectPart)inspectPart.label.hidden=inspect.mode==='section';note.textContent=id===19&&selected().mode!=='ir'?'Temaslı ölçümde IR cihaz görünüşü kullanılmaz.':id===14&&inspect.mode==='section'?'İki telin büyütülmüş kesiti yan yana; aynı ölçek. Ölçüm hesabı seçili koşula aittir.':'İnceleme yalnız görünümü değiştirir; temsilî model gerçek sökme veya kalibrasyon talimatı değildir.'}
  function syncCamera(){az.input.value=degrees(view.yaw);tilt.input.value=degrees(view.pitch);zoom.input.value=view.distance;projection.input.value=view.ortho?'ortho':'perspective';cameraStatus.textContent='Yön '+Math.round(degrees(view.yaw))+'° · eğim '+Math.round(degrees(view.pitch))+'° · yakınlık '+(initial.distance/view.distance).toFixed(2)+'×'}
  function custom(){preset.input.value='custom';syncCamera();draw()}
  const scrub=range('Hareket ilerlemesi',0,100,1,100,v=>{stop();t=v/100;draw()});
@@ -68,12 +82,12 @@ function mount(root,id){
  function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=null;syncMotion()}
  function frame(now){if(last!==null)t=clamp(t+Math.max(0,now-last)*speed/2200,0,1);last=now;draw();if(t<1)raf=requestAnimationFrame(frame);else stop()}
  const a=button('A',()=>choose(0)),b=button('B',()=>choose(1)),open=button('3D incelemeyi aç',()=>{if(active){dispose();return}active=true;canvas.hidden=false;cameraDock.hidden=false;try{renderer=D.M.create(canvas,v=>status.textContent=v)}catch(err){status.textContent='3D başlatılamadı.'}if(!renderer){status.textContent='3D erişilemiyor; sayısal inceleme kullanılabilir.';canvas.hidden=true;cameraDock.hidden=true;active=false;return}open.textContent='3D incelemeyi kapat';draw()}),reveal=button('Sonuçları göster',showResult);
- tabs.className=controls.className=answers.className=motion.className=cameraBody.className='edu-compare-controls';cameraDock.className='edu-compare-camera';cameraDock.hidden=true;cameraDock.append(e('summary','3D kamera ve teknik görünüşler'),cameraBody,cameraStatus);cameraBody.append(preset.label,projection.label,az.label,tilt.label,zoom.label,reset);
+ tabs.className=controls.className=answers.className=motion.className=cameraBody.className='edu-compare-controls';cameraDock.className='edu-compare-camera';cameraDock.hidden=true;cameraDock.append(e('summary','3D kamera ve teknik görünüşler'),cameraBody,cameraStatus);cameraBody.append(preset.label,projection.label,az.label,tilt.label,zoom.label,reset);if(inspectMode){cameraBody.append(inspectMode.label);if(inspectPart)cameraBody.append(inspectPart.label);if(spacing)cameraBody.append(spacing.label);cameraBody.append(note);inspectMode.input.value='normal';if(inspectPart)inspectPart.input.value='none';syncInspect()}
  motion.append(play,pause,restart,back,forward,rate.label,scrub.label,motionStatus);status.setAttribute('role','status');feedback.setAttribute('aria-live','polite');canvas.setAttribute('aria-label','Seçili ölçüm koşulunun mevcut 3D modeli');canvas.hidden=true;canvas.width=900;canvas.height=540;canvas.className='edu-compare-canvas';
  const header=e('thead'),row=e('tr');for(const h of ['Koşul','Modelin son değeri'])row.append(e('th',h));header.append(row);table.append(header,body);table.hidden=true;
  function dispose(){stop();renderer?.dispose();renderer=null;active=false;canvas.hidden=true;cameraDock.hidden=true;open.textContent='3D incelemeyi aç';status.textContent=''}
- function draw(){const c=cur(),key=idx+':'+side+':'+(c.motion?t:1);if(displayKey!==key){modelState=c.motion?c.motion(selected(),t):selected();displayKey=key;valueKey=''}if(revealed&&valueKey!==key){modelValue=c.value(modelState);valueKey=key}result.textContent=c.labels[side]+(c.motion?' · %'+Math.round(t*100):'')+(revealed?' · '+(modelValue===null?'Ölçüm penceresi tamamlanmadı':fmt(modelValue)+' '+c.unit):' · önce tahminini yap');syncMotion();if(renderer)try{renderer.draw(modelState,view,0)}catch(err){status.textContent='3D çizilemedi; sayısal sonuç korunuyor.'}}
- function choose(i){stop();side=i;t=1;a.setAttribute('aria-pressed',String(!i));b.setAttribute('aria-pressed',String(!!i));draw()}
+ function draw(){const c=cur(),key=idx+':'+side+':'+(c.motion?t:1);if(displayKey!==key){modelState=c.motion?c.motion(selected(),t):selected();displayKey=key;valueKey=''}if(revealed&&valueKey!==key){modelValue=c.value(modelState);valueKey=key}result.textContent=c.labels[side]+(c.motion?' · %'+Math.round(t*100):'')+(revealed?' · '+(modelValue===null?'Ölçüm penceresi tamamlanmadı':fmt(modelValue)+' '+c.unit):' · önce tahminini yap');syncMotion();if(renderer)try{renderer.draw(inspectionState(id,modelState,inspect),view,0)}catch(err){status.textContent='3D çizilemedi; sayısal sonuç korunuyor.'}}
+ function choose(i){stop();side=i;t=1;syncInspect();a.setAttribute('aria-pressed',String(!i));b.setAttribute('aria-pressed',String(!!i));draw()}
  function showResult(){const c=cur();revealed=true;body.replaceChildren();for(const [i,v] of [c.value(c.a),c.value(c.b)].entries()){const row=e('tr');row.append(e('td',c.labels[i]),e('td',v===null?'Ölçüm yok':fmt(v)+' '+c.unit));body.append(row)}table.hidden=false;desc.textContent=c.explain;draw()}
  for(const [i,c] of D.cases.entries())tabs.append(button((i+1)+' · '+c.title,()=>select(i)));
  for(const [i,name] of ['Azalır','Aynı kalır','Artar'].entries())answers.append(button(name,()=>{const c=cur(),delta=c.value(c.b)-c.value(c.a),correct=Math.abs(delta)<1e-8?1:delta<0?0:2;feedback.textContent=i===correct?'Evet, model de bunu gösteriyor.':'İki sonucu inceleyip nedeni birlikte düşünelim.';showResult()}));
@@ -81,5 +95,5 @@ function mount(root,id){
  controls.append(a,b,open);root.append(tabs,title,desc,controls,canvas,cameraDock,motion,status,prediction,answers,reveal,table,result,feedback);syncCamera();select(0);
  W.addEventListener('pagehide',dispose);document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});W.addEventListener('resize',()=>{if(active)draw()});return true;
 }
-W.EDU_MEASURE_COMPARE={definitions,mount};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
+W.EDU_MEASURE_COMPARE={definitions,mount,inspectionState,inspections:INSPECTIONS};const root=document.getElementById('eduMeasureCompare');if(root){const id=root.dataset.lesson,group=/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(id);if(!mount(root,group?id:Number(id)))root.hidden=true;}
 })();
