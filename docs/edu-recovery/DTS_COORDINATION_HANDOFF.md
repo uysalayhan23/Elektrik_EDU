@@ -401,3 +401,18 @@ Delta:
 - docs/edu-recovery/BATCH_40_COIL_METER_CALCULATION_EVIDENCE.json | NEW -> cab75f94c7a40e09c7d184b1ab100141460566ed
 - docs/edu-recovery/BATCH_40_COMPONENT_CALCULATION_EVIDENCE.json | NEW -> a69c9e60f31c12502c4b13bc1d01eeecf296992e
 Kanıt: docs/edu-recovery/BATCH_40_COMPONENT_CALCULATION_EVIDENCE.json ve BATCH_40_COIL_METER_CALCULATION_EVIDENCE.json. 8 direnç, 5 kondansatör, 10 bobin/diyot, 8 ölçü aleti dersi: anlık model değerlerinden formül ve işlem basamakları; açık devre, ölçüm koşulu, OL ve HOLD ayrımı. 78 hedefli açıklama/model/sözdizimi kontrolü, gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Üç kondansatör grubu çizim/değerlendirme dersi kapsam dışı. Formüller, soru, ses, CGI, ilk ders ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL. Sonraki toplu tur yüksek etkili mevcut ders eksikleri.
+
+
+## Teslim 41 — 29 mevcut ders/uygulamada anlık hesap açıklaması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 82a513d1462896f651c4ba22d5ca91de74e9acee, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 7d66c24d429d7bbebeefa09f3a71f9c84b996f12
+Tree: 8ad914779230a52dcce251deba0e559d9e858034
+Parent: 2dcdb275ec522582fafa083d92321223d73c32eb
+Delta:
+- NEXT_TASK.md | 0ea42bb23d6d1816054e5af1b22b0578e6c99936 -> 2bd1cfc0081aefcc356922e6cf7621c86da95e72
+- app/install-apps/runtime.js | 40562aeb8bd510e03cbb9a1b3272031673a45131 -> 66ce0623daa323a28266e14394c5d92b25a31f78
+- app/installation/runtime.js | 81c121e9f74ab0d02d28f75dd5f16c7d9392ee53 -> 08d3b6976d6b4bada674996e2665ce924d9318f8
+- app/lighting/runtime.js | 99616c659dfa780685465973e5cf3892bf1a52e9 -> 28a8cdee9eeebb8c277a679d16fb6725c185d5b9
+- app/power-supply/runtime.js | d54016c8c0f1b5cf502d960051bd44457c3440ef -> bc11f97eeb8f98f98878831bd0fa1a0dd4ac2ff8
+- docs/edu-recovery/BATCH_41_INSTALLATION_SUPPLY_EXPLANATIONS_EVIDENCE.json | NEW -> 0901aadfe525cf903b68fcd33c2aec2ff4617864
+Kanıt: docs/edu-recovery/BATCH_41_INSTALLATION_SUPPLY_EXPLANATIONS_EVIDENCE.json. 5 tesisat/iletken, 11 aydınlatma/koruma, 5 bağlantı, 8 güç kaynağı mevcut dersinde anlık hesap ve model koşulu açıklaması. Ünite değerlendirmesinde açıklama yalnız tahmin açıldıktan sonra gösterilir. 68 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi kontrolü; gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut hesaplar, CGI, soru, ses ve kayıt biçimi korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer mevcut ders gruplarının yüksek etkili mühendislik/pedagoji eksikleri.
