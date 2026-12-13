@@ -153,3 +153,16 @@ Delta:
 - app/guided-audio/adapter.js | fa93cdcaf953033b8839466b4966b43dc2f7cff4 -> 0d3fd93616e2dd3d498b12b07c911d1c6c39ff11
 - docs/edu-recovery/GUIDED_AUDIO_PARAGRAPH_NAVIGATION_25_EVIDENCE.json | NEW -> a079b451b3b0611299328daee5de7f5144dd53a0
 Kanıt: docs/edu-recovery/GUIDED_AUDIO_PARAGRAPH_NAVIGATION_25_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Paragraf düğmeleri bölümler arasında ilerler; iç bölüm geçişinde yalnız hedef devam konumu yazılır, mevcut anlatım ve oynatma korunur. İlk ders, metinler, sesler ve modeller değiştirilmedi. 1 RED/15 GREEN V8 mock DOM/depolama/player ve sözdizimi; gerçek ses/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 26 — R28 vidalar deneyinde Türkçe sayısal giriş ve öğretici geri bildirim
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD a6ad6555462d092c475bc324b61b2356f6eedba7, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 5130ee3a5ec0a81c73a85936c9bac5db3f4fbc9b
+Tree: e39007531b8aa6abea65ed6adb79bc0f0ea57dac
+Parent: c8722eb5a94beeb8ef65860911de87d1cfc156eb
+Delta:
+- NEXT_TASK.md | d1a4781380a06b9c3897f4427f8a9fbcc7c49a00 -> b26f6dc807f69b684c385c36d07a064ad96238fe
+- app/r28/lesson.html | 977d93d28b9d120d0ba02e80de80fbaa0702ceb2 -> 9f8576e450f8dd468040bc735cd9383ed1659f62
+- app/r28/study-compare.js | 917e6a2061c0a4904624c9df7631ae09cffb58fb -> 7f00d5879c39b613b5a9ddf41fad5976ef02268c
+- docs/edu-recovery/R28_INQUIRY_DECIMAL_FEEDBACK_26_EVIDENCE.json | NEW -> ef5367a6c1e01b2b2631f99e6cef942e1f5dcb82
+Kanıt: docs/edu-recovery/R28_INQUIRY_DECIMAL_FEEDBACK_26_EVIDENCE.json. EDU index.html/BASLAT.bat → app/r28/lesson.html ve study-compare.js. Türkçe virgül/nokta girişini açık doğrula; ideal tur hesabı ve fazla/eksik tahmini açıkla. Geçerli yeni deney şartı, karşılaştırma hesabı, notebook, modeller, CGI, ilk ders ve sesler korunur. 1 RED/13 GREEN V8 gerçek işleyici/mock DOM/kayıt ve kaynak kontrolü; gerçek Windows/klavye/GPU NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
