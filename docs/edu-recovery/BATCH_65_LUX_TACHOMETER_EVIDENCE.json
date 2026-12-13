@@ -1,0 +1,18 @@
+{
+  "base": "fdb4427a7257aee5c2216af4ef1221c1e282d382",
+  "results": [
+    {
+      "module": "r15",
+      "checks": 15,
+      "source": "0decfada500d512082f8674f1ba5037bda4345aa",
+      "model": "076440ffc80ca189915be7f82c6ed7630c08c71d"
+    },
+    {
+      "module": "r16",
+      "checks": 408,
+      "source": "38fcf7f4ccfb053763bc02c6cac932a7a2ff3e9c",
+      "model": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d"
+    }
+  ],
+  "scope": "Actual models, extracted HOLD and ratio feedback, tachometer feedback and quantization bounds, JS syntax. Native NOT_RUN."
+}
