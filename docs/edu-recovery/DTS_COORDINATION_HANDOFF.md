@@ -240,3 +240,35 @@ Delta:
 - docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EVIDENCE.json | NEW -> ba1c4090777da96e57caa3d46cba12abccad8a6a
 - docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EXTENSION_EVIDENCE.json | NEW -> 8d929018783117cdac19b11bf26cbd03e4ccd602
 Kanıt: docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EVIDENCE.json, BATCH_30_TARGETED_QUIZ_REVIEW_EXTENSION_EVIDENCE.json, BATCH_30_IMPORT_REVIEW_RESET_EVIDENCE.json. EDU index.html/BASLAT.bat → mevcut 23 grup ders şablonu; cevaplanan/yanlış/boş sayısı, yanlış ve boş sorulara tekrar, açıklama görünürlüğü, tüm sorulara dönüş ve JSON yedekten açılışta görünüm sıfırlama. Mevcut ana sorular, kayıt şeması, modeller, CGI, sesler, ilk ders ve rota izin listesi değişmedi. 222 hedefli mock DOM/sentetik soru/sözdizimi kontrolü; bunlar 222 bağımsız native kabul değildir. Windows/file://, GPU ve ses NOT_RUN, geçmiş kapsam PARTIAL. Hız beklentisi doğrultusunda aynı nitelikteki işleri toplu ele al; kalite ve kitap sırası, yetki ve bütünleşme sınırları değişmez.
+
+
+## Teslim 31 — AKILLI TOPLU GELİŞTİRME: 19 bağımsız ders
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD cf49d6e04d598eb4a1bfa154b58bd652feb728f8, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: ec5dab3f617d051d0d85d77618c42f79f028a438
+Tree: fa0024f07c2619977c12d0a74a24332815399021
+Parent: 888256eff5f7c473286fa3dbeaf9938c4866e905
+Başlangıç HEAD: 6f59af52883d8b707636d74ae33a3c93101420ef
+Delta:
+- NEXT_TASK.md | af06ee02d683f51d18d2da54b12e89c09ff6c905 -> 20d67bc1c88e2c27f6585f39b8497fac3d5f8b1f
+- app/r11/runtime.js | d57250ccfc809f7b7093c0bb4ec18d5cb1f0a3f4 -> 60e42eede8d39b64c8bb211125687d7807865423
+- app/r12/runtime.js | e9c42e6346ac9abe4f35905b1bcd21e211e87815 -> 506f24b126afed54e03678f77664c7233f47f4f5
+- app/r13/runtime.js | ac2a53e1b93bdd1b9fbedb311a284f72844dc020 -> 656842db2294c81a747e2402ff0c7df9e7ca32e9
+- app/r14/runtime.js | bd85a73d47ecbb805c7cafea9d2eb8547d83c5c3 -> 49e7512d34fb6b5e48bcd233da64de9bde8c0ab0
+- app/r15/runtime.js | fac9829798cfb7d3677a389fd30ad1a33035bffa -> 0decfada500d512082f8674f1ba5037bda4345aa
+- app/r16/runtime.js | 8086b8589cc6e91d5a3a41bf9a57bb1b5e6c45bd -> 38fcf7f4ccfb053763bc02c6cac932a7a2ff3e9c
+- app/r17/runtime.js | 1db15289b0cadbab52a632400ed10ad12517376b -> d1f3a3cd9a5aca807e1327b922e30c6f56faaa15
+- app/r18/runtime.js | 1e83986089f90c3aaaedb23854d00db525a62d5d -> d0b24320d6fa353b2317ae6dbee5c22913fb4f2d
+- app/r19/runtime.js | 48343c84c0abac06e8216c288b6485e6d4635068 -> 83ca332c0f0aadd350e9b555f0762999233eb839
+- app/r21/runtime.js | 0d9df2a8ac3105f0ce2fccba0d8212558c6bf1a6 -> 52a545ec868a88645c1cbe08bf9ee417c22a2853
+- app/r22/runtime.js | b9cf046ffb5e75f763bb4457561e6d923d82fcaf -> 4111dec491addbbc168b20e76b2fe77d0a461a8b
+- app/r23/runtime.js | 89b2624d9d6b9bca47a0df4c2eb1edf673e8cb2e -> f2007eccd3b6d38467b84f16206c4ed0ff84a822
+- app/r24/runtime.js | 21f749712e832b49ea3d5f806ef73386510667bd -> b8a10bddcc917e5db7b600c1627fba41e5c4aba5
+- app/r25/runtime.js | f89824ae2a79a432413016ce3b07841930c2680a -> 70904d93145a0fe5222c919b88fcf26d41ca4c9a
+- app/r26/runtime.js | 143a6de48d8290b45626b27383542f615434f6b6 -> cecc6294945e72c20388f82e1d3333f993683252
+- app/r27/runtime.js | 4101ebca27528a4aee11ae4f5882346cf650f76f -> b0537d85f61142a08cde8f596eb628bc578ce586
+- app/r7/runtime.js | 7a80b4b5aa92e30ae0b08aed1c2efa94c415cc92 -> dc8112e5fa8b8d67e56dcaf156d9646b480e0cfa
+- app/r8/runtime.js | 1a840d46f031e1381c5fcd9dca6f075f03bf8089 -> 8e153916ff4b081b131a3d96d57a3de9384ad3ec
+- app/r9/runtime.js | 576b2ecfe56676a82ca587a1b71178196b9bc16f -> dff16f3d611f254c1bf7cc3fd48505e0503e20d7
+- docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EVIDENCE.json | NEW -> a3b63c616f6a10dc45a27422929888953dff74f2
+- docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EXTENSION_EVIDENCE.json | NEW -> 5877c3d942d9228a20aed7b3ed452c80ad5b07ed
+Kanıt: docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EVIDENCE.json ve BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EXTENSION_EVIDENCE.json. EDU index.html/BASLAT.bat → R7–9, R11–19, R21–27 bağımsız dersler. Yanlış/boş odaklı tekrar, ilerleme sayacı, açıklama görünürlüğü, yeniden süzme ve tüm sorulara dönüş. Önceki 23 grup şablonu korunur; soru ve model kaynakları değişmedi. Yeni kalıcı kayıt eklenmedi. 171 mock DOM/sentetik soru/sözdizimi kontrolü; gerçek Windows/file://, GPU ve ses NOT_RUN; geçmiş kapsam PARTIAL. İlk filtre hatası aday öncesinde düzeltildi, araç çağrı sınırı nedeniyle iki adayda tamamlandı. R10/R20/R28 ayrı yapıları ve ilk ders korunarak kapsam dışı bırakıldı. Sonraki toplu tur özel değerlendirme ve diğer mühendislik/pedagoji eksiklerine yönelsin.
