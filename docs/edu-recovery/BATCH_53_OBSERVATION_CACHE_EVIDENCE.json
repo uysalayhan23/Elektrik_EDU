@@ -1,0 +1,22 @@
+{
+  "base": "0e9c15e02127eefc7cab79ff074e4b1ef6843caa",
+  "results": [
+    {
+      "checks": 13,
+      "before": 44,
+      "after": 8,
+      "afterMutationAndImport": 17,
+      "source": "066c2f8513fd3a204759064ebe72045724dcfb12",
+      "model": "9a6d2f162f426784bd70854561eaa8ae10402212"
+    },
+    {
+      "checks": 13,
+      "before": 44,
+      "after": 8,
+      "afterMutationAndImport": 17,
+      "source": "bc11f97eeb8f98f98878831bd0fa1a0dd4ac2ff8",
+      "model": "d617c22bc3939a9df40fc80fd85fba71dd25bc6f"
+    }
+  ],
+  "scope": "Actual model + exact table rendering function with mock DOM; 8 sequential records, repeat, mutation, import replacement, empty. WeakMap stores only summary, no trace; record schema unchanged. Native NOT_RUN."
+}
