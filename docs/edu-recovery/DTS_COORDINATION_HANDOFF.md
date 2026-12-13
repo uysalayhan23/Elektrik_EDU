@@ -203,3 +203,40 @@ Delta:
 - app/dashboard.js | a37c73ac450d898bfdeba0c1f65afc33296f8136 -> 6ad505a45d3646876c6c32767912006d55b0c7f6
 - docs/edu-recovery/DASHBOARD_PROGRESS_MERGE_29_EVIDENCE.json | NEW -> fef5a392d418f6af40463bb20912e16597baccf4
 Kanıt: docs/edu-recovery/DASHBOARD_PROGRESS_MERGE_29_EVIDENCE.json. EDU index.html/BASLAT.bat, app/dashboard.js. Güncel dashboard kaydından yalnız kullanıcı eyleminin değiştirdiği alanlar birleştirilir; son açılan ders diğer sekmenin gezinmesiyle kaybolmaz. Dış silme/okunamayan kayıt korunur; yerel kayıt engelinde oturum içinde çalışma sürer. Mevcut v1 anahtar/biçim korunur; DTS ortak depolamasına yazılmaz. Okuma-yazma atomik değildir. 1 RED/11 GREEN V8 mock DOM/depolama/katalog; Windows/file:// NOT_RUN. Rota izin listesi, dersler, içerik, sesler ve modeller değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 30 — AKILLI TOPLU GELİŞTİRME: 23 ders grubu şablonunda hedefli tekrar
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD d8afc40418be2f7944b5bd18eee70c1b279d99a3, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: d94ff57e4dac28393c71e6453814cbd24c330daa
+Tree: a1bc890416f275fc91f46aeec63adca074f08bbe
+Parent: 0a5b78a04f549cf8ad1ec118ff4e1062b3ceec47
+Başlangıç HEAD: 5dfff7709bcdc032c55c3a9c9382c810294c08a9
+Delta:
+- NEXT_TASK.md | f34e71ad54e668be8acadd940ae05f9b63ddfeaf -> af06ee02d683f51d18d2da54b12e89c09ff6c905
+- app/batch/runtime.js | 76b7a2150f928926cad4fd578dd6dfcad881f1f4 -> 1c143cbdbbddfff722b1be1bb835d95db2a43ff6
+- app/bell/runtime.js | 8fe539a7e0c4262145e07b7be82b04e043fcb0c9 -> 6c916e27d9322ec217005564a53614fac8f28e89
+- app/book-end/runtime.js | cb4d5b34101cc81b858dc76af1b7b0656ce33404 -> 5e0cbd2e0c0dea3f7c44da6f9316790c0c024876
+- app/capacitors/runtime.js | cece5cfdc86f6e115cc604fd69ff24635f95915a -> a543f70b7047fc17926889cdc9745229f3f75be9
+- app/coil-diode/runtime.js | 5e9d3460e1901ec4de5484eb9b448877efc0e5b4 -> 089fa4bd925d68f1ad54524b837c9d6717c34363
+- app/draw9/runtime.js | 2f3f067bcee14f706bd108934fea3c7994465d3f -> 55fc50dd2a8ef32e15aa7aee3cec5978bfb3c66e
+- app/earth10/runtime.js | 31e258de45502e5411e14cdce75821fc4352c317 -> b0cea78f14fb2ab60d9ee810f2846318b67b1eb3
+- app/install-apps/runtime.js | a3a6badfe00a77afe77eb32c548990f35833834a -> 40562aeb8bd510e03cbb9a1b3272031673a45131
+- app/installation/runtime.js | 0b48494954d5b54f540b7c086e8f2ea679886afb -> 81c121e9f74ab0d02d28f75dd5f16c7d9392ee53
+- app/light-lab/runtime.js | 763a551d64c11f95875070eaba58b6bb1b11b0a5 -> 11e111517ec7b7a07f19d5c1532ca75af4c54f2d
+- app/lighting/runtime.js | 16c9a5eb2401c0b65a7c762ae03e8d8d7ba3498b -> 99616c659dfa780685465973e5cf3892bf1a52e9
+- app/measurement/runtime.js | a6ee0235f5454eefbf40a54e5aee7a82f89ed414 -> 0ed6c6c6ed458ad702da419b103fff0909b22a10
+- app/mechanics/runtime.js | 4156c0b07d4bfd9f07012b64732ab16237d45898 -> 5a63d251ce665ea53ca177c268c1f112bac7035d
+- app/meters/runtime.js | 344ba6390983797ed3f3da9a8e644ee0ad8ee00f -> 3cc30aebfaa026146170188abafa634e0179fc2c
+- app/paper9/runtime.js | d540140e3e7c02b8f7cfe6e1c208c26cd0a63380 -> b191f3e7ea8cc36f4c2d6b0a7b7d52bb654a1727
+- app/pcb/runtime.js | b3e0028ee7d2304504ebf023ac245b126fa7ce8d -> 099fba704b969b4a0056e0537ebf88fa8dbc9585
+- app/power-supply/runtime.js | 565323df948b53f6f612766762691cdd4d593247 -> eac26b793077c17fa88557554e5f6fefe3185623
+- app/reg-solder/runtime.js | 9b5aea3cba33e929b50f214f48794eceee03bac3 -> bcc5e287f1cfddf83f410ccd6d3fcfce2aaf13c1
+- app/resistors/runtime.js | 9cc8bbe8a99eae69891edf7593726667d3cf3b3b -> 6c576332ebcea103d3e7ddce38fa8ebb63ab2f8a
+- app/review9/runtime.js | 2daeb73d7f66400cffd80192129c8ff4dcc77526 -> e18fda3308f6654702f567b49cc617a106b8d52c
+- app/tools9/runtime.js | f1947082d65cce81c7421ff3ca7dd009be79a349 -> 252b4c3b859fee3cac1ef96e673d0cf3ba5db9c6
+- app/trans-scope/runtime.js | 0c8dd83d613e3ce377f4f752db270a2f5102e8f9 -> bd05ca5c5eff24b5dc85268494421e4cd97adece
+- app/transition/runtime.js | 25f164bc84de33b1763197508444d1333fea96ac -> 889e188e5d2d84138f8b3fbe62ebd13e4c263a50
+- docs/edu-recovery/BATCH_30_IMPORT_REVIEW_RESET_EVIDENCE.json | NEW -> 8b018676a62c735a697c7d8ad76e5e0abfaa9009
+- docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EVIDENCE.json | NEW -> ba1c4090777da96e57caa3d46cba12abccad8a6a
+- docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EXTENSION_EVIDENCE.json | NEW -> 8d929018783117cdac19b11bf26cbd03e4ccd602
+Kanıt: docs/edu-recovery/BATCH_30_TARGETED_QUIZ_REVIEW_EVIDENCE.json, BATCH_30_TARGETED_QUIZ_REVIEW_EXTENSION_EVIDENCE.json, BATCH_30_IMPORT_REVIEW_RESET_EVIDENCE.json. EDU index.html/BASLAT.bat → mevcut 23 grup ders şablonu; cevaplanan/yanlış/boş sayısı, yanlış ve boş sorulara tekrar, açıklama görünürlüğü, tüm sorulara dönüş ve JSON yedekten açılışta görünüm sıfırlama. Mevcut ana sorular, kayıt şeması, modeller, CGI, sesler, ilk ders ve rota izin listesi değişmedi. 222 hedefli mock DOM/sentetik soru/sözdizimi kontrolü; bunlar 222 bağımsız native kabul değildir. Windows/file://, GPU ve ses NOT_RUN, geçmiş kapsam PARTIAL. Hız beklentisi doğrultusunda aynı nitelikteki işleri toplu ele al; kalite ve kitap sırası, yetki ve bütünleşme sınırları değişmez.
