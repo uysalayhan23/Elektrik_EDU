@@ -141,3 +141,15 @@ Delta:
 - app/guided-audio/adapter.js | 667eade7a7b7c8fb16e5d8350bfccc8f7b62072b -> fa93cdcaf953033b8839466b4966b43dc2f7cff4
 - docs/edu-recovery/GUIDED_AUDIO_SOURCE_SELECTION_24_EVIDENCE.json | NEW -> efd6e83a81c8faac8f3ebf32d64bca0c247ce568
 Kanıt: docs/edu-recovery/GUIDED_AUDIO_SOURCE_SELECTION_24_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Merkezi klasör varsayılanı korunur; daha önce kaydedilmiş ZIP ses kaydı açık kullanıcı seçimiyle yüklenir, merkezi sese dönüş ve eşzamanlı yükleme koruması. İki kaynak da saklanır; ilk ders ve ses varlıkları değiştirilmedi. 1 RED/12 GREEN V8 mock DOM/depolama/Blob/URL ve kaynak kontrolü; gerçek ses/IndexedDB/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 25 — ortak anlatımda kesintisiz paragraf navigasyonu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD ddbbe2d72c9dce90e73cab37e25896b60504a00a, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: efdfdb4f1ccc4752276128805df55d720f5312ac
+Tree: c914a5ed37f0177cca1d75c9aa006bd07444125b
+Parent: 65dce9d1ebefdb1c1418153a4295ed5be4eb1d1a
+Delta:
+- NEXT_TASK.md | 24718bf2f4d3e7c5c1e41d4b5c4cd4061615ee09 -> dd3abae54b1982f45690e2ffd5a07d6237cc5c2b
+- app/guided-audio/adapter.js | fa93cdcaf953033b8839466b4966b43dc2f7cff4 -> 0d3fd93616e2dd3d498b12b07c911d1c6c39ff11
+- docs/edu-recovery/GUIDED_AUDIO_PARAGRAPH_NAVIGATION_25_EVIDENCE.json | NEW -> a079b451b3b0611299328daee5de7f5144dd53a0
+Kanıt: docs/edu-recovery/GUIDED_AUDIO_PARAGRAPH_NAVIGATION_25_EVIDENCE.json. EDU index.html/BASLAT.bat, mevcut ders şablonları ve app/guided-audio/adapter.js. Paragraf düğmeleri bölümler arasında ilerler; iç bölüm geçişinde yalnız hedef devam konumu yazılır, mevcut anlatım ve oynatma korunur. İlk ders, metinler, sesler ve modeller değiştirilmedi. 1 RED/15 GREEN V8 mock DOM/depolama/player ve sözdizimi; gerçek ses/Windows/file:// NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
