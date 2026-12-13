@@ -1,0 +1,16 @@
+{
+  "base": "8615f3f705b3b05e19f28b4a6afbb4f3a21d5bda",
+  "results": [
+    {
+      "checks": 12,
+      "source": "9955baa4cb2587c283f65907d83dcdd7be8b64d6",
+      "model": "9a6d2f162f426784bd70854561eaa8ae10402212"
+    },
+    {
+      "checks": 11,
+      "source": "03ed9d3fbd08e8f29d135be89de2abe4b1535885",
+      "model": "d617c22bc3939a9df40fc80fd85fba71dd25bc6f"
+    }
+  ],
+  "scope": "Actual models, extracted observation functions with mock DOM, syntax; last two record comparisons and existing cache preserved. Browser/native NOT_RUN."
+}
