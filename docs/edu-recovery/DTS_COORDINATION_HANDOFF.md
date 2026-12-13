@@ -93,3 +93,15 @@ Delta:
 - app/guided-audio/reasoning.js | 82cd74c6f7eccc2ee2e344ab0cec2f2133959068 -> 47f39b2515ca893f8b5b2c73f425e9b11c72b2dc
 - docs/edu-recovery/EXISTING_REASONING_PERSISTENCE_20_EVIDENCE.json | NEW -> 91f665fe31e867dbb7529af8151321b600e866a9
 Kanıt: docs/edu-recovery/EXISTING_REASONING_PERSISTENCE_20_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js. Sürümlü, ders/panel/sorgu kapsamlı yerel ilerleme kaydı, tam içerik imzası doğrulaması, depolama engelinde oturum içi geri dönüş. Anahtar Elektrik_EDU:reasoning:v1; DTS ortak depolamasına yazma yok. İlk ders, içerik, ses ve geometri değişmedi. 1 RED/15 GREEN V8 mock DOM/depolama ve kaynak kontrolleri. Windows/file:// NOT_RUN, çoklu sekme senkronizasyonu yok. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 21 — A/B laboratuvarı inceleme ilerlemesi
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 1629bdc2892b4d5fc6bf7fee45dd018a646245db, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 8627f3a4880e2e19ca503bf9cdecda5001491e47
+Tree: 3e275ca3f76dd86243a89a3511670ca3a7727733
+Parent: b06b0b55a4316091e2c4c9123eb8dbe71c5e5db9
+Delta:
+- NEXT_TASK.md | 34801a0226de6771666c8b73e55a08f274b2b205 -> 26f7ebb54e57518df8f8c2d5b06f0db44ff3ffff
+- app/guided-audio/measure-compare.js | ebc66af120629470adcd5dac2a41de9cdc272a84 -> 02a1f642f4aedda36187f0f7426905e9e9369b72
+- docs/edu-recovery/EXISTING_COMPARE_PROGRESS_21_EVIDENCE.json | NEW -> 7be7846454a75c4bc83bacb1bcaac488fc72300f
+Kanıt: docs/edu-recovery/EXISTING_COMPARE_PROGRESS_21_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/measure-compare.js. Vaka başına oturum içi koşul/tahmin/sonuç/ilerleme; geçersiz sayısal değerde yön değerlendirmesi yapılmaz. Kalıcı depolama, gerçek model, CGI, ses ve ilk ders değişmedi. 1 RED/11 GREEN V8 mock DOM/kaynak; R11 model stub, geçersiz değer sentetik. Windows/native/GPU NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
