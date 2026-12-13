@@ -1,0 +1,24 @@
+{
+  "baseHead": "8a92066359e0a5d55f31f3281e2229fd92d24b0d",
+  "baseTree": "829ccf4c4bedd1a9038f9cdaaf6fccb724e5b801",
+  "oldAdapter": "667eade7a7b7c8fb16e5d8350bfccc8f7b62072b",
+  "defect": "When a valid central disk record existed, a previously imported and stored ZIP could not be restored without reselecting the original ZIP file.",
+  "repair": "Keep central disk default, allow explicit switching to browser-stored ZIP and back to central source, preserve both sources, serialize restore/import, revoke replaced object URLs, retain valid source on missing/invalid ZIP.",
+  "checks": [
+    "RED valid disk makes saved ZIP unreachable",
+    "central disk priority retained",
+    "saved ZIP explicitly restored",
+    "restoring does not rewrite ZIP",
+    "switch back to central disk",
+    "missing ZIP preserves disk",
+    "invalid ZIP preserves disk",
+    "no disk restores saved ZIP automatically",
+    "loading locks all source controls",
+    "concurrent restore and disk switch rejected",
+    "controls reenabled after restore",
+    "explicit upload persists",
+    "syntax"
+  ],
+  "scope": "V8 mock DOM, Blob, URL, storage and manifest validation. No audio generated; actual audio, IndexedDB/file:// and Windows NOT_RUN; approved first lesson unchanged.",
+  "historicalCoverage": "PARTIAL"
+}
