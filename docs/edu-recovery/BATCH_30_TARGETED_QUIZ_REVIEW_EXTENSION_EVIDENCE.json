@@ -1,0 +1,47 @@
+{
+  "firstCandidate": "1030f6f01e5cdf7d7966e5d32ee88a08d1cc20d1",
+  "baseHead": "5dfff7709bcdc032c55c3a9c9382c810294c08a9",
+  "groups": [
+    {
+      "dir": "power-supply",
+      "old": "565323df948b53f6f612766762691cdd4d593247",
+      "checks": 9
+    },
+    {
+      "dir": "reg-solder",
+      "old": "9b5aea3cba33e929b50f214f48794eceee03bac3",
+      "checks": 9
+    },
+    {
+      "dir": "resistors",
+      "old": "9cc8bbe8a99eae69891edf7593726667d3cf3b3b",
+      "checks": 9
+    },
+    {
+      "dir": "review9",
+      "old": "2daeb73d7f66400cffd80192129c8ff4dcc77526",
+      "checks": 9
+    },
+    {
+      "dir": "tools9",
+      "old": "f1947082d65cce81c7421ff3ca7dd009be79a349",
+      "checks": 9
+    },
+    {
+      "dir": "trans-scope",
+      "old": "0c8dd83d613e3ce377f4f752db270a2f5102e8f9",
+      "checks": 9
+    },
+    {
+      "dir": "transition",
+      "old": "25f164bc84de33b1763197508444d1333fea96ac",
+      "checks": 9
+    },
+    {
+      "dir": "mechanics",
+      "old": "4156c0b07d4bfd9f07012b64732ab16237d45898",
+      "checks": 9
+    }
+  ],
+  "scope": "Eight further group templates; exact transformed quiz blocks, mock DOM, synthetic records; reset review on successful notebook import. Full runtime/native NOT_RUN."
+}
