@@ -46,3 +46,14 @@ Delta:
 - docs/edu-recovery/historical/MAIN_HISTORY_16.json | NEW -> d16af7b87dbe43398c1e5172928a3675e59478e0
 - docs/edu-recovery/historical/catalog-r1-original.json | NEW -> 34a2897d7881a7ff6f7967e93ccc59108adb910e
 Kanıt: docs/edu-recovery/HISTORICAL_PRESERVATION_16_EVIDENCE.json. İki özgün kaynak blobu birebir arşivlendi; 177 erişilebilir main commit envanteri, 5 checkpoint'te kayıp yol yok. Aktif katalog, runtime, ses, storage, dashboard ve paket değişmedi; giriş index.html/BASLAT.bat. Geçmiş kapsamı PARTIAL, native/GPU NOT_RUN. Sırada değişen tarihsel ürün kaynaklarının anlamsal karşılaştırması ve gerçek eksiklerin hedefli onarımı.
+
+## Teslim 17 — anlatım devam kaydı gerçek onarım
+DTS V3 ANA koordinatördür; Merkezi Geliştirme ve Bütünleşme Sistemi V1.0 (LOCKED) ve Geçmiş Kazanımları Toparlama Programı V1.0 bağlayıcı. DTS gözlenen HEAD ba38e076e874dfdd4d25b2bfa01db3480e620ac1, her tur canlı yeniden oku. ANA_ALIM_DOGRULANMADI.
+Ürün adayı: b2e6ab50999ea84988a230bd6a9862c8915c1f4c
+Tree: bf4369e26d6e6d7f99798ecf11b4ebbef2c606e2
+Parent: c10862aa5c5f8ef642b04fe97650c24cd79f4678
+Delta:
+- NEXT_TASK.md | 803e8ca2472bd5d9743695c63feedb5f649416cb -> 21ff20022b93b40d715da9d0adcfe3b6d1ad7df2
+- app/guided-audio/adapter.js | 701a0b086814a41334733117be120e1ac3eeacd5 -> 4f292527017ca56a65ad32038b8b2cd13d33628a
+- docs/edu-recovery/HISTORICAL_NARRATION_RESUME_17_EVIDENCE.json | NEW -> 48547a1a0b3726075b33d4b56283bc5901c4693e
+Kanıt: docs/edu-recovery/HISTORICAL_NARRATION_RESUME_17_EVIDENCE.json. Ortak anlatım adapteri ilk render'da önceki devam kaydını eziyordu; eski kaynakla tekrar üretildi, onarıldı. Yerel narration:v1 aynı anahtar, isteğe bağlı id/metin alanları; eski kayıtla uyumlu. İlk ders kaynakları ve sesler değişmedi. EDU giriş index.html/BASLAT.bat, mevcut ders şablonları; DTS dashboard/storage/paket değişmedi. 10 mock kontrolü, native/Windows/ses NOT_RUN. Tarihsel kapsam PARTIAL. Sırada değişen tarihsel kaynaklarda diğer gerçek işlev eksikleri ve mevcut ders iyileştirmeleri.
