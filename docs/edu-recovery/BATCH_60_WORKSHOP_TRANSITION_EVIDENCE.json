@@ -1,0 +1,24 @@
+{
+  "base": "50c5e26cb623c4aa225f9df09355f7322761d54d",
+  "results": [
+    {
+      "checks": 14,
+      "module": "mechanics",
+      "source": "cba5ea1f29a6259d9236ca30bc73560f6cfe20fe",
+      "model": "c50f4c0f42ed917c9b6c720b408f28e5bfdd6a68"
+    },
+    {
+      "checks": 9,
+      "module": "pcb",
+      "source": "a78cf69a6fabc55e9402d0977f4adde51d68e2ec",
+      "model": "974f0d8a84d99c44f33acbac11c983fcb7b02ac6"
+    },
+    {
+      "checks": 9,
+      "module": "transition",
+      "source": "43a42b364b3098aeabd78e0362883589c7e00953",
+      "model": "e44075a49e47c31221d2bf4c3444283ad534ba5d"
+    }
+  ],
+  "scope": "Mechanical sanding stall guard tested with real lesson definitions and model, source wiring assertions; PCB/transition actual models, extracted table functions, mock DOM. Syntax. Native NOT_RUN."
+}
