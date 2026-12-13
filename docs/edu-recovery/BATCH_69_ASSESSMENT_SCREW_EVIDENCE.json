@@ -1,0 +1,19 @@
+{
+  "base": "d68e967e3824d5337464973bc9a6547dfa664f07",
+  "results": [
+    {
+      "module": "r20",
+      "checks": 19,
+      "source": "ee4e61ea2f39bb43d8825fb1cfa43a10016ef810",
+      "model": "91552f00f79e8547a9bd73b15a1b249471d9dab5",
+      "content": "3a062596f8ae4cb329accef371c4fd69bb107425"
+    },
+    {
+      "module": "r28",
+      "checks": 271,
+      "source": "cbf1bf195d17136413469ffe8e1adfe00e71e02d",
+      "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a"
+    }
+  ],
+  "scope": "Actual lesson inventory and extracted review logic; real screw model motion/record guards, full JS syntax. Native NOT_RUN."
+}
