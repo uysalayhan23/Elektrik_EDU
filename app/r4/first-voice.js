@@ -1,6 +1,7 @@
 'use strict';
 (function(){
 function voices(list){return Array.from(list||[]).filter(v=>v.localService===true&&/^tr(?:[-_]TR)?$/i.test(v.lang||'')).sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name,'tr'))}
+function tolga(list){return voices(list).find(v=>/\bTolga\b/i.test(v.name||'')||/\bTolga\b/i.test(v.voiceURI||''))||null}
 function score(v){return (/natural|neural|premium|enhanced|doğal/i.test(v.name+' '+v.voiceURI)?100:0)+(v.default?4:0)}
 function sentences(text){return (text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[text]).map(s=>s.trim()).filter(Boolean)}
 function paragraphs(text){const out=[];let p='';for(const s of sentences(text)){if(p&&p.length+s.length>300){out.push(p);p=''}p+=(p?' ':'')+s}if(p)out.push(p);return out}
@@ -34,5 +35,5 @@ function create({synth,Utterance,schedule,unschedule,now,onStatus,onPart,onDone,
  function resume(){if(state==='interrupted'){attempt=0;change('playing');play();return}if(state!=='paused')return;change('playing');if(active){pausedTotal+=now()-pausedAt;try{synth.resume();arm(epoch,Math.max(20000,list[at].text.length*260/prefs.rate+8000))}catch{fail('sürdürülemedi')}}else play()}
  return {start,stop,pause,resume,get state(){return state},get position(){return at},get total(){return list.length}};
 }
-window.EDU_FIRST_VOICE={voices,sentences,paragraphs,create};
+window.EDU_FIRST_VOICE={voices,tolga,sentences,paragraphs,create};
 })();

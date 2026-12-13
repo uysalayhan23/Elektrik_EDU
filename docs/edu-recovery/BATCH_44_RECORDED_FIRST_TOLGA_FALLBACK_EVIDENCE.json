@@ -1,0 +1,28 @@
+{
+  "baseHead": "93d9ad0aac435ca0fb2c590263f252486a7a0b6d",
+  "baseTree": "d9034d3bdcb342c3299d8f3e690f7b1469ff77f1",
+  "checks": [
+    "Tolga selected over default other Turkish voice",
+    "Remote Tolga rejected",
+    "Non Turkish Tolga rejected",
+    "No automatic substitute",
+    "Recording wins",
+    "Recording wins even during alternate import",
+    "Do not fallback while ZIP lookup in progress",
+    "Tolga when no recording",
+    "RED prior shared path required recorded asset",
+    "Shared actual fallback uses existing speech player",
+    "First lesson uses recording before Tolga",
+    "Source switch clears player",
+    "Old recording validation unchanged",
+    "No changes to recording engine"
+  ],
+  "green": 13,
+  "red": 1,
+  "sourceHashes": {
+    "engine": "9430b2b8eb613a8d4464c83fecc88ee0d8da2d23",
+    "adapter": "1ee4e53553b5fa810d9289a34da58e53c5848d84",
+    "first": "7dd11fa9096b01aae3185de407e6dcb3d31b2fd7"
+  },
+  "scope": "Actual shared voice selector and source-choice functions, guarded source transformations, full syntax. Existing recording engine unchanged. No native or physical audio playback verified. Missing/corrupt known recordings report error, not silent fallback; Tolga only when no valid available manifest after lookup."
+}
