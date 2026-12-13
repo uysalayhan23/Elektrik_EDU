@@ -1,0 +1,34 @@
+{
+  "base": "53d679b4a907fbc4d88ef61625463169ebf1eaef",
+  "source": [
+    {
+      "path": "app/meters/models.js",
+      "sha": "0931a5576fc951bc910e1b306d40ca8484c161d1"
+    },
+    {
+      "path": "app/light-lab/models.js",
+      "sha": "97ac4a71c5ee36e7bbd27f2aa9c5654a058a96fe"
+    },
+    {
+      "path": "app/meters/runtime.js",
+      "sha": "6e8e93886871803a34482688e1c6f53023873f6f"
+    },
+    {
+      "path": "app/light-lab/runtime.js",
+      "sha": "86309c1a29a86bbe41bbee18bf0f7f4efdbe1860"
+    }
+  ],
+  "meters": {
+    "states": 720,
+    "before": 1424,
+    "after": 1072
+  },
+  "light": {
+    "states": 960,
+    "externalDrawingChecksBefore": 120,
+    "externalDrawingChecksAfter": 120,
+    "internal": "one checkDrawing per calc instead of up to two"
+  },
+  "regression": "Rejected first candidate returned null for non-drawing disabled property; corrected to boolean drawingInvalid.",
+  "scope": "Exact source prefixes and actual models, same state/result/control flags; full JS syntax; not full DOM, GPU or native acceptance"
+}
