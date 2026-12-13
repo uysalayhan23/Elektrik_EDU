@@ -1,0 +1,26 @@
+{
+  "baseHead": "6dcb26244e4fba095e0b445759de8bff38efc10b",
+  "baseTree": "f0962ba11e3ff2c7852c460f67b37d07d98bee80",
+  "oldCompare": "02a1f642f4aedda36187f0f7426905e9e9369b72",
+  "checks": [
+    "RED reload loses comparison",
+    "initial mount no write",
+    "restore condition and motion",
+    "restore result and prediction",
+    "recompute feedback",
+    "restore active case",
+    "reveal without prediction",
+    "other case retained",
+    "lesson query isolated",
+    "bad JSON rejected",
+    "stale signature rejected",
+    "bad position rejected",
+    "blocked storage session fallback",
+    "changed model feedback recomputed",
+    "model and inspection definitions untouched",
+    "syntax"
+  ],
+  "repair": "Versioned lesson-scoped A/B session progress persisted on explicit actions, pause/end and page hide; validate exact case signature and fields; recalculate feedback and numeric results; no saved camera or automatic playback.",
+  "scope": "V8 mock DOM/storage with representative R11 stub; native Windows/file:// and GPU NOT_RUN. No multi-tab synchronization. No content/model/CGI/audio changes.",
+  "historicalCoverage": "PARTIAL"
+}
