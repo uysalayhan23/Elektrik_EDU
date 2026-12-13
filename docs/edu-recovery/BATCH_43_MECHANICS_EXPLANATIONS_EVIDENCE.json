@@ -1,0 +1,15 @@
+{
+  "baseHead": "75963ca34f85503a6389697d82305216121debda",
+  "parent": "22b83274546e9b5ad85837e5300296bd8d430cff",
+  "source": "5a63d251ce665ea53ca177c268c1f112bac7035d",
+  "model": "c50f4c0f42ed917c9b6c720b408f28e5bfdd6a68",
+  "content": "dd8d8d906e831b3520a88449935f6b17976829b1",
+  "checks": 11,
+  "keys": [
+    "file",
+    "sand",
+    "grind",
+    "bend"
+  ],
+  "scope": "Exact explanation function with actual lesson controls and gate, initial/varied states, syntax. No new physical model or geometry. Native NOT_RUN."
+}
