@@ -1,0 +1,21 @@
+{
+  "base": "8a3f5a5b4bb024cf07d8e181f2585c3c73b36e58",
+  "results": [
+    {
+      "checks": 12,
+      "source": "dd47028ec9799281352c5d02e08ee09eda416a10",
+      "model": "01db9532d5ca0c45c56c9ddd130ba184a3b0c3c2"
+    },
+    {
+      "checks": 13,
+      "source": "045ebb4581dcff8981aec75ff446609d6bec5ebf",
+      "model": "3f45458bc680e260fb889ebb88ca68f46212eb3e"
+    },
+    {
+      "checks": 10,
+      "source": "52779bfb49d13c5b7ada4aed3e1a44f36ef7dc77",
+      "model": "688bca11ae8a7c40a3e9e08ca91a79439b167528"
+    }
+  ],
+  "scope": "Actual models, extracted comparison functions, mock table integration, JS syntax. Native NOT_RUN."
+}
