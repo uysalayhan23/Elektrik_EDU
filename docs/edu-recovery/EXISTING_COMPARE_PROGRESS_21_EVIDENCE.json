@@ -1,0 +1,23 @@
+{
+  "baseHead": "b06b0b55a4316091e2c4c9123eb8dbe71c5e5db9",
+  "baseTree": "4f52062c30422d5dd86433c82df470f6a8b76a91",
+  "oldCompare": "ebc66af120629470adcd5dac2a41de9cdc272a84",
+  "defect": "Returning to a previously examined A/B case resets condition, revealed comparison and feedback.",
+  "repair": "Per-case session memory for side, animation position, revealed result, prediction and feedback; explicit prediction aria-pressed; nonfinite model values cannot be classified as numeric increase/decrease/equality.",
+  "checks": [
+    "RED actual shared UI forgets selection and revealed result",
+    "new case independent",
+    "A/B condition restored",
+    "result table restored",
+    "prediction feedback restored",
+    "prediction marker restored",
+    "manual reveal preserved without invented prediction",
+    "invalid synthetic comparison not marked correct",
+    "invalid table value explicit",
+    "invalid live value explicit",
+    "source definitions and inspection untouched",
+    "syntax"
+  ],
+  "scope": "Actual shared mount source run with V8 mock DOM and R11 representative model stub; invalid value is synthetic. No actual native browser/GPU/visual acceptance; no model/CGI/voice changes; no persistence across page reload.",
+  "historicalCoverage": "PARTIAL"
+}
