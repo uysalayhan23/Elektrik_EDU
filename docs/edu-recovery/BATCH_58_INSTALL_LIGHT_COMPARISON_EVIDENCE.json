@@ -1,0 +1,16 @@
+{
+  "base": "de40984157952c85c667a60ddd3204c0eee2f839",
+  "results": [
+    {
+      "checks": 9,
+      "source": "08d3b6976d6b4bada674996e2665ce924d9318f8",
+      "model": "1659bc4b2645cfd553e73dee463516fc7c3c93c0"
+    },
+    {
+      "checks": 9,
+      "source": "28a8cdee9eeebb8c277a679d16fb6725c185d5b9",
+      "model": "f624145377715658ce719865467e11b73fc55681"
+    }
+  ],
+  "scope": "Actual models, extracted observation functions, mock DOM, full syntax; existing data schema and preset comparisons unchanged. Native NOT_RUN."
+}
