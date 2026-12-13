@@ -33,3 +33,16 @@ Delta:
 - app/dashboard.js | 4de78d45636cb7253adc9a3856de102efdb758d6 -> 16eeab14ddce6436df598268215d0b589c91d2d2
 - docs/edu-recovery/EXISTING_CATALOG_NAVIGATION_15_EVIDENCE.json | NEW -> 7e4d62a05375ac3378eb0924c49839f0df50cf13
 Kanıt: docs/edu-recovery/EXISTING_CATALOG_NAVIGATION_15_EVIDENCE.json. 218 katalog kimliği, 211 rota, 23 grup lesson key eşleşmesi; 7 alias için tam kimlikli son içerik kaydı, eski belirsiz kayıt seçim ekranı, birime dönüş ve sonraki içerik bağlantısı. Yerel dashboard mevcut v1 anahtarına isteğe bağlı id alanı eklendi; eski kayıt korunur, path çakışmasında tahmin edilmez. DTS dashboard/storage değişmedi. EDU giriş index.html ve BASLAT.bat file://. 23 mock kontrol; Windows/native NOT_RUN. Geçmişin tamamı arşiv/aday karşılaştırması PARTIAL. Sırada kaynak geçmişiyle karşılaştırma ve gerçek eksiklerin onarılması.
+
+## Teslim 16 — özgün kaynak kurtarma
+DTS V3 ANA koordinatördür. Merkezi Geliştirme ve Bütünleşme Sistemi V1.0 (LOCKED) ve Geçmiş Kazanımları Toparlama Programı V1.0 bağlayıcı. DTS gözlenen HEAD b41aa16313581e6a7bfc60c0ff31175ed2b533a5; her tur canlı yeniden oku. ANA_ALIM_DOGRULANMADI.
+Kaynak koruma adayı: 9f07f3f8a23fa569f8e949a0e174726e918f6fc9
+Tree: 63ed0311fb67af4952f73b56ab723c9d24605b21
+Parent: 997dd3aea522b0e3e25c44d0d8f31aa0f6ade6d6
+Delta:
+- NEXT_TASK.md | ba4d54e4acd6c5dfdfbf043640656df373e0cccb -> 803e8ca2472bd5d9743695c63feedb5f649416cb
+- docs/edu-recovery/HISTORICAL_PRESERVATION_16_EVIDENCE.json | NEW -> 907a50e2e3f1b659673abd71a0efab5d5a04d701
+- docs/edu-recovery/historical/EDU_MANIFESTO_V2_VOICE_DRAFT_ORIGINAL.md | NEW -> 8000b7b42c4d050336e6a5da46b5924d3e15a383
+- docs/edu-recovery/historical/MAIN_HISTORY_16.json | NEW -> d16af7b87dbe43398c1e5172928a3675e59478e0
+- docs/edu-recovery/historical/catalog-r1-original.json | NEW -> 34a2897d7881a7ff6f7967e93ccc59108adb910e
+Kanıt: docs/edu-recovery/HISTORICAL_PRESERVATION_16_EVIDENCE.json. İki özgün kaynak blobu birebir arşivlendi; 177 erişilebilir main commit envanteri, 5 checkpoint'te kayıp yol yok. Aktif katalog, runtime, ses, storage, dashboard ve paket değişmedi; giriş index.html/BASLAT.bat. Geçmiş kapsamı PARTIAL, native/GPU NOT_RUN. Sırada değişen tarihsel ürün kaynaklarının anlamsal karşılaştırması ve gerçek eksiklerin hedefli onarımı.
