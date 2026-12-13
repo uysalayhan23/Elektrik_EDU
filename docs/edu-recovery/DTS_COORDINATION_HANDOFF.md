@@ -371,3 +371,16 @@ Delta:
 - app/power-supply/runtime.js | eac26b793077c17fa88557554e5f6fefe3185623 -> d54016c8c0f1b5cf502d960051bd44457c3440ef
 - docs/edu-recovery/BATCH_38_RECTIFIER_AND_INSTALLATION_EVIDENCE.json | NEW -> 4bf279661dbab0a83b89bcb12c62b3fd64dc25cf
 Kanıt: docs/edu-recovery/BATCH_38_RECTIFIER_AND_INSTALLATION_EVIDENCE.json. Yarım dalga açık diyot artık sıfır doğrultulmuş çıkış, enerjisiz/tek yol kopuk halde darbe yok; osiloskop interpolasyon sınır koruması, enerji kapalı regülasyon metni. 72 doğrultucu, 2048 tesisat, 1920 aydınlatma, 96 lamba kombinasyonu; 4136 toplam. 2 RED/87 GREEN. Tesisat/aydınlatma/lamba kaynakları değiştirilmedi. Gerçek Windows/file://, GPU, ses, fiziksel cihaz NOT_RUN. İlk ders, CGI, soru, ses ve önceki kazanımlar korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur elektriksel ölçme ve öğretici içerik eksikleri.
+
+
+## Teslim 39 — elektriksel ölçme yorumları ve sayı girişi
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 4e2529614f9a144714b3f2fa69d06f718231ef3b, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: e0232a06f98832f9f67dde083b748ae693877823
+Tree: f881139c04723367b594d6d6a8ccc8ebc477c967
+Parent: b5c0c9ec065614552b79b614c1932e6ee3fe1b27
+Delta:
+- NEXT_TASK.md | 888d7dbcaf7d9e04666d09592d369df794127162 -> 1b0b41255afe76e8f30adc5fb9916b6098421fcf
+- app/measurement/models.js | 5dce43d5e2f58cbb7efdecc1566e02975cffc9bd -> 6b72ab92fc120027960ba36480a58156e9afa5dc
+- app/measurement/runtime.js | 0ed6c6c6ed458ad702da419b103fff0909b22a10 -> 32cc0ccbe80ee8a20f9fff5581ffa3b9efcfd86c
+- docs/edu-recovery/BATCH_39_MEASUREMENT_EXPLANATION_EVIDENCE.json | NEW -> cfcea80fdc21ab6c6704ec8603ed2964961b0bb3
+Kanıt: docs/edu-recovery/BATCH_39_MEASUREMENT_EXPLANATION_EVIDENCE.json. Sekiz mevcut elektriksel ölçme dersinde gerçek model çıktılarından anlık hesap/yorum, Türkçe virgül veya nokta ile sayı girişi, açıkça etiketlenmiş aktif güç ve tüketim farkı aktarımı. 6912 sayısal kombinasyon, 1 RED/28 GREEN V8 hedefli kontrol. Önceki formüller, soru, anlatım/ses ve CGI kaynakları değişmedi. Gerçek Windows/file://, GPU, ses, fiziksel cihaz NOT_RUN. Geçmiş kapsam PARTIAL; sonraki toplu tur mevcut derslerin yüksek etkili mühendislik/pedagoji eksiklerine.
