@@ -1,0 +1,16 @@
+{
+  "base": "7ea9e96da754998a6a2407951f3eb98b12c3dcb0",
+  "results": [
+    {
+      "checks": 11,
+      "source": "c4064abb3dd6d828369585438b9f4768de7dfa7f",
+      "model": "0931a5576fc951bc910e1b306d40ca8484c161d1"
+    },
+    {
+      "checks": 8,
+      "source": "ed559ee544049f13e6354afa634a9e6b6b37925e",
+      "model": "67baaca4e8784caaeaeeee87ead6f1fdb2b18143"
+    }
+  ],
+  "scope": "Actual models, extracted observation functions and mock DOM, full JS syntax. Native NOT_RUN."
+}
