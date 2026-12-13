@@ -1,0 +1,26 @@
+{
+  "base": "41e6d78f41f22f0c9b4ef102218ab166934515de",
+  "priorCandidate": "6727989131a0391c14baad569026327869be82db",
+  "checks": [
+    "RED held release disabled after overrange",
+    "RED unsafe direct hold",
+    "GREEN release overrange",
+    "{\"safe\":false,\"held\":null,\"r\":{\"invalid\":false,\"over\":false,\"value\":6}}",
+    "{\"safe\":false,\"held\":null,\"r\":{\"invalid\":true,\"over\":false,\"value\":null}}",
+    "{\"safe\":false,\"held\":null,\"r\":{\"invalid\":false,\"over\":true,\"value\":30}}",
+    "{\"safe\":false,\"held\":null,\"r\":{\"invalid\":false,\"over\":false,\"value\":null}}",
+    "{\"safe\":false,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":false,\"value\":6}}",
+    "{\"safe\":false,\"held\":\"6 V\",\"r\":{\"invalid\":true,\"over\":false,\"value\":null}}",
+    "{\"safe\":false,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":true,\"value\":30}}",
+    "{\"safe\":false,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":false,\"value\":null}}",
+    "{\"safe\":true,\"held\":null,\"r\":{\"invalid\":false,\"over\":false,\"value\":6}}",
+    "{\"safe\":true,\"held\":null,\"r\":{\"invalid\":true,\"over\":false,\"value\":null}}",
+    "{\"safe\":true,\"held\":null,\"r\":{\"invalid\":false,\"over\":true,\"value\":30}}",
+    "{\"safe\":true,\"held\":null,\"r\":{\"invalid\":false,\"over\":false,\"value\":null}}",
+    "{\"safe\":true,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":false,\"value\":6}}",
+    "{\"safe\":true,\"held\":\"6 V\",\"r\":{\"invalid\":true,\"over\":false,\"value\":null}}",
+    "{\"safe\":true,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":true,\"value\":30}}",
+    "{\"safe\":true,\"held\":\"6 V\",\"r\":{\"invalid\":false,\"over\":false,\"value\":null}}"
+  ],
+  "scope": "Exact HOLD handler and disabled expression; mock controls, full JS syntax; actual browser and physical audio not run."
+}
