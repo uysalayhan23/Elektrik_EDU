@@ -1,0 +1,27 @@
+{
+  "base": "5eb0d1f76f7c20e3e14fd444e02dd6c0c311043d",
+  "results": [
+    {
+      "module": "r17",
+      "checks": 7,
+      "source": "d1f3a3cd9a5aca807e1327b922e30c6f56faaa15",
+      "model": "33fdf0c03e91f6f9bdb6210051633d5c9a81f9e9",
+      "content": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18"
+    },
+    {
+      "module": "r18",
+      "checks": 9,
+      "source": "d0b24320d6fa353b2317ae6dbee5c22913fb4f2d",
+      "model": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+      "content": "06e634f430f88e7cce846248f9676fe4cb5670ef"
+    },
+    {
+      "module": "r19",
+      "checks": 7,
+      "source": "240f13cf78c5426f024fee58b2234c936571a551",
+      "model": "4fe6d362fcd4ba488c2730f63887edf893eb4601",
+      "content": "0ec7d259348933e036c09941c49553f990c745a4"
+    }
+  ],
+  "scope": "Actual model generated records, extracted feedback, real Turkish number formatting and JS syntax; no native DOM/browser tests."
+}
