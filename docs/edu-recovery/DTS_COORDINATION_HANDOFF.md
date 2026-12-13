@@ -166,3 +166,16 @@ Delta:
 - app/r28/study-compare.js | 917e6a2061c0a4904624c9df7631ae09cffb58fb -> 7f00d5879c39b613b5a9ddf41fad5976ef02268c
 - docs/edu-recovery/R28_INQUIRY_DECIMAL_FEEDBACK_26_EVIDENCE.json | NEW -> ef5367a6c1e01b2b2631f99e6cef942e1f5dcb82
 Kanıt: docs/edu-recovery/R28_INQUIRY_DECIMAL_FEEDBACK_26_EVIDENCE.json. EDU index.html/BASLAT.bat → app/r28/lesson.html ve study-compare.js. Türkçe virgül/nokta girişini açık doğrula; ideal tur hesabı ve fazla/eksik tahmini açıkla. Geçerli yeni deney şartı, karşılaştırma hesabı, notebook, modeller, CGI, ilk ders ve sesler korunur. 1 RED/13 GREEN V8 gerçek işleyici/mock DOM/kayıt ve kaynak kontrolü; gerçek Windows/klavye/GPU NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 27 — eğitim ilerleme kayıtlarının çakışma koruması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD a6ad6555462d092c475bc324b61b2356f6eedba7, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 43db4d385087fce9135b41e268b1f2fcb45bcd15
+Tree: c4021cc058cfffb48bbad9175f15eae2baf5d5a2
+Parent: 30c36b1b55b1d01b3d46bde2815a79c0d3365d1f
+Delta:
+- NEXT_TASK.md | b26f6dc807f69b684c385c36d07a064ad96238fe -> aae255027976da84e36bbfda513c39870ed80b8b
+- app/guided-audio/measure-compare.js | 0b3cd058fc35d6c8e480b4d4f568fc55bf8fe9b1 -> c27270cab78c022f69af4cab2cab4ec53ddb6f5c
+- app/guided-audio/reasoning.js | 47f39b2515ca893f8b5b2c73f425e9b11c72b2dc -> 0bf55198792037a47542004c6a69d7d6a420f729
+- docs/edu-recovery/EXISTING_PROGRESS_CONFLICT_GUARD_27_EVIDENCE.json | NEW -> c791fe4d86e7023415dbceda45a31c8ca02f9dc6
+Kanıt: docs/edu-recovery/EXISTING_PROGRESS_CONFLICT_GUARD_27_EVIDENCE.json. EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js ve measure-compare.js. Gözlenen değer değişirse eski sekmenin yazmasını engelle, oturum içi çalışmayı sürdür ve uyar. Dışarıdan silinen kayıt canlandırılmaz; boşta A/B sayfa kapanışı yeniden yazmaz. Mevcut v1 anahtarları ve şeması korunur, DTS ortak depolamasına yazılmaz. Kontrol/yazma atomik değildir, tam çoklu sekme eşzamanlaması yok. 2 RED/22 GREEN V8 mock DOM/depolama/R11 stub ve kaynak kontrolü; Windows/file:// ve GPU NOT_RUN. Model, CGI, içerik, ilk ders ve sesler değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
