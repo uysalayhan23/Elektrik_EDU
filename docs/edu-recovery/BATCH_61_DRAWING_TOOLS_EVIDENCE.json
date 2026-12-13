@@ -1,0 +1,24 @@
+{
+  "base": "44c6384c1bf1f1f7d808d546d992dd7bb25390b6",
+  "results": [
+    {
+      "checks": 8,
+      "module": "draw9",
+      "source": "8b2cfc2069ec86a67ee5c91a30fe360f04dc3f0b",
+      "model": "9a76c0b84f5075c19188258a019c453bc720fd4d"
+    },
+    {
+      "checks": 11,
+      "module": "tools9",
+      "source": "201d9831b34fc0fe849eab9a2e695e407216f456",
+      "model": "7b0df7d8f3ce60ee142de357dbaa1210a2972143"
+    },
+    {
+      "checks": 10,
+      "module": "paper9",
+      "source": "21e1431af92bb35757b46bb2462419bfddbef60a",
+      "model": "6fb352805d748ef81ce9187151e48cf255331d43"
+    }
+  ],
+  "scope": "Actual models, comparison functions and extracted table integration, mock DOM, syntax. Native NOT_RUN."
+}
