@@ -272,3 +272,17 @@ Delta:
 - docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EVIDENCE.json | NEW -> a3b63c616f6a10dc45a27422929888953dff74f2
 - docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EXTENSION_EVIDENCE.json | NEW -> 5877c3d942d9228a20aed7b3ed452c80ad5b07ed
 Kanıt: docs/edu-recovery/BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EVIDENCE.json ve BATCH_31_INDIVIDUAL_QUIZ_REVIEW_EXTENSION_EVIDENCE.json. EDU index.html/BASLAT.bat → R7–9, R11–19, R21–27 bağımsız dersler. Yanlış/boş odaklı tekrar, ilerleme sayacı, açıklama görünürlüğü, yeniden süzme ve tüm sorulara dönüş. Önceki 23 grup şablonu korunur; soru ve model kaynakları değişmedi. Yeni kalıcı kayıt eklenmedi. 171 mock DOM/sentetik soru/sözdizimi kontrolü; gerçek Windows/file://, GPU ve ses NOT_RUN; geçmiş kapsam PARTIAL. İlk filtre hatası aday öncesinde düzeltildi, araç çağrı sınırı nedeniyle iki adayda tamamlandı. R10/R20/R28 ayrı yapıları ve ilk ders korunarak kapsam dışı bırakıldı. Sonraki toplu tur özel değerlendirme ve diğer mühendislik/pedagoji eksiklerine yönelsin.
+
+
+## Teslim 32 — özel değerlendirme sistemleri
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 20ab5fbed4eafa09e564eac0f66f1154cc6012b2, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 2d8aed0d5eb0938cfd95b87fc7e1f143fe60ba2f
+Tree: 8e4a86ae93dbbac90d1e6e32dbf1dadf3d5e0843
+Parent: 984f7eef75fccfea6c243d792a54807dc4933923
+Delta:
+- NEXT_TASK.md | 20d67bc1c88e2c27f6585f39b8497fac3d5f8b1f -> 61091f6bb010c97cbe4e23cc343bdd7e153aaced
+- app/r10/runtime.js | bbdbc4e649b3bab5f20381d212807a05b7331474 -> 5fcceec3b45f8f1382a0641717dbe32256deae11
+- app/r20/runtime.js | 1a62621fcdab1dcb2a403623edb23bd65fc20229 -> c2554ac87c67bdc3155afb4a9a3c622b08a58fdc
+- app/r28/runtime.js | e94639ae0ad833aa5647408097a14c6641faa074 -> cbf1bf195d17136413469ffe8e1adfe00e71e02d
+- docs/edu-recovery/BATCH_32_SPECIAL_ASSESSMENT_REVIEW_EVIDENCE.json | NEW -> 9c7a368e0c02dd60e92206b070079a5f24998d57
+Kanıt: docs/edu-recovery/BATCH_32_SPECIAL_ASSESSMENT_REVIEW_EVIDENCE.json. EDU index.html/BASLAT.bat → R10/R20/R28. Hedefli tekrar, açıklama görünürlüğü ve ilerleme; R10/R20 önceki kart sınıflandırma değerlendirmesi yeniden gösterilir, R28 yedek açılışında filtre sıfırlanır. Önceki 42 ders ve grup şablonu, ilk ders, soru içerikleri, puanlama, kayıt şeması ve modeller korunur. 35 hedefli mock DOM/sentetik soru/sözdizimi kontrolü; gerçek Windows/file://, GPU ve ses NOT_RUN. Geçmiş kapsam PARTIAL. Sonraki toplu tur mühendislik ve içerik eksiklerine yönelsin.
