@@ -1,0 +1,41 @@
+{
+  "baseHead": "101d8047f278d68c6e83ae271a39a0332a1cbd5d",
+  "parent": "c79ca84b9c5bc4db067cf8e7cd635db4ca4fe516",
+  "results": [
+    {
+      "dir": "coil-diode",
+      "keys": [
+        "capapp",
+        "coil",
+        "types",
+        "connect",
+        "measure",
+        "coilapp",
+        "diode",
+        "diotypes",
+        "diocheck",
+        "dioapp"
+      ],
+      "old": "089fa4bd925d68f1ad54524b837c9d6717c34363",
+      "model": "3f45458bc680e260fb889ebb88ca68f46212eb3e",
+      "checks": 24
+    },
+    {
+      "dir": "meters",
+      "keys": [
+        "dmm",
+        "lcr",
+        "res",
+        "volt",
+        "amp",
+        "equiv",
+        "single",
+        "multi"
+      ],
+      "old": "d8dfd9eaa6efbc43c8997a458bbe5ed75cbdb239",
+      "model": "0931a5576fc951bc910e1b306d40ca8484c161d1",
+      "checks": 22
+    }
+  ],
+  "scope": "Actual numerical model inputs and derived explanation functions; source wiring and syntax. Existing equations, geometry, lesson questions and narration preserved. Native NOT_RUN."
+}
