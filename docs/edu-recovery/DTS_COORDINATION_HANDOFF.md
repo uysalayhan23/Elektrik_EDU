@@ -301,3 +301,20 @@ Delta:
 - app/r25/runtime.js | 70904d93145a0fe5222c919b88fcf26d41ca4c9a -> aec62870498d269e5021365ffa077868438c8a2f
 - docs/edu-recovery/BATCH_33_ENGINEERING_MEASUREMENT_EVIDENCE.json | NEW -> 936c92942756a3b76fa17396cdf4742ac98e66d0
 Kanıt: docs/edu-recovery/BATCH_33_ENGINEERING_MEASUREMENT_EVIDENCE.json. EDU index.html/BASLAT.bat → R12/R13/R25. R12 kumpas yarım-adım kararlı yuvarlama, R13 açılma sonrası cırcır temas kanıtı temizliği, R25 güncel sanal hazırlık onaylarına göre kayıt kapısı ve düğme. 3 RED/20 GREEN model kontrolü, 193192 örneklenmiş ondalık kombinasyon. R12/R13 model bağımlıları aynı imzaları kullanır. Geometri/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Gerçek ölçüm, Windows/file://, GPU ve ses NOT_RUN. Geçmiş kapsam PARTIAL; sonraki toplu tur diğer mühendislik/pedagoji eksikleri.
+
+
+## Teslim 34 — altı atölye deneyinde kayıt tutarlılığı
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 7c8f4abef06400fdc03e78f572bb8b881775de52, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 1bf8d017ad6e7bf7c921988ff21c4bc4aa688103
+Tree: aa328e89c7492f889a132a3f364d53d8fb3d79e9
+Parent: 59e617364e72c18edca1fe735948b4d55c301166
+Delta:
+- NEXT_TASK.md | aa9b67b3a7e03fdbf9dea3ecbd1340642090cd28 -> 71f1b17818bfe0824eb650c09b05c8b77c0285ef
+- app/r21/runtime.js | 52a545ec868a88645c1cbe08bf9ee417c22a2853 -> b987d256841e0d397e29a986dbb45ed4a8a82c21
+- app/r23/runtime.js | f2007eccd3b6d38467b84f16206c4ed0ff84a822 -> b4267a3ee4884e60f23ed9164b0850165a16d982
+- app/r24/runtime.js | b8a10bddcc917e5db7b600c1627fba41e5c4aba5 -> 99cdc711939921480f7fceee0e30607c93adc0bc
+- app/r25/runtime.js | aec62870498d269e5021365ffa077868438c8a2f -> 4c23f8e6d85eff6d409bd0f682d19946567fa2ce
+- app/r26/runtime.js | cecc6294945e72c20388f82e1d3333f993683252 -> 4b278472dc0f8486742e35ffeab7510c877f8e9c
+- app/r27/runtime.js | b0537d85f61142a08cde8f596eb628bc578ce586 -> 7e8ac7f0a51638d254da88aa26327d06f321ce0f
+- docs/edu-recovery/BATCH_34_WORKSHOP_RECORD_CONSISTENCY_EVIDENCE.json | NEW -> d30d6094f4f69019dfe669b20626dfaf56cf1b33
+Kanıt: docs/edu-recovery/BATCH_34_WORKSHOP_RECORD_CONSISTENCY_EVIDENCE.json. EDU index.html/BASLAT.bat → R21/R23–R27. Açık tablo temizleme eylemi son deneyin tekrar kayıt iznini geri getirir; mükerrer kayıt engeli korunur. R21/R24 güncel sanal hazırlık kapıları kayıt düğmesi/işleyicisinde uygulanır. R23 etkisiz hareket kaydı/temizlik durumunu sıfırlamaz. 8 RED/34 GREEN gerçek işleyici parçaları, mock durum/kapı ve sözdizimi; gerçek Windows/file://, GPU ve ses NOT_RUN. Model/CGI, metin, ilk ders, 45 değerlendirme şablonu korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur bağımlı ölçüm modeli regresyonu ve diğer mühendislik/pedagoji eksikleri.
