@@ -1,0 +1,22 @@
+{
+  "baseHead": "fc05c51141fa3b3b1b5e4180f525b1c147cda235",
+  "baseTree": "400524328c9ccd1e77786bcd8b0d6dcee77289ae",
+  "oldReasoning": "7da0261b613ac999313ea44f44b41a1804085aba",
+  "defect": "Changing cases discarded the in-progress second-stage question and answered first-stage state.",
+  "repair": "Keep independent case stages and answers in memory, restore observation and completed feedback on return; explicit retry resets that case and its completion count; navigation labels show progress.",
+  "checks": [
+    "RED navigation discards conclusion stage",
+    "observation feedback",
+    "answered observation restored",
+    "conclusion stage restored",
+    "wrong conclusion does not complete",
+    "completion counted",
+    "completed case restored",
+    "explicit retry resets count",
+    "hidden next cannot advance",
+    "case definitions identical",
+    "syntax"
+  ],
+  "scope": "Shared existing reasoning engine, no new cases; V8 mock DOM only, no local persistence, no change to first lesson or voice, real Windows/native NOT_RUN",
+  "historicalCoverage": "PARTIAL"
+}
