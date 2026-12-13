@@ -1,0 +1,191 @@
+{
+  "baseHead": "ad2d45c3790281ef561a29c643c99e38b56f2b77",
+  "results": [
+    {
+      "group": "paper9",
+      "key": "intro",
+      "a": 20,
+      "b": 40,
+      "unit": "mm"
+    },
+    {
+      "group": "paper9",
+      "key": "features",
+      "a": 20,
+      "b": 40,
+      "unit": "mm"
+    },
+    {
+      "group": "paper9",
+      "key": "compass",
+      "a": 31.41592653589793,
+      "b": 62.83185307179586,
+      "unit": "mm"
+    },
+    {
+      "group": "paper9",
+      "key": "templates",
+      "a": 34.64101615137755,
+      "b": 20.000000000000004,
+      "unit": "mm"
+    },
+    {
+      "group": "paper9",
+      "key": "paper",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: görünmez, 1: görünür)"
+    },
+    {
+      "group": "paper9",
+      "key": "properties",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: görünmez, 1: görünür)"
+    },
+    {
+      "group": "paper9",
+      "key": "types",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: görünmez, 1: görünür)"
+    },
+    {
+      "group": "paper9",
+      "key": "sizes",
+      "a": 0.12474,
+      "b": 0.06237,
+      "unit": "m²"
+    },
+    {
+      "group": "paper9",
+      "key": "title",
+      "a": 420,
+      "b": 210,
+      "unit": "mm"
+    },
+    {
+      "group": "paper9",
+      "key": "storage",
+      "a": 0,
+      "b": 2,
+      "unit": "adet"
+    },
+    {
+      "group": "review9",
+      "key": "classify",
+      "a": 40,
+      "b": 40,
+      "unit": "mm"
+    },
+    {
+      "group": "review9",
+      "key": "paperactivity",
+      "a": 0.12474,
+      "b": 0.06237,
+      "unit": "m²"
+    },
+    {
+      "group": "review9",
+      "key": "careactivity",
+      "a": 0,
+      "b": 5,
+      "unit": "adet"
+    },
+    {
+      "group": "review9",
+      "key": "review",
+      "a": 0.12474,
+      "b": 0.12474,
+      "unit": "m²"
+    },
+    {
+      "group": "review9",
+      "key": "letter",
+      "a": 0,
+      "b": 2.6794919243112267,
+      "unit": "mm"
+    },
+    {
+      "group": "review9",
+      "key": "practice",
+      "a": 0,
+      "b": 5,
+      "unit": "adet"
+    },
+    {
+      "group": "install-apps",
+      "key": "splice",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: kesik, 1: doğru)"
+    },
+    {
+      "group": "install-apps",
+      "key": "terminal",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: kesik, 1: doğru)"
+    },
+    {
+      "group": "install-apps",
+      "key": "connector",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: hatalı, 1: doğru)"
+    },
+    {
+      "group": "install-apps",
+      "key": "extension",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: yok, 1: var)"
+    },
+    {
+      "group": "install-apps",
+      "key": "lamp",
+      "a": 5.995003123264793,
+      "b": 5.11242603550296,
+      "unit": "W"
+    },
+    {
+      "group": "book-end",
+      "key": "supply",
+      "a": 1.25,
+      "b": 4.09090909090902,
+      "unit": "V"
+    },
+    {
+      "group": "book-end",
+      "key": "review",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: yok, 1: var)"
+    },
+    {
+      "group": "book-end",
+      "key": "dimensions",
+      "a": 6300,
+      "b": 3500,
+      "unit": "mm²"
+    },
+    {
+      "group": "book-end",
+      "key": "colors",
+      "a": 1000,
+      "b": 10000,
+      "unit": "Ω"
+    }
+  ],
+  "geometry": "PCB dimensions: four actual through-hole meshes rather than raised tube markers; 100x80 mm existing dimensions, illustrative 3 mm hole diameter, state-dependent margin and mirror. Not fabrication data.",
+  "checks": {
+    "numericCases": 25,
+    "meshPacks": 55,
+    "htmlReversals": 4
+  },
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED"
+}
