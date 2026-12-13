@@ -1,0 +1,84 @@
+{
+  "baseHead": "f3b6e4b095f74b608f89dac2482e164b5c58e1a7",
+  "baseTree": "d6c393e78cbfa618d4e0c9271d4984456f9df95c",
+  "hashes": {
+    "app/r16/model.js": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "app/r17/content.js": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18",
+    "app/r18/model.js": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+    "app/r17/model.js": "96ea3dd7816cfc943a5413188889cb267f228771",
+    "app/r19/model.js": "572ab93be650ef087f1ad50bb02c2796a7a5923f",
+    "app/r19/runtime.js": "83ca332c0f0aadd350e9b555f0762999233eb839"
+  },
+  "checks": [
+    "RED R17 window published before elapsed boundary",
+    "R17 incomplete first window withheld",
+    "R17 first completed window published",
+    "R17 second incomplete window withheld",
+    "R17 exact second window completes",
+    "R17 actual scenario 0 20 × 0.1s",
+    "R17 0 memory/live duplicate blocked",
+    "R17 0 stop clears live but keeps memory",
+    "R17 0 closure sequence",
+    "R17 actual scenario 1 20 × 0.1s",
+    "R17 1 memory/live duplicate blocked",
+    "R17 1 stop clears live but keeps memory",
+    "R17 1 closure sequence",
+    "R17 actual scenario 2 20 × 0.1s",
+    "R17 2 memory/live duplicate blocked",
+    "R17 2 stop clears live but keeps memory",
+    "R17 2 closure sequence",
+    "R17 actual scenario 3 20 × 0.1s",
+    "R17 3 memory/live duplicate blocked",
+    "R17 3 stop clears live but keeps memory",
+    "R17 3 closure sequence",
+    "R17 actual scenario 4 20 × 0.1s",
+    "R17 interrupted window not recordable",
+    "RED R19 stop status claims isolation before closure confirmation",
+    "R19 preparation blocked until checks",
+    "R19 three real model results",
+    "R19 truthful pending isolation status",
+    "R19 removal blocked without closure",
+    "R19 confirmed removal status",
+    "R19 completion",
+    "RED R19 same triggered result duplicated",
+    "R19 duplicate trigger record blocked",
+    "R19 distinct equal-valued measurement allowed",
+    "R19 explicit clear allows current result",
+    "R18 free field double distance -6.0206 dB",
+    "R18 FAST responds more than SLOW at burst end",
+    "R19 contact thermal settling approaches target",
+    "R19 ideal IR target at matching emissivity"
+  ],
+  "red": 3,
+  "green": 35,
+  "cases": [
+    {
+      "i": 0,
+      "stage": "complete",
+      "rpm": 1200
+    },
+    {
+      "i": 1,
+      "stage": "complete",
+      "rpm": 1200
+    },
+    {
+      "i": 2,
+      "stage": "complete",
+      "rpm": 2400
+    },
+    {
+      "i": 3,
+      "stage": "complete",
+      "rpm": 1080
+    },
+    {
+      "i": 4,
+      "stage": "invalid",
+      "rpm": null
+    }
+  ],
+  "scope": "Actual R16/R17/R18/R19 numerical models and lesson scenarios in V8, extracted R19 record handlers with mock DOM. No visual geometry modifications, native rendering or physical device validation. R17 snaps only floating roundoff near integer seconds, not genuinely incomplete windows. R19 status distinguishes stop and confirmed isolation, repeated same triggered object cannot duplicate record.",
+  "native": "NOT_RUN",
+  "historicalCoverage": "PARTIAL"
+}

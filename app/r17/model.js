@@ -21,9 +21,9 @@ case 'configure':return {...s,configured:true,message:q.mode==='optical'?'Optik 
 case 'fixture':return {...s,fixture:true,message:'Sanal korumalı ölçüm düzeneği hazır. Gerçek mesafe/başlık ayarı değildir.'};
 case 'start':return {...s,stage:'running',motor:true,isolated:false,elapsed:0,windows:[],result:null,message:'Sanal motor çalışıyor; ölçüm düğmesi bekleniyor.'};
 case 'measure':return {...s,stage:'measuring',elapsed:0,windows:[],result:null,serial:s.serial+1,message:'Birinci ölçüm penceresi açık.'};
-case 'advance':{if(!Number.isFinite(v)||v<=0)return s;const elapsed=Math.min(2,s.elapsed+v),windows=s.windows.slice(),base={...M.initial(),...q,T:1,time:1},f=M.rates(base).frequency;
+case 'advance':{if(!Number.isFinite(v)||v<=0)return s;const sum=Math.min(2,s.elapsed+v),nearest=Math.round(sum),elapsed=Math.abs(sum-nearest)<=8*Number.EPSILON*Math.max(1,Math.abs(sum))?nearest:sum,windows=s.windows.slice(),base={...M.initial(),...q,T:1,time:1},f=M.rates(base).frequency;
 if(!q.aligned&&q.mode==='optical')return {...s,elapsed,stage:'invalid',windows:[],result:null,message:'Optik sinyal yok. Motor dönüyor olabilir; geçerli RPM yok.'};
-for(let i=windows.length;i<Math.floor(elapsed+1e-9);i++){const p=(base.phase+i*f)%1;windows.push(M.sample({...base,phase:p}));}
+for(let i=windows.length;i<Math.floor(elapsed);i++){const p=(base.phase+i*f)%1;windows.push(M.sample({...base,phase:p}));}
 if(elapsed>=2){const n={...s,elapsed,windows,stage:'complete'},r=snapshot(n);return r.stable?{...n,result:r,message:r.diagnosis==='İdeal model koşulları'?'İki pencere sanal kararlılık ölçütünü sağladı.':'Kararlı tanı sonucu: '+r.diagnosis+'. Saha kabulü değildir.'}:{...n,stage:'invalid',result:null,message:'Pencereler uyuşmuyor; geçerli kararlı sonuç yok.'}}
 return {...s,elapsed,windows,message:windows.length?'İkinci ölçüm penceresi açık.':'Birinci ölçüm penceresi açık.'}}
 case 'interrupt':return {...s,stage:'invalid',result:null,message:'Pencere kesildi; tamamlanmamış ölçüm kaydedilemez.'};
