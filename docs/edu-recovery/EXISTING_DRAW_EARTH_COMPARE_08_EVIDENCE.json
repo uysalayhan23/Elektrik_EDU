@@ -1,0 +1,222 @@
+{
+  "baseHead": "d63ea5f8fb42212f006513cf477333e3a358c007",
+  "results": [
+    {
+      "group": "earth10",
+      "key": "importance",
+      "a": 0.5714285714285715,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "earth10",
+      "key": "definition",
+      "a": 0.5714285714285715,
+      "b": 12,
+      "unit": "V"
+    },
+    {
+      "group": "earth10",
+      "key": "types",
+      "a": 47.678559951603965,
+      "b": 143.0356798548119,
+      "unit": "Ω"
+    },
+    {
+      "group": "earth10",
+      "key": "foundation",
+      "a": 40,
+      "b": 48,
+      "unit": "m"
+    },
+    {
+      "group": "earth10",
+      "key": "ring",
+      "a": 1,
+      "b": 0,
+      "unit": "(0: kesik, 1: sürekli)"
+    },
+    {
+      "group": "earth10",
+      "key": "equipment",
+      "a": 3.2653061224489797,
+      "b": 10,
+      "unit": "W"
+    },
+    {
+      "group": "earth10",
+      "key": "care",
+      "a": 3.2653061224489797,
+      "b": 10,
+      "unit": "W"
+    },
+    {
+      "group": "earth10",
+      "key": "rodapp",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: tamam)"
+    },
+    {
+      "group": "earth10",
+      "key": "stripapp",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: açık, 1: tamam)"
+    },
+    {
+      "group": "draw9",
+      "key": "meaning",
+      "a": 100,
+      "b": 50,
+      "unit": "mm"
+    },
+    {
+      "group": "draw9",
+      "key": "sector",
+      "a": 20,
+      "b": -20,
+      "unit": "mm"
+    },
+    {
+      "group": "draw9",
+      "key": "history",
+      "a": 0,
+      "b": 2,
+      "unit": "adet"
+    },
+    {
+      "group": "draw9",
+      "key": "standards",
+      "a": 100,
+      "b": 50,
+      "unit": "mm"
+    },
+    {
+      "group": "draw9",
+      "key": "communication",
+      "a": 0,
+      "b": 2,
+      "unit": "adet"
+    },
+    {
+      "group": "draw9",
+      "key": "activity",
+      "a": 0,
+      "b": 2,
+      "unit": "adet"
+    },
+    {
+      "group": "draw9",
+      "key": "pens",
+      "a": 0,
+      "b": 1,
+      "unit": "(0: yok, 1: var)"
+    },
+    {
+      "group": "draw9",
+      "key": "features",
+      "a": 50.5,
+      "b": 68,
+      "unit": "%"
+    },
+    {
+      "group": "draw9",
+      "key": "graphite",
+      "a": 50.5,
+      "b": 68,
+      "unit": "%"
+    },
+    {
+      "group": "draw9",
+      "key": "ink",
+      "a": 0.25,
+      "b": 0.7,
+      "unit": "mm"
+    },
+    {
+      "group": "tools9",
+      "key": "erasers",
+      "a": 1,
+      "b": 3,
+      "unit": "adet"
+    },
+    {
+      "group": "tools9",
+      "key": "helpers",
+      "a": 1,
+      "b": 3,
+      "unit": "adet"
+    },
+    {
+      "group": "tools9",
+      "key": "group",
+      "a": 80,
+      "b": 60,
+      "unit": "mm"
+    },
+    {
+      "group": "tools9",
+      "key": "features",
+      "a": 80,
+      "b": 60,
+      "unit": "mm"
+    },
+    {
+      "group": "tools9",
+      "key": "straight",
+      "a": 80,
+      "b": 60,
+      "unit": "mm"
+    },
+    {
+      "group": "tools9",
+      "key": "scale",
+      "a": 60,
+      "b": 120,
+      "unit": "mm"
+    },
+    {
+      "group": "tools9",
+      "key": "tee",
+      "a": 0,
+      "b": 17.632698070846498,
+      "unit": "%"
+    },
+    {
+      "group": "tools9",
+      "key": "curve",
+      "a": 30,
+      "b": 100,
+      "unit": "%"
+    },
+    {
+      "group": "tools9",
+      "key": "angle",
+      "a": 60,
+      "b": 120,
+      "unit": "°"
+    },
+    {
+      "group": "tools9",
+      "key": "square",
+      "a": 30,
+      "b": 75,
+      "unit": "°"
+    },
+    {
+      "group": "batch",
+      "key": "review",
+      "a": 2,
+      "b": 4,
+      "unit": "adet"
+    }
+  ],
+  "geometry": "Solid semicircular protractor band, one-degree graduations and state-driven reading rays; representative proportions, no manufacturer CAD. Existing calculation and reverse scale preserved.",
+  "checks": "30 numerical cases and 63 PBR packs; three HTML reversals; numeric group dispatch corrected. Native and GPU NOT_RUN.",
+  "Q1": "Model checks only",
+  "Q2": "NOT_RUN",
+  "Q3": "REVIEW",
+  "Q4": "Model checks only",
+  "audio": "UNCHANGED"
+}

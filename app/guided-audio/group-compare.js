@@ -24,7 +24,7 @@ function definitions(group,key){
  case 'energy':c=make('Enerji: çalışma süresi','Aynı güçte çalışma süresi uzadıkça harcanan enerji artar. Başlangıç sayaç değeri değil tüketilen enerji gösterilir.','Wh',M.step(s,1),M.step(s,10),x=>1000*x.energy,['1 dakika','10 dakika']);break;
  }cases=[c];
  }else if(group==='batch'){
- M=W.EDU_BATCH_MODEL;target=.7;const d=W.EDU_BATCH.find(x=>x.key===key)||W.EDU_BATCH[0];if(d.kind==='project')return W.EDU_ELECTRONICS_COMPARE?.definitions(group,d.key)||null;if(d.kind==='review')return null;
+ M=W.EDU_BATCH_MODEL;target=.7;const d=W.EDU_BATCH.find(x=>x.key===key)||W.EDU_BATCH[0];if(d.kind==='project')return W.EDU_ELECTRONICS_COMPARE?.definitions(group,d.key)||null;if(d.kind==='review')return W.EDU_DRAW_EARTH_COMPARE?.definitions(group,d.key)||null;
  const s={key:d.key,kind:d.kind,stage:0,enabled:true,mode:'single',voltage:12,resistance:24,sw:[true,false,false,false,false]};let c;
  switch(d.key){
  case 'elements':c=make('Kapalı ve açık akım yolu','Anahtar açılınca ideal tek yük akımı sıfır olur. Bu durum gerçek gerilimsizlik kanıtı değildir.','A',s,{...s,mode:'open'},x=>M.simple(x).i,['Kapalı','Açık']);break;
@@ -35,7 +35,7 @@ function definitions(group,key){
  case 'terms':c=make('Ölçülen büyüklük ve çözünürlük','İki ideal devre değerini karşılaştır. Cihaz çözünürlüğü ve hata sınırı ayrıca değerlendirilir.','V',s,{...s,voltage:18},x=>M.simple(x).u,['12 V','18 V']);break;
  }cases=[c];
  }
- if(!M)return W.EDU_INSTALL_COMPARE?.definitions(group,key)||W.EDU_ELECTRONICS_COMPARE?.definitions(group,key)||W.EDU_COMPONENT_COMPARE?.definitions(group,key)||W.EDU_POWER_COMPARE?.definitions(group,key)||null;
+ if(!M)return W.EDU_INSTALL_COMPARE?.definitions(group,key)||W.EDU_ELECTRONICS_COMPARE?.definitions(group,key)||W.EDU_COMPONENT_COMPARE?.definitions(group,key)||W.EDU_POWER_COMPARE?.definitions(group,key)||W.EDU_DRAW_EARTH_COMPARE?.definitions(group,key)||null;
  if(!cases?.every(Boolean))return null;
  return {M:{geometry:M.geometry,create:(canvas,status)=>P.create(canvas,status,M.geometry,()=>({target}))},view:{yaw:.45,pitch:-.48,distance:10,ortho:group!=='mechanics'},cases};
 }
