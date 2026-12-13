@@ -1,0 +1,21 @@
+{
+  "baseHead": "befe506b661a0279ab4fe19e7ccdca4fa56f6e47",
+  "catalog": {
+    "identities": 218,
+    "topics": 156,
+    "unitEntries": 62,
+    "uniqueRoutes": 211,
+    "allowlist": 211,
+    "aliases": 7,
+    "groupSourceKeys": {
+      "groups": 23,
+      "status": "MATCHED in preceding two read-only scans",
+      "scope": "key existence; full runtime acceptance NOT_RUN"
+    }
+  },
+  "mockChecks": 23,
+  "change": "Exact catalog identity persisted on launch; old path-only ambiguity handled without guessing; reopen unit and next item links; no progress claim.",
+  "historicalInventory": "PARTIAL: current catalog routes only, historical archives not fully inspected",
+  "native": "NOT_RUN",
+  "audio": "UNCHANGED"
+}
