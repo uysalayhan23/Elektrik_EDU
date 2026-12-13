@@ -1,0 +1,1068 @@
+{
+  "scope": "Reachable first-parent main history, metadata only; not full feature verification",
+  "baseHead": "997dd3aea522b0e3e25c44d0d8f31aa0f6ade6d6",
+  "commits": [
+    {
+      "sha": "997dd3aea522b0e3e25c44d0d8f31aa0f6ade6d6",
+      "tree": "2b3a2bd4bd247aa93d7cc82e44744af09ba75fd1",
+      "parent": "6f3f784924f8c6ce3bc76a7f77188299ef78d2a4",
+      "message": "[skip ci] Record catalog navigation delivery for ANA"
+    },
+    {
+      "sha": "6f3f784924f8c6ce3bc76a7f77188299ef78d2a4",
+      "tree": "eb4a4f8f9c04cf69c3ba24abaa5b63600fb32dd4",
+      "parent": "befe506b661a0279ab4fe19e7ccdca4fa56f6e47",
+      "message": "[skip ci] Preserve exact lesson identity and book sequence navigation"
+    },
+    {
+      "sha": "befe506b661a0279ab4fe19e7ccdca4fa56f6e47",
+      "tree": "5dc9b673b1664d3e12012ebdd784802ad89f03f6",
+      "parent": "06451c60087c9325a34a7e765ede35acfa58256a",
+      "message": "[skip ci] Record immutable product candidate in EDU ANA handoff"
+    },
+    {
+      "sha": "06451c60087c9325a34a7e765ede35acfa58256a",
+      "tree": "cd329d3c653fcabeb1b7947e4781a5db3f816f5f",
+      "parent": "d636ff928952243632f27e2c3cb3811b6cb64bd0",
+      "message": "[skip ci] Improve coil diode relay sections and preserve both coordination programs"
+    },
+    {
+      "sha": "d636ff928952243632f27e2c3cb3811b6cb64bd0",
+      "tree": "a74158a137c98cadf67c61b73c7d27dd4c4eaf2a",
+      "parent": "f50adb0feb7152d7e16ec8b65396cabb62f0c815",
+      "message": "[skip ci] Preserve DTS ANA coordination in EDU continuation handoff"
+    },
+    {
+      "sha": "f50adb0feb7152d7e16ec8b65396cabb62f0c815",
+      "tree": "c3e74352d1b4e6126ffe5cf898b9105411470fca",
+      "parent": "40530062d1c7c3769350e3204a16c246e7e166e6",
+      "message": "[skip ci] Improve wound capacitor geometry and extend cutaway inspection"
+    },
+    {
+      "sha": "40530062d1c7c3769350e3204a16c246e7e166e6",
+      "tree": "75b51a5df7864dce366d3123806ce5187bd5a95d",
+      "parent": "16ef5faa7ea60beb5fdf5ff83e93e72bfd432404",
+      "message": "[skip ci] Add model-specific inspection and axial micrometer separation"
+    },
+    {
+      "sha": "16ef5faa7ea60beb5fdf5ff83e93e72bfd432404",
+      "tree": "a802f1e4d1f66d63270ef31235df3861419d4816",
+      "parent": "5998688a4c7baa4f227b4dd1d17a86ff1efe9e3e",
+      "message": "[skip ci] Add technical camera projections and resumable stepwise comparison playback"
+    },
+    {
+      "sha": "5998688a4c7baa4f227b4dd1d17a86ff1efe9e3e",
+      "tree": "8e57c8d42300b5cb519012dcb1cf2a652e708e41",
+      "parent": "862a4f799b3f35a560610e1a605d663730ea6f4a",
+      "message": "[skip ci] Add twelve transfer reasoning cases to existing safety and assessment lessons"
+    },
+    {
+      "sha": "862a4f799b3f35a560610e1a605d663730ea6f4a",
+      "tree": "cb15253cc8cf800e73a925474bca0579ae406a7b",
+      "parent": "ad2d45c3790281ef561a29c643c99e38b56f2b77",
+      "message": "[skip ci] Add 25 drawing and installation comparisons and PCB through-hole geometry"
+    },
+    {
+      "sha": "ad2d45c3790281ef561a29c643c99e38b56f2b77",
+      "tree": "ee5cfcb9461bc35129e1ce00414ec8ce5d9c8714",
+      "parent": "d63ea5f8fb42212f006513cf477333e3a358c007",
+      "message": "[skip ci] Add 30 grounding and drawing comparisons with protractor mesh and angular rays"
+    },
+    {
+      "sha": "d63ea5f8fb42212f006513cf477333e3a358c007",
+      "tree": "09ab63b131988a09e073934fef24ec23d2976fd1",
+      "parent": "cea7aa0a4f5b6541007f8f7dad8a0a085f5b72c5",
+      "message": "[skip ci] Add 24 power supply and PCB comparisons with curved solder fillet geometry"
+    },
+    {
+      "sha": "cea7aa0a4f5b6541007f8f7dad8a0a085f5b72c5",
+      "tree": "cb599c6d5caec359c7f073230b4fe0bdb4719782",
+      "parent": "74607e9d94f5ee96bbef618df751e320dcb13c47",
+      "message": "[skip ci] Add 27 component comparisons and model-driven oscilloscope screen geometry"
+    },
+    {
+      "sha": "74607e9d94f5ee96bbef618df751e320dcb13c47",
+      "tree": "ae9bc8bededa09edf2e9124e4ea9b65fde5f5068",
+      "parent": "368dc5f1a46c3b7fcf914a81b2c52ff3eaeeb1bc",
+      "message": "[skip ci] Add 33 electronics and mechanical project comparisons with live meter and drilled hook geometry"
+    },
+    {
+      "sha": "368dc5f1a46c3b7fcf914a81b2c52ff3eaeeb1bc",
+      "tree": "b1623401acc49b9e3740f5c56dbef41027f77094",
+      "parent": "f5751c1e600349a4640e0a791da21d3558588581",
+      "message": "[skip ci] Add 27 installation comparisons and recessed socket contact wells"
+    },
+    {
+      "sha": "f5751c1e600349a4640e0a791da21d3558588581",
+      "tree": "44a1e01140a7358b37dd94b7037c9ba0afaa5626",
+      "parent": "c6beec64e6b8c9e56dce863523e3cf2e66ad009a",
+      "message": "[skip ci] Extend comparisons to eighteen existing group lessons and add live 3D LCD digits"
+    },
+    {
+      "sha": "c6beec64e6b8c9e56dce863523e3cf2e66ad009a",
+      "tree": "c7129e7557dec0794261f8cc25972437c8c04031",
+      "parent": "a83029cd72b5b2c95e51f63f54ec142e1110cade",
+      "message": "[skip ci] Add eight model-driven mechanical PBR comparison laboratories"
+    },
+    {
+      "sha": "a83029cd72b5b2c95e51f63f54ec142e1110cade",
+      "tree": "33225f35b954257a9a212f8e2b82db3d6876f46a",
+      "parent": "25c7ac0ed62ad7ed1b209e70c5adff15c94c1572",
+      "message": "[skip ci] Extend model-driven measurement comparisons to R16–R19"
+    },
+    {
+      "sha": "25c7ac0ed62ad7ed1b209e70c5adff15c94c1572",
+      "tree": "3264f57c294c8d83d08fa4bf6410de74a628ea96",
+      "parent": "01b855463e6492fd1611cd526e2d68c9f63eba4a",
+      "message": "[skip ci] Add independent model-driven measurement comparisons R11–R15"
+    },
+    {
+      "sha": "01b855463e6492fd1611cd526e2d68c9f63eba4a",
+      "tree": "22d28fc3041066ad789dd848541f302d50bf9c09",
+      "parent": "181da00f8fe2653398d81dc3d9d62cea63dc8d36",
+      "message": "[skip ci] Add observation and inference activities to five existing safety lessons"
+    },
+    {
+      "sha": "181da00f8fe2653398d81dc3d9d62cea63dc8d36",
+      "tree": "6445796a137ded576904a33dd0011bb97d323c48",
+      "parent": "05d0e97b3032d3f08bec2d714dcdd28e5cfbcd08",
+      "message": "[skip ci] Separate R28 scene camera controls from experiment settings"
+    },
+    {
+      "sha": "05d0e97b3032d3f08bec2d714dcdd28e5cfbcd08",
+      "tree": "2fa2f7b8efec943d13b4b4970b0b708bcd2f5707",
+      "parent": "f23e420e98c749c070e32999d26644a74aa33613",
+      "message": "[skip ci] Complete shared camera dock coverage for remaining common lesson pages"
+    },
+    {
+      "sha": "f23e420e98c749c070e32999d26644a74aa33613",
+      "tree": "fbb03f4cdda73e01e3a49ab1e9a6c12b9b86bdfc",
+      "parent": "02a00e473e67952ac6271649d91a1518ef04700b",
+      "message": "[skip ci] Extend inline camera dock to 17 shared EDU lesson templates"
+    },
+    {
+      "sha": "02a00e473e67952ac6271649d91a1518ef04700b",
+      "tree": "d52b38877444b712ea517bac9d5ff67345e3bb91",
+      "parent": "08034835b58f25a17f4c5ae09775490bba050144",
+      "message": "[skip ci] Extend inline camera dock to existing R10–R27 lessons"
+    },
+    {
+      "sha": "08034835b58f25a17f4c5ae09775490bba050144",
+      "tree": "4b1e7bab34eab43cb7e19e62a4fe8f2901d127ea",
+      "parent": "0e9eeef3d118fdadd96370ec156a24c2053a3735",
+      "message": "[skip ci] Keep camera controls below scenes in five existing EDU lessons"
+    },
+    {
+      "sha": "0e9eeef3d118fdadd96370ec156a24c2053a3735",
+      "tree": "b9bf5cbb1771bab548b61f19695d98d9c660a9ee",
+      "parent": "e9f3a82460becb9739b942d8ea9ed99ef4073e2e",
+      "message": "[skip ci] Add safe local batch narration production across existing books"
+    },
+    {
+      "sha": "e9f3a82460becb9739b942d8ea9ed99ef4073e2e",
+      "tree": "6f9add7806d2f84312b2104959908148e30eb711",
+      "parent": "8cbdb2638b08c2f079a52cb8abe6d7dd027ecaac",
+      "message": "[skip ci] Complete catalog narration coverage with assessment and shared route aliases"
+    },
+    {
+      "sha": "8cbdb2638b08c2f079a52cb8abe6d7dd027ecaac",
+      "tree": "4f545cc0053b9e41aa7f737b192c3070d37ab48b",
+      "parent": "6433f53b7c8183c33c0515b572431de5266cdd32",
+      "message": "[skip ci] Integrate remaining dedicated installation and PCB applications"
+    },
+    {
+      "sha": "6433f53b7c8183c33c0515b572431de5266cdd32",
+      "tree": "81a2c564e2e857856f97de6a71130675d73bdbfe",
+      "parent": "7ab0caedb76d7ec0865539c63b2c6bf5cd04c7a4",
+      "message": "[skip ci] Connect remaining indexed technical drawing lessons to guided narration"
+    },
+    {
+      "sha": "7ab0caedb76d7ec0865539c63b2c6bf5cd04c7a4",
+      "tree": "a19cad01c2572df47094a917e28629fd838ec32b",
+      "parent": "f83b61c18594b5434deab63d0ff08dfe3ec48893",
+      "message": "[skip ci] Add grade and book scoped narration for grounding and technical drawing"
+    },
+    {
+      "sha": "f83b61c18594b5434deab63d0ff08dfe3ec48893",
+      "tree": "43aa4b4abffdd0a55f030a367fcbb7216a00877a",
+      "parent": "bb5530ee754dba1fda2dd680f0d3da2198f2b805",
+      "message": "[skip ci] Extend recorded narration to power supply, soldering and PCB lessons"
+    },
+    {
+      "sha": "bb5530ee754dba1fda2dd680f0d3da2198f2b805",
+      "tree": "f0472a87e2e6d3a5604c94d5bf35c80da6f89ae0",
+      "parent": "11b9065aa1a8cd5a9e1023d23ca57d5422c26c13",
+      "message": "[skip ci] Extend full recorded narration to capacitor, coil, diode, transistor and scope lessons"
+    },
+    {
+      "sha": "11b9065aa1a8cd5a9e1023d23ca57d5422c26c13",
+      "tree": "4f043adb60557a5653be6f2141c1017a84ce6054",
+      "parent": "9dbbb62abe8131eca4f8f582db30e61742102d9b",
+      "message": "[skip ci] Extend recorded narration to multimeter and LCR lessons"
+    },
+    {
+      "sha": "9dbbb62abe8131eca4f8f582db30e61742102d9b",
+      "tree": "ae6c6ea42d382c97c254137493aa8ea1fa2c5686",
+      "parent": "1440a0b7efcb9243cc8507a0d257093731c06aad",
+      "message": "[skip ci] Connect lighting lab, transition and resistor lessons to recorded narration"
+    },
+    {
+      "sha": "1440a0b7efcb9243cc8507a0d257093731c06aad",
+      "tree": "cb5bff87ae6c766416720a0aa32d93c68d499ac0",
+      "parent": "ce88fe23862a9d8912133dcdf9a03ee0479eabee",
+      "message": "[skip ci] Extend full recorded narration to cable, bell and lighting lessons"
+    },
+    {
+      "sha": "ce88fe23862a9d8912133dcdf9a03ee0479eabee",
+      "tree": "b3a575830b01946b1affdb37af52d01b23bf46d6",
+      "parent": "c38f0885ee51f93804b7f922c731095b0c5f727e",
+      "message": "[skip ci] Connect 22 shared mechanical and electrical lessons to full local narration"
+    },
+    {
+      "sha": "c38f0885ee51f93804b7f922c731095b0c5f727e",
+      "tree": "d0a741ccb2c69e2f2d3964ec97e3811ebc92099b",
+      "parent": "2d776bf6043826a3ca14318d8105b79a807349aa",
+      "message": "[skip ci] Adapt guided recorded narration to screw workshop without replacing notebook"
+    },
+    {
+      "sha": "2d776bf6043826a3ca14318d8105b79a807349aa",
+      "tree": "fc5174cd208bf0335d410600c0b8f34614b79b96",
+      "parent": "773f46a1c4f7f4636b44b5dda6a6d3f3d73dc2c3",
+      "message": "[skip ci] Extend guided narration to drills, drill bits and hole saws"
+    },
+    {
+      "sha": "773f46a1c4f7f4636b44b5dda6a6d3f3d73dc2c3",
+      "tree": "7e9443596598607c03112b92b5f6b3a7c8067d7c",
+      "parent": "7797f4022d3344b675513e03ea986e47b2eac11b",
+      "message": "[skip ci] Add guided audio to vise and hacksaw lessons"
+    },
+    {
+      "sha": "7797f4022d3344b675513e03ea986e47b2eac11b",
+      "tree": "dd3ccf79a930d1d963eb976c8c735c5f363d1bbf",
+      "parent": "5d79cad498444a0db039a3973f2d503268684fd1",
+      "message": "[skip ci] Add guided audio to mechanical measurement lessons"
+    },
+    {
+      "sha": "5d79cad498444a0db039a3973f2d503268684fd1",
+      "tree": "2882e86e4bc561ae364848ec6afb2a60e66ee35e",
+      "parent": "5d924637d3d307cfc93d4d074a572a93bc9696da",
+      "message": "[skip ci] Connect sound and temperature measurement lessons to guided audio"
+    },
+    {
+      "sha": "5d924637d3d307cfc93d4d074a572a93bc9696da",
+      "tree": "cf777d5489a1f429ef6be81bdede426427de6f1f",
+      "parent": "18aab0454fd22a0e47b9fd1743bdb8a49764245e",
+      "message": "[skip ci] Add guided recording controls for luxmeter and tachometer lessons"
+    },
+    {
+      "sha": "18aab0454fd22a0e47b9fd1743bdb8a49764245e",
+      "tree": "c5be4d9323f41a7cf4698cbd884d3b8cee85d7f3",
+      "parent": "26cfc06a66db7cb1a9a4f2be3a14a6896d74cdcc",
+      "message": "[skip ci] Extend guided recorded narration to four measurement lessons"
+    },
+    {
+      "sha": "26cfc06a66db7cb1a9a4f2be3a14a6896d74cdcc",
+      "tree": "65884a0b18558b5e64ffb00a7caccde3d4a2714a",
+      "parent": "a0d23ee27f4743df8a392184972e9511cf4fb70f",
+      "message": "[skip ci] Share recorded narration and paragraph guidance across existing safety lessons"
+    },
+    {
+      "sha": "a0d23ee27f4743df8a392184972e9511cf4fb70f",
+      "tree": "6d991a2f66d5bc95d3492f372216e9ed24e965d5",
+      "parent": "ac1c49ca0b48165fda0577884ecfa67dfa59040d",
+      "message": "[skip ci] Extend accepted guided reading and local audio to workshop rules and safety lessons"
+    },
+    {
+      "sha": "ac1c49ca0b48165fda0577884ecfa67dfa59040d",
+      "tree": "8267e974e8039f997def16e41cccfbf57e8b5157",
+      "parent": "3dd30f4502c8f524543832167e73708d5e946e18",
+      "message": "[skip ci] Keep camera controls inline below live scene; record user voice acceptance"
+    },
+    {
+      "sha": "3dd30f4502c8f524543832167e73708d5e946e18",
+      "tree": "1c899119d6be44e048dd908a606e2b7f7ee40261",
+      "parent": "3db43144f63dce4a804d776892ae9c1bb6d96cae",
+      "message": "[skip ci] Clarify folder picker permission errors and staged narration progress"
+    },
+    {
+      "sha": "3db43144f63dce4a804d776892ae9c1bb6d96cae",
+      "tree": "9388b1bb88e1b99cc6b33b784322639e3bc72d1e",
+      "parent": "fed598d8cf85ff825c4e39d117f278c9889eb75a",
+      "message": "[skip ci] Validate generated paragraph audio before replacing existing recording"
+    },
+    {
+      "sha": "fed598d8cf85ff825c4e39d117f278c9889eb75a",
+      "tree": "de7fa06ca9b774510d323bac11c71c440ce87b63",
+      "parent": "8c363851c17926333b8ebea454382f855da9a175",
+      "message": "[skip ci] Centralize personal audio and remember approved source directory"
+    },
+    {
+      "sha": "8c363851c17926333b8ebea454382f855da9a175",
+      "tree": "3fd3e1390bf0f8a638a3030fa9851134a480b6bc",
+      "parent": "64bd41b3a6570369751cb41418f20de8d159a451",
+      "message": "[skip ci] Resume interrupted narration from validated partial ZIP backups"
+    },
+    {
+      "sha": "64bd41b3a6570369751cb41418f20de8d159a451",
+      "tree": "6942bd08d1480f3f71ede6c4c604dc068cedba6b",
+      "parent": "66d3accc8b7c3b352c96d7a094d54f9e18ea4c2c",
+      "message": "[skip ci] Preserve unchanged narration and replace only selected paragraph audio"
+    },
+    {
+      "sha": "66d3accc8b7c3b352c96d7a094d54f9e18ea4c2c",
+      "tree": "96f731ff79f920597c0374db7e252dc015cdd473",
+      "parent": "1a2d97c28326a46607e7d60ea3653d72cb2540a9",
+      "message": "[skip ci] Add selectable Enpe voices and consent-based local audio file delivery"
+    },
+    {
+      "sha": "1a2d97c28326a46607e7d60ea3653d72cb2540a9",
+      "tree": "937f6b430940a8509bf8922c53dba0e7c5b64906",
+      "parent": "ce12a52c24467ad0cf0cda2c467dddaa66806b29",
+      "message": "[skip ci] Import and play first lesson personal Male 4 audio packages offline"
+    },
+    {
+      "sha": "ce12a52c24467ad0cf0cda2c467dddaa66806b29",
+      "tree": "36311ce1ef59b407574f4012f8b2c08fd117c077",
+      "parent": "7cd32564643487b76b98acb7caf2138fc1c53e66",
+      "message": "[skip ci] Integrate voice production settings and defer general settings"
+    },
+    {
+      "sha": "7cd32564643487b76b98acb7caf2138fc1c53e66",
+      "tree": "c0870253f43cfb47b96e636e1cfe1d7ffbdf6326",
+      "parent": "b4c2ad5a2e4299026debf711bfa8e74c36f5cc76",
+      "message": "[skip ci] Add standalone first lesson browser audio intake workshop"
+    },
+    {
+      "sha": "b4c2ad5a2e4299026debf711bfa8e74c36f5cc76",
+      "tree": "e34ba1e20509b8029f14b9edebea0807a8808f8c",
+      "parent": "b7c5545140e3f147434a91362fe1d4236d865657",
+      "message": "[skip ci] Record user-approved Enpe Male 4 narration voice"
+    },
+    {
+      "sha": "b7c5545140e3f147434a91362fe1d4236d865657",
+      "tree": "1d082b11aa316199ac31d33318c60ee7b4b64757",
+      "parent": "ed2a458c737254de82a339c1e7f62c3be2bc62b6",
+      "message": "[skip ci] Add staged first lesson audio assembler with real recording review gate"
+    },
+    {
+      "sha": "ed2a458c737254de82a339c1e7f62c3be2bc62b6",
+      "tree": "5a5f84beca2b6735b11949d6cfbc84c220023d25",
+      "parent": "617d6c0f106a138c02910539d90d195eccdb3bb5",
+      "message": "[skip ci] Require explicit consent for first lesson temporary device voice"
+    },
+    {
+      "sha": "617d6c0f106a138c02910539d90d195eccdb3bb5",
+      "tree": "c5fdc85808a6e6857c5133097b4761bd24a6c013",
+      "parent": "d6d65c46af3299e7967abf91ad68358299da4a58",
+      "message": "[skip ci] EDU first lesson individual instrument and assembly close-up inspection"
+    },
+    {
+      "sha": "d6d65c46af3299e7967abf91ad68358299da4a58",
+      "tree": "e3cf85b772832c4d9f8d84f49f55d72a6ecc8ffc",
+      "parent": "2302e4f6f6096327de88d062e32e42d4a24e2145",
+      "message": "[skip ci] EDU first lesson distinct instrument models and closer inspection"
+    },
+    {
+      "sha": "2302e4f6f6096327de88d062e32e42d4a24e2145",
+      "tree": "0f3568035862596a887aeb8e7d700a938b6745cc",
+      "parent": "e7f5a5ca7cbe9cacb7306381ece3322f46f1548a",
+      "message": "[skip ci] EDU first lesson interactive equipment inspection tour"
+    },
+    {
+      "sha": "e7f5a5ca7cbe9cacb7306381ece3322f46f1548a",
+      "tree": "2d9f6481540ba705c2545a12aa462a3ea1bb640f",
+      "parent": "6b5b87dd5eab6f311f2672e44f6eec6798bee3e2",
+      "message": "[skip ci] EDU accessible reading and measured recording interval support"
+    },
+    {
+      "sha": "6b5b87dd5eab6f311f2672e44f6eec6798bee3e2",
+      "tree": "341cba8b86f56b1fee844c3c251b086d187353dd",
+      "parent": "aeeda00e8ae94fffa862cceaa73c3ba14ec36637",
+      "message": "[skip ci] EDU first lesson focused playback and boundary-driven captions"
+    },
+    {
+      "sha": "aeeda00e8ae94fffa862cceaa73c3ba14ec36637",
+      "tree": "fcb61d2e31a3b4dc1cc522b420c91fea616b9094",
+      "parent": "14e42d07df1482861ea39958a7cddc24105403cd",
+      "message": "[skip ci] EDU first lesson teacher delivery and streamlined playback"
+    },
+    {
+      "sha": "14e42d07df1482861ea39958a7cddc24105403cd",
+      "tree": "642588980425b831d06bb22d3e13c92b8cfaabc5",
+      "parent": "5fcd07f84d0496bc8ca33663fe8bd33831ec8282",
+      "message": "[skip ci] EDU first lesson interactive workshop preparation cases"
+    },
+    {
+      "sha": "5fcd07f84d0496bc8ca33663fe8bd33831ec8282",
+      "tree": "cc55588191c4b4fffb006737a58601ed5a6d0e17",
+      "parent": "68ea9c6c39ac0008e7dda07fa42ba6550283ec59",
+      "message": "[skip ci] EDU first lesson study checkpoint and contextual assessment"
+    },
+    {
+      "sha": "68ea9c6c39ac0008e7dda07fa42ba6550283ec59",
+      "tree": "7d94701827fb8848a05eb098e6544dd8933ed186",
+      "parent": "00d351dbb7210db1f35d69934a58b069f1e7e390",
+      "message": "[skip ci] EDU first lesson localized lighting and fan motion comparison"
+    },
+    {
+      "sha": "00d351dbb7210db1f35d69934a58b069f1e7e390",
+      "tree": "04be33686f5999da8f4267dfb4fc7415cd8876b0",
+      "parent": "8bfa635cc9411ed099bda1b86b6bdb4ef0020abc",
+      "message": "[skip ci] EDU first lesson guided paragraph and projected scene focus"
+    },
+    {
+      "sha": "8bfa635cc9411ed099bda1b86b6bdb4ef0020abc",
+      "tree": "ec89126e661e33274693f5d3ca8e372c7288397f",
+      "parent": "b5b745fed14c76a52caed2b230d43436e4041115",
+      "message": "[skip ci] EDU first lesson paragraph-focused animation and equipment detail"
+    },
+    {
+      "sha": "b5b745fed14c76a52caed2b230d43436e4041115",
+      "tree": "da9a2f987f0b7e500914165b46f4d1b140132a49",
+      "parent": "90afef4644dc89aa71daf769b884f4a3df7411e1",
+      "message": "[skip ci] EDU first lesson controlled prediction observation explanation"
+    },
+    {
+      "sha": "90afef4644dc89aa71daf769b884f4a3df7411e1",
+      "tree": "37cdefdb45b659a99416d88c0eaeff33d55b8c97",
+      "parent": "44c23150b6718b12a9f582ec0b8c5c51fb1364dc",
+      "message": "[skip ci] EDU continuous offline narration player with cue completeness guard"
+    },
+    {
+      "sha": "44c23150b6718b12a9f582ec0b8c5c51fb1364dc",
+      "tree": "1c68442c47c2c94fef37f451c5bf6680bd937cd8",
+      "parent": "5339fbbef967036c1e3289bc5405c0feb83f4daf",
+      "message": "[skip ci] EDU conversational first lesson narration and calmer speech sequencing"
+    },
+    {
+      "sha": "5339fbbef967036c1e3289bc5405c0feb83f4daf",
+      "tree": "d59924d951ef381bd1250aabc9bc1ef2c7123622",
+      "parent": "9e0f7a7d113b8c5194981a66a9116a017665aa74",
+      "message": "[skip ci] EDU first lesson resilient complete narration and local voice selection"
+    },
+    {
+      "sha": "9e0f7a7d113b8c5194981a66a9116a017665aa74",
+      "tree": "43d1d237f9b151638526076a3388b1d850babbf3",
+      "parent": "fe35f66d101ee87beeb0acea0cca9cf2901cc2c2",
+      "message": "[skip ci] EDU first lesson full narration and dedicated workshop pilot"
+    },
+    {
+      "sha": "fe35f66d101ee87beeb0acea0cca9cf2901cc2c2",
+      "tree": "3be3c28c3ef251b1c06a0e2c7dc7c0ad98b3ef99",
+      "parent": "d699af8191dda4126b30312ec8a209033b055f24",
+      "message": "[skip ci] EDU meaningful welcome and class learning navigation"
+    },
+    {
+      "sha": "d699af8191dda4126b30312ec8a209033b055f24",
+      "tree": "07dadcb2fc8c64e7e70e86e51ecedd5876e81d4c",
+      "parent": "8022a54f7231b83295bbba19ca7a9cda0789b02c",
+      "message": "[skip ci] EDU guided learning pilot from user video feedback"
+    },
+    {
+      "sha": "8022a54f7231b83295bbba19ca7a9cda0789b02c",
+      "tree": "67b82500a5fc31c915521cc25912cfb3d6df77fc",
+      "parent": "3a64e2a40e78bbcaa118998a91387fc7535c90ee",
+      "message": "[skip ci] EDU user review dashboard and complete catalog navigation"
+    },
+    {
+      "sha": "3a64e2a40e78bbcaa118998a91387fc7535c90ee",
+      "tree": "0f2b7aa96e3d66addb28a787eb6d3397895716ab",
+      "parent": "c6c11cf2a7585c0cdac6112513ce89069e5a238c",
+      "message": "[skip ci] EDU technical drawing assessments and lettering practice"
+    },
+    {
+      "sha": "c6c11cf2a7585c0cdac6112513ce89069e5a238c",
+      "tree": "e016302df5f6aa74cdcf3dc036df7f75d2116ea4",
+      "parent": "dbd6402ac6722768cbf69bbfd7fd2679efe26936",
+      "message": "[skip ci] EDU compass templates and drawing paper lessons"
+    },
+    {
+      "sha": "dbd6402ac6722768cbf69bbfd7fd2679efe26936",
+      "tree": "42b04070f9f6b4d51da4c2c68b3c4904dcaffd7f",
+      "parent": "127417e59a46267290a29f8386415be9b7552417",
+      "message": "[skip ci] EDU technical drawing erasing and guide tools"
+    },
+    {
+      "sha": "127417e59a46267290a29f8386415be9b7552417",
+      "tree": "7edde35e17d4dc14c38282ffb7b158fe35176a6b",
+      "parent": "6c33c1407bb3198a088ceb4f35a14f58b1b33bbb",
+      "message": "[skip ci] EDU technical drawing grade 9 first source matched group"
+    },
+    {
+      "sha": "6c33c1407bb3198a088ceb4f35a14f58b1b33bbb",
+      "tree": "441c422382ccf5f098f124d3947b5f27f6eb176c",
+      "parent": "ea0b1a9e75a717f90cf4f506d92919b937b6f955",
+      "message": "[skip ci] EDU grade 10 grounding training group"
+    },
+    {
+      "sha": "ea0b1a9e75a717f90cf4f506d92919b937b6f955",
+      "tree": "2e538e66521a725c85c0f64df39d07f45097c9c1",
+      "parent": "8ce082d6cfc93792b044e9b4ff1b0bf310aee0a0",
+      "message": "[skip ci] EDU final power supply practice assessment and reference tools"
+    },
+    {
+      "sha": "8ce082d6cfc93792b044e9b4ff1b0bf310aee0a0",
+      "tree": "b68722517a1e0ad624b080ee00b618245472ae5f",
+      "parent": "711919e6e8c2e5c945cc48c3e967f308943124ee",
+      "message": "[skip ci] EDU solder practice and PCB training group"
+    },
+    {
+      "sha": "711919e6e8c2e5c945cc48c3e967f308943124ee",
+      "tree": "1ef3494c3e9dc2a9cae9c737a7483b94d9dc4ff0",
+      "parent": "7d9bceef2903f14cdbdad697fbf106ce68ad7f06",
+      "message": "[skip ci] EDU regulator practice and soldering training group"
+    },
+    {
+      "sha": "7d9bceef2903f14cdbdad697fbf106ce68ad7f06",
+      "tree": "bdd9f2250779e841747b5268acba571ae1d561b2",
+      "parent": "4eb6d9ba9ad91d4c663f0360e0efcbdbbbc63728",
+      "message": "[skip ci] EDU rectification filtering and regulation training group"
+    },
+    {
+      "sha": "4eb6d9ba9ad91d4c663f0360e0efcbdbbbc63728",
+      "tree": "3c51f2339865001c2ad1f098eb8c911f75deb89d",
+      "parent": "1cd095f4ba4cfab02f6498c894c6bbf21c00c143",
+      "message": "[skip ci] EDU transistor relay and oscilloscope training group"
+    },
+    {
+      "sha": "1cd095f4ba4cfab02f6498c894c6bbf21c00c143",
+      "tree": "b6e6e181248cd290d4ce3a3ceddcd55f8e505cf9",
+      "parent": "7faae381b4920be3b63b6b9bab14482b9cef3c6e",
+      "message": "[skip ci] EDU grouped capacitor practical coil and diode lessons"
+    },
+    {
+      "sha": "7faae381b4920be3b63b6b9bab14482b9cef3c6e",
+      "tree": "e04ccce1a0d314748baa90c52ab81b1a1ce97af9",
+      "parent": "1ad5cddebf13325f6592ddf2f61c86ffb57bbef8",
+      "message": "[skip ci] EDU unit six review and capacitor drawing group"
+    },
+    {
+      "sha": "1ad5cddebf13325f6592ddf2f61c86ffb57bbef8",
+      "tree": "6f832b154db54158822e6747deaf5260f87d30c2",
+      "parent": "7d6a39dfc2f6f43542b08da73a52d1e998957764",
+      "message": "[skip ci] EDU grouped multimeter LCR and three measurement practicals"
+    },
+    {
+      "sha": "7d6a39dfc2f6f43542b08da73a52d1e998957764",
+      "tree": "f877e34bd943eb064e9112085497bc155f4cddda",
+      "parent": "40f0056da7dcd37975442688952e239755f0e493",
+      "message": "[skip ci] EDU grouped resistors color codes and nodal circuit laws"
+    },
+    {
+      "sha": "40f0056da7dcd37975442688952e239755f0e493",
+      "tree": "7b6b8876f65db023681d79aabd6a5e4238dbc08b",
+      "parent": "c045c7d282a0a7f5b4e854a750f5b68bbbf023ea",
+      "message": "[skip ci] EDU finish installation group and introduce breadboard electronics"
+    },
+    {
+      "sha": "c045c7d282a0a7f5b4e854a750f5b68bbbf023ea",
+      "tree": "510459ab964b0f6f6eb1a8a929b2f3123fbca024",
+      "parent": "e61d279ab625b2576cc6910df1790006d9110359",
+      "message": "[skip ci] EDU grouped grounding schematic and six lighting practicals"
+    },
+    {
+      "sha": "e61d279ab625b2576cc6910df1790006d9110359",
+      "tree": "dec8434a31704ee21bd1ead81dd8f1878a199225",
+      "parent": "a5ad27d09ad69d3993b025e7d4c341cca7a8622f",
+      "message": "[skip ci] EDU grouped video intercom and lighting protection fundamentals"
+    },
+    {
+      "sha": "a5ad27d09ad69d3993b025e7d4c341cca7a8622f",
+      "tree": "5cdf17e095515a094c13a3fca8bbf5f4f5e14499",
+      "parent": "2955928dec1c07b156b17903ce20d080ec4d6b21",
+      "message": "[skip ci] EDU grouped bell and intercom installation lessons"
+    },
+    {
+      "sha": "2955928dec1c07b156b17903ce20d080ec4d6b21",
+      "tree": "ac2a84a8cef575f1d1e5177de589653475fb015e",
+      "parent": "687e5262e458faf7b6e444cd5efd83d91f96bd03",
+      "message": "[skip ci] EDU five grouped installation practical lesson candidates"
+    },
+    {
+      "sha": "687e5262e458faf7b6e444cd5efd83d91f96bd03",
+      "tree": "967be3f03bd8c35218bca3dcae15d81a1b9c4bb2",
+      "parent": "466d627d2459bc1ef98d9abc8b92e1941048eee9",
+      "message": "[skip ci] EDU electrical measurement assessment and grouped cable installation foundations"
+    },
+    {
+      "sha": "466d627d2459bc1ef98d9abc8b92e1941048eee9",
+      "tree": "5418538fc953d802794d9ef8251853870154593a",
+      "parent": "c4a6b0221b9c5aca16d586ddad6d6048ece896a1",
+      "message": "[skip ci] EDU grouped electrical measurement instruments and interactive virtual bench"
+    },
+    {
+      "sha": "c4a6b0221b9c5aca16d586ddad6d6048ece896a1",
+      "tree": "0d869b5b86b34c4c59803e0bdf57d91b1bc6acd7",
+      "parent": "c8221a199f171f38df911b8e725043ff9bebc8ee",
+      "message": "[skip ci] EDU grouped mechanical applications assessment and electrical measurements foundations"
+    },
+    {
+      "sha": "c8221a199f171f38df911b8e725043ff9bebc8ee",
+      "tree": "a8271d8adaf6de2fba8222c293a9eb8912193af4",
+      "parent": "69fb6fae4ac91724dc4aadf9dfbb02beb32244a9",
+      "message": "[skip ci] EDU accelerate book coverage with four grouped mechanical lesson candidates"
+    },
+    {
+      "sha": "69fb6fae4ac91724dc4aadf9dfbb02beb32244a9",
+      "tree": "87d91cd7949f695d1e4aeeb590d831e1c9474776",
+      "parent": "86a8255d1b7a5217152f0b8bb2b480ba25747548",
+      "message": "[skip ci] EDU R28 improve metal finish and close sampled section boundaries"
+    },
+    {
+      "sha": "86a8255d1b7a5217152f0b8bb2b480ba25747548",
+      "tree": "0ed8c02c6cf37dbedd51c693757bfa7f1545ee1b",
+      "parent": "706cf0137a5f456a8d4e2104767dc3131205101e",
+      "message": "[skip ci] EDU R28 improve industrial PBR studio reflections and preserve actual paired draws"
+    },
+    {
+      "sha": "706cf0137a5f456a8d4e2104767dc3131205101e",
+      "tree": "d83c5a6a80a602e1c964cc1c2a57bc4530689a83",
+      "parent": "66ac09776b30fac956731032429031b73dc477fa",
+      "message": "[skip ci] EDU R28 guided experiment comparison and linked teacher instruction"
+    },
+    {
+      "sha": "66ac09776b30fac956731032429031b73dc477fa",
+      "tree": "fb70b7aea30f482bf2e82fb693dd11c51c323213",
+      "parent": "7ec7614380a4b9a165d997b1d65707c2a375d61b",
+      "message": "[skip ci] EDU R28 implement offline student study notebook and portable backups"
+    },
+    {
+      "sha": "7ec7614380a4b9a165d997b1d65707c2a375d61b",
+      "tree": "314bfeb9e1ea48a57c22c0a2bb995c540ef22b5d",
+      "parent": "160bccef544cfaf78a2e7341fcb90260cfb2a150",
+      "message": "[skip ci] EDU R28 preserve exact product distribution and actual extended Edge endurance evidence"
+    },
+    {
+      "sha": "160bccef544cfaf78a2e7341fcb90260cfb2a150",
+      "tree": "ee23fc7345e3c1f5fc184e22f0d75c71806a5af1",
+      "parent": "9e701499b40ba004e6c17dfad28dbb8ec4ebbb01",
+      "message": "EDU R28 correct verified CRLF archive corruption with raw Git object packaging"
+    },
+    {
+      "sha": "9e701499b40ba004e6c17dfad28dbb8ec4ebbb01",
+      "tree": "5d6340d0b4167f59ef67c45a843d1eff047d1c09",
+      "parent": "139d1a9bb98367a0721c2db6198309d932138f77",
+      "message": "EDU R28 authorized final archive and extended Windows native acceptance"
+    },
+    {
+      "sha": "139d1a9bb98367a0721c2db6198309d932138f77",
+      "tree": "f6df935643e4a1bcca8611f8782abd73459e9e6c",
+      "parent": "8dd1d1ed7cd814c1c926a9deaa4e6699c68c3c54",
+      "message": "[skip ci] EDU R28 preserve actual 10 of 10 Windows Edge offline acceptance evidence"
+    },
+    {
+      "sha": "8dd1d1ed7cd814c1c926a9deaa4e6699c68c3c54",
+      "tree": "18077d1cf27c3ac440d03fb8028f4a8222a2e56b",
+      "parent": "b4ed0acfb3f2f948b66fa096675690aa64f854fc",
+      "message": "EDU R28 authorized one-time Windows Edge offline acceptance workflow"
+    },
+    {
+      "sha": "b4ed0acfb3f2f948b66fa096675690aa64f854fc",
+      "tree": "354c9ad4f1383e6f266d952db84bf675e9042566",
+      "parent": "8213a23796eb51b32314f02e16dffeef3f393a34",
+      "message": "[skip ci] EDU R28 correct outdated student-visible visual acceptance statements"
+    },
+    {
+      "sha": "8213a23796eb51b32314f02e16dffeef3f393a34",
+      "tree": "0196dab808f523671d05ba2fce7dcae62057c4dd",
+      "parent": "683661ea41467db2fd4c5198212a02a8a22cd48a",
+      "message": "[skip ci] EDU R28 accept corrected reference nut section in actual EGL draws"
+    },
+    {
+      "sha": "683661ea41467db2fd4c5198212a02a8a22cd48a",
+      "tree": "07497935fc0d0faec10061912dbfddf512d907d2",
+      "parent": "4c909337dceb24453d2b442fc52d2bb09d2865ec",
+      "message": "[skip ci] EDU R28 correct reference nut cut-face outward normals"
+    },
+    {
+      "sha": "4c909337dceb24453d2b442fc52d2bb09d2865ec",
+      "tree": "d4162ec132e563b9524cce86a82e6deb55caac0a",
+      "parent": "8420f3d8c29293d9b8378efd36015795aa675df9",
+      "message": "[skip ci] EDU R28 validate corrected catalog thread geometry with actual EGL render pairs"
+    },
+    {
+      "sha": "8420f3d8c29293d9b8378efd36015795aa675df9",
+      "tree": "23f154d0d65e26a3cac146c2a7de3b9280461d04",
+      "parent": "ccc139637db42df906cb1cbee87415cea4fd2b49",
+      "message": "[skip ci] EDU R28 correct right-hand thread direction in catalog reference models"
+    },
+    {
+      "sha": "ccc139637db42df906cb1cbee87415cea4fd2b49",
+      "tree": "311aa6234ac6ddfe3adf4cce59f41d3793759973",
+      "parent": "23ca36093897984def7860ba40a9fb0e3fd93f58",
+      "message": "[skip ci] EDU R28 allow recording new experiment after full unscrewing"
+    },
+    {
+      "sha": "23ca36093897984def7860ba40a9fb0e3fd93f58",
+      "tree": "2998b25468e50b9fdd3b722aa6cf0e15ac1042f4",
+      "parent": "fcb649bb9cf069a84ef12392cee3aac7f9103412",
+      "message": "[skip ci] EDU R28 verify wrench bridge repair with actual EGL render pairs"
+    },
+    {
+      "sha": "fcb649bb9cf069a84ef12392cee3aac7f9103412",
+      "tree": "4a802b677b8140f3b93b8234f4afdc3d4e566099",
+      "parent": "310e121e2d439c3707fab61e66c6898d44ea4f67",
+      "message": "[skip ci] EDU R28 correct open-end wrench rear bridge interference"
+    },
+    {
+      "sha": "310e121e2d439c3707fab61e66c6898d44ea4f67",
+      "tree": "d5d98c1eb5d6d70f241278a90d7e5d73bbcb41bf",
+      "parent": "2ce77fd3227e40952604848ca802d6d97cd61f45",
+      "message": "[skip ci] EDU R28 improve main camera framing with measured EGL readability evidence"
+    },
+    {
+      "sha": "2ce77fd3227e40952604848ca802d6d97cd61f45",
+      "tree": "d7674ad05bd8c56197ce3cd0864c3add6cd1f97c",
+      "parent": "df8a85bfcb52b8615e134ce3ba3c101afe7c1f3c",
+      "message": "[skip ci] EDU R28 record actual post-helix software render acceptance"
+    },
+    {
+      "sha": "df8a85bfcb52b8615e134ce3ba3c101afe7c1f3c",
+      "tree": "9fb438616be7d1183e87d9eb62a7a633691b12c8",
+      "parent": "a5fc500595702ffadc143535bf766acecb8a9640",
+      "message": "[skip ci] EDU R28 correct right-hand thread phase in moving screw mesh"
+    },
+    {
+      "sha": "a5fc500595702ffadc143535bf766acecb8a9640",
+      "tree": "08d2ddfa57df9935f790c38a138bf2562c2f3f1a",
+      "parent": "0d2163a5cb03a893c9104b6b400b31833cbdbd5f",
+      "message": "[skip ci] EDU R28 reject failed WebGL frames and invalidate failed buffer cache"
+    },
+    {
+      "sha": "0d2163a5cb03a893c9104b6b400b31833cbdbd5f",
+      "tree": "fae08523b9524449754c1aafaebb9c54d45a3566",
+      "parent": "9a2d9926fccf1df2f41d804764a0b0336b26ceca",
+      "message": "[skip ci] EDU R28 record actual cut normal RED GREEN visual acceptance"
+    },
+    {
+      "sha": "9a2d9926fccf1df2f41d804764a0b0336b26ceca",
+      "tree": "15e379ac3cea2081b674fe762d1714026d0a5f88",
+      "parent": "2e48486263b05a9eed39311da49a1ac2d2adbacc",
+      "message": "[skip ci] EDU R28 correct main cut-face winding without changing physical geometry"
+    },
+    {
+      "sha": "2e48486263b05a9eed39311da49a1ac2d2adbacc",
+      "tree": "22c790d92d33c51d99b1d25f7c002a8f3b8ef06d",
+      "parent": "e04847b73c6d5aafa87d62c7bf00f297f42d0dd7",
+      "message": "[skip ci] EDU R28 repair explicit local speech restart after pause"
+    },
+    {
+      "sha": "e04847b73c6d5aafa87d62c7bf00f297f42d0dd7",
+      "tree": "b08efa815de49c2819ec898bb6ab29320247b319",
+      "parent": "71d521c624f0ce14bcc8d0d9a0dcda85cf91dbd5",
+      "message": "[skip ci] EDU R28 verify original textbook byte identity and page scope"
+    },
+    {
+      "sha": "71d521c624f0ce14bcc8d0d9a0dcda85cf91dbd5",
+      "tree": "6c77f1015aa326bfab09994758c181a91032a8a6",
+      "parent": "15ba409261f9b215458e83207ddc26fd35c9bb6c",
+      "message": "[skip ci] EDU R28 record monotonic timer driven real GLES motion acceptance"
+    },
+    {
+      "sha": "15ba409261f9b215458e83207ddc26fd35c9bb6c",
+      "tree": "455ee0d8606ffa760ddeb9de20b53386779f5cda",
+      "parent": "d89634b12c9930c840869c85e7ef611c4330d2cd",
+      "message": "[skip ci] EDU R28 record real PZ2 and transverse cut render acceptance"
+    },
+    {
+      "sha": "d89634b12c9930c840869c85e7ef611c4330d2cd",
+      "tree": "e33e0fe24d1136d4114bd81ed35e1023a0815550",
+      "parent": "45d474db8bf6a7178645a0f2dba75a2d4b23ab25",
+      "message": "[skip ci] EDU R28 improve cut-face legibility with real GLES RED GREEN evidence"
+    },
+    {
+      "sha": "45d474db8bf6a7178645a0f2dba75a2d4b23ab25",
+      "tree": "4bc025e99ddbdd6f14edbe8757c1187b8d072e74",
+      "parent": "2ba0daa46876be78bb74f020bb746cafa837a750",
+      "message": "[skip ci] EDU R28 real main and drive scene EGL acceptance evidence"
+    },
+    {
+      "sha": "2ba0daa46876be78bb74f020bb746cafa837a750",
+      "tree": "8d75fdb2ea0ef3c2e1eb902794a9a38ff82e476a",
+      "parent": "9b8a35c996751140b73be8c407a5f91b6562ac3a",
+      "message": "[skip ci] EDU R28 repair hex socket aperture shading with real GLES RED GREEN evidence"
+    },
+    {
+      "sha": "9b8a35c996751140b73be8c407a5f91b6562ac3a",
+      "tree": "656de966fc4d927ca8d1809b7f4e7f3b3c94fd8f",
+      "parent": "f1c3a00e9c1fb1ef5b4113755f8204f3671d1c9a",
+      "message": "[skip ci] EDU R28 independent real reference render and visual defect evidence"
+    },
+    {
+      "sha": "f1c3a00e9c1fb1ef5b4113755f8204f3671d1c9a",
+      "tree": "c0c32f2f97b667d486b362c1bdc561909a9c6e9f",
+      "parent": "b0d59f503ee8f532f7108817084a42630eaf0524",
+      "message": "[skip ci] EDU R28 record independent software GLES shader compile and link acceptance"
+    },
+    {
+      "sha": "b0d59f503ee8f532f7108817084a42630eaf0524",
+      "tree": "5eeaf15c72b52970b14debfc4f4102c6ef10a74f",
+      "parent": "5a56fad28f62c195c9e646651bf69abe1706d8d1",
+      "message": "[skip ci] EDU R28 final acceptance repair shared shader uniform precision"
+    },
+    {
+      "sha": "5a56fad28f62c195c9e646651bf69abe1706d8d1",
+      "tree": "2c4bd558063bfbe49bc3df896a49be8371372738",
+      "parent": "c93c58589eae290539fc01dc28bfd14063334c25",
+      "message": "[skip ci] EDU R28 VISUAL-10 renderer recovery and voice lifecycle repair"
+    },
+    {
+      "sha": "c93c58589eae290539fc01dc28bfd14063334c25",
+      "tree": "a3eb368d022e5b2371361d2ec8c2dce680414557",
+      "parent": "9ddee5813e5e190727cbd7cbdf48c1cf2120f328",
+      "message": "[skip ci] EDU R28 VISUAL-09 matched pose family comparison and nested map selection"
+    },
+    {
+      "sha": "9ddee5813e5e190727cbd7cbdf48c1cf2120f328",
+      "tree": "d4d20858507400355429cffb297dcba8ba1e1a86",
+      "parent": "5153fc2d1ce5772a602c69ee1f2fb1804dbff283",
+      "message": "[skip ci] EDU R28 VISUAL-08 shared scale and sampled gap map with event checks"
+    },
+    {
+      "sha": "5153fc2d1ce5772a602c69ee1f2fb1804dbff283",
+      "tree": "4a3c0fbc32e3901e5bc6369efefb0c7bf7d8c3d6",
+      "parent": "10d4cd060252148bbb82f448436ccc678e95defd",
+      "message": "[skip ci] EDU R28 VISUAL-07 measured mesh contours and radial gap plot"
+    },
+    {
+      "sha": "10d4cd060252148bbb82f448436ccc678e95defd",
+      "tree": "1503da2e4e7e22eb3e2e563f27cf02e98e54d925",
+      "parent": "cd145eb84ad1c454b4c17d323643522de06aef31",
+      "message": "[skip ci] EDU R28 VISUAL-06 mesh probe coordinates and projected inspection markers"
+    },
+    {
+      "sha": "cd145eb84ad1c454b4c17d323643522de06aef31",
+      "tree": "76f5f4b4d59e86678ae8b3e6d592043bd1c6f584",
+      "parent": "358071fe72fecce05cc1b3b17c8d8a7aa5ea960a",
+      "message": "[skip ci] EDU R28 VISUAL-05 auto framing mesh inspection and shadow coverage"
+    },
+    {
+      "sha": "358071fe72fecce05cc1b3b17c8d8a7aa5ea960a",
+      "tree": "7a6ea6fe0703568532aa73cf4346d67520367df0",
+      "parent": "9f930616952724ed8fa0aaf03b68f87bd687fba6",
+      "message": "[skip ci] EDU R28 VISUAL-04 welded section geometry and nominal socket measurement"
+    },
+    {
+      "sha": "9f930616952724ed8fa0aaf03b68f87bd687fba6",
+      "tree": "e39ec997ea77ef92335735b00c9135e1def65591",
+      "parent": "317ebc0494b3f940c24d73216582bf44d9d3c0f4",
+      "message": "[skip ci] EDU R28 VISUAL-03 rotating head section and projected mesh shadows"
+    },
+    {
+      "sha": "317ebc0494b3f940c24d73216582bf44d9d3c0f4",
+      "tree": "a3784aed3102be4cb0c009130a90fc66706bb04e",
+      "parent": "c436f31ccdbb30afd693c8254a04e3b1564d3cb1",
+      "message": "[skip ci] EDU R28 VISUAL-02 drive reference lab with open-jaw approach and footprint shading"
+    },
+    {
+      "sha": "c436f31ccdbb30afd693c8254a04e3b1564d3cb1",
+      "tree": "31d8b52508a9862f513380ba463d6a0c08dd86aa",
+      "parent": "a39a92610df31d924e36a3ceb3999c80c9a2553f",
+      "message": "[skip ci] EDU R28 VISUAL-01 catalog reference geometry and isolated GGX orthographic renderer"
+    },
+    {
+      "sha": "a39a92610df31d924e36a3ceb3999c80c9a2553f",
+      "tree": "edda4a80478685127b8772365612f8e7448112bc",
+      "parent": "b56c16a4bed515672a7f00d8a01a12c14f5e5783",
+      "message": "[skip ci] EDU R28 screw and tool laboratory candidate with reversible travel and verified mesh contract"
+    },
+    {
+      "sha": "b56c16a4bed515672a7f00d8a01a12c14f5e5783",
+      "tree": "e7ef59a66376a88a38afff9ced9c44dc0faa2d9b",
+      "parent": "9225c3d61594c6a6516fd0e6bdf40413bc2dc9b1",
+      "message": "[skip ci] Lock EDU visual production standard V1.0 in manifesto §23 and handoffs"
+    },
+    {
+      "sha": "9225c3d61594c6a6516fd0e6bdf40413bc2dc9b1",
+      "tree": "4aa2ddcd3e02a80ceb953091ebfcc34e0987ee73",
+      "parent": "c9de972c10199dd38f89cd58ada5ec576764eccd",
+      "message": "[skip ci] EDU R27 hole saw pilot ring and separated disk laboratory"
+    },
+    {
+      "sha": "c9de972c10199dd38f89cd58ada5ec576764eccd",
+      "tree": "31ba0b0b90971f120c4bbba19943adc438d36290",
+      "parent": "4a29fd91890c35e43683043f7c355cd21c50a451",
+      "message": "[skip ci] EDU R26 drill bit geometry and center marking workshop"
+    },
+    {
+      "sha": "4a29fd91890c35e43683043f7c355cd21c50a451",
+      "tree": "d731e4b7649b7946916bcaa921e77199527412e2",
+      "parent": "29853aa907de7aaf48b9de3ed9f4bb619203b52f",
+      "message": "[skip ci] EDU R25 drill machines rotation feed and depth workshop"
+    },
+    {
+      "sha": "29853aa907de7aaf48b9de3ed9f4bb619203b52f",
+      "tree": "8008872f206c937b762196f32d8155f14c2090ae",
+      "parent": "10433bd2ac89da3df85e9fd5e9db4689328b607c",
+      "message": "[skip ci] EDU R24 hacksaw marking profile laboratory and Venn activity"
+    },
+    {
+      "sha": "10433bd2ac89da3df85e9fd5e9db4689328b607c",
+      "tree": "4b29c70043ca1ea929f3cdd561dd3cdb8cdacb7c",
+      "parent": "12e183e9f5a829633eeae22dd6b57cfd9d697f18",
+      "message": "[skip ci] EDU R23 bench vise screw cutaway and geometric contact laboratory"
+    },
+    {
+      "sha": "12e183e9f5a829633eeae22dd6b57cfd9d697f18",
+      "tree": "e70f03ed768d2210bbb431839452148a55148fd5",
+      "parent": "06bb30893a35d5e5427aff5743d25cfe0183219e",
+      "message": "[skip ci] EDU R22 hammer length measurement workshop and nine dimension fields"
+    },
+    {
+      "sha": "06bb30893a35d5e5427aff5743d25cfe0183219e",
+      "tree": "a0eb43ff0ba85269f6dc1c1a65b182a8d090581c",
+      "parent": "8edf58f2034b6231a3c1025a2dad01927a1f34ae",
+      "message": "[skip ci] EDU R21 mechanical measurement cutting and control laboratory"
+    },
+    {
+      "sha": "8edf58f2034b6231a3c1025a2dad01927a1f34ae",
+      "tree": "bd8dadac59ad6924061f959d4fc8b70b77218402",
+      "parent": "6d5f1368ed215baa19f351158a2d39a18aaa1be4",
+      "message": "[skip ci] EDU R20 physical measurement unit assessment and seven model comparisons"
+    },
+    {
+      "sha": "6d5f1368ed215baa19f351158a2d39a18aaa1be4",
+      "tree": "3edbab59fcb5e5fe7996c674590d8ca2ad8b47b7",
+      "parent": "2aa5a574ca9310f36cf464ee1a90ccf49cae76c1",
+      "message": "[skip ci] EDU R19 thermometry, NTC and infrared models, integrated measurement practice"
+    },
+    {
+      "sha": "2aa5a574ca9310f36cf464ee1a90ccf49cae76c1",
+      "tree": "7a47832040c4618d9a21c18bce44caad2c1b4c4d",
+      "parent": "b015c7f18c7617a3312b0713134893a26d3d2ba2",
+      "message": "[skip ci] EDU R18 acoustic pressure, weighting and silent sound level meter laboratory"
+    },
+    {
+      "sha": "b015c7f18c7617a3312b0713134893a26d3d2ba2",
+      "tree": "f8216d0dce05a7df2cd41b7941af4b199265afe0",
+      "parent": "9fe226f304d72a839f33bdec1b4ad538f62b4f64",
+      "message": "[skip ci] EDU R17 safe virtual tachometer measurement and comparative records"
+    },
+    {
+      "sha": "9fe226f304d72a839f33bdec1b4ad538f62b4f64",
+      "tree": "b466b96d1c4d5111462e9c8903b89fc235fa5b27",
+      "parent": "05853095b9989c66ee02e628d6f73e2d2e81c006",
+      "message": "[skip ci] EDU R16 digital tachometer pulse timing and rotating mechanism laboratory"
+    },
+    {
+      "sha": "05853095b9989c66ee02e628d6f73e2d2e81c006",
+      "tree": "4436e884266367527a58e272a93e03d8e3b2ff40",
+      "parent": "efaeac9ffee2ecc62ce06ff9fa68e0d8d9357ee1",
+      "message": "[skip ci] EDU R15 contextual illuminance and lux meter measurement laboratory"
+    },
+    {
+      "sha": "efaeac9ffee2ecc62ce06ff9fa68e0d8d9357ee1",
+      "tree": "a4eeb802018e8b61224bf6b9f02e76d58b1e3b64",
+      "parent": "89c2b2bad44913f5f30b1d888f662c6057c49d3b",
+      "message": "[skip ci] EDU R14 contextual micrometer diameter and enamel measurement laboratory"
+    },
+    {
+      "sha": "89c2b2bad44913f5f30b1d888f662c6057c49d3b",
+      "tree": "a21bfb165c49e583a0d6cc63e9c5b3dcac13ef48",
+      "parent": "a986d2ad4e49c3a816b2ce46c9832f9e22d942be",
+      "message": "[skip ci] Lock contextual textbook-based pedagogical depth as EDU manifesto section 22"
+    },
+    {
+      "sha": "a986d2ad4e49c3a816b2ce46c9832f9e22d942be",
+      "tree": "894f003ff18f3ac8afa5d9d8adccf6be009650a6",
+      "parent": "2eac9a1b0e90a92262e308c8a4d9e971bcc715e9",
+      "message": "[skip ci] EDU R13 micrometer structure and screw mechanism lesson"
+    },
+    {
+      "sha": "2eac9a1b0e90a92262e308c8a4d9e971bcc715e9",
+      "tree": "9011a05ae38ac71d853e420df490eec707091a48",
+      "parent": "1f7f89f4410ed2b31e283606583789d177a8ce90",
+      "message": "[skip ci] EDU R12 source-aligned caliper lab and vernier measurement model"
+    },
+    {
+      "sha": "1f7f89f4410ed2b31e283606583789d177a8ce90",
+      "tree": "a0a148f8977d51b66cb43f3b7b4d4343e4fdad41",
+      "parent": "f5aecbddb99351db4b21769c9e8849d1e247d420",
+      "message": "[skip ci] EDU R11 textbook-aligned physical measurement laboratory and meter models"
+    },
+    {
+      "sha": "f5aecbddb99351db4b21769c9e8849d1e247d420",
+      "tree": "66a9dc2d9ba82356e3c06c23d8838ba0e76be414",
+      "parent": "88be75f21efa35717109e6afad326a2cb0038f9e",
+      "message": "[skip ci] EDU R10 CGI shared lighting and geometry quality upgrade; lock first-pass quality"
+    },
+    {
+      "sha": "88be75f21efa35717109e6afad326a2cb0038f9e",
+      "tree": "87e901630e46feab1e3715acba3beeaf7e64a953",
+      "parent": "1a50de4949cd16c45d2aef29829a8cfa30cb3153",
+      "message": "[skip ci] EDU R10 source-aligned unit assessment and diagnostic feedback"
+    },
+    {
+      "sha": "1a50de4949cd16c45d2aef29829a8cfa30cb3153",
+      "tree": "edb45b840d8f02680e128d6482ef9b2ec7067feb",
+      "parent": "17f817c1dce22364d7bd7b58e0efe45e2705b93f",
+      "message": "[skip ci] EDU R9 PPE learning models and source-aligned workshop planning"
+    },
+    {
+      "sha": "17f817c1dce22364d7bd7b58e0efe45e2705b93f",
+      "tree": "6540aafc7a9d2ca625ea1bb6e77641e32e420be8",
+      "parent": "c9663f0ba8ab138f5d3888e02b592adffb9ba0cb",
+      "message": "[skip ci] EDU R8 textbook-linked body region model and interactive data literacy"
+    },
+    {
+      "sha": "c9663f0ba8ab138f5d3888e02b592adffb9ba0cb",
+      "tree": "2c6f37cbc7bc27398893ce38d898f58b4472e7e6",
+      "parent": "2383f9b6626c8779218fffadeff91840dbfe5f24",
+      "message": "[skip ci] EDU R7 conversational safety prevention lesson and 3D dry training mock-up"
+    },
+    {
+      "sha": "2383f9b6626c8779218fffadeff91840dbfe5f24",
+      "tree": "cca2c04ae8c0789806a92879b43080abf2703764",
+      "parent": "dfe51f6ff8184c264f82c5e3a2f93b019f7fef04",
+      "message": "[skip ci] EDU R6 conversational Turkish teaching style and locked standard"
+    },
+    {
+      "sha": "dfe51f6ff8184c264f82c5e3a2f93b019f7fef04",
+      "tree": "8f9e785fccb9eb1db36ba7f27a1cc3e1ca3c14f7",
+      "parent": "b6cfdf542a239eb0c996b5d8c27e1a8d31f91689",
+      "message": "[skip ci] EDU R6 first aid safety learning candidate and simulated emergency call"
+    },
+    {
+      "sha": "b6cfdf542a239eb0c996b5d8c27e1a8d31f91689",
+      "tree": "0c7b13484b308265edbd69b51644fe4ec03e7dd7",
+      "parent": "33db68cf28fc09f858632429c4c6073d0f5df131",
+      "message": "[skip ci] EDU R5 source-grounded risk recognition and safe 3D teaching candidate"
+    },
+    {
+      "sha": "33db68cf28fc09f858632429c4c6073d0f5df131",
+      "tree": "92ee9d3d078086721e26c04e4716618d949ba0d9",
+      "parent": "011f33fcc292d9f9b6b043246b159ea2e655fe5b",
+      "message": "[skip ci] EDU R4 local browser standard and source-complete workshop safety lesson candidates"
+    },
+    {
+      "sha": "011f33fcc292d9f9b6b043246b159ea2e655fe5b",
+      "tree": "aa5cf604b5f01749636d3b19fe4e0abafbbaa4bc",
+      "parent": "fe91616abfe7faeeb812648d12324cbe243e2069",
+      "message": "[skip ci] EDU R3 add two source-grounded workshop lessons, WebGL and Turkish teacher candidates"
+    },
+    {
+      "sha": "fe91616abfe7faeeb812648d12324cbe243e2069",
+      "tree": "890611e96da7bd4e4741994c9394bfe1494b64f6",
+      "parent": "4f300615f80e01ab718619dfa09603c9c5d8c9cc",
+      "message": "[skip ci] EDU R2 restore two book identities and add independent learning dashboard with Turkish teacher guide"
+    },
+    {
+      "sha": "4f300615f80e01ab718619dfa09603c9c5d8c9cc",
+      "tree": "215b5302f8cb3bad9d4778382ea4ed33711a401b",
+      "parent": "ced6a3caef4aaea5ab847b2fc542f450a06ad1ed",
+      "message": "[skip ci] Add two official MEB links to the EDU catalog"
+    },
+    {
+      "sha": "ced6a3caef4aaea5ab847b2fc542f450a06ad1ed",
+      "tree": "c083c7d105188466011c1f3c837e341f00adac97",
+      "parent": "57b6ec616822edb565a0b67756defd73eb2c3620",
+      "message": "[skip ci] Preserve eight original EDU R1 files and independent V3.0 Turkish teacher standard"
+    },
+    {
+      "sha": "57b6ec616822edb565a0b67756defd73eb2c3620",
+      "tree": "e8e014cd43746906320f4b5bf2190a2890a15958",
+      "parent": null,
+      "message": "[skip ci] Initialize independent Elektrik EDU repository"
+    }
+  ]
+}

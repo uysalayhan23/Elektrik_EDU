@@ -1,0 +1,106 @@
+{
+  "baseHead": "997dd3aea522b0e3e25c44d0d8f31aa0f6ade6d6",
+  "source": "DTS historical blob read-only and EDU migration commit",
+  "restored": [
+    {
+      "path": "docs/edu-recovery/historical/catalog-r1-original.json",
+      "expectedSha": "34a2897d7881a7ff6f7967e93ccc59108adb910e"
+    },
+    {
+      "path": "docs/edu-recovery/historical/EDU_MANIFESTO_V2_VOICE_DRAFT_ORIGINAL.md",
+      "expectedSha": "8000b7b42c4d050336e6a5da46b5924d3e15a383"
+    }
+  ],
+  "originalFiles": [
+    {
+      "path": "docs/EDU_MANIFESTO_LOCKED.md",
+      "sha": "5848c1029c1d7b8cd02d61fa4d3169257456fd84",
+      "live": "5848c1029c1d7b8cd02d61fa4d3169257456fd84",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/NEXT_TASK.md",
+      "sha": "924c7b86ebd4bb57296b3ce1fb37b7983018744c",
+      "live": "924c7b86ebd4bb57296b3ce1fb37b7983018744c",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/R0_EVIDENCE.json",
+      "sha": "7a76eb31fe2d31c6a3067e37a6ec1ff625411081",
+      "live": "7a76eb31fe2d31c6a3067e37a6ec1ff625411081",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/R1_EVIDENCE.json",
+      "sha": "1c79efc697a9e26ec89ebd61e95c64d5b13f13aa",
+      "live": "1c79efc697a9e26ec89ebd61e95c64d5b13f13aa",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/catalog.json",
+      "sha": "34a2897d7881a7ff6f7967e93ccc59108adb910e",
+      "live": "74195de1f6a722915f5432dcf3469e0af0f6f1f9",
+      "status": "SUPERSEDED_WITH_ORIGINAL_ARCHIVED"
+    },
+    {
+      "path": "docs/edu-recovery/curriculum.cjs",
+      "sha": "cabbf72fea2b3197de66eeb91eb7fa3cc5b01d1b",
+      "live": "cabbf72fea2b3197de66eeb91eb7fa3cc5b01d1b",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/curriculum.test.cjs",
+      "sha": "6936c2ecc04a54bba5295e80560fac57e3d3422d",
+      "live": "6936c2ecc04a54bba5295e80560fac57e3d3422d",
+      "status": "EXACT"
+    },
+    {
+      "path": "docs/edu-recovery/lessons/edu9-tee-1-1-1.html",
+      "sha": "d866db2bc94a0b0b257e01039933e3ef22cf5522",
+      "live": "d866db2bc94a0b0b257e01039933e3ef22cf5522",
+      "status": "EXACT"
+    }
+  ],
+  "catalog": {
+    "old": 44,
+    "current": 46,
+    "originalIdentitiesAndHashes": 44,
+    "oldTopicsPreserved": 8,
+    "archiveRecords": 5,
+    "originalArchiveFieldsPreserved": true
+  },
+  "mainCommits": 177,
+  "checkpoints": [
+    {
+      "sha": "1a2d97c28326a46607e7d60ea3653d72cb2540a9",
+      "files": 478,
+      "identical": 358,
+      "missingPaths": 0
+    },
+    {
+      "sha": "0e9eeef3d118fdadd96370ec156a24c2053a3735",
+      "files": 518,
+      "identical": 450,
+      "missingPaths": 0
+    },
+    {
+      "sha": "181da00f8fe2653398d81dc3d9d62cea63dc8d36",
+      "files": 524,
+      "identical": 460,
+      "missingPaths": 0
+    },
+    {
+      "sha": "01b855463e6492fd1611cd526e2d68c9f63eba4a",
+      "files": 527,
+      "identical": 467,
+      "missingPaths": 0
+    },
+    {
+      "sha": "40530062d1c7c3769350e3204a16c246e7e166e6",
+      "files": 552,
+      "identical": 545,
+      "missingPaths": 0
+    }
+  ],
+  "limits": "Changed historical files require semantic comparison; inaccessible Library/unreferenced candidates and historical chats not exhaustively inspected; PARTIAL. No PDF/audio files restored. No new runtime/CGI acceptance."
+}
