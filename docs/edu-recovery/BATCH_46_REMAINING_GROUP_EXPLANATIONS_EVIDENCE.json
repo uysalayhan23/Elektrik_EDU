@@ -1,0 +1,104 @@
+{
+  "baseHead": "e383a01ff27096abde284704dd52bf4d3c6f3595",
+  "baseTree": "944d5df4472d09cd16ce3cc782ab5cccf40e211c",
+  "results": [
+    {
+      "dir": "batch",
+      "keys": [
+        "hook",
+        "clamp",
+        "stand",
+        "review",
+        "elements",
+        "types",
+        "five",
+        "quantities",
+        "meters",
+        "terms"
+      ],
+      "old": "1c143cbdbbddfff722b1be1bb835d95db2a43ff6",
+      "model": "57f559ea3738400d1f2c6ff354641787b1343bc0",
+      "checks": 21
+    },
+    {
+      "dir": "book-end",
+      "keys": [
+        "supply",
+        "review",
+        "dimensions",
+        "colors"
+      ],
+      "old": "5e0cbd2e0c0dea3f7c44da6f9316790c0c024876",
+      "model": "eb6283e87201a7613816178b9676f55bb8409b84",
+      "checks": 9
+    },
+    {
+      "dir": "draw9",
+      "keys": [
+        "meaning",
+        "sector",
+        "history",
+        "standards",
+        "communication",
+        "activity",
+        "pens",
+        "features",
+        "graphite",
+        "ink"
+      ],
+      "old": "55fc50dd2a8ef32e15aa7aee3cec5978bfb3c66e",
+      "model": "9a76c0b84f5075c19188258a019c453bc720fd4d",
+      "checks": 21
+    },
+    {
+      "dir": "paper9",
+      "keys": [
+        "intro",
+        "features",
+        "compass",
+        "templates",
+        "paper",
+        "properties",
+        "types",
+        "sizes",
+        "title",
+        "storage"
+      ],
+      "old": "b191f3e7ea8cc36f4c2d6b0a7b7d52bb654a1727",
+      "model": "6fb352805d748ef81ce9187151e48cf255331d43",
+      "checks": 21
+    },
+    {
+      "dir": "review9",
+      "keys": [
+        "classify",
+        "paperactivity",
+        "careactivity",
+        "review",
+        "letter",
+        "practice"
+      ],
+      "old": "e18fda3308f6654702f567b49cc617a106b8d52c",
+      "model": "4194fbeceea8e4d2fe0f74cefb15e1439f106fdf",
+      "checks": 13
+    },
+    {
+      "dir": "transition",
+      "keys": [
+        "led",
+        "socket",
+        "distribution",
+        "meter",
+        "review",
+        "bread"
+      ],
+      "old": "889e188e5d2d84138f8b3fbe62ebd13e4c263a50",
+      "model": "e44075a49e47c31221d2bf4c3444283ad534ba5d",
+      "checks": 13
+    }
+  ],
+  "total": 98,
+  "count": 46,
+  "scope": "Actual model initial and variant states, explanation functions, insertion and syntax guards; existing equations, CGI, audio, questions and records unchanged. No native rendering or physical acceptance.",
+  "historicalCoverage": "PARTIAL"
+}
