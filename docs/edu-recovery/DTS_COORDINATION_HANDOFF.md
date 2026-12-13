@@ -191,3 +191,15 @@ Delta:
 - app/guided-audio/adapter.js | 0d3fd93616e2dd3d498b12b07c911d1c6c39ff11 -> 1ee4e53553b5fa810d9289a34da58e53c5848d84
 - docs/edu-recovery/GUIDED_AUDIO_CHECKPOINT_CONFLICT_28_EVIDENCE.json | NEW -> 2a907dd12a30530d315fd0ebb53963a13a0015ef
 Kanıt: docs/edu-recovery/GUIDED_AUDIO_CHECKPOINT_CONFLICT_28_EVIDENCE.json. EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/adapter.js. Başlangıç ve kaynak gösterimi salt okunur, gerçek navigasyon/oynatma konumu kaydedilir. Gözlenen değer değişirse eski oturum yeni kaydın üzerine yazmaz, açık uyarı verir. Mevcut v1 anahtar ve biçim korunur, DTS ortak depolamasına yazılmaz. Kontrol/yazma atomik değildir. 2 RED/14 GREEN V8 mock DOM/depolama/player ve kaynak kontrolü; Windows/file://, gerçek ses ve GPU NOT_RUN. İlk ders, içerik, sesler ve modeller değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
+
+
+## Teslim 29 — dashboard son açılan dersin korunması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 80c9c78d85e7542cf192a08723bb0d5713327f31, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 813d76b1a745497a3c7ca86dcca2fbd6828509aa
+Tree: f5fac93a14108f6b06e65afa2925a3c9ee33bc84
+Parent: 1e34e476db8f26079bf5024510832b0bfc30e39f
+Delta:
+- NEXT_TASK.md | d50c73b0d25ec8a9e08852d8c5acf8cbcfef7411 -> f34e71ad54e668be8acadd940ae05f9b63ddfeaf
+- app/dashboard.js | a37c73ac450d898bfdeba0c1f65afc33296f8136 -> 6ad505a45d3646876c6c32767912006d55b0c7f6
+- docs/edu-recovery/DASHBOARD_PROGRESS_MERGE_29_EVIDENCE.json | NEW -> fef5a392d418f6af40463bb20912e16597baccf4
+Kanıt: docs/edu-recovery/DASHBOARD_PROGRESS_MERGE_29_EVIDENCE.json. EDU index.html/BASLAT.bat, app/dashboard.js. Güncel dashboard kaydından yalnız kullanıcı eyleminin değiştirdiği alanlar birleştirilir; son açılan ders diğer sekmenin gezinmesiyle kaybolmaz. Dış silme/okunamayan kayıt korunur; yerel kayıt engelinde oturum içinde çalışma sürer. Mevcut v1 anahtar/biçim korunur; DTS ortak depolamasına yazılmaz. Okuma-yazma atomik değildir. 1 RED/11 GREEN V8 mock DOM/depolama/katalog; Windows/file:// NOT_RUN. Rota izin listesi, dersler, içerik, sesler ve modeller değişmedi. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
