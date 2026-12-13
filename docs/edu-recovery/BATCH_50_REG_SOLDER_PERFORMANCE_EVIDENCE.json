@@ -1,0 +1,1740 @@
+{
+  "base": "6348a6f1dfb0be3764e11a24a1344fee28238432",
+  "baseTree": "3c1be5b3e6ee424ca7f47b1a8cb3693e599fe216",
+  "originalRuntime": "5ef4e7d9373d3b06379a43ac869f418fc51e0ac2",
+  "model": "9a6d2f162f426784bd70854561eaa8ae10402212",
+  "checks": [
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fixed",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "series",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "pos5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "neg5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjP",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": false,
+        "reg": "adjN",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "series",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "pos5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "neg5",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjP",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 6,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 9,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "adjust",
+      "variant": {
+        "power": true,
+        "reg": "adjN",
+        "supply": 12,
+        "pot": 750,
+        "point": "D",
+        "range": 2
+      },
+      "before": {
+        "regulator": 2,
+        "continuity": 0
+      },
+      "after": {
+        "regulator": 1,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 2
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 3
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 4
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 5
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 6
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 7
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 8
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 9
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 10
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 11
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 12
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 13
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "review",
+      "variant": {
+        "tree": 14
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "tools",
+      "variant": {},
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 2
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 3
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 4
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 5
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "process",
+      "variant": {
+        "stage": 6
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "remove",
+      "variant": {
+        "removed": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "remove",
+      "variant": {
+        "removed": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "remove",
+      "variant": {
+        "removed": 2
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "remove",
+      "variant": {
+        "removed": 3
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 1
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 0
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "good",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "good",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "cold",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "cold",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "low",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "low",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "excess",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "excess",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "bridge",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "bridge",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "crack",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "crack",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "spike",
+        "motion": 0
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    },
+    {
+      "key": "fault",
+      "variant": {
+        "fault": "spike",
+        "motion": 1
+      },
+      "before": {
+        "regulator": 0,
+        "continuity": 2
+      },
+      "after": {
+        "regulator": 0,
+        "continuity": 1
+      }
+    }
+  ],
+  "totals": {
+    "states": 101,
+    "before": 175,
+    "after": 74
+  },
+  "scope": "Exact update/explanation functions with actual unchanged model and mock DOM. Identical output; not wall-clock performance or native acceptance."
+}
