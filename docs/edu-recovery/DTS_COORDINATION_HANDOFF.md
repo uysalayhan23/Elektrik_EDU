@@ -344,3 +344,17 @@ Delta:
 - app/r19/runtime.js | 83ca332c0f0aadd350e9b555f0762999233eb839 -> 240f13cf78c5426f024fee58b2234c936571a551
 - docs/edu-recovery/BATCH_36_DIAGNOSTIC_WINDOW_AND_CLOSURE_EVIDENCE.json | NEW -> 33f6c6b1063b7462c49c0d669775051240e3ed99
 Kanıt: docs/edu-recovery/BATCH_36_DIAGNOSTIC_WINDOW_AND_CLOSURE_EVIDENCE.json. R17 erken ölçüm penceresi tamamlanması engellendi; makine hassasiyetindeki sınır yuvarlaması dışında tam süre şartı. Beş gerçek ders senaryosu; 1200,1200,2400,1080 RPM ve optik sinyal yok; yanlış ayar/kayma tanı örnekleridir. R19 duruş ve doğrulanmış izolasyon ayrılır; tek tetik mükerrer kaydedilmez, yeni eşit değerli ölçüm kabul. R18 ses ve R19 sıcaklık matematiksel regresyonu. 3 RED/35 GREEN V8 model/işleyici kontrolleri; gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. İlk ders, 245 vaka, 45 değerlendirme şablonu ve CGI korunur. Geçmiş kapsam PARTIAL; diğer yüksek etkili model ve pedagojik eksikler.
+
+
+## Teslim 37 — elektriksel devre modellerinin doğruluğu
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 1810f2b3553d3e20995d7ec831633174a0485e23, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 227e71041c722ef1e6b2fdf1a0005010eef9c092
+Tree: 8130dc9e1582c91f43ce7a1999970f93a224a765
+Parent: e6c0589eacb99cdd974db8960ded65c569a59a6b
+Delta:
+- NEXT_TASK.md | 25ab983dfc333820d01309dfcb9c4deeb23369c2 -> d6dbfd15fdcb5c3a19288ec6a1985aa6970775d0
+- app/meters/models.js | b9a826cf6e07e62731a2764630f1d706d1cf18d8 -> 0931a5576fc951bc910e1b306d40ca8484c161d1
+- app/meters/runtime.js | 3cc30aebfaa026146170188abafa634e0179fc2c -> d8dfd9eaa6efbc43c8997a458bbe5ed75cbdb239
+- app/resistors/models.js | 5f3566f2fef76527aff5d5bb26998a5614db8a25 -> b9ef4fadffd1033b48604636c60246db9d977597
+- docs/edu-recovery/BATCH_37_ELECTRONICS_NETWORK_EVIDENCE.json | NEW -> 89b97a8b3f317c7711d1fab97f1f700431ca3ae5
+Kanıt: docs/edu-recovery/BATCH_37_ELECTRONICS_NETWORK_EVIDENCE.json. Direnç ağında birim gerilim çözümü ve gerçek kaynak ölçeklemesi; enerjisiz ağın eşdeğer direnci korunur, açık devre tanımsız. Çok dirençli seri ağda iki anahtardan herhangi biri açılınca akım kesilir; seri anahtar açıklaması. 11664 direnç, 360 ölçü aleti, 2000 kondansatör, 270 diyot kombinasyonu; toplam 14294. 2 RED/11 GREEN V8 model/kaynak kontrolü. Kondansatör ve diyot modelleri regresyonla doğrulandı, değiştirilmedi. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. İlk ders, CGI, soru, ses ve önceki kazanımlar korunur. Geçmiş kapsam PARTIAL; sonraki toplu tur elektronik ve mühendislik/pedagoji eksikleri.
