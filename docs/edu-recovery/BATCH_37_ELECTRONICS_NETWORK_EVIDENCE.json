@@ -1,0 +1,34 @@
+{
+  "baseHead": "e6c0589eacb99cdd974db8960ded65c569a59a6b",
+  "baseTree": "133c508c9e267dec2257d906d994310c2c0c96c4",
+  "hashes": {
+    "app/resistors/models.js": "5f3566f2fef76527aff5d5bb26998a5614db8a25",
+    "app/meters/models.js": "b9a826cf6e07e62731a2764630f1d706d1cf18d8",
+    "app/meters/runtime.js": "3cc30aebfaa026146170188abafa634e0179fc2c",
+    "app/capacitors/models.js": "01db9532d5ca0c45c56c9ddd130ba184a3b0c3c2",
+    "app/coil-diode/models.js": "3f45458bc680e260fb889ebb88ca68f46212eb3e"
+  },
+  "checks": [
+    "RED resistor equivalent undefined with source off",
+    "Resistor analytic equivalent/current/power grid 11664",
+    "Source off current and watts zero, resistance retained",
+    "Open series remains undefined resistance",
+    "Resistor syntax",
+    "RED multi series open switch ignored",
+    "Multi-resistor switches and Kirchhoff grid 360",
+    "Disconnected series source current zero",
+    "Disconnected isolated ohmmeter reports OL",
+    "Wrong current port invalid",
+    "Meter runtime syntax and series explanation",
+    "Capacitor charge/energy regression 2000",
+    "Diode power balance regression 270"
+  ],
+  "red": 2,
+  "green": 11,
+  "cases": 11664,
+  "meterCases": 360,
+  "capCases": 2000,
+  "diodeCases": 270,
+  "scope": "Exact source numerical models. Resistor equivalent uses unit excitation then scales electrical results by real source; open circuits retain null. Multi-resistor series switches now both must close, runtime explains state. Capacitor and diode regressions, no changes to those sources. Native browser/GPU/audio and physical measurement NOT_RUN; no geometry, lesson questions or audio changes.",
+  "historicalCoverage": "PARTIAL"
+}
