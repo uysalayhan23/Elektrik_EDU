@@ -1,0 +1,36 @@
+{
+  "baseHead": "101d8047f278d68c6e83ae271a39a0332a1cbd5d",
+  "baseTree": "563e5761377a51d02793e5b7c799c731123d0529",
+  "results": [
+    {
+      "dir": "resistors",
+      "keys": [
+        "fixed",
+        "adjust",
+        "sensor",
+        "units",
+        "bands",
+        "ohm",
+        "kvl",
+        "kcl"
+      ],
+      "old": "6c576332ebcea103d3e7ddce38fa8ebb63ab2f8a",
+      "model": "b9ef4fadffd1033b48604636c60246db9d977597",
+      "checks": 18
+    },
+    {
+      "dir": "capacitors",
+      "keys": [
+        "cap",
+        "types",
+        "codes",
+        "connections",
+        "measure"
+      ],
+      "old": "a543f70b7047fc17926889cdc9745229f3f75be9",
+      "model": "01db9532d5ca0c45c56c9ddd130ba184a3b0c3c2",
+      "checks": 13
+    }
+  ],
+  "scope": "Exact added explanation functions tested against actual model outputs at initial and varied states; source wiring and syntax. Existing equations, CGI, audio and questions unchanged. Native NOT_RUN."
+}
