@@ -1,0 +1,25 @@
+{
+  "baseHead": "1e34e476db8f26079bf5024510832b0bfc30e39f",
+  "baseTree": "afeaa22bdb7f504952407b266438d45903c02478",
+  "oldDashboard": "a37c73ac450d898bfdeba0c1f65afc33296f8136",
+  "defect": "Stale dashboard snapshots overwrite last lesson and preference when changing another field.",
+  "repair": "Re-read latest state and merge explicitly changed fields; preserve last lesson while exploring grade/book/filter; prevent resurrection after observed deletion, preserve unreadable record and report session-only fallback.",
+  "checks": [
+    "RED stale grade selection loses last lesson",
+    "initial dashboards read only",
+    "grade change retains other tab lesson",
+    "in-memory resume refreshed after merge",
+    "book selection preserves current filter",
+    "actual launch intentionally updates last lesson",
+    "reopen restores last identity",
+    "external deletion not resurrected",
+    "unreadable existing record preserved",
+    "storage denied still allows session navigation",
+    "route allowlist unchanged",
+    "syntax"
+  ],
+  "red": 1,
+  "green": 11,
+  "scope": "Exact dashboard JS instrumented only to expose test functions, V8 mock DOM and synthetic catalog/storage. Read-modify-write is not atomic across simultaneous processes. Actual Windows/file:// and UI acceptance NOT_RUN. No change to allowlist, lessons, audio or models.",
+  "historicalCoverage": "PARTIAL"
+}
