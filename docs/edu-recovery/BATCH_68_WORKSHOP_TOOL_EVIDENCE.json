@@ -1,0 +1,30 @@
+{
+  "base": "5cb6918678ef02cbebc7560ff6b9578a25a1ca2c",
+  "results": [
+    {
+      "module": "r24",
+      "checks": 7,
+      "source": "99cdc711939921480f7fceee0e30607c93adc0bc",
+      "model": "d1b9a6452791c5cda5d952cb4e5a3ea802a4cf63"
+    },
+    {
+      "module": "r25",
+      "checks": 6,
+      "source": "4c23f8e6d85eff6d409bd0f682d19946567fa2ce",
+      "model": "7c6d51961675ba3eb19bc6a02097a0c00226a461"
+    },
+    {
+      "module": "r26",
+      "checks": 7,
+      "source": "4b278472dc0f8486742e35ffeab7510c877f8e9c",
+      "model": "71ccbc94b13e3f8e5348f001bdc739ada121cda3"
+    },
+    {
+      "module": "r27",
+      "checks": 7,
+      "source": "7e8ac7f0a51638d254da88aa26327d06f321ce0f",
+      "model": "6999f664c423da9cf2464af411847599f08a8419"
+    }
+  ],
+  "scope": "Actual model-generated records, extracted feedback and Turkish number formatting; full JS syntax. Native NOT_RUN."
+}
