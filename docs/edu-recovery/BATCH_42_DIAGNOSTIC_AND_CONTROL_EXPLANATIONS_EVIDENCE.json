@@ -1,0 +1,78 @@
+{
+  "baseHead": "fc6712b6408eda55aad32423f7005afe1e813c3a",
+  "baseTree": "214f622a876a8125f1e3526570191b7166f2decf",
+  "results": [
+    {
+      "dir": "trans-scope",
+      "keys": [
+        "trans",
+        "structure",
+        "rating",
+        "check",
+        "relay",
+        "relayapp",
+        "scope",
+        "controls",
+        "signal"
+      ],
+      "old": "bd05ca5c5eff24b5dc85268494421e4cd97adece",
+      "model": "688bca11ae8a7c40a3e9e08ca91a79439b167528",
+      "checks": 23
+    },
+    {
+      "dir": "light-lab",
+      "keys": [
+        "earth",
+        "drawing",
+        "symbols",
+        "single",
+        "dual",
+        "twoWay",
+        "dimmer",
+        "pulse"
+      ],
+      "old": "11e111517ec7b7a07f19d5c1532ca75af4c54f2d",
+      "model": "97ac4a71c5ee36e7bbd27f2aa9c5654a058a96fe",
+      "checks": 19
+    },
+    {
+      "dir": "earth10",
+      "keys": [
+        "importance",
+        "definition",
+        "types",
+        "foundation",
+        "ring",
+        "equipment",
+        "care",
+        "rodapp",
+        "stripapp"
+      ],
+      "old": "b0cea78f14fb2ab60d9ee810f2846318b67b1eb3",
+      "model": "bcb822f6a791173d73aef3dc8cccbc674cf8a315",
+      "checks": 20
+    },
+    {
+      "dir": "bell",
+      "keys": [
+        "weak",
+        "trafo",
+        "fuse",
+        "button",
+        "bell",
+        "lock",
+        "intercom",
+        "mount",
+        "drawing",
+        "basic",
+        "building"
+      ],
+      "old": "6c916e27d9322ec217005564a53614fac8f28e89",
+      "model": "116ce78aea3e64f42e2b3d6a78086134419050fb",
+      "checks": 24
+    }
+  ],
+  "total": 86,
+  "scope": "Exact new explanation functions evaluated with actual model outputs and initial/varied/fault conditions. Full-file syntax and insertion guards. Existing models, questions, audio and CGI unchanged. Browser/native/physical NOT_RUN.",
+  "historicalCoverage": "PARTIAL"
+}
