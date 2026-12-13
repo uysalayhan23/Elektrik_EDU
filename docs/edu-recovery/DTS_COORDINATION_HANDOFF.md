@@ -69,3 +69,15 @@ Delta:
 - app/dashboard.js | 16eeab14ddce6436df598268215d0b589c91d2d2 -> a37c73ac450d898bfdeba0c1f65afc33296f8136
 - docs/edu-recovery/HISTORICAL_DASHBOARD_RESUME_18_EVIDENCE.json | NEW -> d46904e7eaf4d95ed7e55ee2d1663cc3f25e672f
 Kanıt: docs/edu-recovery/HISTORICAL_DASHBOARD_RESUME_18_EVIDENCE.json. EDU bağımsız index.html/BASLAT.bat, dashboard.js; mevcut localStorage dashboard:v1 anahtarı ve rota allowlist korunur. Kitap filtresi tercihi kalıcı, kimlikli devam kaydı güncel izinli rota ile çözülür; eski belirsiz kayıtta seçim, geçersiz kimlikte otomatik açma yok. 2 RED, 8 GREEN V8 fonksiyon/sözdizimi; gerçek UI/Windows NOT_RUN, rota taşıma sentetik fixture. DTS dashboard/storage/paket değişmedi. 245 vaka, ilk ders, sesler ve katalog korunur. Tarihsel kapsam PARTIAL. Sıradaki iş diğer mevcut ders kusurlarının hedefli onarımı.
+
+
+## Teslim 19 — mevcut gözlem ve sonuç vakalarında oturum içi ilerleme
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. Gözlenen DTS HEAD 804e212af7ac7d512c31c68faf9fba8a816aaf48, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 84d57e816c1c9d001a3805e34e1915082616c30b
+Tree: 3d545cd57a1aa4203a67a2f9eab154d29a562734
+Parent: fc05c51141fa3b3b1b5e4180f525b1c147cda235
+Delta:
+- NEXT_TASK.md | afd934499619f810160264febbdb7ed50ab120c7 -> 23a7ffb7d4164755dfd67bc99d51bbbee0f2a406
+- app/guided-audio/reasoning.js | 7da0261b613ac999313ea44f44b41a1804085aba -> 82cd74c6f7eccc2ee2e344ab0cec2f2133959068
+- docs/edu-recovery/EXISTING_REASONING_PROGRESS_19_EVIDENCE.json | NEW -> ec03e30e8e00452c2c221c18b9257f36ea71b219
+Kanıt: docs/edu-recovery/EXISTING_REASONING_PROGRESS_19_EVIDENCE.json. Bağımsız EDU index.html/BASLAT.bat ve mevcut ders şablonları, app/guided-audio/reasoning.js ortak motoru. Oturum içi vaka aşaması ve tamamlanma durumu korunur; açık yeniden deneme o vakayı sıfırlar. Kalıcı depolama, içerik, ses, geometri ve DTS kaynakları değişmedi. 1 RED/10 GREEN V8 mock DOM ve kaynak kontrolleri. Windows/native NOT_RUN. Tarihsel kapsam PARTIAL; diğer mevcut ders kusurlarına devam.
