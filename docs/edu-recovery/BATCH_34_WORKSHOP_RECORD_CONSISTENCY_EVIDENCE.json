@@ -1,0 +1,89 @@
+{
+  "baseHead": "59e617364e72c18edca1fe735948b4d55c301166",
+  "baseTree": "1bddfbaac5423c1f43a51c630bda03c4ad6801f8",
+  "results": [
+    {
+      "dir": "r21",
+      "old": "52a545ec868a88645c1cbe08bf9ee417c22a2853",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "RED prior handler records after virtual gate revoked",
+        "UI gate source verified",
+        "whole file syntax"
+      ]
+    },
+    {
+      "dir": "r23",
+      "old": "f2007eccd3b6d38467b84f16206c4ed0ff84a822",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "no-op movement retains recording marker",
+        "actual movement resets recording marker",
+        "whole file syntax"
+      ]
+    },
+    {
+      "dir": "r24",
+      "old": "b8a10bddcc917e5db7b600c1627fba41e5c4aba5",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "RED prior handler records after virtual gate revoked",
+        "UI gate source verified",
+        "whole file syntax"
+      ]
+    },
+    {
+      "dir": "r25",
+      "old": "aec62870498d269e5021365ffa077868438c8a2f",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "whole file syntax"
+      ]
+    },
+    {
+      "dir": "r26",
+      "old": "cecc6294945e72c20388f82e1d3333f993683252",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "whole file syntax"
+      ]
+    },
+    {
+      "dir": "r27",
+      "old": "b0537d85f61142a08cde8f596eb628bc578ce586",
+      "checks": [
+        "RED cleared list prevents re-recording current experiment",
+        "duplicate record rejected",
+        "clear resets record marker",
+        "current unsafe virtual state cannot be recorded",
+        "valid current experiment can be recorded again",
+        "whole file syntax"
+      ]
+    }
+  ],
+  "red": 8,
+  "green": 34,
+  "scope": "Actual extracted record/clear handlers, mock state and gate; exact R23 move handler tested with a bounded motion stub. Whole-file syntax. R21/R24 UI gate source checks, no real browser or physical measurement. Existing record clear action preserved; re-record allowed after explicit clear. No model geometry, question or audio changes.",
+  "native": "NOT_RUN",
+  "historicalCoverage": "PARTIAL"
+}
