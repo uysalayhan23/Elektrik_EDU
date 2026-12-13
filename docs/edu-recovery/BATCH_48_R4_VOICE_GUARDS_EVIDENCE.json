@@ -1,0 +1,28 @@
+{
+  "baseHead": "6591bb712c27762d68a0cb3bbd5bf64cb8389053",
+  "baseTree": "51a7f10d6b968d900f13c7f8f8a85b00d89c214b",
+  "oldRuntime": "319eb130833e7b79ec63428b495e5904736758c4",
+  "voiceEngine": "e4ca9e561f1be1401274166ddc9621d8b620c7db",
+  "checks": [
+    "RED voice list throws",
+    "GREEN voice list exception",
+    "GREEN preference exception",
+    "RED closed playback",
+    "GREEN closed playback",
+    "RED silent resume enabled",
+    "GREEN silent resume disabled",
+    "GREEN silent pause disabled",
+    "GREEN closed main disabled",
+    "GREEN Tolga present",
+    "GREEN ZIP lookup pending",
+    "GREEN remote voice refused",
+    "GREEN other voice refused",
+    "GREEN recording without Tolga",
+    "GREEN Tolga fallback",
+    "GREEN missing voice stays silent",
+    "GREEN silent extra",
+    "GREEN closed extra",
+    "GREEN recorded priority"
+  ],
+  "scope": "Exact extracted R4 functions executed in V8 with mock DOM and speech endpoints; not full runtime, media playback, Windows, GPU or native acceptance. Native NOT_RUN."
+}
