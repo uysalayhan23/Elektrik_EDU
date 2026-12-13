@@ -474,3 +474,21 @@ Delta:
 - app/guided-audio/adapter.js | fbe3dab779c3bf4b8813b9df31a1bad55485e849 -> b8be65a67460ab75ef159a49b10ab1c02875d830
 - docs/edu-recovery/BATCH_45_VOICE_INTERACTION_EVIDENCE.json | NEW -> 5e5aa9e47a26c7fa1463050194841377fe0c9f5d
 Ortak adapter: sessiz mod düğmeleri, kapanış sonrası oynatma koruması, ses listesi hata yönetimi ve Tolga seçiminin tekrar kontrolü. Üretilmiş merkezi/ZIP kayıt önceliği, geç gelen ses listesi, geçersiz ZIP, kayıtlı ZIP otomatik açılış ve duraklat/sürdür/durdur işleyicileri 1 RED/23 GREEN. Gerçek adapter kaynak kodu, mock DOM ve oynatıcı uçları; gerçek Windows/Edge ses NOT_RUN. R4 özel yol değişmedi ve tam işleyici regresyonu açık. Kişisel sesler, konum, mevcut dersler ve CGI korunur. Kanıt docs/edu-recovery/BATCH_45_VOICE_INTERACTION_EVIDENCE.json. Geçmiş kapsam PARTIAL. Sonraki: kalan altı grup ve kazanım envanteri; R4 etkileşim doğrulaması.
+
+
+## Teslim 46 — kalan altı grup şablonunda 46 ders/uygulama açıklaması
+DTS ANA koordinatör; iki bağlayıcı program yürürlükte. DTS HEAD 1398b8a602a551134628449baa262c849c20cc10, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 5231da866137b202b258854f771fcdd24aa74af5
+Tree: 546cff895a3ce932df6ac8c25cc904c1fc42e946
+Parent: b8a9e69201d64105a1d6c5f4f060ecd5e32cc527
+Başlangıç HEAD: e383a01ff27096abde284704dd52bf4d3c6f3595
+Delta:
+- NEXT_TASK.md | 6cb1e2c991cc64cfe4a8fdcf7d3e5f5df83e723b -> 86a4b8f53bf792c7a2b38f9aebf3855b9fbbfcd6
+- app/batch/runtime.js | 1c143cbdbbddfff722b1be1bb835d95db2a43ff6 -> faab3eae03029a070601b2b28f2efea6f6049355
+- app/book-end/runtime.js | 5e0cbd2e0c0dea3f7c44da6f9316790c0c024876 -> da2c2eb46a970978bd266a87a87058c4597db64a
+- app/draw9/runtime.js | 55fc50dd2a8ef32e15aa7aee3cec5978bfb3c66e -> 8b2cfc2069ec86a67ee5c91a30fe360f04dc3f0b
+- app/paper9/runtime.js | b191f3e7ea8cc36f4c2d6b0a7b7d52bb654a1727 -> 21e1431af92bb35757b46bb2462419bfddbef60a
+- app/review9/runtime.js | e18fda3308f6654702f567b49cc617a106b8d52c -> 8503424ba37941b0e9e37d46dbb511604c45c137
+- app/transition/runtime.js | 889e188e5d2d84138f8b3fbe62ebd13e4c263a50 -> 43a42b364b3098aeabd78e0362883589c7e00953
+- docs/edu-recovery/BATCH_46_REMAINING_GROUP_EXPLANATIONS_EVIDENCE.json | NEW -> 6f87561c6b218fc249cf2446b92adf5f8b6834c4
+10 batch, 4 book-end, 10 draw9, 10 paper9, 6 review9, 6 transition ders/uygulama girdisinde anlık hesap/süreç açıklamaları. Book-end mevcut hesap sonucu yeniden kullanılır. 99 hedefli gerçek model girdisi/açıklama fonksiyonu/sözdizimi ve kaynak kontrolü. 44–45 ses önceliği korunur. Gerçek Windows/file://, GPU, ses ve fiziksel cihaz NOT_RUN. Mevcut modeller, CGI, sorular ve kayıt biçimi değişmedi. Kanıt docs/edu-recovery/BATCH_46_REMAINING_GROUP_EXPLANATIONS_EVIDENCE.json. Geçmiş kapsam PARTIAL. Sonraki tur ders kimliği bazlı kapsam/kazanım envanteri ve eksiklikler; R4 özel ses yolu etkileşim doğrulaması açık.
