@@ -57,3 +57,15 @@ Delta:
 - app/guided-audio/adapter.js | 701a0b086814a41334733117be120e1ac3eeacd5 -> 4f292527017ca56a65ad32038b8b2cd13d33628a
 - docs/edu-recovery/HISTORICAL_NARRATION_RESUME_17_EVIDENCE.json | NEW -> 48547a1a0b3726075b33d4b56283bc5901c4693e
 Kanıt: docs/edu-recovery/HISTORICAL_NARRATION_RESUME_17_EVIDENCE.json. Ortak anlatım adapteri ilk render'da önceki devam kaydını eziyordu; eski kaynakla tekrar üretildi, onarıldı. Yerel narration:v1 aynı anahtar, isteğe bağlı id/metin alanları; eski kayıtla uyumlu. İlk ders kaynakları ve sesler değişmedi. EDU giriş index.html/BASLAT.bat, mevcut ders şablonları; DTS dashboard/storage/paket değişmedi. 10 mock kontrolü, native/Windows/ses NOT_RUN. Tarihsel kapsam PARTIAL. Sırada değişen tarihsel kaynaklarda diğer gerçek işlev eksikleri ve mevcut ders iyileştirmeleri.
+
+
+## Teslim 18 — katalog kaydı ve kitap filtresi
+DTS ANA koordinatör; Merkezi Geliştirme ve Bütünleşme Sistemi V1.0 (LOCKED) ve Geçmiş Kazanımları Toparlama Programı V1.0 bağlayıcı. Gözlenen DTS HEAD 22a0a5b421da6f231afd10961c52eb034d24865f, ANA_ALIM_DOGRULANMADI.
+Ürün adayı: 51b6b18a6ee1bc5f784d09eecdbeae6cabb0c891
+Tree: 7e9ad9a978a8ce1be26939a8555a8d75ef716e68
+Parent: 71d74a72ca8cddedf4ed2c10b5d6b4024e56b2ef
+Delta:
+- NEXT_TASK.md | 21ff20022b93b40d715da9d0adcfe3b6d1ad7df2 -> afd934499619f810160264febbdb7ed50ab120c7
+- app/dashboard.js | 16eeab14ddce6436df598268215d0b589c91d2d2 -> a37c73ac450d898bfdeba0c1f65afc33296f8136
+- docs/edu-recovery/HISTORICAL_DASHBOARD_RESUME_18_EVIDENCE.json | NEW -> d46904e7eaf4d95ed7e55ee2d1663cc3f25e672f
+Kanıt: docs/edu-recovery/HISTORICAL_DASHBOARD_RESUME_18_EVIDENCE.json. EDU bağımsız index.html/BASLAT.bat, dashboard.js; mevcut localStorage dashboard:v1 anahtarı ve rota allowlist korunur. Kitap filtresi tercihi kalıcı, kimlikli devam kaydı güncel izinli rota ile çözülür; eski belirsiz kayıtta seçim, geçersiz kimlikte otomatik açma yok. 2 RED, 8 GREEN V8 fonksiyon/sözdizimi; gerçek UI/Windows NOT_RUN, rota taşıma sentetik fixture. DTS dashboard/storage/paket değişmedi. 245 vaka, ilk ders, sesler ve katalog korunur. Tarihsel kapsam PARTIAL. Sıradaki iş diğer mevcut ders kusurlarının hedefli onarımı.
