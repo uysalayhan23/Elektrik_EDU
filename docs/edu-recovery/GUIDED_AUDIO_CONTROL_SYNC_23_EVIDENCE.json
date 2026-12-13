@@ -1,0 +1,21 @@
+{
+  "baseHead": "21e0416e7f0a5f9f0e83ff74718cdec81bfecf44",
+  "baseTree": "9cccfec7ecfd724b7c8d532fb47e0655b103df92",
+  "oldAdapter": "4f292527017ca56a65ad32038b8b2cd13d33628a",
+  "checks": [
+    "RED legacy cancel overwrites stop/repeat controls",
+    "start active controls",
+    "pause enables resume",
+    "resume enables pause",
+    "explicit stop immediately reconciles controls",
+    "deferred reconciliation remains idle",
+    "external legacy cancel reconciled",
+    "queued cancel cannot overwrite fresh playback",
+    "import overlap guard",
+    "closed page status guard",
+    "syntax"
+  ],
+  "repair": "Guided voice controls reconciled after legacy cancel, including deferred external cancellation; guard overlapping ZIP import and closed-page status updates.",
+  "scope": "V8 mock DOM/player tests, import guards source checks; actual audio/native Windows/file:// NOT_RUN. First lesson and existing voice assets unchanged.",
+  "historicalCoverage": "PARTIAL"
+}
