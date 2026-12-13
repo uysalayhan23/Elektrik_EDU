@@ -1,0 +1,30 @@
+{
+  "base": "b008615c33fbfed171f1250d3f7e49b269922be4",
+  "results": [
+    {
+      "module": "batch",
+      "checks": 7,
+      "source": "faab3eae03029a070601b2b28f2efea6f6049355",
+      "model": "57f559ea3738400d1f2c6ff354641787b1343bc0"
+    },
+    {
+      "module": "bell",
+      "checks": 8,
+      "source": "8ec64c602a2bddebe810b8cdbaac68a6c2a0bb73",
+      "model": "116ce78aea3e64f42e2b3d6a78086134419050fb"
+    },
+    {
+      "module": "earth10",
+      "checks": 7,
+      "source": "4aeacc98fa7e11aafdcd12834a914b56742f38d3",
+      "model": "bcb822f6a791173d73aef3dc8cccbc674cf8a315"
+    },
+    {
+      "module": "install-apps",
+      "checks": 7,
+      "source": "66ce0623daa323a28266e14394c5d92b25a31f78",
+      "model": "ba3fb47334eaaf8cd8b8cf362f9729b0a409415f"
+    }
+  ],
+  "scope": "Actual model, extracted comparison and table functions, mock DOM, syntax. Native NOT_RUN."
+}
