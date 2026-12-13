@@ -1,0 +1,28 @@
+{
+  "base": "6daedbb46e2fd22dff45c46ea74cb02826746468",
+  "module": "r9",
+  "source": "2d74190a8c984a224259e9c6a6e7a3e83e3fd143",
+  "content": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b",
+  "oldPassed": 24,
+  "newPassed": 40,
+  "total": 40,
+  "failedBefore": [
+    "0: wrong restored",
+    "0: right restored",
+    "1: wrong restored",
+    "1: right restored",
+    "2: wrong restored",
+    "2: right restored",
+    "3: wrong restored",
+    "3: right restored",
+    "4: wrong restored",
+    "4: right restored",
+    "5: wrong restored",
+    "5: right restored",
+    "6: wrong restored",
+    "6: right restored",
+    "7: wrong restored",
+    "7: right restored"
+  ],
+  "scope": "Full runtime under mock DOM, not native; safety content unchanged."
+}
