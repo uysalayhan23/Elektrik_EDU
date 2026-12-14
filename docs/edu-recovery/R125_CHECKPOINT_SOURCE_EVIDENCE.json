@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "9f9139e14a5e3160c83382421fb2b594a2c1fcbc",
+  "sourceBlob": "bca6a0cc6342cf07212b9857f955fb2ceea9d2b5",
+  "pass": 13,
+  "checks": [
+    "exact context and one record",
+    "ack only after pack",
+    "exact context and one record",
+    "wrong ID rejected",
+    "exact context and one record",
+    "wrong hash rejected",
+    "exact context and one record",
+    "disk full rejected",
+    "other lessons untouched",
+    "normal manual path unchanged",
+    "failed checkpoint never accepted",
+    "no next paragraph after failure",
+    "error reported and running cleared"
+  ],
+  "scope": "mocked exact checkpoint and run failure path; real audio shard production separately"
+}
