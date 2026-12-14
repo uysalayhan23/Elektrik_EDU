@@ -1,0 +1,63 @@
+{
+  "status": "PARTIAL_TEST_ONLY_NOT_RELEASED",
+  "candidate": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+  "tree": "ffa2807f8af00531da2c10013a7f99317c2db7f8",
+  "models": "5ad233cc522352d745d50174c867f45091165ce7",
+  "runtime": "5149d65183d71d8d3da1205e01f0fea29de2cb78",
+  "reference": {
+    "manual": "https://es.eastrongroup.com/eastrongroup/2025/03/22/eastronsdm120-musermanualv1.0.pdf",
+    "photo": "https://www.eastrongroup.com/eastrongroup/2024/04/25/sdm120-m-5-1.png",
+    "dimensions_mm": [
+      18,
+      118,
+      64
+    ],
+    "triangles": 15852,
+    "secondary_dimensions": "illustrative",
+    "source_pass": 42,
+    "model_pass": 30178,
+    "panel_pass": 23,
+    "native_pass": 8,
+    "native_run": 49376802565,
+    "physical_gpu": "NOT_RUN",
+    "Q2": "PARTIAL"
+  },
+  "package": {
+    "entries": 283,
+    "unchanged_original": 280,
+    "syntax_pass": 216,
+    "crc": "PASS",
+    "bytes": 1097299,
+    "sha256": "03d629971cf122a6d9bb081ce9cc06b0433ec25d2efa06850509689861c3a864",
+    "artifact_id": 16801178772,
+    "outer_sha256": "b0594db78b5a5c2d26a5edbb6cb4a23ddd8b42671412040e6a7439380f2201d6",
+    "library_file_id": "file_0000000099c081f48af34793a3d1abb3",
+    "library_raw_readback": "BYTE_EQUAL"
+  },
+  "audio": {
+    "profile": "Enpe Erkek 4 Studio 16 ID435",
+    "first_run": 49375156343,
+    "first_clip": "tee-4-7-1-1.wav",
+    "first_clip_sha256": "c1414be430004bb91df15d930d4aa3ba5ab312cc17b700581a48c421ced3a844",
+    "first_clip_seconds": 6.6047,
+    "partial_zip_sha256": "93d5ef44c5f8ea4738d8d80609eb4005b1b34c593462e72432599a6d6c67252b",
+    "library_file_id": "file_00000000c8d882109e6cae631f02eee9",
+    "outer_sha256": "a97bd4bfb728052116045e6bef01b2011d6e6ecad5706c2f77248d08daee923c",
+    "library_raw_readback": "BYTE_EQUAL",
+    "resume_run": 49376041219,
+    "pronunciation_map_sha256": "5817cf42c9742e02acae0c7aec88cb4d31c09fec1f2c19e58d35a11ddbe846e8",
+    "reported_count": 4,
+    "expected": 11,
+    "verified_persisted": 1,
+    "resume_archive": "NOT_CREATED_TIMEOUT",
+    "natural_listening": "NOT_RUN",
+    "full_offline_audio": "NOT_RUN",
+    "output_rights_review": "OPEN"
+  },
+  "ana": "NOT_RUN_NO_NEW_ACCEPTANCE_EVIDENCE",
+  "active_release": "BLOCKED",
+  "frozen_section_3": "UNCHANGED",
+  "root_app": "UNCHANGED",
+  "actions": 3,
+  "next": "Fix incremental audio persistence before generation, recover first clip and generate only missing 10 with per-clip checked archive and appropriate time budget; complete natural listening, full integrated package including audio, physical GPU/Q2 and ANA; publish only after gates. Then common guided training engine, prior related lessons except section 3, R126."
+}
