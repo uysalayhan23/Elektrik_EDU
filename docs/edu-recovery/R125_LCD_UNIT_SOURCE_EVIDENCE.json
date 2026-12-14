@@ -1,0 +1,47 @@
+{
+  "source": "d5c74f4b94a2e1a0e054104defbcfce65312019a",
+  "prior": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+  "candidate": "aaa5ed26d961cb5449e0839fd70254d4cfa88455",
+  "tree": "e5da46cf9db2457a44fe90949ef30115ef44238f",
+  "sourceBlobs": [
+    {
+      "path": "docs/edu-recovery/candidates/R125-PHOTO-REFERENCE/measurement-models.js",
+      "sha": "5ad233cc522352d745d50174c867f45091165ce7"
+    },
+    {
+      "path": "docs/edu-recovery/candidates/R125-PHOTO-REFERENCE/measurement-runtime.js",
+      "sha": "5149d65183d71d8d3da1205e01f0fea29de2cb78"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/cgi/renderer.js",
+      "sha": "41e376a446bfa29b7e1144d02ddb5f46038cab01"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/batch/models.js",
+      "sha": "768d95ebf2413266c1c76df7b0cc88b37a6039e4"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/r28/pbr.js",
+      "sha": "253860c57255f7f1ee63fef56db1522dac051a46"
+    }
+  ],
+  "result": {
+    "checks": 95,
+    "unitPixels": 43,
+    "addedTriangles": 86,
+    "labelBounds": {
+      "minX": -0.2685,
+      "maxX": -0.1495,
+      "minZ": 0.0965,
+      "maxZ": 0.3855
+    },
+    "unchangedMainKeys": 8,
+    "validPrefix": true,
+    "invalidDisplayPitchFixed": true,
+    "macro": {
+      "mx": 0.10188214285714284,
+      "my": 0.1182678571428571
+    }
+  },
+  "scope": "exact source mesh and projection tests; educational unit, not manufacturer firmware; no native visual or Q2 acceptance claimed; existing 11 audio recordings untouched"
+}
