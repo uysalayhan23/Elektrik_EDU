@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.2 Kumpasla Ölçümler (s.38–41)",
+  "base": "beb17f6812e4d6a7bcf12176591e081a574b22d1",
+  "previousCandidate": "27472ddb2304dd58df91d2afff718d523caa7a04",
+  "candidate": "6b2aadf228c24f0227e87c4396f4efdc81ae2a81",
+  "tree": "8e421998f09c5904c0aeff50535ee8b5730df9f1",
+  "parent": "beb17f6812e4d6a7bcf12176591e081a574b22d1",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "6607f932c0374c987153c80b690745dd5daecac4",
+  "newRuntime": "241ea1a139891b4f4fa2c82ee3e0e7294e559ab0",
+  "content": "f002940bbef8ee9a06baa3cdd3bee043a8eec66e",
+  "model": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a",
+  "checks": {
+    "oldPassed": 11,
+    "newPassed": 21,
+    "total": 21,
+    "oldFailures": [
+      "initial lock guidance",
+      "missing specimen guidance",
+      "contact guidance",
+      "locked invalid remains blocked",
+      "ready first record",
+      "third repeat cap",
+      "sample specific new message",
+      "different sample available",
+      "return to full sample",
+      "clear reopens current gate"
+    ]
+  },
+  "scope": "Actual runtime, content and model, V8 mock DOM, RAF and renderer/audio fixtures. Current sample record eligibility, specimen, contact, lock, three-repeat cap, corrected readings, independent sample state, table clear and cache motion cancellation. Not actual browser, GPU or audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
