@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.6 Desibelmetre Ölçümleri",
+  "base": "fd57d7fb9c92bd54ac656f8d92e94db764ad5834",
+  "previousCandidate": "d5b9311eb488c398e40430a1cb6a84770f693378",
+  "candidate": "40ff45d3320567284b4ac7bf5f82cdabf5a6bcdb",
+  "tree": "c1d00ada8cc4528fb6fdd1a2c014d927bc5eab37",
+  "parent": "fd57d7fb9c92bd54ac656f8d92e94db764ad5834",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "dc9b50de38514c2ec9b3c113345ed31d3b8df479",
+  "newRuntime": "9b1aeea6995edfa7da75a1e34c88ce28e2dd766e",
+  "content": "06e634f430f88e7cce846248f9676fe4cb5670ef",
+  "model": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+  "checks": {
+    "oldPassed": 21,
+    "newPassed": 28,
+    "total": 28,
+    "oldFailures": [
+      "speech preserves measurement",
+      "measurement advances during narration",
+      "cue preserves measurement",
+      "repeat preserves measurement",
+      "disabled step cannot interrupt",
+      "disabled finish cannot complete early",
+      "disabled seek cannot jump"
+    ]
+  },
+  "scope": "Actual runtime, content and model; V8 mock DOM, deterministic RAF and speech fixture. R82 17 checks retained; 11 additional checks. Narration and cue continuity, disabled step/finish/seek guards, four-second completion, MIN/MAX and burst record restriction. Native browser, real speech and GPU not tested.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
