@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.5.1 Dijital Takometrenin Yapısı ve Çalışması",
+  "base": "040dff233583347e990912bff8b03f58008c2eff",
+  "previousCandidate": "889fe80f457ac2bde895b65eafacd77d9ff542e0",
+  "candidate": "473ab5cb29b1c5492699217300a03f7ec58294d2",
+  "tree": "c959ef263eb3f3595bb1c2e4fbba9468476cb0ac",
+  "parent": "040dff233583347e990912bff8b03f58008c2eff",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "4a73d93b1d022498df99589e424369d2b926571d",
+  "newRuntime": "6d039279406c28dbdd2f49c95f930153254edc6d",
+  "content": "918fd3037e58f4326f37e4994d69afcbba7a3c49",
+  "model": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+  "checks": {
+    "oldPassed": 9,
+    "newPassed": 17,
+    "total": 17,
+    "previousFailed": [
+      "scene retains run",
+      "scene continues time and count",
+      "cut retains run",
+      "cut continues count",
+      "complete after visual changes",
+      "invalid formula explicit",
+      "invalid not stopped motor",
+      "completed invalid formula remains invalid"
+    ]
+  },
+  "scope": "Actual content and R16 numerical model, V8 mock DOM and deterministic simulated animation frames. Canvas, CGI, media and storage not accepted. Scene/cut changes preserve running or paused count; invalid optical signal explicitly invalidates computation. Physical settings reset count. No change to model, content or CGI.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
