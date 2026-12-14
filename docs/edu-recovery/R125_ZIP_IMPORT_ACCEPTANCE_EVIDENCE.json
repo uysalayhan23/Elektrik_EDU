@@ -1,0 +1,43 @@
+{
+  "status": "ZIP_IMPORT_ACCEPTED_TARGETED_WINDOWS_EDGE",
+  "sourceHead": "7ee52124c47ae2352132cea86944f4b1d2d861a3",
+  "testBlob": "03cbfde1bb47901d57b02f036096f605d3d256fc",
+  "run": 49383471881,
+  "job": 151988112536,
+  "pass": 9,
+  "total": 9,
+  "checks": [
+    "settings open",
+    "secure SHA available",
+    "corrupt ZIP rejects and central source retained",
+    "verified full ZIP imports and saves",
+    "actual blob WAV playback",
+    "corrupt ZIP rejects and current ZIP source retained",
+    "central source restored",
+    "saved ZIP recovered",
+    "zero HTTP and exceptions"
+  ],
+  "artifact": {
+    "id": 16805810376,
+    "bytes": 646,
+    "sha256": "582b322db1221eb352b1bff6bb481e47a8e1a005e8b1a95306126647416e2d92",
+    "library": "file_00000000c10881f4bdb77d115a238df3",
+    "rawReadback": "BYTE_EQUAL_CRC_PASS"
+  },
+  "priorFailure": "earlier import test did not record diagnostic status; no application defect established",
+  "applicationChanges": 0,
+  "voiceRegeneration": 0,
+  "actions": 1,
+  "unchangedPackage": "a7ff685d10b6db471864f16f54592be0b38709380967cc839574984a7995377c",
+  "priorAudio": "11/11 and central 9/9 preserved",
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "outputRights": "OPEN; model card search identifies Apache-2.0, full page fetch inaccessible; no new rights clearance",
+    "physicalGPU": "NOT_RUN",
+    "Q2": "OPEN",
+    "fullAcceptance": "OPEN",
+    "ANA": "NOT_RUN",
+    "publication": "BLOCKED"
+  },
+  "unit3": "FROZEN"
+}

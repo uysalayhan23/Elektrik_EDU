@@ -1,3 +1,8 @@
+# R125 — ZIP içe aktarma kabulü 9/9
+
+
+R125 — yeni hedefli Windows/Edge ZIP kabulü 9/9 PASS, run 49383471881/job 151988112536. Ayarlar açık; SHA güvenli, bozuk ZIP mevcut merkezi/ZIP sesi korur, tam ZIP doğrulandı ve tarayıcıya kaydedildi, gerçek blob WAV oynadı, merkezi ses ve kaydedilmiş ZIP geri yükleme PASS, sıfır HTTP ve sayfa hatası. Önceki import başarısızlığı uygulama kusuru olarak doğrulanmadı. 1 yeni Actions; kök app, 286 dosyalı paket, 11/11 ses, Bölüm 3 aynen. Kanıt docs/edu-recovery/R125_ZIP_IMPORT_ACCEPTANCE_EVIDENCE.json; Library file_00000000c10881f4bdb77d115a238df3, 646 B SHA256 582b322db1221eb352b1bff6bb481e47a8e1a005e8b1a95306126647416e2d92, CRC ve raw byte eşitliği PASS. Doğal dinleme, çıktı hakları, fiziksel GPU/Q2, tam kabul ve ANA açık. Aktif yayın BLOCKED; yalnız yeni doğrulanabilir kabul imkânıyla devam. Rehberli motor ve geçmiş uygun dersler, R126 onaylı sırada.
+
 # R125 11/11 kalıcı Türkçe ses — tam kabul açık
 
 
