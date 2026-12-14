@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.6 Desibelmetre Ölçümleri",
+  "base": "33e89923c402b9b9cebec6f5f59f3dfe3130d47c",
+  "previousCandidate": "2e51eafa000d77e273c6848a28f4e5e225563864",
+  "candidate": "e799b6d2a432581cd97965d11aa89364a75b5ef7",
+  "tree": "07a19e6cb2fe5fc6f309c2d1758850b740a87f61",
+  "parent": "33e89923c402b9b9cebec6f5f59f3dfe3130d47c",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "0bcb5f59b41fca180892146df682afe3cabd512e",
+  "newRuntime": "dc9b50de38514c2ec9b3c113345ed31d3b8df479",
+  "content": "06e634f430f88e7cce846248f9676fe4cb5670ef",
+  "model": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+  "checks": {
+    "oldPassed": 7,
+    "newPassed": 17,
+    "total": 17,
+    "previousFailed": [
+      "initial actionable reasons",
+      "only remaining time gate",
+      "scene retains run",
+      "scene advances",
+      "cut retains run",
+      "backlight retains run",
+      "hold retains run",
+      "max retains run",
+      "blocked record does not stop",
+      "clear records does not stop"
+    ]
+  },
+  "scope": "Actual R18 content and model in V8 mock DOM and deterministic animation frames. HOLD, MAX selection, scene, cover, backlight and record actions; physical weighting change resets measurement. Current unmet recording conditions; two distance records and repeat update. MIN shares display handler but not separately exercised. Numerical model, content and CGI unchanged. No real browser, GPU, audio or physical acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
