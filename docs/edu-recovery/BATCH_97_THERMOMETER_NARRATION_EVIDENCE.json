@@ -1,0 +1,59 @@
+{
+  "revision": "R97",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik 2.7 Termometre Ölçümleri",
+  "base": "f8c85d9a55ef5e82c5f620f579572c03fd2e4b46",
+  "baseTree": "d4dbc15c7256f7b73eeb124fd53db9cb86ffaac2",
+  "previousCandidate": "40ff45d3320567284b4ac7bf5f82cdabf5a6bcdb",
+  "candidate": "bedc10e68e99c9ba1c5545d46ebc5d2632c8ea94",
+  "candidateTree": "7d2805ef1562dbd250a3fc0a8b38ec564a693ace",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r19/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "inputs": {
+    "runtime": "8f07c7261613199c19de3bad3ec7f606004a2af5",
+    "content": "0ec7d259348933e036c09941c49553f990c745a4",
+    "model": "4fe6d362fcd4ba488c2730f63887edf893eb4601",
+    "r16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "r18": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+    "r83test": "1dc5d68e6c29279968b7d2c5ec4058f5388a5fff"
+  },
+  "source": "44eb204b44eb99cc62748a7d773414a64ae5fae9",
+  "test": "0e0fc7de39e41e5a8d93d0b7d96e99ba17143d10",
+  "tests": {
+    "environment": "V8 mock DOM, RAF and speech fixture; real candidate source/content/models",
+    "before": {
+      "pass": 25,
+      "total": 33,
+      "fail": [
+        "speech preserves run",
+        "measurement advances during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next cue preserves run",
+        "previous cue preserves run",
+        "disabled finish cannot jump",
+        "disabled seek cannot jump"
+      ]
+    },
+    "after": {
+      "pass": 33,
+      "total": 33
+    },
+    "r83Preserved": 21,
+    "naturalCompletion": "15 s",
+    "safetyWithdrawal": "PASS",
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN"
+}
