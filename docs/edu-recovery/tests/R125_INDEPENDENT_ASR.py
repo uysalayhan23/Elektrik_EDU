@@ -1,6 +1,8 @@
 import hashlib,io,json,os,pathlib,re,sys,unicodedata,zipfile,importlib.metadata
 from huggingface_hub import HfApi,snapshot_download
 from faster_whisper import WhisperModel
+import wave,numpy as np
+from scipy.signal import resample_poly
 root=pathlib.Path(os.environ['RUNNER_TEMP'])
 out=pathlib.Path(os.environ['GITHUB_WORKSPACE'])/'r125-asr-evidence';out.mkdir(exist_ok=True)
 sha=lambda b:hashlib.sha256(b).hexdigest()
@@ -43,7 +45,11 @@ with zipfile.ZipFile(intake) as z:
  for ref,c in zip(mapping['parts'],m['clips'],strict=True):
   assert ref['id']==c['id'] and ref['text']==c['text']
   audio=z.read(c['id']+'.wav');assert sha(audio)==c['sha256']
-  segs,info=model.transcribe(io.BytesIO(audio),language='tr',beam_size=5,temperature=0,condition_on_previous_text=False,vad_filter=False)
+  with wave.open(io.BytesIO(audio),'rb') as wav:
+   assert wav.getnchannels()==1 and wav.getsampwidth()==2 and wav.getframerate()==24000
+   pcm=np.frombuffer(wav.readframes(wav.getnframes()),dtype='<i2').astype(np.float32)/32768.0
+  samples=resample_poly(pcm,2,3).astype(np.float32)
+  segs,info=model.transcribe(samples,language='tr',beam_size=5,temperature=0,condition_on_previous_text=False,vad_filter=False)
   segs=list(segs);hyp=' '.join(s.text.strip() for s in segs);a=tokens(ref['spoken']);b=tokens(hyp);na=normalize(ref['spoken']);nb=normalize(hyp)
   row={'id':c['id'],'sha256':c['sha256'],'referenceSpoken':ref['spoken'],'recognized':hyp,'rawWordErrors':edit(a,b),'rawReferenceWords':len(a),'normalizedWordErrors':edit(na,nb),'normalizedReferenceWords':len(na),'avgLogProb':[s.avg_logprob for s in segs],'noSpeechProb':[s.no_speech_prob for s in segs]}
   rows.append(row);print('ASR_CLIP='+json.dumps(row,ensure_ascii=False),flush=True)
