@@ -1,0 +1,104 @@
+{
+  "revision": "R110",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "849ad2325ce9a5e1353d5557ee30e0b012971b86",
+  "baseTree": "98319145e810abd1aa6e2d6b3558adcad4a39b25",
+  "previousCandidate": "a54e4c15c7a1742a4245f192f882f9f820ada97e",
+  "candidate": "d65ad6645538eae239990c67a608ae1f0d0a7f5b",
+  "candidateTree": "1b4f13ca08ed18c068ecd859ca0c4f41b2416b30",
+  "appDelta": 53,
+  "priorAppDelta": 52,
+  "changedApp": [
+    "app/r28/reference-ui.js",
+    "app/r28/study-compare.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "sources": {
+    "studyCompare": "87ab95b4cee30e7a35c25d16f0d58049a1593916",
+    "referenceUI": "ed13c9495076166b097dd5e10734052cec7c121b"
+  },
+  "test": "2b28f217e5b86de13918320a2338c64a37a6651d",
+  "inputs": {
+    "studyCompare": "55876dafb58df2497160a45907e52eb44e9d52c8",
+    "referenceUI": "da89bf4bca1551817d58a28687f5068df46c59cc",
+    "reference": "2de8e766bfed1b4fdb687fe9a562d75b1e663d26",
+    "pbr": "253860c57255f7f1ee63fef56db1522dac051a46",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "priorTest108": "3b5122e241f16b6f94ffd789ec15bfaac3f12b1e",
+    "priorTest109": "a7cef79beac44e8220e0adeaaee94b4c873006bf"
+  },
+  "tests": {
+    "environment": "V8 actual reference geometry/model/notebook/drive geometry/inspection sources, mock DOM/RAF/WebGL renderer/lifecycle/storage. Actual browser/GPU not run.",
+    "retained": {
+      "pass": 91,
+      "total": 91,
+      "groups": [
+        27,
+        12,
+        30,
+        22
+      ]
+    },
+    "targetedBefore": {
+      "pass": 12,
+      "total": 22,
+      "fail": [
+        "suspended reference resize ignored",
+        "suspended comparison resize ignored",
+        "suspended show ignored",
+        "suspended inquiry callbacks ignored",
+        "suspended reference status ignored",
+        "suspended comparison status ignored",
+        "closed reference draws ignored",
+        "closed comparison draws ignored",
+        "repeat close idempotent",
+        "closed status ignored"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 22,
+      "total": 22
+    },
+    "totalAfter": {
+      "pass": 113,
+      "total": 113
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate and retained regression verification, including materialization. JS source and core result chars of inspection/targeted/retained phases only; not tokens.",
+    "countedCallsThroughRegressions": 40,
+    "sourceReadChars": [
+      9700,
+      47160,
+      52237,
+      56203
+    ],
+    "sourceReadCharsTotal": 165300,
+    "filteredCoreChars": [
+      4618,
+      928,
+      353,
+      419
+    ],
+    "filteredCoreTotal": 6318,
+    "repeatAudit": "Two target modules read twice (narrow inspection then test); candidate sources reread for actual retained regressions, justified. PBR/model/notebook dependencies repeated for separate tests. No historical archive duplication.",
+    "nextChars": 4096,
+    "previousNextChars": 3916,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
