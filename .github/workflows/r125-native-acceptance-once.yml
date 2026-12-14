@@ -1,0 +1,73 @@
+name: R125 isolated Windows acceptance
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-native-acceptance-once.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    if: github.event.head_commit.message == 'R125 one-time Windows acceptance probe'
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - name: Verify immutable test archive and exercise Edge file URLs
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r125-native'
+          New-Item -ItemType Directory -Path $root | Out-Null
+          $zip = Join-Path $root 'candidate.zip'
+          Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/uysalayhan23/Elektrik_EDU/3b2b188031fff248755931fba5f76619598663e2/docs/edu-recovery/test-only/Elektrik_EDU_R125_TEST_ONLY.zip' -OutFile $zip
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          Write-Host "ZIP_SHA256=$hash"
+          if ($hash -ne 'cc0962a40408556ec1df4326ae36f97580b8b9ca42684fa264ba4420d099d37d') { throw 'Wrong candidate bytes' }
+          $app = Join-Path $root 'app'
+          Expand-Archive -LiteralPath $zip -DestinationPath $app
+          $index = Join-Path $app 'index.html'
+          if (!(Test-Path $index)) {
+            $matches = @(Get-ChildItem $app -Filter index.html -Recurse | Where-Object { Test-Path (Join-Path $_.DirectoryName 'BASLAT.bat') })
+            if ($matches.Count -ne 1) { throw 'Cannot uniquely resolve app root' }
+            $index = $matches[0].FullName
+            $app = $matches[0].DirectoryName
+          }
+          $edge = Join-Path ${env:ProgramFiles(x86)} 'Microsoft\Edge\Application\msedge.exe'
+          if (!(Test-Path $edge)) { $edge = Join-Path $env:ProgramFiles 'Microsoft\Edge\Application\msedge.exe' }
+          if (!(Test-Path $edge)) { throw 'Edge not installed' }
+          Write-Host ('OS=' + [Environment]::OSVersion.VersionString)
+          Write-Host ('EDGE=' + (Get-Item $edge).VersionInfo.ProductVersion)
+          function Dump([string]$label,[string]$url) {
+            $profile = Join-Path $root ('profile-' + $label)
+            $out = Join-Path $root ($label + '.html')
+            $err = Join-Path $root ($label + '.err')
+            $args = @('--headless=new','--no-first-run','--no-default-browser-check','--disable-background-networking','--virtual-time-budget=8000','--dump-dom',(' --user-data-dir="' + $profile + '"').Trim(),('"' + $url + '"'))
+            $p = Start-Process -FilePath $edge -ArgumentList $args -RedirectStandardOutput $out -RedirectStandardError $err -PassThru
+            if (!$p.WaitForExit(60000)) { Stop-Process -Id $p.Id -Force; throw "$label Edge timed out" }
+            $dom = Get-Content -Raw -LiteralPath $out -Encoding utf8
+            if (!$dom) { throw "$label empty DOM" }
+            Write-Host "$label DOM_LENGTH=$($dom.Length) EXIT=$($p.ExitCode)"
+            return $dom
+          }
+          $home = Dump 'home' ([uri]$index).AbsoluteUri
+          $lesson = Join-Path $app 'app\measurement\lesson.html'
+          $energy = Dump 'energy' (([uri]$lesson).AbsoluteUri + '?lesson=energy')
+          $homeOk = $home -match 'Elektrik EDU' -and $home -match 'class="[^"]*grade-card'
+          $energyOk = $energy -match '<h1 id="title">[^<]*Elektrik Sayac' -and $energy -match 'Endeks' -and $energy -match 'kWh' -and $energy -match '<div id="quiz">\s*<'
+          Write-Host "DASHBOARD_RENDER=$homeOk"
+          Write-Host "ENERGY_DOM_RENDER=$energyOk"
+          $probe = Join-Path $app 'r125-capability-probe.html'
+          @'
+          <!doctype html><meta charset="utf-8"><body><pre id="result">pending</pre><script>
+          const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');
+          function report(){let voices=[];try{voices=speechSynthesis.getVoices().map(v=>({name:v.name,lang:v.lang,local:v.localService}))}catch(e){};let renderer=null;try{let x=g.getExtension('WEBGL_debug_renderer_info');renderer=x?g.getParameter(x.UNMASKED_RENDERER_WEBGL):g.getParameter(g.RENDERER)}catch(e){};document.getElementById('result').textContent=JSON.stringify({protocol:location.protocol,webgl:!!g,renderer,localTurkish:voices.filter(v=>v.local&&/^tr[-_]TR$/i.test(v.lang)),tolga:voices.some(v=>v.local&&/Tolga/i.test(v.name)&&/^tr[-_]TR$/i.test(v.lang))})}report();if(window.speechSynthesis)speechSynthesis.addEventListener('voiceschanged',report);setTimeout(report,1500);
+          </script>
+          '@ | Set-Content -LiteralPath $probe -Encoding utf8
+          $cap = Dump 'capability' ([uri]$probe).AbsoluteUri
+          $m = [regex]::Match($cap,'<pre id="result">([^<]*)</pre>')
+          if ($m.Success) { Write-Host ('CAPABILITIES=' + [System.Net.WebUtility]::HtmlDecode($m.Groups[1].Value)) }
+          else { Write-Host 'CAPABILITIES=NOT_RUN' }
+          Write-Host 'HARDWARE_GPU_VISUAL_QUALITY=NOT_RUN'
+          Write-Host 'NATURAL_AUDIO_LISTENING=NOT_RUN'
+          Write-Host 'FULL_ACCEPTANCE_AND_ANA=NOT_RUN'
+          if (!$homeOk -or !$energyOk) { throw 'Required file DOM assertions failed' }
