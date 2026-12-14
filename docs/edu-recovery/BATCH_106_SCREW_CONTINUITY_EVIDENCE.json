@@ -1,0 +1,82 @@
+{
+  "revision": "R106",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "076f0372bc9b65b22feb094b1dc0288f8b356ae4",
+  "baseTree": "9cedadfcb9e07b1e666db26d0ff25c09c924a0b8",
+  "previousCandidate": "f76738dc28c9de20a23a4bd5c4ed77157752e8b2",
+  "candidate": "0f9377e62342ed758e9252bae648e02ccbdb04cc",
+  "candidateTree": "ee8c19cae1add4ef0f38701c890f19b7c44a224f",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r28/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "1b1f6c1e515712ad209be71e6d5f51e181a8f780",
+  "test": "c877147837db5dd46d837b632e51090a0258d789",
+  "inputs": {
+    "runtime": "087aeee4f712a956fc493707907ac8f8433498a3",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "notebook": "e1b56f4df5f62448314635100fea71bf3bf4a"
+  },
+  "tests": {
+    "environment": "V8 actual content/model/notebook source, mock DOM/RAF/guided adapter/PBR/storage; not actual audio or browser",
+    "before": {
+      "pass": 13,
+      "total": 25,
+      "fail": [
+        "zero-frame config locked",
+        "zero-frame change ignored",
+        "forward progress",
+        "guided cancel preserves motion",
+        "guided cue preserves motion",
+        "section view preserves motion",
+        "lighting preserves motion",
+        "locked target restored",
+        "disabled movement ignored",
+        "forward completes",
+        "reverse narration preserves",
+        "reverse completes"
+      ]
+    },
+    "after": {
+      "pass": 25,
+      "total": 25
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification/title check; JS character counts of four source inspection/test payloads exclude envelopes and other phases; not tokens.",
+    "callsThroughCandidate": 29,
+    "sourceReadChars": [
+      29410,
+      52519,
+      23756,
+      33554
+    ],
+    "filteredPayloadChars": [
+      7162,
+      8650,
+      6740,
+      606
+    ],
+    "sourceReadCharsTotal": 139239,
+    "filteredPayloadCharsTotal": 23158,
+    "repeatAudit": "Runtime/model/content and lesson read again across isolated inspection and test phases; no repeated historical output. Next instruction retained once. Title verification reread lesson HTML; counted as call, character count excluded from measured four payloads.",
+    "nextChars": 3975,
+    "previousNextChars": 3966,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
