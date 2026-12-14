@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 1. öğrenme birimi Ölçme ve Değerlendirme (s.30–31)",
+  "base": "6172f2d6d4a6f0b687a2fdcbea0ce52793f90361",
+  "previousCandidate": "0677b2a39abe42a3948f8cbe15516dd155c7b96d",
+  "candidate": "3de743d94c53f656129234f37a7ef29efffe8251",
+  "tree": "9542873521d88715c367bd99c439b564473b0baf",
+  "parent": "6172f2d6d4a6f0b687a2fdcbea0ce52793f90361",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "5b2109d01381a0dae506c5fc301f1445dd26c7e3",
+  "newRuntime": "25b62e6459b0745eaf86f3d8abc67f25e990afc1",
+  "content": "5f666d97708c965ea489c956570ec788128e3046",
+  "checks": {
+    "oldPassed": 2,
+    "newPassed": 7,
+    "total": 7,
+    "previousFailed": [
+      "cache hide preserves renderer",
+      "cache restore redraw",
+      "second restore redraw",
+      "second cache preserves renderer",
+      "cancel on every hide"
+    ]
+  },
+  "browserComponent": {
+    "browser": "144.0.7559.96",
+    "platform": "Linux headless Chromium, in-memory HTML fixture",
+    "scope": "Real browser synthetic PageTransitionEvent dispatch of exact listener snippets; fixture renderer and voice cancellation. Not native BFCache navigation or full application.",
+    "old": {
+      "passed": 1,
+      "total": 6,
+      "states": [
+        {
+          "cancel": 1,
+          "dispose": 1,
+          "draw": 1
+        },
+        {
+          "cancel": 1,
+          "dispose": 1,
+          "draw": 1
+        },
+        {
+          "cancel": 1,
+          "dispose": 1,
+          "draw": 1
+        }
+      ],
+      "snippet": "window.addEventListener('pagehide',()=>{cancel();renderer?.dispose()},{once:true});",
+      "snippetSha256": "324b973b9302a4fd64202e799429efb5302525311c54b5d71773a93cfa9d6950"
+    },
+    "new": {
+      "passed": 6,
+      "total": 6,
+      "states": [
+        {
+          "cancel": 1,
+          "dispose": 0,
+          "draw": 2
+        },
+        {
+          "cancel": 2,
+          "dispose": 0,
+          "draw": 3
+        },
+        {
+          "cancel": 3,
+          "dispose": 1,
+          "draw": 3
+        }
+      ],
+      "snippet": "window.addEventListener('pagehide',e=>{cancel();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)draw()});",
+      "snippetSha256": "439ac16c3cf9ea943b178dc837c69cca7e32a2a44877d40ff0c0384abac7ba8f"
+    },
+    "fileNavigation": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "repoDirectDownload": "DNS unavailable",
+    "actualBackNavigation": "NOT_RUN"
+  },
+  "scope": "Actual R10 runtime and content, V8 mock DOM; R7 renderer and guided audio fixtures. Chromium in-memory exact listener event tests as a separate limited layer. Renderer is retained during cached hide, drawn again on cached show, disposed on terminal hide; existing assessment state retained. Model/content/CGI unchanged.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
