@@ -1,0 +1,37 @@
+'use strict';
+function verifyPanels(batch,model,runtime){
+ const w={EDU_CGI:{}};new Function("window",batch)(w);new Function("window",model)(w);
+ const a=runtime.indexOf("function showEnergyStudy("),b=runtime.indexOf(" function update(){",a);if(a<0||b<a)throw Error("anchor");
+ const M=w.EDU_MEASURE_MODEL,el=(tag,t)=>({tag,textContent:t??'',value:'',children:[],append(...v){this.children.push(...v)},replaceChildren(...v){this.children=v},setAttribute(){}}),table=(rows,heads)=>({rows,heads});
+ const f=new Function("M","el","table",runtime.slice(a,b)+";return {showEnergyStudy,buildEnergyPractice}")(M,el,table);
+ const render=s=>{const p=el('div');f.showEnergyStudy(p,s);return p.children;};
+ const checks=[],ck=(n,v)=>{if(!v)throw Error(n);checks.push(n)};
+ const s={...M.initial('energy'),enabled:true,energy:.25,minutes:30},p=render(s);
+ ck("current index row",p[1].rows[0][0]==="100"&&p[1].rows[0][1]==="100,25"&&p[1].rows[0][2]==="0,25");
+ ck("energy units",p[1].rows[0][3]==="250"&&p[1].rows[0][4]==="900.000");
+ ck("current time",p[1].rows[0][5]==="30");
+ ck("book table",p[4].rows[0][0]==="10"&&p[4].rows[0][2]==="100,166667"&&p[4].rows[0][3]==="0,166667");
+ ck("off preserves",render({...s,enabled:false})[1].rows[0][2]==="0,25");
+ ck("main open power zero",render({...s,main:false})[1].rows[0][6]==="0");
+ ck("load open power zero",render({...s,load1:false})[1].rows[0][6]==="0");
+ ck("blocked history preserved",render({...s,connection:'wrong'})[2].textContent.includes("önceki tüketim korunur"));
+ const conv=el('div');f.buildEnergyPractice(conv);const sec=conv.children[0],first=sec.children[1].children[0],last=sec.children[2].children[0],result=sec.children[3];
+ ck("initial delta",result.textContent.includes("0,166667 kWh"));
+ first.value='100';last.value='100,25';last.oninput();ck("edited delta",result.textContent.includes("0,25 kWh"));
+ last.value='99';last.oninput();ck("decrease blocked",result.textContent.includes("tüketim çıkarılamaz"));
+ last.value='1e2';last.oninput();ck("invalid input",result.textContent.includes("en fazla 6"));
+ const picks=sec.children.slice(4,8).map(x=>x.children[0]),schedule=sec.children[8];
+ ck("three stages",schedule.children[0].rows.length===3);
+ ck("gap unchanged",schedule.children[0].rows[0][4]===schedule.children[0].rows[1][4]);
+ ck("initial total",schedule.children[1].textContent.includes("0,416667 kWh"));
+ picks[0].value='2000';picks[1].value='60';picks[2].value='1000';picks[3].value='120';picks[3].onchange();ck("changed total",schedule.children[1].textContent.includes("4 kWh")&&schedule.children[1].textContent.includes("190 dk"));
+ const start=runtime.indexOf(" if(d.key==='volt'||d.key==='units'||d.key==='freq'||d.key==='watt'||d.key==='energy'){",runtime.indexOf("conv.append(copy);convert();")),end=runtime.indexOf(" if(d.key==='energy')buildEnergyPractice(conv);",start);if(start<0||end<start)throw Error("exercise anchor");
+ const ex=el('div');new Function("d","M","el","conv",runtime.slice(start,end))({key:'energy'},M,el,ex);const [heading,choice,answer,check,feedback]=ex.children[0].children;
+ ck("five options",choice.children.length===5);choice.value='0';answer.value='4,5';check.onclick();ck("correct decimal",feedback.textContent.startsWith("Doğru."));answer.value='4500';check.onclick();ck("incorrect rejected",feedback.textContent.startsWith("Tekrar"));choice.value='3';choice.onchange();ck("reset",answer.value==='');answer.value='2500';check.onclick();ck("GWh conversion",feedback.textContent.startsWith("Doğru."));
+ const c0=runtime.indexOf(" function compareObservations("),c1=runtime.indexOf(" function showObservations(",c0);const compare=new Function("M","d","fmt",runtime.slice(c0,c1)+";return compareObservations")(M,{key:'energy'},String);
+ const firstObs=M.snapshot({...s,energy:.5,minutes:30}),later=M.snapshot({...s,energy:.75,minutes:40}),reset=M.snapshot({...s,energy:.1,minutes:5});
+ ck("decreased observation blocked",compare(firstObs,reset).includes("tüketim farkı çıkarılmaz"));
+ ck("same session caveat",compare(firstObs,later).includes("aynı deney oturumu varsayımı"));
+ return checks;
+}
+const fs=require('node:fs');if(require.main===module){if(process.argv.length!==5)throw Error('usage: node test.cjs batch model runtime');console.log(JSON.stringify({pass:verifyPanels(...process.argv.slice(2).map(p=>fs.readFileSync(p,'utf8'))).length}));}module.exports=verifyPanels;

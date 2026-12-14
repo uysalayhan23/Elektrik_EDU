@@ -1,0 +1,86 @@
+{
+  "batch": 125,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    109,
+    110,
+    111,
+    112
+  ],
+  "base": "7219179873565ce0b6f3e302217df9f218d776e6",
+  "candidate": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+  "candidateTree": "aac7ab0912104d1e3e505100b1628a6fcaa2226b",
+  "appTree": "86e99f04ee4ce964965133bb0dc3a5e382a6deac",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 55,
+  "changed": [
+    {
+      "path": "app/measurement/models.js",
+      "old": "31ad2bf64566359848a7378ba3cac55791e1a7ca",
+      "new": "4b7c76828138e2f4980ee31651be25d6389b165b",
+      "carrier": "docs/edu-recovery/candidates/R125/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "700baee1ec416351b9f498fe117f5ded1fa7e75f",
+      "new": "d2a68d6e46e227163eedd0b2654d85e31a7e15a0",
+      "carrier": "docs/edu-recovery/candidates/R125/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "af8a89189517792f8ba7c139b799f6c1e7d48aa4",
+      "new": "17e178c666fd1f161a0057107ae494b3e584a624",
+      "carrier": "docs/edu-recovery/candidates/R125/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 30178,
+    "readback": 30178,
+    "panelMock": 23,
+    "panelChecks": [
+      "current index row",
+      "energy units",
+      "current time",
+      "book table",
+      "off preserves",
+      "main open power zero",
+      "load open power zero",
+      "blocked history preserved",
+      "initial delta",
+      "edited delta",
+      "decrease blocked",
+      "invalid input",
+      "three stages",
+      "gap unchanged",
+      "initial total",
+      "changed total",
+      "five options",
+      "correct decimal",
+      "incorrect rejected",
+      "reset",
+      "GWh conversion",
+      "decreased observation blocked",
+      "same session caveat"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated helper mock; not real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot suites"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 165431,
+    "initialSourceCharacters": 86744,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  }
+}
