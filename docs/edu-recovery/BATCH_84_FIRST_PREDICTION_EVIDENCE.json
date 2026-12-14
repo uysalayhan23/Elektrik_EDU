@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2. öğrenme birimi Ölçme ve Değerlendirme (s.56–57)",
+  "base": "bd7b9f773512b6897b23555f3c7c06002eb1a727",
+  "previousCandidate": "21021ecf0fb11a005096e06526a79dbcc793a5ed",
+  "candidate": "0677b2a39abe42a3948f8cbe15516dd155c7b96d",
+  "tree": "003e604ce9e95d14b7a088e8165528683ff3228b",
+  "parent": "bd7b9f773512b6897b23555f3c7c06002eb1a727",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "34f3b682f315c0004c9b1887cb2c46dc75433f87",
+  "newRuntime": "2b9088f9e754586beb300b2cfe3661448c7e5bb3",
+  "content": "3a062596f8ae4cb329accef371c4fd69bb107425",
+  "dependencies": [
+    [
+      "app/r14/content.js",
+      "9fd7836bcc472a891db60c191d758edaa3f63af3"
+    ],
+    [
+      "app/r11/model.js",
+      "ac1d4521539c41077ed6441c866cf931baf4d1d5"
+    ],
+    [
+      "app/r12/model.js",
+      "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a"
+    ],
+    [
+      "app/r13/model.js",
+      "9e3969f23a6b9b5bb5f940a3c6746664458441dc"
+    ],
+    [
+      "app/r14/model.js",
+      "96fb6d74996b5b59351fdf840f814cf1c2b52472"
+    ],
+    [
+      "app/r15/model.js",
+      "076440ffc80ca189915be7f82c6ed7630c08c71d"
+    ],
+    [
+      "app/r16/model.js",
+      "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d"
+    ],
+    [
+      "app/r18/model.js",
+      "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8"
+    ],
+    [
+      "app/r19/model.js",
+      "4fe6d362fcd4ba488c2730f63887edf893eb4601"
+    ],
+    [
+      "app/r20/model.js",
+      "91552f00f79e8547a9bd73b15a1b249471d9dab5"
+    ]
+  ],
+  "checks": {
+    "oldPassed": 29,
+    "newPassed": 56,
+    "total": 56,
+    "previousFailed": 27,
+    "modelDirections": [
+      "up",
+      "down",
+      "down",
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "testFirstCorrect": 3,
+    "testLatestCorrect": 7
+  },
+  "scope": "Actual lesson content and all nine numerical models plus R14 content, V8 mock DOM. First prediction and current prediction tracked separately in current page session; navigation and clearing current prediction do not erase first result. No persistent storage change. Other assessment count smoke test. No native browser, GPU, actual audio or physical acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
