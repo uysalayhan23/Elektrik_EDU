@@ -1,3 +1,8 @@
+# R125 LCD birim etiketi ve yeni sesli TEST ONLY paket
+
+
+R125 — yeni LCD birim etiketi, 86 üçgen; geçersiz referans ekranı '--', mühendislik doğrulaması sıkı. 95/95 kaynak, 5/5 hedefli Windows Edge native (run 49387800408). 8 ana ders modeli/hesap/snapshot korunmuş. Yeni pasif aday aaa5ed26d961cb5449e0839fd70254d4cfa88455, tree e5da46cf9db2457a44fe90949ef30115ef44238f. 287 girişli sesli TEST ONLY paket Library file_00000000c4e482108ac25c4ed85927de, SHA256 753d5b87c8da54a68940bd3705f958fe48c6255f4e9f2914c78d979d30a02574; 284 eski dosya bayt eşit, iki kaynak delta + manifest, 11/11 ses aynı. Gerçek önce/sonra PNG kanıt Library file_000000001a1c8243a1310d4a4304d7d3, SHA256 04255729aa229135cfd6845f4929756a8f983bb423040a763c5d0c6d0efbfbc1; iki arşiv raw byte/CRC PASS. Q2 fiziksel GPU, doğal dinleme, çıktı hakları, tam kabul ve ANA açık; kök app/Bölüm 3 değişmedi. 1 Actions yalnız yeni delta. Aktif yayın BLOCKED. Kanıt docs/edu-recovery/R125_LCD_UNIT_DELIVERY_EVIDENCE.json. Onaylı sıra korunur; yeni doğrulanabilir kabul veya özgün görsel iyileştirme, önceki başarılar/11 ses tekrar edilmez.
+
 # R125 — hedefli bağımsız inceleme hazır; kabul açık
 
 

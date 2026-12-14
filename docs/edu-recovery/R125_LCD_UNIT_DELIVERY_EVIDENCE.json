@@ -1,0 +1,56 @@
+{
+  "status": "LCD_DELTA_ACCEPTED_TEST_ONLY",
+  "candidate": "aaa5ed26d961cb5449e0839fd70254d4cfa88455",
+  "tree": "e5da46cf9db2457a44fe90949ef30115ef44238f",
+  "parent": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+  "source": {
+    "models": "9872a9a741272e584475c67ce0c4544784c6c9c7",
+    "runtime": "3f0484a631abd1c3ecedcee6b63dc75927b8ab2d",
+    "tests": 95,
+    "pixels": 43,
+    "triangles": 86,
+    "unchangedMainKeys": 8
+  },
+  "native": {
+    "commit": "1f8d102517643411c6e7c9e6df96564d0df1811c",
+    "run": 49387800408,
+    "job": 152003490549,
+    "testBlob": "b6a284a7cb0775c94a2b8001a8f356f21b41401e",
+    "pass": 5,
+    "total": 5,
+    "artifact": 16806013792,
+    "before": "615015d7ef139b522fee2da23950dbd1b9fe9be03983e7689d4d7306f6edada9",
+    "after": "345f34c08fb15198cfbac5d95daa4a9c36c8eb7747047e812feb4011c79c2f04",
+    "imageReview": "kWh visible below digits; not manufacturer firmware; final material lighting and Q2 remain open",
+    "library": "file_000000001a1c8243a1310d4a4304d7d3",
+    "bytes": 46620,
+    "sha256": "04255729aa229135cfd6845f4929756a8f983bb423040a763c5d0c6d0efbfbc1",
+    "readback": "BYTE_EQUAL_CRC_PASS"
+  },
+  "package": {
+    "file": "Elektrik_EDU_R125_LCD_SESLI_TEST_ONLY.zip",
+    "library": "file_00000000c4e482108ac25c4ed85927de",
+    "sha256": "753d5b87c8da54a68940bd3705f958fe48c6255f4e9f2914c78d979d30a02574",
+    "bytes": 8134711,
+    "entries": 287,
+    "unchangedEntries": 284,
+    "changedEntries": 2,
+    "newManifest": 1,
+    "sourceBlobEquality": "PASS",
+    "readback": "BYTE_EQUAL_CRC_PASS",
+    "scope": "full local preview package assembled from exact prior 286-entry audio archive; only delta separately native-tested; no new full acceptance claimed"
+  },
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED"
+  },
+  "voiceRegeneration": 0,
+  "activeAppChanges": 0,
+  "actions": 1,
+  "section3": "FROZEN"
+}
