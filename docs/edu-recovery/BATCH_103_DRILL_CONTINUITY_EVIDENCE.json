@@ -1,0 +1,83 @@
+{
+  "revision": "R103",
+  "lesson": "Matkaplar — Dönme ve Besleme Atölyesi",
+  "base": "eddf8b1e070dcdd0559d5b8ab832e2dd6aa4c766",
+  "baseTree": "5fa5f9c8a37b1481861a6d63cbe2f77c5ee48ad3",
+  "previousCandidate": "e874468aef81c4291b34a1b591e535ce613275f4",
+  "candidate": "09c471200935f834f450a6d5fda9de1df3d2a280",
+  "candidateTree": "890e5b4528813b94fdcc4218e0d14895fe4f1725",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r25/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "8f5b0f3f0bb4681c579d84001f8024b15734ea5e",
+  "test": "9b36daaeff8a1414da40e5bfbefa6948e8fa7264",
+  "inputs": {
+    "runtime": "031b729aba9fe3fe4c47754906d9b4dd3dbd5721",
+    "content": "6b5dd05191ec125caf67d4729ded077ecb96d912",
+    "r25": "7c6d51961675ba3eb19bc6a02097a0c00226a461",
+    "r16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "r23": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da"
+  },
+  "tests": {
+    "environment": "V8 actual content/three models, mock DOM/RAF/speech",
+    "before": {
+      "pass": 14,
+      "total": 28,
+      "fail": [
+        "speech preserves run",
+        "progress during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next prev preserve run",
+        "cutaway preserves run",
+        "locked setup preserves run",
+        "disabled movement cannot interrupt",
+        "locked prediction restored",
+        "natural target completion",
+        "retract starts",
+        "retract narration continuity",
+        "retract complete without rotation",
+        "final result"
+      ]
+    },
+    "after": {
+      "pass": 28,
+      "total": 28
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification; source inspection/test payload JS character counts exclude envelopes and other phases; not tokens.",
+    "callsThroughCandidate": 26,
+    "sourceReadChars": [
+      29915,
+      19147,
+      41915
+    ],
+    "filteredPayloadChars": [
+      7192,
+      3450,
+      691
+    ],
+    "sourceReadCharsTotal": 90977,
+    "filteredPayloadCharsTotal": 11333,
+    "repeatAudit": "Runtime/model read again across isolated inspection and test phases; no repeated historical output. Next instruction retained once.",
+    "nextChars": 3950,
+    "previousNextChars": 3910,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
