@@ -1,0 +1,65 @@
+{
+  "status": "TEST_ONLY_ARCHIVE_VERIFIED_ACTIVE_PUBLICATION_BLOCKED",
+  "baseMain": "a183ecd13364b11384040314e3d9aa4881a50f49",
+  "baseTree": "c69eb0b42225c2249d5d9e72cb180f3875cf0cbb",
+  "previewTree": "c413a539ac3617c3257ec7fbe444d0759113fa1a",
+  "previewPath": "docs/edu-recovery/test-only/R125",
+  "sourceAppTree": "86e99f04ee4ce964965133bb0dc3a5e382a6deac",
+  "archive": {
+    "path": "docs/edu-recovery/test-only/Elektrik_EDU_R125_TEST_ONLY.zip",
+    "gitBlob": "27bf6ff9ebda69fc2421b01ecfe4a6de7f50b1c5",
+    "sha256": "cc0962a40408556ec1df4326ae36f97580b8b9ca42684fa264ba4420d099d37d",
+    "bytes": 1309162,
+    "entries": 282,
+    "uncompressedBytes": 3196243,
+    "sourceFiles": 280,
+    "crc": 282,
+    "gitBlobRestore": 282,
+    "remoteBase64Readback": true,
+    "method": "ZIP fixed Huffman deflate, independent inflater/CRC/Git blob verification against recursive tree; SHA256 self-tested"
+  },
+  "checks": {
+    "changedJsSyntax": 58,
+    "allJsSyntax": 216,
+    "htmlFiles": 52,
+    "staticReferences": 956,
+    "missingStaticLocalRecordingScripts": 24,
+    "otherMissingStaticReferences": 0,
+    "catalogRoutes": 156,
+    "routeMissing": 0,
+    "priorModel": 30178,
+    "priorMockPanel": 23,
+    "priorFeatureSmoke": 11
+  },
+  "knownAudio": {
+    "status": "NOT_RUN_AUDIO_ASSETS_ABSENT",
+    "localRecordingScriptsAbsent": true,
+    "staticScriptReferences": 24,
+    "dynamicRecordingPaths": "not counted in static scan; recorded speech assets not supplied",
+    "notInvented": true
+  },
+  "native": {
+    "status": "BLOCKED",
+    "containerBrowser": "Linux Chromium present; exact ZIP retrieval into local container fails due DNS/network restriction; no real browser execution of R125 claimed",
+    "windowsEdgeFile": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "audioPlayback": "NOT_RUN",
+    "ANA": "NOT_RUN",
+    "fullAcceptance": "NOT_RUN"
+  },
+  "mainAppPublication": "BLOCKED_PENDING_MANDATORY_ACCEPTANCE",
+  "unit3Frozen": {
+    "reference": "37e196380b9be3565c497acf08af2266acb8102b",
+    "paths": 68,
+    "changes": 0
+  },
+  "next": "R126 s.113 measurement evaluation only after active publication acceptance",
+  "workCodexActions": 0,
+  "sourceChanges": 0,
+  "contextOptimization": {
+    "packageBatches": 19,
+    "byteIdentityVerified": 282,
+    "sourceBytes": 3196243,
+    "resultsOnly": true
+  }
+}
