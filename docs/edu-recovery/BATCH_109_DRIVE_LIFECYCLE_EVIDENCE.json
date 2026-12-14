@@ -1,0 +1,99 @@
+{
+  "revision": "R109",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "5de7bce6f3ce376743316a39e481348af37eb36a",
+  "baseTree": "5eb321f66782c931b1b797c608ecfe16a8923be9",
+  "previousCandidate": "6f85df09180fc6d3499be5fc390bb3305081f888",
+  "candidate": "a54e4c15c7a1742a4245f192f882f9f820ada97e",
+  "candidateTree": "28b156655d6a6f000823cd828f9a76d3cfc1c304",
+  "appDelta": 52,
+  "priorAppDelta": 51,
+  "changedApp": [
+    "app/r28/drive-ui.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "6137ccc5e44eb2a12b9159dfd67a15991b0af66a",
+  "test": "a7cef79beac44e8220e0adeaaee94b4c873006bf",
+  "inputs": {
+    "driveUI": "d706f390a3db8fb388a8c02ac59007982e54af1a",
+    "drive": "848f00fb10da26cfcad76ff24e45bf500b8af852",
+    "pbr": "253860c57255f7f1ee63fef56db1522dac051a46",
+    "inspection": "6263c911af2a7c20eac9cd53010689ebb2c81c82",
+    "probe": "be35485fad67aaf8cc2a368a5b642bdd58585b36",
+    "contour": "4e5a8c3d473981f7f2c31b44cb165b8b6f422574",
+    "compare": "348d75c2c607789ce3b3349c4862e4f07df95dc9",
+    "priorTest": "3b5122e241f16b6f94ffd789ec15bfaac3f12b1e"
+  },
+  "tests": {
+    "environment": "V8 actual geometry/inspection/probe sources; mock DOM/RAF/WebGL renderer and lifecycle callbacks; prior actual sources mock DOM/RAF/adapter/PBR/storage",
+    "retained": {
+      "pass": 69,
+      "total": 69,
+      "groups": [
+        27,
+        12,
+        30
+      ]
+    },
+    "targetedBefore": {
+      "pass": 12,
+      "total": 22,
+      "fail": [
+        "disabled measure ignored",
+        "superseded frame ignored",
+        "latest frame rendered once",
+        "hidden stale frame ignored",
+        "hidden callback resize ignored",
+        "hidden measurement ignored",
+        "hidden status ignored",
+        "BFCache renders after return",
+        "closed callbacks ignored",
+        "repeat close idempotent"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 22,
+      "total": 22
+    },
+    "totalAfter": {
+      "pass": 91,
+      "total": 91
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested calls through candidate verification including materialization; JS source and core payload characters measured for inspection and test only; not tokens.",
+    "countedCallsThroughCandidate": 35,
+    "sourceReadChars": [
+      25150,
+      25374,
+      51637,
+      51990
+    ],
+    "sourceReadCharsTotal": 154151,
+    "filteredInspectionCoreChars": [
+      15043,
+      3545
+    ],
+    "testCoreResultChars": [
+      868,
+      353
+    ],
+    "repeatAudit": "UI/PBR/measurement sources reread for tests and handler inspection; no duplicated historical archive. Initial inspection output was broader than ideal; next phase narrow to exact handlers.",
+    "nextChars": 3916,
+    "previousNextChars": 3961,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
