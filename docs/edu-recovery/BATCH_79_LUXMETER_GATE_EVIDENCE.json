@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.4 Lüksmetre Ölçümleri",
+  "base": "67ad668f54fb29c23b829be19c04e4d8d5312b6b",
+  "previousCandidate": "54194be9a5e092ce7fee9bb3a83e47277095fc4a",
+  "candidate": "889fe80f457ac2bde895b65eafacd77d9ff542e0",
+  "tree": "76d0daacb5df705ef6c24b7a9acb2dd3ae2d0db2",
+  "parent": "67ad668f54fb29c23b829be19c04e4d8d5312b6b",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "487f76a1388aa63de4fea89451f38f99eec7c28c",
+  "newRuntime": "af351bbd0bed9dc030c0cfe262646f383f101156",
+  "content": "2fc11d50c9a176accda8306367a17b742bf1c4f7",
+  "model": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+  "checks": {
+    "oldPassed": 9,
+    "newPassed": 29,
+    "total": 29,
+    "previousFailed": [
+      "initial reasons",
+      "resolved safety disappears",
+      "battery check disappears",
+      "device settling reason",
+      "lamp warm reason",
+      "post warm settling",
+      "ready new distance",
+      "hold blocks",
+      "analog reason",
+      "unit reason",
+      "combined current causes",
+      "rejected record gives actual causes",
+      "non-series distance reason",
+      "10 actual row recorded",
+      "20 actual row recorded",
+      "30 actual row recorded",
+      "40 actual row recorded",
+      "50 actual row recorded",
+      "overwrite stated",
+      "battery removed reason"
+    ]
+  },
+  "scope": "Actual content and numerical R15 model, V8 mock DOM and deterministic simulated timers. Canvas, CGI, media and storage not accepted. Recording gate reports current unmet conditions; five measurement records and HOLD/settling exercised, update distinguished from new record. No change to model, eligibility gate, content or CGI.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
