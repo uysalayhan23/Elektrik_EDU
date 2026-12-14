@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.5.1 Dijital Takometrenin Yapısı ve Çalışması",
+  "base": "a7725ead82655187961ebe8fca57bd0b6850824e",
+  "previousCandidate": "58bf22d5f3cf28db035e45ad07d69af7011058c7",
+  "candidate": "39dd59675074bfde001569b9dc17f172740798dd",
+  "tree": "28122f4165d642733cb04a96aa2364d0cc2337a0",
+  "parent": "a7725ead82655187961ebe8fca57bd0b6850824e",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "6d039279406c28dbdd2f49c95f930153254edc6d",
+  "newRuntime": "42b99009f76eceba2141d909f6ce2301af6bcf28",
+  "content": "918fd3037e58f4326f37e4994d69afcbba7a3c49",
+  "model": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+  "checks": {
+    "oldPassed": 9,
+    "newPassed": 16,
+    "total": 16,
+    "oldFailures": [
+      "narration keeps current count",
+      "count advances while speaking",
+      "cue switch keeps running",
+      "prior scene continuity retained",
+      "repeat retains running",
+      "full window result",
+      "zero count interpretation"
+    ]
+  },
+  "scope": "Actual runtime, lesson content and numerical model; V8 mock DOM, deterministic RAF, speech and renderer fixtures. Narration/cue continuity, 1200 RPM/10 pulses, incorrect PPR 2400 RPM, corrected PPR 1200 RPM, contact slip 1080 RPM, valid zero pulse window vs invalid optical signal, cached pause and terminal cleanup. Not native browser/GPU/audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
