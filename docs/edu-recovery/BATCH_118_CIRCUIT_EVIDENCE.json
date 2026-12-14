@@ -1,0 +1,68 @@
+{
+  "batch": 118,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    85,
+    86
+  ],
+  "base": "0771029eb8d4e03f0d84c60311e506a784affa45",
+  "candidate": "fff1af408d6929690ea4ede3fa02313a211c3e49",
+  "candidateTree": "3be5884dcff4bdd502ac563da97d13880aea3cbb",
+  "appTree": "025a62d0907ce5a8122f0f0efeaec44803c8243c",
+  "appCount": 276,
+  "overlayCount": 56,
+  "unchangedPriorEntries": 53,
+  "changed": [
+    {
+      "path": "app/batch/models.js",
+      "old": "57f559ea3738400d1f2c6ff354641787b1343bc0",
+      "new": "359d3b6e4d2367defeae7f95f07a6003b273fb6f",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-models.js"
+    },
+    {
+      "path": "app/batch/runtime.js",
+      "old": "6d515af11d3c3bf60119e2637871a534890787de",
+      "new": "38c7b10aa34c4837be6278638206034bbbc083af",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-runtime.js"
+    },
+    {
+      "path": "app/batch/content.js",
+      "old": "227c2f07338940efc9bfad9f848573db07f0f50a",
+      "new": "d7ea350eacced62e8da3a15b90e0c5ea8030f2ec",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 650,
+    "readback": 650,
+    "panelMock": 6,
+    "panelChecks": [
+      "open source and switch show 12 V",
+      "open safety warning visible",
+      "blocked short no measurement table",
+      "unpowered comparison hidden",
+      "comparison six rows",
+      "parallel open displayed"
+    ],
+    "scope": "actual JS source evaluation in tool runtime, isolated mock panel; no real browser or Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior snapshot tests"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 119677,
+    "initialSourceCharacters": 57597,
+    "unit": "JS string characters; not tokens",
+    "schemaCorrection": "one fetch_blob invalid arg corrected; repeated read requests possible",
+    "summaryOnly": true
+  }
+}

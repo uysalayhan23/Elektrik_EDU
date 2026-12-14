@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "sourceTree": "f5a992f9375f5bf5c4e94b8d7727e06a9176e8a9",
+  "historicalTree": "1e9350ccb778f52cc862d2930b176b73ceb7c570",
+  "previousCandidateTree": "3be5884dcff4bdd502ac563da97d13880aea3cbb",
+  "sourceAppTree": "ba205602630a5eb071d14bb89c3d64556f2a41c7",
+  "expectedAppTree": "025a62d0907ce5a8122f0f0efeaec44803c8243c",
+  "appCount": 276,
+  "entries": [
+    {
+      "path": "app/batch/runtime.js",
+      "baseSha": "faab3eae03029a070601b2b28f2efea6f6049355",
+      "sha": "38c7b10aa34c4837be6278638206034bbbc083af",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-runtime.js"
+    },
+    {
+      "path": "app/bell/runtime.js",
+      "baseSha": "8ec64c602a2bddebe810b8cdbaac68a6c2a0bb73",
+      "sha": "740505044d451c80661e0a67d1d6b7a3279dec4d",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R59/bell-runtime.js"
+    },
+    {
+      "path": "app/book-end/runtime.js",
+      "baseSha": "da2c2eb46a970978bd266a87a87058c4597db64a",
+      "sha": "ef7eb0a74f868d94e758cac871efce15b5377136",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R62/book-end-runtime.js"
+    },
+    {
+      "path": "app/capacitors/runtime.js",
+      "baseSha": "65e6e6cb338c3dafee5fc43773f01c283bc67e42",
+      "sha": "7076e185b6e8451ad607d6473473fdc0bed62da2",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R56/capacitors-runtime.js"
+    },
+    {
+      "path": "app/coil-diode/runtime.js",
+      "baseSha": "045ebb4581dcff8981aec75ff446609d6bec5ebf",
+      "sha": "6a0a779076b9ac741edbdbea9241451baad6a549",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R56/coil-diode-runtime.js"
+    },
+    {
+      "path": "app/draw9/runtime.js",
+      "baseSha": "8b2cfc2069ec86a67ee5c91a30fe360f04dc3f0b",
+      "sha": "6790980a13c640a98bf2e5ca7b0d907ffe8fea8c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R61/draw9-runtime.js"
+    },
+    {
+      "path": "app/earth10/runtime.js",
+      "baseSha": "4aeacc98fa7e11aafdcd12834a914b56742f38d3",
+      "sha": "52f23265dee56386123736a975891c7af1d27a6c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R59/earth10-runtime.js"
+    },
+    {
+      "path": "app/install-apps/runtime.js",
+      "baseSha": "66ce0623daa323a28266e14394c5d92b25a31f78",
+      "sha": "c2f037c04c2726068ae8c9673ab07aab507ac33c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R59/install-apps-runtime.js"
+    },
+    {
+      "path": "app/installation/runtime.js",
+      "baseSha": "08d3b6976d6b4bada674996e2665ce924d9318f8",
+      "sha": "da2da80e6d7f182e2d03de457122593b39107195",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R58/installation-runtime.js"
+    },
+    {
+      "path": "app/light-lab/models.js",
+      "baseSha": "97ac4a71c5ee36e7bbd27f2aa9c5654a058a96fe",
+      "sha": "67baaca4e8784caaeaeeee87ead6f1fdb2b18143",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R51/light-lab-models.js"
+    },
+    {
+      "path": "app/light-lab/runtime.js",
+      "baseSha": "86309c1a29a86bbe41bbee18bf0f7f4efdbe1860",
+      "sha": "87db36a81dc707fe3ce4de6a8a8f49313ed24e51",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R55/light-lab-runtime.js"
+    },
+    {
+      "path": "app/lighting/runtime.js",
+      "baseSha": "28a8cdee9eeebb8c277a679d16fb6725c185d5b9",
+      "sha": "b8728e7d97065f542d4090bbd2a7e6430730d401",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R58/lighting-runtime.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "baseSha": "32cc0ccbe80ee8a20f9fff5581ffa3b9efcfd86c",
+      "sha": "b0eb8a3bc7b6406b4c79f3a204e1dfab81cde388",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R57/measurement-runtime.js"
+    },
+    {
+      "path": "app/mechanics/runtime.js",
+      "baseSha": "cba5ea1f29a6259d9236ca30bc73560f6cfe20fe",
+      "sha": "a561b88bf362d9f31a75913aa7b8b03b7b297d10",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R60/mechanics-runtime.js"
+    },
+    {
+      "path": "app/meters/runtime.js",
+      "baseSha": "6e8e93886871803a34482688e1c6f53023873f6f",
+      "sha": "fa38dc7abe71a03ace5e303d4ee89c96eb874541",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R55/meters-runtime.js"
+    },
+    {
+      "path": "app/paper9/runtime.js",
+      "baseSha": "21e1431af92bb35757b46bb2462419bfddbef60a",
+      "sha": "7a6eaf504cc24cdd6934a26580714dd4c94230db",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R61/paper9-runtime.js"
+    },
+    {
+      "path": "app/pcb/runtime.js",
+      "baseSha": "a78cf69a6fabc55e9402d0977f4adde51d68e2ec",
+      "sha": "d6e3b40b8afa5d420898f72962c61be38d8403e0",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R60/pcb-runtime.js"
+    },
+    {
+      "path": "app/power-supply/runtime.js",
+      "baseSha": "bc11f97eeb8f98f98878831bd0fa1a0dd4ac2ff8",
+      "sha": "73ea23a4dde0651c88d585b172461945c48e4878",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R54/power-supply-runtime.js"
+    },
+    {
+      "path": "app/r10/runtime.js",
+      "baseSha": "5fcceec3b45f8f1382a0641717dbe32256deae11",
+      "sha": "25b62e6459b0745eaf86f3d8abc67f25e990afc1",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R85/r10-runtime.js"
+    },
+    {
+      "path": "app/r11/runtime.js",
+      "baseSha": "60e42eede8d39b64c8bb211125687d7807865423",
+      "sha": "e73db8413e29e959c3d182fc728e739638256785",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R89/r11-runtime.js"
+    },
+    {
+      "path": "app/r12/runtime.js",
+      "baseSha": "506f24b126afed54e03678f77664c7233f47f4f5",
+      "sha": "241ea1a139891b4f4fa2c82ee3e0e7294e559ab0",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R90/r12-runtime.js"
+    },
+    {
+      "path": "app/r13/runtime.js",
+      "baseSha": "656842db2294c81a747e2402ff0c7df9e7ca32e9",
+      "sha": "c0986a657f68026ef28b3d5ad909145536dd52b8",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R91/r13-runtime.js"
+    },
+    {
+      "path": "app/r14/runtime.js",
+      "baseSha": "49e7512d34fb6b5e48bcd233da64de9bde8c0ab0",
+      "sha": "7f7ff1b744ecbc2af3d63e895009e4034ba964f8",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R92/r14-runtime.js"
+    },
+    {
+      "path": "app/r15/runtime.js",
+      "baseSha": "0decfada500d512082f8674f1ba5037bda4345aa",
+      "sha": "bfa9828d74155c68c831dba987d9797cb14e26f8",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R93/r15-runtime.js"
+    },
+    {
+      "path": "app/r16/runtime.js",
+      "baseSha": "38fcf7f4ccfb053763bc02c6cac932a7a2ff3e9c",
+      "sha": "42b99009f76eceba2141d909f6ce2301af6bcf28",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R94/r16-runtime.js"
+    },
+    {
+      "path": "app/r17/runtime.js",
+      "baseSha": "d1f3a3cd9a5aca807e1327b922e30c6f56faaa15",
+      "sha": "8a60f0fd173a920319a41a9081cd0a42222c14d1",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R95/r17-runtime.js"
+    },
+    {
+      "path": "app/r18/runtime.js",
+      "baseSha": "d0b24320d6fa353b2317ae6dbee5c22913fb4f2d",
+      "sha": "9b1aeea6995edfa7da75a1e34c88ce28e2dd766e",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R96/r18-runtime.js"
+    },
+    {
+      "path": "app/r19/runtime.js",
+      "baseSha": "240f13cf78c5426f024fee58b2234c936571a551",
+      "sha": "44eb204b44eb99cc62748a7d773414a64ae5fae9",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R97/r19-runtime.js"
+    },
+    {
+      "path": "app/r20/runtime.js",
+      "baseSha": "ee4e61ea2f39bb43d8825fb1cfa43a10016ef810",
+      "sha": "74782e0e4accd4f217c7fee9a406b346f702906b",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R98/r20-runtime.js"
+    },
+    {
+      "path": "app/r21/runtime.js",
+      "baseSha": "b987d256841e0d397e29a986dbb45ed4a8a82c21",
+      "sha": "6d981ff243c460edc5cf08a5b0d143d126d9c041",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R99/r21-runtime.js"
+    },
+    {
+      "path": "app/r22/runtime.js",
+      "baseSha": "4111dec491addbbc168b20e76b2fe77d0a461a8b",
+      "sha": "427d5de9c85f62662f8bca960446a713a331ad22",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R100/r22-runtime.js"
+    },
+    {
+      "path": "app/r23/runtime.js",
+      "baseSha": "b4267a3ee4884e60f23ed9164b0850165a16d982",
+      "sha": "72c85f75fea99792c893c0ac3962d062caeac76a",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R101/r23-runtime.js"
+    },
+    {
+      "path": "app/r24/runtime.js",
+      "baseSha": "99cdc711939921480f7fceee0e30607c93adc0bc",
+      "sha": "fc0fc20a123b378b635271c04994b94a295562ae",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R102/r24-runtime.js"
+    },
+    {
+      "path": "app/r25/runtime.js",
+      "baseSha": "4c23f8e6d85eff6d409bd0f682d19946567fa2ce",
+      "sha": "8f5b0f3f0bb4681c579d84001f8024b15734ea5e",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R103/r25-runtime.js"
+    },
+    {
+      "path": "app/r26/runtime.js",
+      "baseSha": "4b278472dc0f8486742e35ffeab7510c877f8e9c",
+      "sha": "d93e6b89c45f24384af332335a5763c88385cdae",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R104/r26-runtime.js"
+    },
+    {
+      "path": "app/r27/runtime.js",
+      "baseSha": "7e8ac7f0a51638d254da88aa26327d06f321ce0f",
+      "sha": "94d1677d6deb3f38a6bd1cf5cabc59f747e10795",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R105/r27-runtime.js"
+    },
+    {
+      "path": "app/r28/drive-ui.js",
+      "baseSha": "d706f390a3db8fb388a8c02ac59007982e54af1a",
+      "sha": "6137ccc5e44eb2a12b9159dfd67a15991b0af66a",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R109/r28-drive-ui.js"
+    },
+    {
+      "path": "app/r28/model.js",
+      "baseSha": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+      "sha": "6d4ad64f27381bf582b23a8f4e57f3704f40ad51",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R115/r28-model.js"
+    },
+    {
+      "path": "app/r28/notebook.js",
+      "baseSha": "e1b56f4df5f62448358314635100fea71bf3bf4a",
+      "sha": "ce90c58bf283992da68a33b62747fa627c1c5e2c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R116/r28-notebook.js"
+    },
+    {
+      "path": "app/r28/reference-ui.js",
+      "baseSha": "da89bf4bca1551817d58a28687f5068df46c59cc",
+      "sha": "ed13c9495076166b097dd5e10734052cec7c121b",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R110/r28-reference-ui.js"
+    },
+    {
+      "path": "app/r28/runtime.js",
+      "baseSha": "cbf1bf195d17136413469ffe8e1adfe00e71e02d",
+      "sha": "6146eeb7daf88483e8e746838c28e8591103e83d",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R116/r28-runtime.js"
+    },
+    {
+      "path": "app/r28/study-compare.js",
+      "baseSha": "7f00d5879c39b613b5a9ddf41fad5976ef02268c",
+      "sha": "505b5106d0d85af7139a0c99185bd5764656171e",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R116/r28-study-compare.js"
+    },
+    {
+      "path": "app/r4/runtime.js",
+      "baseSha": "319eb130833e7b79ec63428b495e5904736758c4",
+      "sha": "afb09d7420e67ecd7e61779a4c18f732185bd2d2",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R87/r4-runtime.js"
+    },
+    {
+      "path": "app/r5/risk-runtime.js",
+      "baseSha": "8c8c6c7aba65c772e5727816a6b73956980088a3",
+      "sha": "51c9e255342147fa22b2b22d8aa36f8872888f57",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R88/risk-runtime.js"
+    },
+    {
+      "path": "app/r6/aid-runtime.js",
+      "baseSha": "7d1f56097d3a9e8cac57e80009626123c2ced857",
+      "sha": "fd8b72ed9916329186d81d5494362034de54f38c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R88/aid-runtime.js"
+    },
+    {
+      "path": "app/r7/runtime.js",
+      "baseSha": "dc8112e5fa8b8d67e56dcaf156d9646b480e0cfa",
+      "sha": "42d204b268f4bd0c25b5aaaec9a8100ec320ef85",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R86/r7-runtime.js"
+    },
+    {
+      "path": "app/r8/runtime.js",
+      "baseSha": "8e153916ff4b081b131a3d96d57a3de9384ad3ec",
+      "sha": "e543415e2ef75ab9e467d8f75ce7b6863f52d04c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R86/r8-runtime.js"
+    },
+    {
+      "path": "app/r9/runtime.js",
+      "baseSha": "dff16f3d611f254c1bf7cc3fd48505e0503e20d7",
+      "sha": "af8968dc5c46b7692c69fa7da8d33c562b8d739e",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R86/r9-runtime.js"
+    },
+    {
+      "path": "app/reg-solder/runtime.js",
+      "baseSha": "5ef4e7d9373d3b06379a43ac869f418fc51e0ac2",
+      "sha": "4c4a910ec3c094c69574b9c59b7730c69fbe455c",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R54/reg-solder-runtime.js"
+    },
+    {
+      "path": "app/resistors/runtime.js",
+      "baseSha": "9e9c46474a0a3b0f5292c6397e51ae9472d34016",
+      "sha": "cfb6246743ef3e693e1105b88277a3b5502fbcf5",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R57/resistors-runtime.js"
+    },
+    {
+      "path": "app/review9/runtime.js",
+      "baseSha": "8503424ba37941b0e9e37d46dbb511604c45c137",
+      "sha": "b7072f8640031cec8a3f9059df574c843b4ea78e",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R62/review9-runtime.js"
+    },
+    {
+      "path": "app/tools9/runtime.js",
+      "baseSha": "201d9831b34fc0fe849eab9a2e695e407216f456",
+      "sha": "2317405ee14e4450f2389cbfbce323b8d292b5c3",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R61/tools9-runtime.js"
+    },
+    {
+      "path": "app/trans-scope/runtime.js",
+      "baseSha": "52779bfb49d13c5b7ada4aed3e1a44f36ef7dc77",
+      "sha": "c69a13c69dfe8e2c528502f53eab2a538a8241d8",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R56/trans-scope-runtime.js"
+    },
+    {
+      "path": "app/transition/runtime.js",
+      "baseSha": "43a42b364b3098aeabd78e0362883589c7e00953",
+      "sha": "f4e470d47eb53076784cb7480e655476ddc037c0",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R60/transition-runtime.js"
+    },
+    {
+      "path": "app/batch/content.js",
+      "baseSha": "1a268a30dd7faede4c6521dd9cea8bb979894cca",
+      "sha": "d7ea350eacced62e8da3a15b90e0c5ea8030f2ec",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-content.js"
+    },
+    {
+      "path": "app/batch/models.js",
+      "baseSha": "57f559ea3738400d1f2c6ff354641787b1343bc0",
+      "sha": "359d3b6e4d2367defeae7f95f07a6003b273fb6f",
+      "mode": "100644",
+      "type": "blob",
+      "carrier": "docs/edu-recovery/candidates/R118/batch-models.js"
+    }
+  ]
+}
