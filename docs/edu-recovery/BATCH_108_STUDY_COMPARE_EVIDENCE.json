@@ -1,0 +1,84 @@
+{
+  "revision": "R108",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "5c65adbc3ab702e97c7ea156e7d5bd70587a307f",
+  "baseTree": "77e8363650529c2ea388ca4ffc39d49d72a060fe",
+  "previousCandidate": "123560a526daa57702abb95d75ee21e7c71dab79",
+  "candidate": "6f85df09180fc6d3499be5fc390bb3305081f888",
+  "candidateTree": "f3f6971ced42533e72ef7820f7aab1edd45b1c53",
+  "appDelta": 51,
+  "priorAppDelta": 50,
+  "changedApp": [
+    "app/r28/study-compare.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "55876dafb58df2497160a45907e52eb44e9d52c8",
+  "test": "3b5122e241f16b6f94ffd789ec15bfaac3f12b1e",
+  "inputs": {
+    "compare": "7f00d5879c39b613b5a9ddf41fad5976ef02268c",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "runtime": "109bc986f5e70177aed375730d98a5a329a19eed",
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "priorTest": "0243571ed925f03d6d6e029a5b0052295c7e9a64"
+  },
+  "tests": {
+    "environment": "V8 actual sources, mock DOM/RAF/adapter/PBR/storage",
+    "retained": {
+      "pass": 39,
+      "total": 39
+    },
+    "targetedBefore": {
+      "pass": 19,
+      "total": 30,
+      "fail": [
+        "invalid zero turns",
+        "invalid incomplete",
+        "invalid NaN turns",
+        "invalid infinite pitch",
+        "invalid string pitch",
+        "invalid zero pitch",
+        "reorder clears selection",
+        "stale show blocked",
+        "reset clears displayed result",
+        "reset stale show blocked",
+        "replacement cancels pending"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 30,
+      "total": 30
+    },
+    "totalAfter": {
+      "pass": 69,
+      "total": 69
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification; two source inspection/test payloads measured in JS characters; final test core result characters exclude envelope and metadata. Not tokens.",
+    "countedCallsThroughCandidate": 25,
+    "sourceReadChars": [
+      34772,
+      46864
+    ],
+    "sourceReadCharsTotal": 81636,
+    "finalTestCoreResultChars": 686,
+    "repeatAudit": "Comparison source re-read for actual test. Initial drive/UI source inspection did not yield change; next cycle limit inspection to targeted handler. No archive duplication.",
+    "nextChars": 3961,
+    "previousNextChars": 4231,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
