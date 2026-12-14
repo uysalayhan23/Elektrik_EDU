@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik",
+  "titles": [
+    {
+      "section": "1.1.1",
+      "title": "Atölye ve Laboratuvarların Temel Özellikleri"
+    },
+    {
+      "section": "1.1.2",
+      "title": "Atölye ve Laboratuvar Kuralları"
+    },
+    {
+      "section": "1.1.3",
+      "title": "Atölyede İş Sağlığı ve Güvenliği"
+    }
+  ],
+  "base": "076b167bb5031e702e656f8edd41150c815f791f",
+  "previousCandidate": "b68b9004077f18892e7360ebfbb359f2fb370ad9",
+  "candidate": "33faf5324e985fe25dca50d31342ca4f666d0140",
+  "tree": "e777ac3b94341d61c63d078d24878b896541705a",
+  "parent": "076b167bb5031e702e656f8edd41150c815f791f",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "150ca2e8707615b31fca0f7059e5ccd8ddad2a67",
+  "newRuntime": "afb09d7420e67ecd7e61779a4c18f732185bd2d2",
+  "content": "9b218b9329c4c6b616834a6dc3281ac8b0ca0c7d",
+  "checks": {
+    "oldPassed": 4,
+    "newPassed": 13,
+    "total": 13,
+    "oldFailures": [
+      "cached renderer alive",
+      "personal recording URL retained",
+      "redraw after return",
+      "single frame restored",
+      "timestamps reset",
+      "no duplicate frame",
+      "second return retained recording",
+      "terminal cleanup",
+      "voice stopped every hide"
+    ]
+  },
+  "scope": "Exact lifecycle listener extracted from real R4 runtime and run in V8 fixtures; full runtime syntax validated. No full R4 DOM, actual blob playback, real BFCache, GPU or Windows test. Cached hide preserves personal audio URL and renderer, stops voice and frame. Cached show redraws and schedules one frame. Terminal hide disposes and revokes URL.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
