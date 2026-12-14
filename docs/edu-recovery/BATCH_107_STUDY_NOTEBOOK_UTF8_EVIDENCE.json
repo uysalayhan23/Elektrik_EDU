@@ -1,0 +1,92 @@
+{
+  "revision": "R107",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "ff16121298a8bc21597c0dc5802b9f178ecb6ae8",
+  "baseTree": "e29aef624ad3adccf51ebb530ef526e4fe9d238d",
+  "previousCandidate": "0f9377e62342ed758e9252bae648e02ccbdb04cc",
+  "candidate": "123560a526daa57702abb95d75ee21e7c71dab79",
+  "candidateTree": "166baeada441a9869ad7bf8d682f1d8c001d2607",
+  "appDelta": 50,
+  "priorAppDelta": 49,
+  "changedApp": [
+    "app/r28/runtime.js",
+    "app/r28/notebook.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "109bc986f5e70177aed375730d98a5a329a19eed",
+  "notebook": "6e34a6995caf834228686b47d19581755497d383",
+  "test": "0243571ed925f03d6d6e029a5b0052295c7e9a64",
+  "inputs": {
+    "runtime": "1b1f6c1e515712ad209be71e6d5f51e181a8f780",
+    "notebook": "e1b56f4df5f62448358314635100fea71bf3bf4a",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "priorTest": "c877147837db5dd46d837b632e51090a0258d789"
+  },
+  "tests": {
+    "environment": "V8 actual content/model/notebook, mock DOM/RAF/adapter/PBR/storage",
+    "before": {
+      "pass": 25,
+      "total": 39,
+      "fail": [
+        "study teacher preserves forward motion",
+        "guided cancel preserves motion",
+        "guided cue preserves motion",
+        "section view preserves motion",
+        "lighting preserves motion",
+        "locked target restored",
+        "disabled movement ignored",
+        "study teacher preserves reverse motion",
+        "reverse narration preserves",
+        "reverse completes",
+        "multibyte over limit rejected",
+        "astral over limit rejected",
+        "oversized stored bytes not loaded",
+        "oversized original storage not overwritten"
+      ]
+    },
+    "after": {
+      "pass": 39,
+      "total": 39
+    },
+    "priorControls": 25,
+    "added": 14,
+    "fixtureCorrection": "Initial ASCII boundary fixture erroneously included non-ASCII notes; corrected to ASCII seed before final comparison.",
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "r29": {
+    "status": "NOT_PRESENT_IN_COMPLETE_CANDIDATE_TREE",
+    "initialFetch": "404",
+    "noNewTopic": true
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification; 35 counted including six reads in aborted test fixture run; initial four requested parallel R29 fetches failed with 404, completion count unavailable, excluded. JS character counts of two successful inspection payload source reads and both test source reads; test result core JSON length measured for final run only; no global token estimate.",
+    "countedCallsThroughCandidate": 35,
+    "failedBatchRequested": 4,
+    "sourceReadChars": [
+      11347,
+      19080,
+      37862,
+      37862
+    ],
+    "sourceReadCharsTotal": 106151,
+    "finalTestSourceChars": 37862,
+    "finalTestCoreResultChars": 779,
+    "repeatAudit": "R29 absent; tree re-read to identify R28 files; runtime/notebook re-read for targeted testing and correction of ASCII fixture. No historical archive duplicated. Next instruction retained.",
+    "nextChars": 4231,
+    "previousNextChars": 3975,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
