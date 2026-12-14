@@ -1,0 +1,96 @@
+/* First lesson only. Other R4 lessons keep their original presentation. */
+.first-pilot .shell{max-width:1720px;grid-template-columns:232px minmax(0,1fr);gap:18px;padding:18px 22px}
+.first-pilot .top{min-height:60px;padding:10px 25px}
+.first-pilot .rail{padding:16px;top:12px}
+.first-pilot .rail h2{font-size:19px}
+.first-pilot .rail nav{gap:6px;margin:13px 0}
+.first-pilot .rail nav button{font-size:14px;min-height:38px;padding:7px 9px}
+.first-pilot #openDetails{font-size:14px;width:100%}
+.first-pilot .stagehead{padding-bottom:10px}
+.first-pilot .stagehead h1{font-size:clamp(23px,2.3vw,32px);margin-bottom:6px}
+.first-pilot .stagehead p{font-size:16px}
+.first-pilot .columns{grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:14px}
+.first-pilot .visual{padding:12px}
+.first-pilot .visual canvas{aspect-ratio:5/3;max-height:48vh;object-fit:contain;background:#dbe4e5}
+.first-pilot .visualhead{font-size:14px;padding-bottom:8px}
+.first-pilot .visualfoot{padding:6px 1px 2px}
+.first-pilot .visual-hint{font-size:15px;color:#526a75;margin:6px 0}
+.first-pilot .focus-actions{display:flex;gap:6px;flex-wrap:wrap}
+.first-pilot .focus-actions button{background:#e5f4ef;border-color:#87b4aa;color:#185e53;font-size:14px;min-height:38px;padding:6px 10px}
+.first-pilot #status{display:none}
+.first-pilot #visualHealth{display:block;font-size:13px;color:#526a75}
+.first-pilot .teach{padding:17px;display:flex;flex-direction:column;gap:6px}
+.first-pilot #teachBody{display:flex;flex-direction:column}
+.first-pilot .audio{order:-2;padding-bottom:8px;border-bottom:1px solid #d6e2e4;gap:4px}
+.first-pilot .audio button{font-size:14px;padding:6px 9px;min-height:37px;margin:0}
+.first-pilot #listenAll{background:#e4f4ed;color:#17675e;border-color:#92bdb3}
+.first-pilot #voiceStatus{order:-1;min-height:28px;margin:5px 0}
+.first-pilot .reading{max-height:clamp(145px,30vh,320px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px}
+.first-pilot .teach #caption{font-size:18px;line-height:1.6;margin:5px 0 10px}
+.first-pilot .keypoint{margin:8px 0;padding:10px;font-size:15px}
+.first-pilot .keypoint strong{display:none}
+.first-pilot #openVoice,.first-pilot #openTranscript{font-size:14px;min-height:36px;margin-top:6px}
+.first-pilot .bottom{margin-top:12px;padding:10px 14px;bottom:5px}
+.first-pilot .fine{font-size:12px;margin:8px 0}
+.first-pilot dialog{width:min(740px,calc(100vw - 28px));max-height:86vh;border:1px solid #b9ccce;border-radius:16px;padding:20px;color:#19343e;background:white;overflow:auto;box-shadow:0 15px 45px #102f3c40}
+.first-pilot dialog::backdrop{background:#153c4266}
+.first-pilot .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:-20px;background:white;z-index:1;padding:9px 0}
+.first-pilot .dialog-head h2{margin:0}
+.first-pilot dialog .details{font-size:18px}
+.first-pilot dialog .details>summary{display:none}
+.first-pilot dialog .details label{display:block;margin:8px 0}
+.first-pilot dialog ol li{margin:0 0 15px}
+body:not(.first-pilot) .reading{display:contents}body:not(.first-pilot) .visual-hint{display:none}
+@media(max-width:1080px){.first-pilot .shell{grid-template-columns:200px minmax(0,1fr);padding:13px}.first-pilot .columns{grid-template-columns:1fr}.first-pilot .visual canvas{max-height:none}.first-pilot .reading{max-height:none}}
+@media(max-width:700px){.first-pilot .shell{grid-template-columns:1fr}.first-pilot .rail{position:static}.first-pilot .top{padding:12px}.first-pilot .reading{max-height:none}}
+
+.first-pilot .narration-part{display:block;margin:0 0 12px;padding:6px 8px;border-left:3px solid transparent;border-radius:5px}.first-pilot .spoken-current{background:#e7f3ed;border-left-color:#20816f}.first-pilot #taskSpeech,.first-pilot #quizSpeech{display:block;margin-top:5px}.first-pilot #listenTask,.first-pilot #listenQuestion{font-size:15px}
+
+.first-pilot #firstVoiceSelect{max-width:100%;min-height:44px;padding:6px}.first-pilot #voiceQualityNote{font-size:15px}.first-pilot #resumeVoice{white-space:normal}
+
+.first-pilot .voice-source{font-size:14px;color:#526a75;margin:0 0 8px;order:-3}
+
+.first-pilot .scene-conditions{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px;margin:10px 0}.first-pilot .condition{background:#f3f7f7;border:1px solid #d3e1e0;border-radius:8px;padding:8px;min-width:0;line-height:1.25}.first-pilot .condition strong,.first-pilot .condition span{display:block;font-size:13px}.first-pilot .condition span{margin-top:5px;font-weight:750}.first-pilot .condition-ok span{color:#17675e}.first-pilot .condition-risk{background:#fff4e5;border-color:#e6c9a5}.first-pilot .condition-risk span{color:#834c20}.first-pilot .experiment-steps section{border-top:1px solid #d6e2e4;padding:12px 0}.first-pilot .experiment-steps h3{font-size:18px;margin:0 0 6px}.first-pilot .experiment-steps p{font-size:16px;margin:8px 0}.first-pilot .experiment-choice{display:block;text-align:left;width:100%;font-size:15px;margin:6px 0}.first-pilot .experiment-steps table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}.first-pilot .experiment-steps th,.first-pilot .experiment-steps td{text-align:left;border-bottom:1px solid #d6e2e4;padding:6px 4px}.first-pilot .condition-changed{background:#e2f4eb}.first-pilot #taskAction{width:100%}
+
+.first-pilot .visualhead strong{background:#e4f1ed;color:#185e53;padding:5px 9px;border-radius:7px;line-height:1.3;text-align:right}.first-pilot .focus-actions button[aria-pressed=true]{background:#17675e;color:white;border-color:#17675e}
+
+.first-pilot .scene-wrap{position:relative;line-height:0}.first-pilot .focus-marker{position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;border:3px solid white;border-radius:50%;box-shadow:0 0 0 2px #087d70,0 2px 8px #152d4055;pointer-events:none;background:#1e8a7144}.first-pilot .focus-info{margin:9px 0 2px;padding:10px 13px;border-radius:9px;background:#edf5f2;border:1px solid #c6ded5;line-height:1.45}.first-pilot .focus-info>div{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.first-pilot .focus-info strong{font-size:16px;color:#13594f}.first-pilot .focus-info span{font-size:13px;color:#264a43;font-weight:650}.first-pilot .focus-info p{font-size:15px;margin:4px 0 0}.first-pilot .marker-option{display:inline-flex;align-items:center;gap:5px;font-size:14px;color:#526a75;margin:6px}.first-pilot .paragraph-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#526a75;font-size:14px;margin:6px 0}.first-pilot .paragraph-nav button{min-height:36px;padding:4px 13px;margin-left:5px}.first-pilot .reading{max-height:none;min-height:100px}.first-pilot .reading .narration-part[hidden]{display:none!important}.first-pilot .reading .narration-part{border-left-color:transparent;background:transparent;padding:0;margin:0}.first-pilot .reading .spoken-current{border-left-color:#20816f;padding-left:9px}.first-pilot .visual-hint{margin-top:6px}
+
+.first-pilot .environment-compare{margin:10px 0;padding:13px;background:#edf5f2;border:1px solid #c6ded5;border-radius:10px}.first-pilot .environment-compare strong{font-size:16px}.first-pilot .environment-compare p{font-size:15px;margin:4px 0 8px}.first-pilot .environment-compare div{display:flex;flex-wrap:wrap;gap:6px}.first-pilot .environment-compare button{min-height:40px;font-size:14px;margin:0}.first-pilot .environment-compare button[aria-pressed=true]{background:#17675e;color:#fff;border-color:#17675e}.first-pilot .environment-compare small{display:block;margin-top:8px;font-size:13px}.first-pilot #environmentCompare:not([hidden])~#focusActions{display:none}
+
+.first-pilot .resume-panel:has(#resumeLesson:not([hidden])){background:#edf5f2;border:1px solid #c6ded5;border-radius:12px;padding:15px;margin:14px 0}.first-pilot #resumeDescription:empty{display:none}.first-pilot #resumeDescription{margin-bottom:8px;color:#31594f}.first-pilot .first-recap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:18px 0}.first-pilot .first-recap>div{padding:14px;background:#eef5f2;border-radius:10px;border:1px solid #d5e5df}.first-pilot .first-recap strong{color:#185e53}.first-pilot .first-recap p{margin:5px 0 0;font-size:16px}
+
+.first-pilot .prepare-panel{padding:15px;border:1px solid #b8d5ca;border-radius:12px;background:#f1f8f5;margin:10px 0}.first-pilot .prepare-panel h3{margin:8px 0}.first-pilot .prepare-option{display:block;width:100%;text-align:left;margin:8px 0;white-space:normal}.first-pilot .prepare-option[aria-pressed=true]{border:2px solid #20816f}.first-pilot .prepare-buttons{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.first-pilot .prepare-start{width:100%;margin:12px 0;background:#e6f4ef;color:#135b51;border-color:#79ad9f}.first-pilot #prepareDone{font-size:15px}
+
+/* First lesson: one main playback control, supplementary actions separated. */
+.first-pilot .professional-voice{order:-4;background:#e8f2ee;border:1px solid #c2d9d0;border-radius:12px;padding:13px}.first-pilot .voice-header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.first-pilot .voice-header strong{display:block;font-size:17px;color:#1e4945;margin-top:3px}.first-pilot #mainVoice{min-height:45px;font-size:15px;flex:0 1 auto}.first-pilot .audio{gap:7px;align-items:center}.first-pilot .audio #speak,.first-pilot .audio #pauseVoice,.first-pilot .audio #resumeVoice{display:none}.first-pilot #voiceSourceLabel{font-size:13px;line-height:1.4;margin:6px 0}.first-pilot .keypoint{display:none}.first-pilot .paragraph-nav{padding:7px 0;border-bottom:1px solid #dce6e2}.first-pilot .reading{background:#fff;border-radius:8px;padding:8px 0;min-height:125px}.first-pilot .teach{border-color:#c8d9d6;box-shadow:0 4px 16px #19343e09}.first-pilot .teach #caption{font-size:18px;line-height:1.72}.first-pilot #openVoice,.first-pilot #openTranscript{background:transparent;color:#385f5a;border-color:#d0dfdb}.first-pilot .visualhead{padding-bottom:10px}.first-pilot .bottom{box-shadow:0 5px 20px #19343e13}
+
+.first-pilot .sentence-part{border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.first-pilot .sentence-spoken{background:#d9eee3;color:#164d42;padding:2px 0}.first-pilot #listenSection,.first-pilot #listenAll{background:#f3f7f5;color:#285a51;border-color:#c5d8d1}.first-pilot #mainVoice{min-width:155px}.first-pilot #voiceStatus{font-size:14px;line-height:1.45}.first-pilot .voice-source{padding:4px 0}.first-pilot .audio #repeat,.first-pilot .audio #stopVoice{font-size:13px}
+
+.first-pilot .reading-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.first-pilot #readingMode{font-size:14px;min-height:36px;margin-top:6px;background:#f3f7f5;color:#285a51;border-color:#c5d8d1}.first-pilot #readingMode[aria-pressed=true]{background:#17675e;color:#fff}.first-pilot button:disabled{opacity:.58}.reading-tools:has(>button[hidden]:first-child):has(>button[hidden]:last-child){display:none}
+
+.first-pilot .tour-pins{position:absolute;inset:0;pointer-events:none}.first-pilot .tour-pin{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;min-height:30px;min-width:30px;padding:0;margin:0!important;border:2px solid white;border-radius:50%;background:#145e54;color:white;box-shadow:0 0 0 1px #14443d,0 2px 6px #152d4055;font-size:14px;line-height:1}.first-pilot #tourToggle{background:#edf6f2;border-color:#9cc5b8;color:#195b50}.first-pilot .tour-panel{padding:14px;background:#f0f6f4;border:1px solid #c4d9d2;border-radius:12px;margin-top:10px}.first-pilot .tour-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.first-pilot .tour-heading h3{font-size:18px;margin:0}.first-pilot .tour-panel p{font-size:15px;margin:8px 0}.first-pilot .tour-remember:empty{display:none}.first-pilot .tour-remember{border-left:3px solid #278272;padding:7px 10px;background:white}.first-pilot .tour-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:6px;margin:12px 0}.first-pilot .tour-list button{font-size:14px;text-align:left;justify-content:flex-start;margin:0;min-height:40px;white-space:normal}.first-pilot .tour-list button[aria-pressed=true]{background:#17675e;color:white;border-color:#17675e}.first-pilot #tourReturn{margin:4px 0 0}
+
+.first-pilot .tour-detail-group{padding:12px;background:#fff;border:1px solid #c6ddd4;border-radius:10px;margin:10px 0}.first-pilot .tour-detail-group h4{font-size:16px;margin:0 0 8px;color:#245b51}.first-pilot .tour-details{display:flex;flex-wrap:wrap;gap:6px}.first-pilot .tour-details button{min-height:40px;padding:8px 10px;text-align:left;white-space:normal}.first-pilot .tour-details button[aria-pressed=true]{background:#17675e;color:#fff;border-color:#17675e}.first-pilot .tour-detail-group small{display:block;margin-top:9px;font-size:13px;color:#526a75}.first-pilot #tourParent{margin-top:9px}.first-pilot .tour-detail-group[hidden],.first-pilot .tour-details button[hidden]{display:none!important}
+
+/* First lesson: inline camera controls, never a modal or an overlay. */
+.first-pilot .camera-dock{margin:8px 0 4px;min-width:0}
+.first-pilot .camera-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.first-pilot .camera-toolbar #openCamera{font-size:14px;min-height:38px;padding:7px 12px;color:#185e53;background:#edf6f2;border-color:#9cc5b8}
+.first-pilot .camera-toolbar #openCamera[aria-expanded=true]{background:#17675e;color:white;border-color:#17675e}
+.first-pilot .camera-panel{margin-top:8px;padding:12px;border:1px solid #c6ded5;border-radius:10px;background:#f3f8f6;min-width:0}
+.first-pilot .camera-tip{font-size:14px;line-height:1.4;color:#385f5a;margin:0 0 8px}
+.first-pilot .camera-panel #cameraDetails{padding:0;margin:0;border:0;font-size:14px}
+.first-pilot .camera-panel #cameraDetails>summary{display:none}
+.first-pilot .camera-panel #cameraDetails>.controls:first-of-type{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.first-pilot .camera-panel .controls label{min-width:0;line-height:1.4}
+.first-pilot .camera-panel input[type=range]{display:block;min-height:25px;accent-color:#17675e}
+.first-pilot .camera-panel #conditions{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;margin-top:9px;padding-top:9px;border-top:1px solid #d6e2e4}
+.first-pilot .camera-panel #conditions label{display:flex;align-items:center;gap:7px;min-height:30px}
+.first-pilot .camera-panel #conditions input{flex:0 0 auto;accent-color:#17675e}
+.first-pilot .camera-panel #inspectionCount{font-weight:700;margin:9px 0 2px}
+.first-pilot .camera-panel #inspection{margin:0;padding-left:20px;line-height:1.45}
+@media(max-width:600px){.first-pilot .camera-panel #cameraDetails>.controls:first-of-type{grid-template-columns:1fr}.first-pilot .camera-panel #conditions{grid-template-columns:1fr}}
+
+/* Existing R4 scenes retained: shared reading and audio controls, original topic-specific CGI and task. */
+.first-pilot.guided-expanded .keypoint,.first-pilot.guided-expanded .keypoint strong{display:block}.first-pilot.guided-expanded #status{display:block}.first-pilot.guided-expanded #scenarios{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.first-pilot.guided-expanded #scenarios button{font-size:14px;min-height:38px;padding:7px 10px}

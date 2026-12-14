@@ -1,0 +1,69 @@
+# Elektrik EDU
+Bağımsız 9–12. sınıf mesleki eğitim uygulaması. [V3.0 LOCKED](PROJECT_MANIFESTO.md) · [Güncel devir](NEXT_TASK.md).
+
+## Yerel açılış
+Depo dosyalarını aynı klasör yapısıyla saklayın. Windows'ta BASLAT.bat veya doğrudan index.html açılır. Yerel sunucu veya ek kurulum hedeflenmez. GitHub önizlemesi uygulamayı çalıştırmaz. İsteğe bağlı kaynak bağlantıları internet gerektirir. WebGL ve yerel Türkçe ses cihaz/tarayıcı desteğine bağlıdır. Gerçek Windows/Edge/Chrome file:// ve doğal ses kabulü henüz yapılmadı.
+
+## R9 geliştirme adayları
+[Dashboard](index.html) · [R4 ilk üç konu](app/r4/lesson.html) · [R5 riskler](app/r5/lesson.html) · [R6 ilk yardım](app/r6/lesson.html) · [R7 İSG tedbirleri](app/r7/lesson.html) · [R8 vücut bölgeleri](app/r8/lesson.html) · [R9 KKD türleri](app/r9/lesson.html) · [R9 kanıtları](docs/edu-recovery/R9_EVIDENCE.json).
+46 kitap kimliği, sekiz aday, 78 öğretmen bölümü ve 54 açıklamalı soru. R6 ilk yardım eğitimi güvenli karar ve kurmaca acil çağrı provasıdır, gerçek arama veya tıbbi işlem yapmaz. Önceki kaynaklar korunur. PDF/kapak baytları kamuya yeniden dağıtım izni doğrulanmadığı için depoda yoktur.
+
+R7: 10 sanal güvenlik koşulu, dört hareketli kuru söndürücü maket aşaması ve sıra alıştırması. Gerçek yangın veya basınçlı cihaz simülasyonu değil; §20 doğal anlatım zorunlu.
+
+R8: Kitap Tablo 1.3 değerleri, etkileşimli 3D bölge modeli, grafik ve karşılaştırma. Kaynak dağılımı kişisel risk tahmini değildir.
+
+R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR rubriği ve native kabul bekliyor. Modeller güvenli tanıma amaçlıdır; gerçek çalışma yetkisi vermez.
+
+## R10 — Birinci öğrenme birimi değerlendirme adayı
+[Ölçme ve Değerlendirme](app/r10/lesson.html) · [Kanıt](docs/edu-recovery/R10_EVIDENCE.json). Sekiz konu adayı, bir ayrı ünite değerlendirmesi, 84 öğretmen anlatımı; 54 önceki konu sorusu ve 18 yeni nesnel banka öğesi + 4 açık uçlu soru. R7 WebGL sahnesi yeniden kullanılır. Gerçek tarayıcı ve ses kabulü bekliyor.
+
+## R11 — Metre Ölçümleri
+[Metre ölçümleri](app/r11/lesson.html) · [Kanıt](docs/edu-recovery/R11_EVIDENCE.json). Dört 3D eğitim aracı, ortak CGI, Uygulama 2.1, 12 yeni anlatım ve 12 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R12 — Kumpasla Ölçümler
+[Kumpas laboratuvarı](app/r12/lesson.html) · [Kanıt](docs/edu-recovery/R12_EVIDENCE.json). 4 ölçüm türü, 4 analog çözünürlük, dijital sıfır, 17 numune, 12 öğretmen anlatımı ve 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R13 — Mikrometre Çeşitleri ve Yapısı
+[Mikrometre mekanizması](app/r13/lesson.html) · [Kanıt](docs/edu-recovery/R13_EVIDENCE.json). 9 parça, üç görünüm, analog/dijital, vida-adım ilişkisi, 12 anlatım ve 12 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R14 — Mikrometreyle Çap Ölçümleri
+[Çap ölçüm laboratuvarı](app/r14/lesson.html) · [Kanıt](docs/edu-recovery/R14_EVIDENCE.json). §22 bağlamsal öğretim, iki kaynak örneği, üç tel/altı ölçüm, radyal emaye kalınlığı, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R15 — Lüksmetre Ölçümleri
+[Lüksmetre laboratuvarı](app/r15/lesson.html) · [Kanıt](docs/edu-recovery/R15_EVIDENCE.json). 3D lamba ve sensör, ideal fotometri, HOLD ve birim, beş ölçüm ve grafik, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R16 — Dijital Takometrenin Yapısı ve Çalışması
+[Takometre laboratuvarı](app/r16/lesson.html) · [Kanıt](docs/edu-recovery/R16_EVIDENCE.json). 3D motor, optik/temaslı sensör, fiziksel zaman ve darbe grafiği, RPM, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R17 — Dijital Takometreyle Devir Ölçümleri
+[Ölçüm atölyesi](app/r17/lesson.html) · [Kanıt](docs/edu-recovery/R17_EVIDENCE.json). R16 CGI/model yeniden kullanımı, güvenli sanal iş akışı, iki pencere, beş senaryo, ayrı hafıza/kayıt, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R18 — Desibelmetre Ölçümleri
+[Desibelmetre laboratuvarı](app/r18/lesson.html) · [Kanıt](docs/edu-recovery/R18_EVIDENCE.json). 3D cihaz, mikrofon diyaframı, ideal A/Z ve FAST/SLOW, üç ölçüm noktası, 14 anlatım ve 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R19 — Termometre Ölçümleri ve Uygulama 2.5
+[Termometre laboratuvarı](app/r19/lesson.html) · [Kanıt](docs/edu-recovery/R19_EVIDENCE.json). 3D cihazlar, NTC ve IR modeli, üç büyüklük uygulaması, 14 anlatım ve 18 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R20 — Fiziksel Ölçme Uygulamaları değerlendirmesi
+[İkinci birim değerlendirmesi](app/r20/lesson.html) · [Kanıt](docs/edu-recovery/R20_EVIDENCE.json). Dallanan ağaç, 16 kartlı grid, dört vaka, altı seçenekli soru görevi, yedi 3D karşılaştırma ve 10 öğretmen anlatımı. Gerçek görsel ve ses kabulü bekliyor.
+
+## R21 — Ölçme, Kesme ve Kontrol Kavramları
+[3D mekanik atölye](app/r21/lesson.html) · [Kanıt](docs/edu-recovery/R21_EVIDENCE.json). Birim 3 gerçek başlık indeksi, hareketli kesme modeli, kerf ve tolerans, son kontrol, 12 anlatım ve 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R22 — Uzunluk Ölçümü / Çekiç Atölyesi
+[3D çekiç ölçümü](app/r22/lesson.html) · [Kanıt](docs/edu-recovery/R22_EVIDENCE.json). Üç görünüş, dokuz ölçü oku, iki özgün numune, cetvel/şerit/kumpas ve 12 anlatım, 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R23 — Mengeneler ve Özellikleri
+[3D mengene atölyesi](app/r23/lesson.html) · [Kanıt](docs/edu-recovery/R23_EVIDENCE.json). Hareketli vida ve çene, iç kesit, ilk temas, takoz, ergonomi ve bakım, 12 anlatım, 14 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R24 — El Testeresi ve Özellikleri
+[3D testere atölyesi](app/r24/lesson.html) · [Kanıt](docs/edu-recovery/R24_EVIDENCE.json). Lama ve gergi, üç profil, markalama, ideal kesme, Venn, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R25 — Matkaplar
+[3D matkap atölyesi](app/r25/lesson.html) · [Kanıt](docs/edu-recovery/R25_EVIDENCE.json). Dört makine varyantı, motor/mil/mandren, ideal devir ve besleme, silindirik boşluk ve geri çekme, 14 anlatım, 16 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R26 — Matkap Uçları ve Merkezleme
+[3D uç ve nokta atölyesi](app/r26/lesson.html) · [Kanıt](docs/edu-recovery/R26_EVIDENCE.json). Dört uç türü, helisel oluk, 100×20 mm lama, Ø10 merkez, altı güvenlik kuralı, 15 anlatım, 18 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+## R27 — Pançlar ve Dairesel Kesme
+[3D panç atölyesi](app/r27/lesson.html) · [Kanıt](docs/edu-recovery/R27_EVIDENCE.json). Halka kesici ve kılavuz, beş kaynak aşaması, alan/hacim dengesi, ayrılan delikli parça, 15 anlatım, 18 soru. Gerçek görsel ve ses kabulü bekliyor.

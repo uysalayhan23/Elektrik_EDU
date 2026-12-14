@@ -1,0 +1,47 @@
+{
+  "status": "TEST_ONLY_PREVIEW_READY_NOT_RELEASED",
+  "userDecision": "R126 yeni ders geliştirmesini durdur; önce uygulama aktarımı, sonra 4. Öğrenme Birimi ölçme-değerlendirme s.113.",
+  "baseMain": "623146d898d3212da6259fbf95e9d7cfbbdc5502",
+  "baseTree": "55ea7a932f349a70cddd182633306b4aa15b7925",
+  "sourceCandidate": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+  "sourceCandidateTree": "aac7ab0912104d1e3e505100b1628a6fcaa2226b",
+  "previewCommit": "9ac393ceb4e7e496dd17c87e37b9fb2b5118a95f",
+  "previewTree": "c413a539ac3617c3257ec7fbe444d0759113fa1a",
+  "previewPath": "docs/edu-recovery/test-only/R125",
+  "appTree": "86e99f04ee4ce964965133bb0dc3a5e382a6deac",
+  "liveRootApp": "ba205602630a5eb071d14bb89c3d64556f2a41c7",
+  "verifiedSourceFiles": 280,
+  "allPreviewFiles": 282,
+  "sourceBytes": 3150355,
+  "overlay": {
+    "base": 58,
+    "carrier": 58,
+    "candidate": 58,
+    "mode": 58,
+    "conflicts": 0,
+    "missing": 0
+  },
+  "unit3Freeze": {
+    "referenceTree": "37e196380b9be3565c497acf08af2266acb8102b",
+    "paths": 68,
+    "changed": 0
+  },
+  "tests": {
+    "model": 30178,
+    "isolatedPanelMock": 23,
+    "featureAndRouteSmoke": 11,
+    "measurementRoutes": 8,
+    "measurementQuestionCount": 52,
+    "scope": "actual preview JS source in tool runtime; no real browser DOM"
+  },
+  "blockers": [
+    "Windows/Edge file://, GPU, natural audio, full mandatory acceptance NOT_RUN",
+    "ANA integration not confirmed",
+    "Direct ZIP binary retrieval unavailable; GitHub preview tree verified, standard archive URL not independently downloaded",
+    "Full archive assembly and all-58 syntax check encountered tool call limits; no PASS claimed"
+  ],
+  "mainAppPublication": "BLOCKED_PENDING_MANDATORY_ACCEPTANCE",
+  "noNewLesson": true,
+  "previousCandidatePreserved": true,
+  "actionsStarted": 0
+}

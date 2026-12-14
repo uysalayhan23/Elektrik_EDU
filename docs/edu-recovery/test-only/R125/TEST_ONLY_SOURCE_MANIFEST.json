@@ -1,0 +1,1703 @@
+{
+  "status": "TEST_ONLY_NOT_RELEASED",
+  "sourceCommit": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+  "sourceTree": "aac7ab0912104d1e3e505100b1628a6fcaa2226b",
+  "sourceAppTree": "86e99f04ee4ce964965133bb0dc3a5e382a6deac",
+  "baseMain": "623146d898d3212da6259fbf95e9d7cfbbdc5502",
+  "sourceFiles": [
+    {
+      "path": "BASLAT.bat",
+      "mode": "100644",
+      "gitBlob": "de119d111306aa56e27c67bd59234acff8f41954",
+      "bytes": 163
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "gitBlob": "eab96b1419e844fdc5a770b6438c1af70b5a15ee",
+      "bytes": 7053
+    },
+    {
+      "path": "app/batch/content.js",
+      "mode": "100644",
+      "gitBlob": "70e8e065bcd2926c66b3faf19d0912eeb0b6629d",
+      "bytes": 38953
+    },
+    {
+      "path": "app/batch/lesson.html",
+      "mode": "100644",
+      "gitBlob": "0b16d3be76c9868e82fa447d980b4c779d040e67",
+      "bytes": 6454
+    },
+    {
+      "path": "app/batch/models.js",
+      "mode": "100644",
+      "gitBlob": "768d95ebf2413266c1c76df7b0cc88b37a6039e4",
+      "bytes": 15288
+    },
+    {
+      "path": "app/batch/runtime.js",
+      "mode": "100644",
+      "gitBlob": "bfa4dd711eac247eb1123180085b4fb593d6ef3b",
+      "bytes": 21555
+    },
+    {
+      "path": "app/bell/content.js",
+      "mode": "100644",
+      "gitBlob": "1f9cf89fa5a73bbb880b9fcad5e48cdaa74f8455",
+      "bytes": 30708
+    },
+    {
+      "path": "app/bell/lesson.html",
+      "mode": "100644",
+      "gitBlob": "d93c051ad665c1c544f28291b614397cc7084fb8",
+      "bytes": 6766
+    },
+    {
+      "path": "app/bell/models.js",
+      "mode": "100644",
+      "gitBlob": "116ce78aea3e64f42e2b3d6a78086134419050fb",
+      "bytes": 4006
+    },
+    {
+      "path": "app/bell/runtime.js",
+      "mode": "100644",
+      "gitBlob": "740505044d451c80661e0a67d1d6b7a3279dec4d",
+      "bytes": 16339
+    },
+    {
+      "path": "app/book-end/content.js",
+      "mode": "100644",
+      "gitBlob": "3b2f43e72ab62d1f80fe333a707e4d038dc5c65a",
+      "bytes": 12803
+    },
+    {
+      "path": "app/book-end/lesson.html",
+      "mode": "100644",
+      "gitBlob": "4139d4286d986a717aa4a8bd6fd6416d6c7c5c15",
+      "bytes": 6933
+    },
+    {
+      "path": "app/book-end/models.js",
+      "mode": "100644",
+      "gitBlob": "eb6283e87201a7613816178b9676f55bb8409b84",
+      "bytes": 6075
+    },
+    {
+      "path": "app/book-end/runtime.js",
+      "mode": "100644",
+      "gitBlob": "ef7eb0a74f868d94e758cac871efce15b5377136",
+      "bytes": 15916
+    },
+    {
+      "path": "app/capacitors/content.js",
+      "mode": "100644",
+      "gitBlob": "fb6260f22a6c6c0be814dde716dd7a05f5f01a0c",
+      "bytes": 21089
+    },
+    {
+      "path": "app/capacitors/lesson.html",
+      "mode": "100644",
+      "gitBlob": "d4598766a865eeaf54f9d33637a6d92eed19f8b3",
+      "bytes": 6733
+    },
+    {
+      "path": "app/capacitors/models.js",
+      "mode": "100644",
+      "gitBlob": "01db9532d5ca0c45c56c9ddd130ba184a3b0c3c2",
+      "bytes": 4820
+    },
+    {
+      "path": "app/capacitors/runtime.js",
+      "mode": "100644",
+      "gitBlob": "7076e185b6e8451ad607d6473473fdc0bed62da2",
+      "bytes": 25436
+    },
+    {
+      "path": "app/catalog-data.js",
+      "mode": "100644",
+      "gitBlob": "68506d502c61be93005050d72a455e56952aa654",
+      "bytes": 145341
+    },
+    {
+      "path": "app/cgi/renderer.js",
+      "mode": "100644",
+      "gitBlob": "41e376a446bfa29b7e1144d02ddb5f46038cab01",
+      "bytes": 10886
+    },
+    {
+      "path": "app/coil-diode/content.js",
+      "mode": "100644",
+      "gitBlob": "82650bfbe85dfa696e98cb92c62e93803b65ce00",
+      "bytes": 25883
+    },
+    {
+      "path": "app/coil-diode/lesson.html",
+      "mode": "100644",
+      "gitBlob": "4d3b84c14672757e076e67a5a1f8a1bc29e4519a",
+      "bytes": 6713
+    },
+    {
+      "path": "app/coil-diode/models.js",
+      "mode": "100644",
+      "gitBlob": "3f45458bc680e260fb889ebb88ca68f46212eb3e",
+      "bytes": 5324
+    },
+    {
+      "path": "app/coil-diode/runtime.js",
+      "mode": "100644",
+      "gitBlob": "6a0a779076b9ac741edbdbea9241451baad6a549",
+      "bytes": 20108
+    },
+    {
+      "path": "app/dashboard.css",
+      "mode": "100644",
+      "gitBlob": "9238ebcfe297d37afd732031f1e44a10df4a6d35",
+      "bytes": 7536
+    },
+    {
+      "path": "app/dashboard.js",
+      "mode": "100644",
+      "gitBlob": "6ad505a45d3646876c6c32767912006d55b0c7f6",
+      "bytes": 24615
+    },
+    {
+      "path": "app/draw9/content.js",
+      "mode": "100644",
+      "gitBlob": "4c62b9c3928dfa1b6cd96a3a125f5d7dcc2921bb",
+      "bytes": 25900
+    },
+    {
+      "path": "app/draw9/lesson.html",
+      "mode": "100644",
+      "gitBlob": "b32e17da29f4158c0787a576a426358ca71a4819",
+      "bytes": 6755
+    },
+    {
+      "path": "app/draw9/models.js",
+      "mode": "100644",
+      "gitBlob": "9a76c0b84f5075c19188258a019c453bc720fd4d",
+      "bytes": 3584
+    },
+    {
+      "path": "app/draw9/runtime.js",
+      "mode": "100644",
+      "gitBlob": "6790980a13c640a98bf2e5ca7b0d907ffe8fea8c",
+      "bytes": 15376
+    },
+    {
+      "path": "app/earth10/content.js",
+      "mode": "100644",
+      "gitBlob": "ef38f1017ca859b1b8e0e4679ddf26237e1cafde",
+      "bytes": 27751
+    },
+    {
+      "path": "app/earth10/lesson.html",
+      "mode": "100644",
+      "gitBlob": "eab857931d475edaddd06e0e9ca7a4c4548f49c3",
+      "bytes": 6788
+    },
+    {
+      "path": "app/earth10/models.js",
+      "mode": "100644",
+      "gitBlob": "bcb822f6a791173d73aef3dc8cccbc674cf8a315",
+      "bytes": 3568
+    },
+    {
+      "path": "app/earth10/runtime.js",
+      "mode": "100644",
+      "gitBlob": "52f23265dee56386123736a975891c7af1d27a6c",
+      "bytes": 14668
+    },
+    {
+      "path": "app/guided-audio/adapter.js",
+      "mode": "100644",
+      "gitBlob": "b8be65a67460ab75ef159a49b10ab1c02875d830",
+      "bytes": 11028
+    },
+    {
+      "path": "app/guided-audio/camera-dock.css",
+      "mode": "100644",
+      "gitBlob": "94cdd8527bbd2bac6f0613aceb5e262391289d8b",
+      "bytes": 1139
+    },
+    {
+      "path": "app/guided-audio/component-compare.js",
+      "mode": "100644",
+      "gitBlob": "f3c6dfbafedd1f736ce662b37c434f0ea2bdcc47",
+      "bytes": 7417
+    },
+    {
+      "path": "app/guided-audio/draw-earth-compare.js",
+      "mode": "100644",
+      "gitBlob": "428487a54ba2243e35f38c1db96ca7bca223414d",
+      "bytes": 6831
+    },
+    {
+      "path": "app/guided-audio/electronics-compare.js",
+      "mode": "100644",
+      "gitBlob": "515638cf2f19b5f0debd7aa017d8aaee9c764d48",
+      "bytes": 8587
+    },
+    {
+      "path": "app/guided-audio/final-compare.js",
+      "mode": "100644",
+      "gitBlob": "78691ae3e6f9b5b0c90e88e5d33c0b24132c5493",
+      "bytes": 7333
+    },
+    {
+      "path": "app/guided-audio/group-compare.js",
+      "mode": "100644",
+      "gitBlob": "47e09f0c523036446240d3fd57db068b0b5d295a",
+      "bytes": 6414
+    },
+    {
+      "path": "app/guided-audio/install-compare.js",
+      "mode": "100644",
+      "gitBlob": "5fa3f3228141a12cd7c03b17fd865118e5b8aff0",
+      "bytes": 7038
+    },
+    {
+      "path": "app/guided-audio/measure-compare.css",
+      "mode": "100644",
+      "gitBlob": "9fdffd567f92b4ffa45e6b8abae4762ea9c1c27d",
+      "bytes": 1336
+    },
+    {
+      "path": "app/guided-audio/measure-compare.js",
+      "mode": "100644",
+      "gitBlob": "c27270cab78c022f69af4cab2cab4ec53ddb6f5c",
+      "bytes": 22462
+    },
+    {
+      "path": "app/guided-audio/mechanical-compare.js",
+      "mode": "100644",
+      "gitBlob": "d4fb8dc998b78443e37bbe678eb4bc430640089a",
+      "bytes": 6711
+    },
+    {
+      "path": "app/guided-audio/power-compare.js",
+      "mode": "100644",
+      "gitBlob": "75332376da8d987049342e47636e1020fc3a4d40",
+      "bytes": 6143
+    },
+    {
+      "path": "app/guided-audio/reasoning.css",
+      "mode": "100644",
+      "gitBlob": "abf01761f7a9928f62df8702aa75d86ee03a89d0",
+      "bytes": 858
+    },
+    {
+      "path": "app/guided-audio/reasoning.js",
+      "mode": "100644",
+      "gitBlob": "0bf55198792037a47542004c6a69d7d6a420f729",
+      "bytes": 15894
+    },
+    {
+      "path": "app/guided-audio/registry.js",
+      "mode": "100644",
+      "gitBlob": "142956779bc5dd201e993390241ecfeaa6c5d35d",
+      "bytes": 31113
+    },
+    {
+      "path": "app/guided-audio/style.css",
+      "mode": "100644",
+      "gitBlob": "63afb961f98fc587f3f4e7a9dc1482a78e194937",
+      "bytes": 535
+    },
+    {
+      "path": "app/guided-audio/transfer-reasoning.js",
+      "mode": "100644",
+      "gitBlob": "55b8cc97475950d1116b23ac6fc4475d5113f05b",
+      "bytes": 7913
+    },
+    {
+      "path": "app/guided/guided.css",
+      "mode": "100644",
+      "gitBlob": "479e8f878f5ace94481e3fc2439af905f10ccffa",
+      "bytes": 4399
+    },
+    {
+      "path": "app/install-apps/content.js",
+      "mode": "100644",
+      "gitBlob": "e03d9d5607874de9db43f680969e6dff2ed568ef",
+      "bytes": 12644
+    },
+    {
+      "path": "app/install-apps/lesson.html",
+      "mode": "100644",
+      "gitBlob": "b513c5a177a380fbb5cfd29070c4c79516abb786",
+      "bytes": 6724
+    },
+    {
+      "path": "app/install-apps/models.js",
+      "mode": "100644",
+      "gitBlob": "ba3fb47334eaaf8cd8b8cf362f9729b0a409415f",
+      "bytes": 4011
+    },
+    {
+      "path": "app/install-apps/runtime.js",
+      "mode": "100644",
+      "gitBlob": "c2f037c04c2726068ae8c9673ab07aab507ac33c",
+      "bytes": 12765
+    },
+    {
+      "path": "app/installation/content.js",
+      "mode": "100644",
+      "gitBlob": "03a00d337a8a0d686e673d1e36170bdb1d44a295",
+      "bytes": 16011
+    },
+    {
+      "path": "app/installation/lesson.html",
+      "mode": "100644",
+      "gitBlob": "25a9fa563566ccbd5afa87680cfd32892e92a672",
+      "bytes": 6685
+    },
+    {
+      "path": "app/installation/models.js",
+      "mode": "100644",
+      "gitBlob": "1659bc4b2645cfd553e73dee463516fc7c3c93c0",
+      "bytes": 6968
+    },
+    {
+      "path": "app/installation/runtime.js",
+      "mode": "100644",
+      "gitBlob": "da2da80e6d7f182e2d03de457122593b39107195",
+      "bytes": 18188
+    },
+    {
+      "path": "app/lessons/edu9-tee-1-1-1.html",
+      "mode": "100644",
+      "gitBlob": "a1883f459940334856609728351c1f7d6f6d695d",
+      "bytes": 18254
+    },
+    {
+      "path": "app/light-lab/content.js",
+      "mode": "100644",
+      "gitBlob": "d1ce6d3889ce92ddbb44e4a280fbc46389015472",
+      "bytes": 21390
+    },
+    {
+      "path": "app/light-lab/lesson.html",
+      "mode": "100644",
+      "gitBlob": "0428e80d112a02774d0d706a0d385984efb9e651",
+      "bytes": 6705
+    },
+    {
+      "path": "app/light-lab/models.js",
+      "mode": "100644",
+      "gitBlob": "67baaca4e8784caaeaeeee87ead6f1fdb2b18143",
+      "bytes": 4043
+    },
+    {
+      "path": "app/light-lab/runtime.js",
+      "mode": "100644",
+      "gitBlob": "87db36a81dc707fe3ce4de6a8a8f49313ed24e51",
+      "bytes": 20893
+    },
+    {
+      "path": "app/lighting/content.js",
+      "mode": "100644",
+      "gitBlob": "2795d5f830f450bb06fbe22b2f0af3c74e6dd5ef",
+      "bytes": 28111
+    },
+    {
+      "path": "app/lighting/lesson.html",
+      "mode": "100644",
+      "gitBlob": "aad9f5c7e6f2469eff3b2172153d9ac7c774b0bc",
+      "bytes": 6754
+    },
+    {
+      "path": "app/lighting/models.js",
+      "mode": "100644",
+      "gitBlob": "f624145377715658ce719865467e11b73fc55681",
+      "bytes": 5801
+    },
+    {
+      "path": "app/lighting/runtime.js",
+      "mode": "100644",
+      "gitBlob": "b8728e7d97065f542d4090bbd2a7e6430730d401",
+      "bytes": 16455
+    },
+    {
+      "path": "app/measurement/content.js",
+      "mode": "100644",
+      "gitBlob": "17e178c666fd1f161a0057107ae494b3e584a624",
+      "bytes": 31718
+    },
+    {
+      "path": "app/measurement/lesson.html",
+      "mode": "100644",
+      "gitBlob": "d00dd44fd0ea3f81aa0842937fca988b47beeb14",
+      "bytes": 7055
+    },
+    {
+      "path": "app/measurement/models.js",
+      "mode": "100644",
+      "gitBlob": "4b7c76828138e2f4980ee31651be25d6389b165b",
+      "bytes": 17032
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "mode": "100644",
+      "gitBlob": "d2a68d6e46e227163eedd0b2654d85e31a7e15a0",
+      "bytes": 32999
+    },
+    {
+      "path": "app/mechanics/content.js",
+      "mode": "100644",
+      "gitBlob": "dd8d8d906e831b3520a88449935f6b17976829b1",
+      "bytes": 20159
+    },
+    {
+      "path": "app/mechanics/lesson.html",
+      "mode": "100644",
+      "gitBlob": "24494c08a24a68221ba5f658c111e78f1691afca",
+      "bytes": 6356
+    },
+    {
+      "path": "app/mechanics/models.js",
+      "mode": "100644",
+      "gitBlob": "c50f4c0f42ed917c9b6c720b408f28e5bfdd6a68",
+      "bytes": 7434
+    },
+    {
+      "path": "app/mechanics/runtime.js",
+      "mode": "100644",
+      "gitBlob": "a561b88bf362d9f31a75913aa7b8b03b7b297d10",
+      "bytes": 10752
+    },
+    {
+      "path": "app/meters/content.js",
+      "mode": "100644",
+      "gitBlob": "183073ba48233c08ff8e8c7b11a614418dae5198",
+      "bytes": 21018
+    },
+    {
+      "path": "app/meters/lesson.html",
+      "mode": "100644",
+      "gitBlob": "5771d5d0014f5a0670e856f49b94863f1e8386a7",
+      "bytes": 6883
+    },
+    {
+      "path": "app/meters/models.js",
+      "mode": "100644",
+      "gitBlob": "0931a5576fc951bc910e1b306d40ca8484c161d1",
+      "bytes": 5117
+    },
+    {
+      "path": "app/meters/runtime.js",
+      "mode": "100644",
+      "gitBlob": "fa38dc7abe71a03ace5e303d4ee89c96eb874541",
+      "bytes": 17623
+    },
+    {
+      "path": "app/paper9/content.js",
+      "mode": "100644",
+      "gitBlob": "bfdabafe52324cceebe392e352696f706cf44d6c",
+      "bytes": 29579
+    },
+    {
+      "path": "app/paper9/lesson.html",
+      "mode": "100644",
+      "gitBlob": "d26d8cf435a02465ad9527caff808ccaea0894fe",
+      "bytes": 6744
+    },
+    {
+      "path": "app/paper9/models.js",
+      "mode": "100644",
+      "gitBlob": "6fb352805d748ef81ce9187151e48cf255331d43",
+      "bytes": 4294
+    },
+    {
+      "path": "app/paper9/runtime.js",
+      "mode": "100644",
+      "gitBlob": "7a6eaf504cc24cdd6934a26580714dd4c94230db",
+      "bytes": 16436
+    },
+    {
+      "path": "app/pcb/content.js",
+      "mode": "100644",
+      "gitBlob": "263b61eb7a3386c0139a6ca20699adc7f54c47ac",
+      "bytes": 26784
+    },
+    {
+      "path": "app/pcb/lesson.html",
+      "mode": "100644",
+      "gitBlob": "04aa71d69b165501d7d3f6b7cc4727a8b2f2905b",
+      "bytes": 6875
+    },
+    {
+      "path": "app/pcb/models.js",
+      "mode": "100644",
+      "gitBlob": "974f0d8a84d99c44f33acbac11c983fcb7b02ac6",
+      "bytes": 4264
+    },
+    {
+      "path": "app/pcb/runtime.js",
+      "mode": "100644",
+      "gitBlob": "d6e3b40b8afa5d420898f72962c61be38d8403e0",
+      "bytes": 16994
+    },
+    {
+      "path": "app/power-supply/content.js",
+      "mode": "100644",
+      "gitBlob": "5deb6e218afcc6503b2cd9bb35f26b1d1130d525",
+      "bytes": 26929
+    },
+    {
+      "path": "app/power-supply/lesson.html",
+      "mode": "100644",
+      "gitBlob": "83c033a078fc73ff817fcc5810815e46a90f8b63",
+      "bytes": 6773
+    },
+    {
+      "path": "app/power-supply/models.js",
+      "mode": "100644",
+      "gitBlob": "d617c22bc3939a9df40fc80fd85fba71dd25bc6f",
+      "bytes": 4615
+    },
+    {
+      "path": "app/power-supply/runtime.js",
+      "mode": "100644",
+      "gitBlob": "73ea23a4dde0651c88d585b172461945c48e4878",
+      "bytes": 15389
+    },
+    {
+      "path": "app/r10/content.js",
+      "mode": "100644",
+      "gitBlob": "5f666d97708c965ea489c956570ec788128e3046",
+      "bytes": 9292
+    },
+    {
+      "path": "app/r10/lesson.html",
+      "mode": "100644",
+      "gitBlob": "1301dbb3ccd607e26bcc92f18dfe83792d6170d8",
+      "bytes": 7637
+    },
+    {
+      "path": "app/r10/runtime.js",
+      "mode": "100644",
+      "gitBlob": "25b62e6459b0745eaf86f3d8abc67f25e990afc1",
+      "bytes": 12381
+    },
+    {
+      "path": "app/r11/content.js",
+      "mode": "100644",
+      "gitBlob": "e893261f7c804e850d459834e2c57ddeadc8d43b",
+      "bytes": 9646
+    },
+    {
+      "path": "app/r11/lesson.html",
+      "mode": "100644",
+      "gitBlob": "7c353cf2a1abe61c216b811b3ca24565695c6248",
+      "bytes": 12822
+    },
+    {
+      "path": "app/r11/model.js",
+      "mode": "100644",
+      "gitBlob": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+      "bytes": 5078
+    },
+    {
+      "path": "app/r11/runtime.js",
+      "mode": "100644",
+      "gitBlob": "e73db8413e29e959c3d182fc728e739638256785",
+      "bytes": 14892
+    },
+    {
+      "path": "app/r12/content.js",
+      "mode": "100644",
+      "gitBlob": "f002940bbef8ee9a06baa3cdd3bee043a8eec66e",
+      "bytes": 11557
+    },
+    {
+      "path": "app/r12/lesson.html",
+      "mode": "100644",
+      "gitBlob": "1a889265f08307f805916f6d2f0ad0e408fd6213",
+      "bytes": 12993
+    },
+    {
+      "path": "app/r12/model.js",
+      "mode": "100644",
+      "gitBlob": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a",
+      "bytes": 6152
+    },
+    {
+      "path": "app/r12/runtime.js",
+      "mode": "100644",
+      "gitBlob": "241ea1a139891b4f4fa2c82ee3e0e7294e559ab0",
+      "bytes": 16534
+    },
+    {
+      "path": "app/r13/content.js",
+      "mode": "100644",
+      "gitBlob": "ba44a699f4c80c5923afc29a35daf9528df73294",
+      "bytes": 8594
+    },
+    {
+      "path": "app/r13/lesson.html",
+      "mode": "100644",
+      "gitBlob": "966ed88869488145d459cf25ca72d86761faa234",
+      "bytes": 10681
+    },
+    {
+      "path": "app/r13/model.js",
+      "mode": "100644",
+      "gitBlob": "9e3969f23a6b9b5bb5f940a3c6746664458441dc",
+      "bytes": 6469
+    },
+    {
+      "path": "app/r13/runtime.js",
+      "mode": "100644",
+      "gitBlob": "c0986a657f68026ef28b3d5ad909145536dd52b8",
+      "bytes": 11418
+    },
+    {
+      "path": "app/r14/content.js",
+      "mode": "100644",
+      "gitBlob": "9fd7836bcc472a891db60c191d758edaa3f63af3",
+      "bytes": 15535
+    },
+    {
+      "path": "app/r14/lesson.html",
+      "mode": "100644",
+      "gitBlob": "a060d6cbe8020e6d44865f7f398a1550e12f2368",
+      "bytes": 14316
+    },
+    {
+      "path": "app/r14/model.js",
+      "mode": "100644",
+      "gitBlob": "96fb6d74996b5b59351fdf840f814cf1c2b52472",
+      "bytes": 4019
+    },
+    {
+      "path": "app/r14/runtime.js",
+      "mode": "100644",
+      "gitBlob": "7f7ff1b744ecbc2af3d63e895009e4034ba964f8",
+      "bytes": 16261
+    },
+    {
+      "path": "app/r15/content.js",
+      "mode": "100644",
+      "gitBlob": "2fc11d50c9a176accda8306367a17b742bf1c4f7",
+      "bytes": 15292
+    },
+    {
+      "path": "app/r15/lesson.html",
+      "mode": "100644",
+      "gitBlob": "5345b00a00592aacdf137bf1f33964e536e6ed88",
+      "bytes": 13785
+    },
+    {
+      "path": "app/r15/model.js",
+      "mode": "100644",
+      "gitBlob": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+      "bytes": 5938
+    },
+    {
+      "path": "app/r15/runtime.js",
+      "mode": "100644",
+      "gitBlob": "bfa9828d74155c68c831dba987d9797cb14e26f8",
+      "bytes": 14883
+    },
+    {
+      "path": "app/r16/content.js",
+      "mode": "100644",
+      "gitBlob": "918fd3037e58f4326f37e4994d69afcbba7a3c49",
+      "bytes": 12548
+    },
+    {
+      "path": "app/r16/lesson.html",
+      "mode": "100644",
+      "gitBlob": "5ea791ad001146e6604a246d6bda200852daa5f9",
+      "bytes": 12715
+    },
+    {
+      "path": "app/r16/model.js",
+      "mode": "100644",
+      "gitBlob": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+      "bytes": 6347
+    },
+    {
+      "path": "app/r16/runtime.js",
+      "mode": "100644",
+      "gitBlob": "42b99009f76eceba2141d909f6ce2301af6bcf28",
+      "bytes": 12447
+    },
+    {
+      "path": "app/r17/content.js",
+      "mode": "100644",
+      "gitBlob": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18",
+      "bytes": 13456
+    },
+    {
+      "path": "app/r17/lesson.html",
+      "mode": "100644",
+      "gitBlob": "e79823ac0789fb4b324bc1193cd8b054182c5bfd",
+      "bytes": 13113
+    },
+    {
+      "path": "app/r17/model.js",
+      "mode": "100644",
+      "gitBlob": "33fdf0c03e91f6f9bdb6210051633d5c9a81f9e9",
+      "bytes": 7154
+    },
+    {
+      "path": "app/r17/runtime.js",
+      "mode": "100644",
+      "gitBlob": "8a60f0fd173a920319a41a9081cd0a42222c14d1",
+      "bytes": 12975
+    },
+    {
+      "path": "app/r18/content.js",
+      "mode": "100644",
+      "gitBlob": "06e634f430f88e7cce846248f9676fe4cb5670ef",
+      "bytes": 12724
+    },
+    {
+      "path": "app/r18/lesson.html",
+      "mode": "100644",
+      "gitBlob": "d212b02f11650cbc93317b3e2596bb8e041678c4",
+      "bytes": 13192
+    },
+    {
+      "path": "app/r18/model.js",
+      "mode": "100644",
+      "gitBlob": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+      "bytes": 5258
+    },
+    {
+      "path": "app/r18/runtime.js",
+      "mode": "100644",
+      "gitBlob": "9b1aeea6995edfa7da75a1e34c88ce28e2dd766e",
+      "bytes": 12941
+    },
+    {
+      "path": "app/r19/content.js",
+      "mode": "100644",
+      "gitBlob": "0ec7d259348933e036c09941c49553f990c745a4",
+      "bytes": 14211
+    },
+    {
+      "path": "app/r19/lesson.html",
+      "mode": "100644",
+      "gitBlob": "c264674276316346f5c2262578843a4cbf70071a",
+      "bytes": 14675
+    },
+    {
+      "path": "app/r19/model.js",
+      "mode": "100644",
+      "gitBlob": "4fe6d362fcd4ba488c2730f63887edf893eb4601",
+      "bytes": 7398
+    },
+    {
+      "path": "app/r19/runtime.js",
+      "mode": "100644",
+      "gitBlob": "44eb204b44eb99cc62748a7d773414a64ae5fae9",
+      "bytes": 15360
+    },
+    {
+      "path": "app/r20/content.js",
+      "mode": "100644",
+      "gitBlob": "3a062596f8ae4cb329accef371c4fd69bb107425",
+      "bytes": 11281
+    },
+    {
+      "path": "app/r20/lesson.html",
+      "mode": "100644",
+      "gitBlob": "f7f28b28844dc4c3bdec25dba2e06709d44b0682",
+      "bytes": 8814
+    },
+    {
+      "path": "app/r20/model.js",
+      "mode": "100644",
+      "gitBlob": "91552f00f79e8547a9bd73b15a1b249471d9dab5",
+      "bytes": 3409
+    },
+    {
+      "path": "app/r20/runtime.js",
+      "mode": "100644",
+      "gitBlob": "74782e0e4accd4f217c7fee9a406b346f702906b",
+      "bytes": 14905
+    },
+    {
+      "path": "app/r21/content.js",
+      "mode": "100644",
+      "gitBlob": "0014a83fc0e6f539ec6b6d70e6685d4c58fc7a44",
+      "bytes": 11814
+    },
+    {
+      "path": "app/r21/lesson.html",
+      "mode": "100644",
+      "gitBlob": "264602d4a9d9034835dea5a781cdbe30076356a5",
+      "bytes": 13272
+    },
+    {
+      "path": "app/r21/model.js",
+      "mode": "100644",
+      "gitBlob": "82f7d398904a1db2565bf84c2d73b65bbdc1c999",
+      "bytes": 4713
+    },
+    {
+      "path": "app/r21/runtime.js",
+      "mode": "100644",
+      "gitBlob": "6d981ff243c460edc5cf08a5b0d143d126d9c041",
+      "bytes": 13322
+    },
+    {
+      "path": "app/r22/content.js",
+      "mode": "100644",
+      "gitBlob": "197ac45a1a5892a3d7f51b006fbd75f6d465030f",
+      "bytes": 11203
+    },
+    {
+      "path": "app/r22/lesson.html",
+      "mode": "100644",
+      "gitBlob": "767e89481b5f84577df172ac7c8a37f06fa02f71",
+      "bytes": 13629
+    },
+    {
+      "path": "app/r22/model.js",
+      "mode": "100644",
+      "gitBlob": "093ed5db6c9409e6168cd3103233292b5515da3b",
+      "bytes": 8020
+    },
+    {
+      "path": "app/r22/runtime.js",
+      "mode": "100644",
+      "gitBlob": "427d5de9c85f62662f8bca960446a713a331ad22",
+      "bytes": 12170
+    },
+    {
+      "path": "app/r23/content.js",
+      "mode": "100644",
+      "gitBlob": "9cfe553d26d118be5ac1fb13bfd7bb85f44b4a21",
+      "bytes": 10971
+    },
+    {
+      "path": "app/r23/lesson.html",
+      "mode": "100644",
+      "gitBlob": "f196af9ed99366a19ba5efcb0cffd5f711392370",
+      "bytes": 14026
+    },
+    {
+      "path": "app/r23/model.js",
+      "mode": "100644",
+      "gitBlob": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da",
+      "bytes": 5653
+    },
+    {
+      "path": "app/r23/runtime.js",
+      "mode": "100644",
+      "gitBlob": "72c85f75fea99792c893c0ac3962d062caeac76a",
+      "bytes": 13042
+    },
+    {
+      "path": "app/r24/content.js",
+      "mode": "100644",
+      "gitBlob": "f310807b854cbdeda3d1668c634e4761fd9bcb10",
+      "bytes": 12852
+    },
+    {
+      "path": "app/r24/lesson.html",
+      "mode": "100644",
+      "gitBlob": "96b812ff2e3c0b0f3abeb2c7c143845dd0bc2449",
+      "bytes": 16118
+    },
+    {
+      "path": "app/r24/model.js",
+      "mode": "100644",
+      "gitBlob": "d1b9a6452791c5cda5d952cb4e5a3ea802a4cf63",
+      "bytes": 7201
+    },
+    {
+      "path": "app/r24/runtime.js",
+      "mode": "100644",
+      "gitBlob": "fc0fc20a123b378b635271c04994b94a295562ae",
+      "bytes": 14208
+    },
+    {
+      "path": "app/r25/content.js",
+      "mode": "100644",
+      "gitBlob": "6b5dd05191ec125caf67d4729ded077ecb96d912",
+      "bytes": 11532
+    },
+    {
+      "path": "app/r25/lesson.html",
+      "mode": "100644",
+      "gitBlob": "c1cab3f4192dfd2a3b1f1d8e1d721f9e88252e3a",
+      "bytes": 15216
+    },
+    {
+      "path": "app/r25/model.js",
+      "mode": "100644",
+      "gitBlob": "7c6d51961675ba3eb19bc6a02097a0c00226a461",
+      "bytes": 6815
+    },
+    {
+      "path": "app/r25/runtime.js",
+      "mode": "100644",
+      "gitBlob": "8f5b0f3f0bb4681c579d84001f8024b15734ea5e",
+      "bytes": 12782
+    },
+    {
+      "path": "app/r26/content.js",
+      "mode": "100644",
+      "gitBlob": "81b63d60af5b917ada0141cfd58f0b11b9c9d333",
+      "bytes": 12633
+    },
+    {
+      "path": "app/r26/lesson.html",
+      "mode": "100644",
+      "gitBlob": "ee78ea94a830d127356f45403776aac2a74a9b66",
+      "bytes": 18127
+    },
+    {
+      "path": "app/r26/model.js",
+      "mode": "100644",
+      "gitBlob": "71ccbc94b13e3f8e5348f001bdc739ada121cda3",
+      "bytes": 7599
+    },
+    {
+      "path": "app/r26/runtime.js",
+      "mode": "100644",
+      "gitBlob": "d93e6b89c45f24384af332335a5763c88385cdae",
+      "bytes": 12321
+    },
+    {
+      "path": "app/r27/content.js",
+      "mode": "100644",
+      "gitBlob": "e887930f6c8289ff020a2798c6c40a9671464277",
+      "bytes": 11663
+    },
+    {
+      "path": "app/r27/lesson.html",
+      "mode": "100644",
+      "gitBlob": "b2072c3b59f258c0dd52926e466fd57f1735407c",
+      "bytes": 25247
+    },
+    {
+      "path": "app/r27/model.js",
+      "mode": "100644",
+      "gitBlob": "6999f664c423da9cf2464af411847599f08a8419",
+      "bytes": 7139
+    },
+    {
+      "path": "app/r27/runtime.js",
+      "mode": "100644",
+      "gitBlob": "94d1677d6deb3f38a6bd1cf5cabc59f747e10795",
+      "bytes": 12658
+    },
+    {
+      "path": "app/r28/camera-readability.test.cjs",
+      "mode": "100644",
+      "gitBlob": "2d40ac0e7ce97081f1872e993ece532436d1e297",
+      "bytes": 2166
+    },
+    {
+      "path": "app/r28/compare.js",
+      "mode": "100644",
+      "gitBlob": "348d75c2c607789ce3b3349c4862e4f07df95dc9",
+      "bytes": 4336
+    },
+    {
+      "path": "app/r28/content.js",
+      "mode": "100644",
+      "gitBlob": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+      "bytes": 8738
+    },
+    {
+      "path": "app/r28/contour.js",
+      "mode": "100644",
+      "gitBlob": "4e5a8c3d473981f7f2c31b44cb165b8b6f422574",
+      "bytes": 2937
+    },
+    {
+      "path": "app/r28/draw-error.test.cjs",
+      "mode": "100644",
+      "gitBlob": "7947b31bf5aed1191080dd8d3de191ef9c40905a",
+      "bytes": 3045
+    },
+    {
+      "path": "app/r28/drive-ui.js",
+      "mode": "100644",
+      "gitBlob": "6137ccc5e44eb2a12b9159dfd67a15991b0af66a",
+      "bytes": 15931
+    },
+    {
+      "path": "app/r28/drive.js",
+      "mode": "100644",
+      "gitBlob": "848f00fb10da26cfcad76ff24e45bf500b8af852",
+      "bytes": 13457
+    },
+    {
+      "path": "app/r28/experiment-record.test.cjs",
+      "mode": "100644",
+      "gitBlob": "474ee92f7dd060e3153337634cef237d69203b5e",
+      "bytes": 2754
+    },
+    {
+      "path": "app/r28/final-acceptance.test.cjs",
+      "mode": "100644",
+      "gitBlob": "9d9fdf18cb5e87c005cb66ed56c85e2793d63318",
+      "bytes": 1144
+    },
+    {
+      "path": "app/r28/inspection.js",
+      "mode": "100644",
+      "gitBlob": "6263c911af2a7c20eac9cd53010689ebb2c81c82",
+      "bytes": 3439
+    },
+    {
+      "path": "app/r28/lesson.html",
+      "mode": "100644",
+      "gitBlob": "9f8576e450f8dd468040bc735cd9383ed1659f62",
+      "bytes": 32356
+    },
+    {
+      "path": "app/r28/model.js",
+      "mode": "100644",
+      "gitBlob": "6d4ad64f27381bf582b23a8f4e57f3704f40ad51",
+      "bytes": 8583
+    },
+    {
+      "path": "app/r28/model.test.cjs",
+      "mode": "100644",
+      "gitBlob": "4fba33d00a8d18daa2a6f1a9cbdf7ba5c4c285e0",
+      "bytes": 2485
+    },
+    {
+      "path": "app/r28/notebook.js",
+      "mode": "100644",
+      "gitBlob": "ce90c58bf283992da68a33b62747fa627c1c5e2c",
+      "bytes": 4472
+    },
+    {
+      "path": "app/r28/pbr.js",
+      "mode": "100644",
+      "gitBlob": "253860c57255f7f1ee63fef56db1522dac051a46",
+      "bytes": 10184
+    },
+    {
+      "path": "app/r28/probe.js",
+      "mode": "100644",
+      "gitBlob": "be35485fad67aaf8cc2a368a5b642bdd58585b36",
+      "bytes": 2249
+    },
+    {
+      "path": "app/r28/reference-cut-normal.test.cjs",
+      "mode": "100644",
+      "gitBlob": "679ef921ff4d7955a2694ee3f307ad4fc0f65683",
+      "bytes": 2476
+    },
+    {
+      "path": "app/r28/reference-handedness.test.cjs",
+      "mode": "100644",
+      "gitBlob": "e618d7f8948ca73388839e147560145341abbe5a",
+      "bytes": 3358
+    },
+    {
+      "path": "app/r28/reference-ui.js",
+      "mode": "100644",
+      "gitBlob": "ed13c9495076166b097dd5e10734052cec7c121b",
+      "bytes": 3034
+    },
+    {
+      "path": "app/r28/reference.js",
+      "mode": "100644",
+      "gitBlob": "2de8e766bfed1b4fdb687fe9a562d75b1e663d26",
+      "bytes": 6481
+    },
+    {
+      "path": "app/r28/runtime.js",
+      "mode": "100644",
+      "gitBlob": "6146eeb7daf88483e8e746838c28e8591103e83d",
+      "bytes": 14641
+    },
+    {
+      "path": "app/r28/section-normal.test.cjs",
+      "mode": "100644",
+      "gitBlob": "b201ca9016f55d3fdb8e2edf45033fb3b2b196d6",
+      "bytes": 3084
+    },
+    {
+      "path": "app/r28/study-compare.js",
+      "mode": "100644",
+      "gitBlob": "505b5106d0d85af7139a0c99185bd5764656171e",
+      "bytes": 7336
+    },
+    {
+      "path": "app/r28/thread-phase.test.cjs",
+      "mode": "100644",
+      "gitBlob": "5023792d14750e330c8b60334126539381937d86",
+      "bytes": 2656
+    },
+    {
+      "path": "app/r28/visual01.test.cjs",
+      "mode": "100644",
+      "gitBlob": "53162a0d65fb3c0e12d58e593435ec1a3c6c8e7a",
+      "bytes": 3228
+    },
+    {
+      "path": "app/r28/visual02.test.cjs",
+      "mode": "100644",
+      "gitBlob": "8a5ff83cc1573d03a94692860bf5d12eae037a2c",
+      "bytes": 3152
+    },
+    {
+      "path": "app/r28/visual03.test.cjs",
+      "mode": "100644",
+      "gitBlob": "4f62b00dd072b8b6e6107047a91c829ee0dd0f68",
+      "bytes": 3080
+    },
+    {
+      "path": "app/r28/visual04.test.cjs",
+      "mode": "100644",
+      "gitBlob": "1dd47d3cfadf88212625fdc417a31f136dd73de8",
+      "bytes": 3933
+    },
+    {
+      "path": "app/r28/visual05.test.cjs",
+      "mode": "100644",
+      "gitBlob": "f7ebdfc2e14f47c876d781d94188da55a22ca4cc",
+      "bytes": 3363
+    },
+    {
+      "path": "app/r28/visual06.test.cjs",
+      "mode": "100644",
+      "gitBlob": "655c36ebf47a54bec429f77542b0b2875a633fd2",
+      "bytes": 2907
+    },
+    {
+      "path": "app/r28/visual07.test.cjs",
+      "mode": "100644",
+      "gitBlob": "574c8049a69728bc57fdaabb2887d1b7bdcfc257",
+      "bytes": 2512
+    },
+    {
+      "path": "app/r28/visual08.test.cjs",
+      "mode": "100644",
+      "gitBlob": "273b7ec0b1d73475ca2c890c0b009f0606924646",
+      "bytes": 6052
+    },
+    {
+      "path": "app/r28/visual09.test.cjs",
+      "mode": "100644",
+      "gitBlob": "2310a24d92f77255011cb495977beb19f69dc3d8",
+      "bytes": 5201
+    },
+    {
+      "path": "app/r28/visual10.test.cjs",
+      "mode": "100644",
+      "gitBlob": "325a2d513d69cde2508f16471ad22fa9c291c39c",
+      "bytes": 6890
+    },
+    {
+      "path": "app/r28/voice-restart.test.cjs",
+      "mode": "100644",
+      "gitBlob": "ae72cebbd061a37d0826fde2cb00826c70ce18ac",
+      "bytes": 2980
+    },
+    {
+      "path": "app/r28/wrench-bridge.test.cjs",
+      "mode": "100644",
+      "gitBlob": "fd3a674037bbe7d39a1dab936599271d46021725",
+      "bytes": 2757
+    },
+    {
+      "path": "app/r3/lesson.html",
+      "mode": "100644",
+      "gitBlob": "ebfa96d6a430902d2c47d32c0db2b1c321f87e3f",
+      "bytes": 5496
+    },
+    {
+      "path": "app/r3/lessons.js",
+      "mode": "100644",
+      "gitBlob": "cebc74c7ea975a7ad5cfc7f12cf73f5e81185ca9",
+      "bytes": 12603
+    },
+    {
+      "path": "app/r3/runtime.js",
+      "mode": "100644",
+      "gitBlob": "46ea0d1c284d9cf83703b1a8689741d2b178cfc9",
+      "bytes": 10574
+    },
+    {
+      "path": "app/r3/workshop.js",
+      "mode": "100644",
+      "gitBlob": "a93130d37dc15e2aa5f34d86ebfab80a580b72eb",
+      "bytes": 7037
+    },
+    {
+      "path": "app/r4/audio-context.js",
+      "mode": "100644",
+      "gitBlob": "b5dfaa30fc7116240a178caabd260e6757814ad0",
+      "bytes": 500
+    },
+    {
+      "path": "app/r4/extra-narration.js",
+      "mode": "100644",
+      "gitBlob": "6bde6adb65af0a142bfc4f9708174019a17e9b11",
+      "bytes": 17284
+    },
+    {
+      "path": "app/r4/first-experiment.js",
+      "mode": "100644",
+      "gitBlob": "a92853ee42e82813bd7aad2e20bdcbfffbd146cf",
+      "bytes": 1014
+    },
+    {
+      "path": "app/r4/first-focus.js",
+      "mode": "100644",
+      "gitBlob": "00a398a156618798f0308f0328346aeaa1b345be",
+      "bytes": 764
+    },
+    {
+      "path": "app/r4/first-inspector.js",
+      "mode": "100644",
+      "gitBlob": "0ffed126a1de6d948e665a6ff6ab2ee3283588e4",
+      "bytes": 4200
+    },
+    {
+      "path": "app/r4/first-light.js",
+      "mode": "100644",
+      "gitBlob": "1bbcf924cae043c4c145a2044fbdf4f5e2bafb06",
+      "bytes": 1027
+    },
+    {
+      "path": "app/r4/first-local-audio.js",
+      "mode": "100644",
+      "gitBlob": "b91010a56de8fd91943f71b838b3e76a92fd4295",
+      "bytes": 10197
+    },
+    {
+      "path": "app/r4/first-narration.js",
+      "mode": "100644",
+      "gitBlob": "79d107c1ce696038f4bf673be07f3922497519bf",
+      "bytes": 8523
+    },
+    {
+      "path": "app/r4/first-performance.js",
+      "mode": "100644",
+      "gitBlob": "9b72c2bda708d8ff6530c2e4c87ca4d1761511bf",
+      "bytes": 2944
+    },
+    {
+      "path": "app/r4/first-pilot.css",
+      "mode": "100644",
+      "gitBlob": "be99797f566be7e6741b4387668bac59a76b3511",
+      "bytes": 15344
+    },
+    {
+      "path": "app/r4/first-prepare.js",
+      "mode": "100644",
+      "gitBlob": "a31d0d3b8560394cc87184f53b92b831a1e63cee",
+      "bytes": 3353
+    },
+    {
+      "path": "app/r4/first-recorded-voice.js",
+      "mode": "100644",
+      "gitBlob": "f77fc4802c5898eb1b0daa13b600552ba5d60e1d",
+      "bytes": 6261
+    },
+    {
+      "path": "app/r4/first-recording-manifest.js",
+      "mode": "100644",
+      "gitBlob": "2fe41f62c9bab280633b4ab4630ca70b9612a02c",
+      "bytes": 9782
+    },
+    {
+      "path": "app/r4/first-study.js",
+      "mode": "100644",
+      "gitBlob": "449cec2d6920b0059361ff012a7b7c5568b3ed3a",
+      "bytes": 4754
+    },
+    {
+      "path": "app/r4/first-tour.js",
+      "mode": "100644",
+      "gitBlob": "dd4dc20eca8c71468efc5fbfbb64d6bbdcd27347",
+      "bytes": 4923
+    },
+    {
+      "path": "app/r4/first-voice.js",
+      "mode": "100644",
+      "gitBlob": "e4ca9e561f1be1401274166ddc9621d8b620c7db",
+      "bytes": 4567
+    },
+    {
+      "path": "app/r4/first-workshop.js",
+      "mode": "100644",
+      "gitBlob": "b64c250d2df02aa444cf9628498b33a1601fc0bf",
+      "bytes": 18866
+    },
+    {
+      "path": "app/r4/guide-content.js",
+      "mode": "100644",
+      "gitBlob": "4edaef37cba3506a319994c2eeef571684718da9",
+      "bytes": 6594
+    },
+    {
+      "path": "app/r4/lesson.html",
+      "mode": "100644",
+      "gitBlob": "830cb9353d413ef1265c2296d826fbb178c3debf",
+      "bytes": 12993
+    },
+    {
+      "path": "app/r4/lessons.js",
+      "mode": "100644",
+      "gitBlob": "9b218b9329c4c6b616834a6dc3281ac8b0ca0c7d",
+      "bytes": 29658
+    },
+    {
+      "path": "app/r4/runtime.js",
+      "mode": "100644",
+      "gitBlob": "afb09d7420e67ecd7e61779a4c18f732185bd2d2",
+      "bytes": 54580
+    },
+    {
+      "path": "app/r4/workshop.js",
+      "mode": "100644",
+      "gitBlob": "0066e1347a180a6aa1eb2e92b27e0ac85d326c2c",
+      "bytes": 4075
+    },
+    {
+      "path": "app/r5/lesson.html",
+      "mode": "100644",
+      "gitBlob": "eb5958694bfbb875b9cb63fe25a59610ea27b784",
+      "bytes": 5888
+    },
+    {
+      "path": "app/r5/risk-content.js",
+      "mode": "100644",
+      "gitBlob": "7ebb1c1a22148ae04a9c338cafb5b559f87f9d40",
+      "bytes": 16298
+    },
+    {
+      "path": "app/r5/risk-runtime.js",
+      "mode": "100644",
+      "gitBlob": "51c9e255342147fa22b2b22d8aa36f8872888f57",
+      "bytes": 9016
+    },
+    {
+      "path": "app/r5/risk-scene.js",
+      "mode": "100644",
+      "gitBlob": "b106881071aa9782d86e142c3319add20cfe3f3f",
+      "bytes": 3392
+    },
+    {
+      "path": "app/r6/aid-content.js",
+      "mode": "100644",
+      "gitBlob": "ed8e726dc28ad911710a7d0cc3f15b06089bbd21",
+      "bytes": 8248
+    },
+    {
+      "path": "app/r6/aid-runtime.js",
+      "mode": "100644",
+      "gitBlob": "fd8b72ed9916329186d81d5494362034de54f38c",
+      "bytes": 8179
+    },
+    {
+      "path": "app/r6/aid-scene.js",
+      "mode": "100644",
+      "gitBlob": "47080985189aae621b623fd08b0fc49a10eb769f",
+      "bytes": 2684
+    },
+    {
+      "path": "app/r6/lesson.html",
+      "mode": "100644",
+      "gitBlob": "62b23958f7af8fda8c64341068c1eb79196a5c1b",
+      "bytes": 6850
+    },
+    {
+      "path": "app/r7/content.js",
+      "mode": "100644",
+      "gitBlob": "4041bfecaadb0cc426a0d1442c5c3caab3850d20",
+      "bytes": 11739
+    },
+    {
+      "path": "app/r7/lesson.html",
+      "mode": "100644",
+      "gitBlob": "126342247b3b661f2f286b227230467b33d4fbb7",
+      "bytes": 7478
+    },
+    {
+      "path": "app/r7/runtime.js",
+      "mode": "100644",
+      "gitBlob": "42d204b268f4bd0c25b5aaaec9a8100ec320ef85",
+      "bytes": 10670
+    },
+    {
+      "path": "app/r7/scene.js",
+      "mode": "100644",
+      "gitBlob": "f7ae58ffa4eaff4c0497ee5a7a887345c3310250",
+      "bytes": 3859
+    },
+    {
+      "path": "app/r8/content.js",
+      "mode": "100644",
+      "gitBlob": "8c92704ae7b21cb4043fd268951ee290981e2cb8",
+      "bytes": 10525
+    },
+    {
+      "path": "app/r8/lesson.html",
+      "mode": "100644",
+      "gitBlob": "a06abf4fbf96df0341385ac874bc9b2d91f65504",
+      "bytes": 7502
+    },
+    {
+      "path": "app/r8/runtime.js",
+      "mode": "100644",
+      "gitBlob": "e543415e2ef75ab9e467d8f75ce7b6863f52d04c",
+      "bytes": 9749
+    },
+    {
+      "path": "app/r8/scene.js",
+      "mode": "100644",
+      "gitBlob": "366a0dc7c8f276132f7a7a643feb425caaaeab5e",
+      "bytes": 2043
+    },
+    {
+      "path": "app/r9/content.js",
+      "mode": "100644",
+      "gitBlob": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b",
+      "bytes": 15357
+    },
+    {
+      "path": "app/r9/lesson.html",
+      "mode": "100644",
+      "gitBlob": "ce924429033e81cb4583a5367330c454d35c29b7",
+      "bytes": 9518
+    },
+    {
+      "path": "app/r9/runtime.js",
+      "mode": "100644",
+      "gitBlob": "af8968dc5c46b7692c69fa7da8d33c562b8d739e",
+      "bytes": 12717
+    },
+    {
+      "path": "app/r9/scene.js",
+      "mode": "100644",
+      "gitBlob": "05829647219cbb08844527e57c62060e995b7eda",
+      "bytes": 2834
+    },
+    {
+      "path": "app/reg-solder/content.js",
+      "mode": "100644",
+      "gitBlob": "aa33261812c46d816be6a727155cfe8f1f3eca6f",
+      "bytes": 27425
+    },
+    {
+      "path": "app/reg-solder/lesson.html",
+      "mode": "100644",
+      "gitBlob": "37e9a63031f1b3ca9523d8d3ecebec605c56e3e4",
+      "bytes": 6797
+    },
+    {
+      "path": "app/reg-solder/models.js",
+      "mode": "100644",
+      "gitBlob": "9a6d2f162f426784bd70854561eaa8ae10402212",
+      "bytes": 6747
+    },
+    {
+      "path": "app/reg-solder/runtime.js",
+      "mode": "100644",
+      "gitBlob": "4c4a910ec3c094c69574b9c59b7730c69fbe455c",
+      "bytes": 17354
+    },
+    {
+      "path": "app/resistors/content.js",
+      "mode": "100644",
+      "gitBlob": "39a27cf3c6d5d9886abb4d9dff6f49ed44ff5394",
+      "bytes": 21655
+    },
+    {
+      "path": "app/resistors/lesson.html",
+      "mode": "100644",
+      "gitBlob": "a27cc536d9ca0ff72cce56d597dfc4291b4ecae5",
+      "bytes": 6763
+    },
+    {
+      "path": "app/resistors/models.js",
+      "mode": "100644",
+      "gitBlob": "b9ef4fadffd1033b48604636c60246db9d977597",
+      "bytes": 5929
+    },
+    {
+      "path": "app/resistors/runtime.js",
+      "mode": "100644",
+      "gitBlob": "cfb6246743ef3e693e1105b88277a3b5502fbcf5",
+      "bytes": 19517
+    },
+    {
+      "path": "app/review9/content.js",
+      "mode": "100644",
+      "gitBlob": "6827eab6e83f1847602159c1b889e703030de121",
+      "bytes": 17496
+    },
+    {
+      "path": "app/review9/lesson.html",
+      "mode": "100644",
+      "gitBlob": "9b753c5ce44702410adddbe693763e7910104656",
+      "bytes": 6794
+    },
+    {
+      "path": "app/review9/models.js",
+      "mode": "100644",
+      "gitBlob": "4194fbeceea8e4d2fe0f74cefb15e1439f106fdf",
+      "bytes": 3323
+    },
+    {
+      "path": "app/review9/runtime.js",
+      "mode": "100644",
+      "gitBlob": "b7072f8640031cec8a3f9059df574c843b4ea78e",
+      "bytes": 15179
+    },
+    {
+      "path": "app/tools9/content.js",
+      "mode": "100644",
+      "gitBlob": "bda24dc3ab85bdafad88c3bec86eba54405c18b0",
+      "bytes": 29217
+    },
+    {
+      "path": "app/tools9/lesson.html",
+      "mode": "100644",
+      "gitBlob": "baf550e4ca15fa784674d89556d4dc7929675e75",
+      "bytes": 6775
+    },
+    {
+      "path": "app/tools9/models.js",
+      "mode": "100644",
+      "gitBlob": "7b0df7d8f3ce60ee142de357dbaa1210a2972143",
+      "bytes": 5589
+    },
+    {
+      "path": "app/tools9/runtime.js",
+      "mode": "100644",
+      "gitBlob": "2317405ee14e4450f2389cbfbce323b8d292b5c3",
+      "bytes": 16654
+    },
+    {
+      "path": "app/trans-scope/content.js",
+      "mode": "100644",
+      "gitBlob": "b0335c5c82c445d83c8125cc5ff9441a4228f4ce",
+      "bytes": 24119
+    },
+    {
+      "path": "app/trans-scope/lesson.html",
+      "mode": "100644",
+      "gitBlob": "bdecb6c70b52a48039c6c67c775548f6edb4d4ca",
+      "bytes": 6818
+    },
+    {
+      "path": "app/trans-scope/models.js",
+      "mode": "100644",
+      "gitBlob": "688bca11ae8a7c40a3e9e08ca91a79439b167528",
+      "bytes": 6141
+    },
+    {
+      "path": "app/trans-scope/runtime.js",
+      "mode": "100644",
+      "gitBlob": "c69a13c69dfe8e2c528502f53eab2a538a8241d8",
+      "bytes": 18942
+    },
+    {
+      "path": "app/transition/content.js",
+      "mode": "100644",
+      "gitBlob": "2e934f0dd65bb2767fc44ac7785f9dfe0c59398b",
+      "bytes": 17936
+    },
+    {
+      "path": "app/transition/lesson.html",
+      "mode": "100644",
+      "gitBlob": "4184300a941704801c9b5a9e2eea1f4daf99e135",
+      "bytes": 6755
+    },
+    {
+      "path": "app/transition/models.js",
+      "mode": "100644",
+      "gitBlob": "e44075a49e47c31221d2bf4c3444283ad534ba5d",
+      "bytes": 5217
+    },
+    {
+      "path": "app/transition/runtime.js",
+      "mode": "100644",
+      "gitBlob": "f4e470d47eb53076784cb7480e655476ddc037c0",
+      "bytes": 19659
+    },
+    {
+      "path": "app/voice/ATTRIBUTION.md",
+      "mode": "100644",
+      "gitBlob": "d353bd839086ad09d5cfa0b184ef6a02b9b482a9",
+      "bytes": 974
+    },
+    {
+      "path": "app/voice/LICENSE-Apache-2.0.txt",
+      "mode": "100644",
+      "gitBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "bytes": 11358
+    },
+    {
+      "path": "app/voice/index.html",
+      "mode": "100644",
+      "gitBlob": "340d77e5ec9908bafc751f87b2ad83385708f8ec",
+      "bytes": 42549
+    },
+    {
+      "path": "app/voice/voice-batch.js",
+      "mode": "100644",
+      "gitBlob": "ede2dedf8e099d991a08b75b2a82e0690b12369e",
+      "bytes": 1408
+    },
+    {
+      "path": "app/voice/voice-disk.js",
+      "mode": "100644",
+      "gitBlob": "62fb7fe84f7fa6d6e7e475268c09b68c3ce15fb6",
+      "bytes": 8177
+    },
+    {
+      "path": "app/voice/voice-folder.js",
+      "mode": "100644",
+      "gitBlob": "5ce7e6b5ce496258f3b25ca4fcc60cb7738ca942",
+      "bytes": 2286
+    },
+    {
+      "path": "app/voice/voice-profiles.js",
+      "mode": "100644",
+      "gitBlob": "1d0f6382359e148d3e6749a8124ebc82389a485a",
+      "bytes": 1496
+    },
+    {
+      "path": "app/voice/voice-update.js",
+      "mode": "100644",
+      "gitBlob": "732f12215b0d2b483cdace2b9840675816cbc2f6",
+      "bytes": 764
+    },
+    {
+      "path": "audio/README.md",
+      "mode": "100644",
+      "gitBlob": "bc6ebc6aa2487f072fef5b0a327097779748e481",
+      "bytes": 1261
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "gitBlob": "f599bc342692cfcf2f41c3c0a7f34af74c3808cf",
+      "bytes": 1120
+    }
+  ],
+  "unit3Freeze": {
+    "referenceTree": "37e196380b9be3565c497acf08af2266acb8102b",
+    "paths": 68,
+    "changed": 0
+  },
+  "rootEntry": "index.html",
+  "windowsEntry": "BASLAT.bat",
+  "acceptance": {
+    "WindowsEdgeFile": "NOT_RUN",
+    "realGPU": "NOT_RUN",
+    "audio": "NOT_RUN",
+    "ANA": "NOT_RUN"
+  },
+  "scope": "Exact full application file tree; no book PDF or new runtime changes; root application main remains unchanged. This is a separate test copy."
+}

@@ -1,0 +1,4 @@
+ELEKTRIK EDU - R125 BUTUNLESIK TEST KOPYASI
+
+Bu ayri test kopyasi R125 dahil 58 birikimli kaynak farkini iceren uygulamanin tamamidir. Resmi/nihai yayin degildir. ZIP'i ayri bir klasore cikarin. BASLAT.bat ya da index.html ile acin; ek kurulum gerekmez. Eski uygulama klasorunu ve ogrenci kayitlarini degistirmeyin. Windows/Edge, GPU, ses ve ANA nihai kabul aciktir.
+9. sinif Temel Elektrik-Elektronik > 4. Ogrenme Birimi > 4.7 Elektrik Sayaciyla Enerji Olcumleri bolumunde yeni endeks ve degisken yuk panellerini inceleyebilirsiniz. 4.3-4.6 derslerinde de R120-R124 kazanimi yer alir. Bolum 3'e yeni gelistirme yapilmadi. Kaynak kimlikleri TEST_ONLY_SOURCE_MANIFEST.json dosyasindadir. Bu paket gercek sebeke uygulamasi veya fiziksel guvenlik izni degildir.
