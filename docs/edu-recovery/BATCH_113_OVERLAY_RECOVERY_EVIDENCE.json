@@ -1,0 +1,67 @@
+{
+  "revision": "R113",
+  "base": "7a47877dbc1805aa64699d8f3bd65fe4695fccb1",
+  "baseTree": "5387dd0915d957d2149e7d1d09a421d39e041f02",
+  "historicalBaseTree": "1e9350ccb778f52cc862d2930b176b73ceb7c570",
+  "previousCandidate": "f575f2d6e274241026fab881f07a43a2a488ee47",
+  "previousCandidateTree": "5d9b4996b2e2d5738f4a08a56b5b36dbbc1c657c",
+  "candidate": "62dcbbc2933b8ab94d94c42de4bb68902d7783b5",
+  "candidateTree": "f89847bdabf97236be745abc87a0d5e65275aea8",
+  "appTree": "99c5a38349855efbb3dc0d16a8b5811f6bea0827",
+  "recovery": {
+    "method": "independent create_tree from live base and 53 exact carrier blob entries, not reusing prior candidate app subtree",
+    "appFiles": 276,
+    "exactCarrierMatches": 53,
+    "missingCarriers": 0,
+    "appDifferencesVsPrior": 0,
+    "nonAppDifferencesVsLive": 0,
+    "deletedAppFiles": 0,
+    "priorCandidateNonAppIgnored": true,
+    "independentReadback": "PASS"
+  },
+  "sources": {
+    "tool": "79b12c67da30f171f0491ef14cf0b78fd786650a",
+    "manifest": "e49ade1811b4f234c5ff8494acc54b85e9b507c8",
+    "test": "2a8f0a1cc43c2247e487e5bfe9444f5cecd5aeec"
+  },
+  "tests": {
+    "environment": "V8 pure recovery planner with real complete Git tree responses and tampered copies; actual GitHub tree recreation verified independently",
+    "new": {
+      "pass": 21,
+      "total": 21
+    },
+    "priorEvidence": {
+      "pass": 150,
+      "total": 150,
+      "source": "docs/edu-recovery/BATCH_112_LEARNER_INPUT_EVIDENCE.json",
+      "status": "PRESERVED_BY_IDENTICAL_APP_TREE_NOT_RERUN"
+    },
+    "fixtureCorrection": "Initial attempt rejected prior candidate non-app differences from later carrier delivery; inventory now deliberately ignores previous non-app, and verification compares recovered non-app with live base.",
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL; 53 overlay carriers verified, not exhaustive historical semantic recovery",
+  "publication": "passive recovery tool/manifest/test/evidence only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested calls through independent candidate verification; measured four recursive Git tree JSON string character lengths for successful recovery execution only; excludes unsuccessful attempt and other inspections; not token counts.",
+    "countedCallsThroughCandidate": 29,
+    "successfulRecoveryTreeChars": [
+      238769,
+      237726,
+      220380,
+      238769
+    ],
+    "successfulRecoveryTreeCharsTotal": 935644,
+    "successfulRecoveryResultCoreChars": 494,
+    "repeatAudit": "Historical/base/candidate trees reread for inventory, corrected failed attempt, and independent verification. No full tree dumped to model. Historical source evidence partially read; no duplicated archive.",
+    "nextChars": 4076,
+    "previousNextChars": 3925,
+    "historyPrefixPreserved": true
+  }
+}
