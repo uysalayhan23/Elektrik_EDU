@@ -1,0 +1,132 @@
+name: R125 durable paragraph checkpoints
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-enpe-checkpoint-once.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  generate:
+    if: github.event.head_commit.message == 'R125 durable paragraph checkpoint generation'
+    runs-on: windows-2025
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: A
+            indices: '1,2,3'
+          - shard: B
+            indices: '4,5,6'
+          - shard: C
+            indices: '7,8,9,10'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-reference-audio-evidence
+          run-id: 49375156343
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-prev
+      - name: Prepare verified source and checkpoint writer
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $root=Join-Path $env:RUNNER_TEMP 'r125-checkpoint'
+          New-Item -ItemType Directory $root | Out-Null
+          $prev=Join-Path $env:RUNNER_TEMP 'r125-prev'
+          $app=Join-Path $root 'app'
+          $out=Join-Path $root 'evidence'
+          New-Item -ItemType Directory $out | Out-Null
+          $pkg=Join-Path $prev 'Elektrik_EDU_R125_REFERENCE_TEST_ONLY.zip'
+          if ((Get-FileHash $pkg -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'fef0ab9bfb5692c5f79db253e0ada07bf19fb17a4506f1aa50230f675df7dffe') { throw 'Package mismatch' }
+          if ((Get-FileHash (Join-Path $prev 'R125_Enpe_Erkek4_Studio16_INTAKE.zip') -Algorithm SHA256).Hash.ToLowerInvariant() -ne '93d5ef44c5f8ea4738d8d80609eb4005b1b34c593462e72432599a6d6c67252b') { throw 'Original clip archive mismatch' }
+          Expand-Archive $pkg $app
+          Copy-Item 'docs/edu-recovery/candidates/R125-VOICE/voice-checkpoint.html' (Join-Path $app 'app/voice/index.html') -Force
+          "R125_APP=$app" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_PREVIOUS=$prev" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_EVIDENCE=$out" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_MAPPING=$((Resolve-Path 'docs/edu-recovery/candidates/R125-VOICE/pronunciation.json').Path)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_VERIFY=$((Resolve-Path 'docs/edu-recovery/tests/R125_CHECKPOINT_VERIFY.py').Path)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item 'docs/edu-recovery/tests/R125_CHECKPOINT_GENERATE.cjs' $root
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Generate only assigned missing paragraphs
+        timeout-minutes: 16
+        shell: pwsh
+        env:
+          R125_INDICES: ${{ matrix.indices }}
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_CHECKPOINT_GENERATE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R125-checkpoint-${{ matrix.shard }}
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 90
+  merge:
+    needs: generate
+    if: always() && github.event.head_commit.message == 'R125 durable paragraph checkpoint generation'
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: R125-checkpoint-*
+          path: ${{ runner.temp }}/r125-shards
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-reference-audio-evidence
+          run-id: 49375156343
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-prev
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-photo-reference-evidence
+          run-id: 49376802565
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-photo
+      - name: Merge independently verified checkpoints
+        shell: pwsh
+        run: |
+          $root=Join-Path $env:RUNNER_TEMP 'r125-final'
+          New-Item -ItemType Directory $root | Out-Null
+          $out=Join-Path $root 'evidence'
+          $app=Join-Path $root 'app'
+          $pkg=Join-Path $env:RUNNER_TEMP 'r125-photo/Elektrik_EDU_R125_PHOTO_REFERENCE_TEST_ONLY.zip'
+          if ((Get-FileHash $pkg -Algorithm SHA256).Hash.ToLowerInvariant() -ne '03d629971cf122a6d9bb081ce9cc06b0433ec25d2efa06850509689861c3a864') { throw 'Photo candidate mismatch' }
+          Expand-Archive $pkg $app
+          python docs/edu-recovery/tests/R125_CHECKPOINT_VERIFY.py merge (Join-Path $env:RUNNER_TEMP 'r125-shards') $out (Join-Path $env:RUNNER_TEMP 'r125-prev/R125_Enpe_Erkek4_Studio16_INTAKE.zip')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "R125_APP=$app" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_EVIDENCE=$out" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item 'docs/edu-recovery/tests/R125_CHECKPOINT_PLAYBACK.cjs' $root
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Actual offline audio playback in final visual candidate
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_CHECKPOINT_PLAYBACK.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R125-checkpoint-merged
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 90
