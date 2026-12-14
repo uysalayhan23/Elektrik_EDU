@@ -1,0 +1,94 @@
+{
+  "batch": 120,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "base": "4ee81b5b4c6568461459125dc0a31f12c2239246",
+  "candidate": "d73c65ae0b09549b4eec499fa4884d8774e1ef61",
+  "candidateTree": "791bbb8015abe473b19738363480f70ec71f4e27",
+  "appTree": "e2e04791b343dc62df6b9e64445f35e4abdb5a98",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 52,
+  "changed": [
+    {
+      "path": "app/batch/models.js",
+      "old": "2fd4224ab43c037164f86980613b5d7cbea1ffa5",
+      "new": "768d95ebf2413266c1c76df7b0cc88b37a6039e4",
+      "carrier": "docs/edu-recovery/candidates/R120/batch-models.js"
+    },
+    {
+      "path": "app/batch/runtime.js",
+      "old": "fb845e241291247c2b10c189482710fe669573a4",
+      "new": "bfa4dd711eac247eb1123180085b4fb593d6ef3b",
+      "carrier": "docs/edu-recovery/candidates/R120/batch-runtime.js"
+    },
+    {
+      "path": "app/batch/content.js",
+      "old": "d02dc158b3f8374f24542e433b9c6202109315fd",
+      "new": "70e8e065bcd2926c66b3faf19d0912eeb0b6629d",
+      "carrier": "docs/edu-recovery/candidates/R120/batch-content.js"
+    },
+    {
+      "path": "app/measurement/models.js",
+      "old": "6b72ab92fc120027960ba36480a58156e9afa5dc",
+      "new": "ad5d4af0a7b2ec72409759666a44326828cbdaca",
+      "carrier": "docs/edu-recovery/candidates/R120/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "b0eb8a3bc7b6406b4c79f3a204e1dfab81cde388",
+      "new": "97696ba35ca607797b753d45e439c4ad1ce5d958",
+      "carrier": "docs/edu-recovery/candidates/R120/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "ad97dcd508bc2f590c66b48b0c9dfdea2e06e53b",
+      "new": "438f760fff1e27ef6f93f93a29bd59936cd792c1",
+      "carrier": "docs/edu-recovery/candidates/R120/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 3804,
+    "readback": 3804,
+    "panelMock": 12,
+    "panelChecks": [
+      "overrange displays OL",
+      "overrange no error number",
+      "analog accuracy",
+      "digital accuracy",
+      "blocked short",
+      "four switch rows",
+      "open load reading and zero current",
+      "floating reading",
+      "AC peak",
+      "DC has no AC peak",
+      "off no numerical comparison",
+      "wrong wiring blocked"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated panel helpers; no real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshots"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 237219,
+    "initialSourceCharacters": 115944,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  }
+}
