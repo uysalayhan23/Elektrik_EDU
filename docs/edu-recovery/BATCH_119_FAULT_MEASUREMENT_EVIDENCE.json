@@ -1,0 +1,75 @@
+{
+  "batch": 119,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "base": "55c2214dfb8c5969fb3d9e2dac9f67d958902a55",
+  "candidate": "ff06d9edbdafb48b8a27f7a7aabf16281fa81631",
+  "candidateTree": "b5d5aa3b8d07194cc7b934489863bf51e48580e0",
+  "appTree": "17b1d3f35ec0cb5a0a17dfb46b0acecb959b2a3f",
+  "appCount": 276,
+  "overlayCount": 56,
+  "unchangedPriorEntries": 53,
+  "changed": [
+    {
+      "path": "app/batch/models.js",
+      "old": "359d3b6e4d2367defeae7f95f07a6003b273fb6f",
+      "new": "2fd4224ab43c037164f86980613b5d7cbea1ffa5",
+      "carrier": "docs/edu-recovery/candidates/R119/batch-models.js"
+    },
+    {
+      "path": "app/batch/runtime.js",
+      "old": "38c7b10aa34c4837be6278638206034bbbc083af",
+      "new": "fb845e241291247c2b10c189482710fe669573a4",
+      "carrier": "docs/edu-recovery/candidates/R119/batch-runtime.js"
+    },
+    {
+      "path": "app/batch/content.js",
+      "old": "d7ea350eacced62e8da3a15b90e0c5ea8030f2ec",
+      "new": "d02dc158b3f8374f24542e433b9c6202109315fd",
+      "carrier": "docs/edu-recovery/candidates/R119/batch-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 3352,
+    "readback": 3352,
+    "panelMock": 10,
+    "panelChecks": [
+      "fault none no panel",
+      "fault off no results",
+      "L5 fault five rows",
+      "baseline clearly separate",
+      "small kWh retained",
+      "AC separate period",
+      "blocked DC",
+      "wrong mode feedback",
+      "right mode feedback",
+      "wrong instrument feedback"
+    ],
+    "scope": "actual JS source evaluation in tool runtime; helper mock; not real browser or Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot tests"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 131653,
+    "initialSourceCharacters": 62080,
+    "unit": "JS string characters; not tokens",
+    "anchorCorrection": "one failed anchor before candidate; corrected; small kWh presentation correction",
+    "summaryOnly": true
+  }
+}
