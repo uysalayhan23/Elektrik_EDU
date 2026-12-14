@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — İSG, 1.1.6, 1.2.1, 1.2.2",
+  "base": "920cb954c7746400fdb560cbc9f472350f366e5d",
+  "previousCandidate": "3de743d94c53f656129234f37a7ef29efffe8251",
+  "candidate": "b68b9004077f18892e7360ebfbb359f2fb370ad9",
+  "tree": "b1a5be2a3502946aeb53c3539a46843ef84792a4",
+  "parent": "920cb954c7746400fdb560cbc9f472350f366e5d",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "checks": {
+    "oldPassed": 18,
+    "newPassed": 36,
+    "total": 36
+  },
+  "results": [
+    {
+      "k": 7,
+      "title": "1.1.6 Atölyede İSG Tedbirlerinin Alınması ve Korunma İşlemleri",
+      "oldRuntime": "4bdd9a6bf434e445f15d9f111194b808682ced3e",
+      "newRuntime": "42d204b268f4bd0c25b5aaaec9a8100ec320ef85",
+      "content": "4041bfecaadb0cc426a0d1442c5c3caab3850d20",
+      "oldPassed": 6,
+      "newPassed": 12,
+      "total": 12,
+      "oldFailures": [
+        "cache preserves renderer",
+        "restore redraw",
+        "restore single frame",
+        "duplicate show single frame",
+        "second restore renderer alive",
+        "all hides cancel audio"
+      ]
+    },
+    {
+      "k": 8,
+      "title": "1.2.1 İş Kazalarının İnsan Vücuduna Etkileri",
+      "oldRuntime": "04d68b078646afc84404904c66e854d29e4c0279",
+      "newRuntime": "e543415e2ef75ab9e467d8f75ce7b6863f52d04c",
+      "content": "8c92704ae7b21cb4043fd268951ee290981e2cb8",
+      "oldPassed": 6,
+      "newPassed": 12,
+      "total": 12,
+      "oldFailures": [
+        "cache preserves renderer",
+        "restore redraw",
+        "restore single frame",
+        "duplicate show single frame",
+        "second restore renderer alive",
+        "all hides cancel audio"
+      ]
+    },
+    {
+      "k": 9,
+      "title": "1.2.2 Kişisel Koruyucu Donanım Türleri",
+      "oldRuntime": "e850e84be9972dd71a6cc6df95d7fa81da0c080d",
+      "newRuntime": "af8968dc5c46b7692c69fa7da8d33c562b8d739e",
+      "content": "7e21d73be8c3a33d8f72a2f93773b8799de76d8b",
+      "oldPassed": 6,
+      "newPassed": 12,
+      "total": 12,
+      "oldFailures": [
+        "cache preserves renderer",
+        "restore redraw",
+        "restore single frame",
+        "duplicate show single frame",
+        "second restore renderer alive",
+        "all hides cancel audio"
+      ]
+    }
+  ],
+  "scope": "Actual three lesson runtime/content files in V8 mock DOM, deterministic RAF and renderer/audio fixtures. Cached pagehide cancels frame and preserves renderer; cached pageshow redraws and schedules only one frame; last timestamp reset, pause state retained, terminal hide disposes. No real browser navigation or GPU/audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
