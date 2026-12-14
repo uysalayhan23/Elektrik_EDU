@@ -1,0 +1,42 @@
+{
+  "source": "R125 immutable test-only archive exact-source model",
+  "tests": 569,
+  "redOriginalMeshUnchanged": true,
+  "greenEndexDrivenMesh": true,
+  "unchangedNeighborKeys": 7,
+  "defaultCamera": {
+    "view": "iso",
+    "distance": 8.4,
+    "maxX": 0.5659093208356551,
+    "maxY": 0.6680844261307999
+  },
+  "meshFloats": 241848,
+  "scope": "source execution with original renderer, batch and PBR dependencies; no native visual acceptance of new delta",
+  "baseCommit": "3b2b188031fff248755931fba5f76619598663e2",
+  "sourceBlobs": [
+    {
+      "path": "app/cgi/renderer.js",
+      "sha": "41e376a446bfa29b7e1144d02ddb5f46038cab01"
+    },
+    {
+      "path": "app/batch/models.js",
+      "sha": "768d95ebf2413266c1c76df7b0cc88b37a6039e4"
+    },
+    {
+      "path": "app/r28/pbr.js",
+      "sha": "253860c57255f7f1ee63fef56db1522dac051a46"
+    },
+    {
+      "path": "app/measurement/models.js",
+      "sha": "4b7c76828138e2f4980ee31651be25d6389b165b"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "sha": "d2a68d6e46e227163eedd0b2654d85e31a7e15a0"
+    }
+  ],
+  "newVisualQuality": "NOT_RUN",
+  "sourceStatus": "PASS_CANDIDATE_ONLY",
+  "candidate": "7b2caa443d4772e7d9ad31968518ddbdc739afce",
+  "candidateTree": "bf3cf3191b9129d753d71c18ae0ce6257448066e"
+}
