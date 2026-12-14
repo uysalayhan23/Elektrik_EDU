@@ -1,0 +1,67 @@
+{
+  "revision": "R99",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik 3.1.1 Ölçme, Kesme ve Kontrol Kavramları",
+  "base": "fa12186fb35efb2c1ff74a71925f96fdabf2322a",
+  "baseTree": "c7144bb29f0e7b7d10e80aa1ba7dc24e134f4002",
+  "previousCandidate": "3d5e043db1a74e94a90a740fd740a6c851c8c76c",
+  "candidate": "4f405e532b6f74c07fcafb2d14970cb6ac0ebe6f",
+  "candidateTree": "bc5b17a1157e50fdb4a8d8a971cd43159f6c5d1f",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r21/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "inputs": {
+    "runtime": "ca44ae10dfe68719dca3c7b1d4221bad2e81b5a4",
+    "content": "0014a83fc0e6f539ec6b6d70e6685d4c58fc7a44",
+    "r21": "82f7d398904a1db2565bf84c2d73b65bbdc1c999",
+    "r11": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "r12": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a"
+  },
+  "source": "6d981ff243c460edc5cf08a5b0d143d126d9c041",
+  "test": "6b217e3ed43697357ae21c9e041d28d81f9db364",
+  "tests": {
+    "environment": "V8 mock DOM, RAF and speech fixture, actual content and three models",
+    "before": {
+      "pass": 12,
+      "total": 26,
+      "fail": [
+        "speech preserves run",
+        "advance during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next preserves run",
+        "prev preserves run",
+        "disabled next cannot interrupt",
+        "disabled step cannot jump",
+        "natural completion",
+        "final control",
+        "prediction aligned",
+        "locked prediction stays",
+        "no duplicate record",
+        "reset keeps recorded part"
+      ]
+    },
+    "after": {
+      "pass": 26,
+      "total": 26
+    },
+    "naturalCompletion": "10 ideal cycles",
+    "decisions": [
+      "KABUL",
+      "RED",
+      "SINIR BELİRSİZ"
+    ],
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN"
+}
