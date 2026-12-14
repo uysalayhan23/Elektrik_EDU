@@ -1,0 +1,81 @@
+{
+  "batch": 122,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    97,
+    98,
+    99,
+    100
+  ],
+  "base": "6585d8ef30b96addaa8c9f462af7d83e50196eda",
+  "candidate": "1134d855b0de755c1a655a6ce6a4c9bbfa0f83c1",
+  "candidateTree": "e533db6e32dfc8e6c05f9136b811cabc22effc69",
+  "appTree": "0d9adb5ea4ee58018692df6112ce8fe912602309",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 55,
+  "changed": [
+    {
+      "path": "app/measurement/models.js",
+      "old": "ee353c8af84442fb078461c75d0e2397fd5463c0",
+      "new": "03515c8c70085148b7bf37730b96f383ed1b02a7",
+      "carrier": "docs/edu-recovery/candidates/R122/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "4eb654ca1ab8fa528e9d2672fe70832c1fffc432",
+      "new": "b421e1cd12d5f96986c5739bc67522087b56a5f9",
+      "carrier": "docs/edu-recovery/candidates/R122/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "6ff2477d212f4a2e6685bcd109dbb8bbeef7acf8",
+      "new": "b1954a26483d0a517f923a37e1b275f50dd0410b",
+      "carrier": "docs/edu-recovery/candidates/R122/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 15273,
+    "readback": 15273,
+    "panelMock": 18,
+    "panelChecks": [
+      "twelve rows",
+      "DC Hall return",
+      "DC Hall both cancellation",
+      "DC CT all invalid",
+      "AC CT peak",
+      "AC CT both",
+      "safety note",
+      "off clamp suppressed",
+      "blocked clamp suppressed",
+      "four book rows",
+      "DC first and second current",
+      "AC first and second current",
+      "book switch mapping",
+      "mains distinction",
+      "increment feedback",
+      "main open suppressed",
+      "off application suppressed",
+      "wrong application suppressed"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated helper mock; not real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot suites"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 131443,
+    "initialSourceCharacters": 70787,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  }
+}
