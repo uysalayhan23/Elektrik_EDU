@@ -1,0 +1,66 @@
+{
+  "revision": "R114",
+  "base": "9523bc757b7b45c39df7b01f1c017669f5c567a7",
+  "baseTree": "cc8c253e3ee3ddb161f2bca74f6e63ef7e2f1984",
+  "previousCandidate": "62dcbbc2933b8ab94d94c42de4bb68902d7783b5",
+  "candidate": "5851c142c951f5b044e8106178b30d37f7039d9d",
+  "candidateTree": "db9a5f579941bd610cfa96c75d09e6252a234292",
+  "appTree": "99c5a38349855efbb3dc0d16a8b5811f6bea0827",
+  "recovery": {
+    "method": "R113 manifest plus current main only; independently compute canonical Git SHA-1 subtree identities before create_tree, then verify actual created tree against prediction",
+    "historicalCandidateRead": false,
+    "appFiles": 276,
+    "overlayEntries": 53,
+    "sourceAppTree": "ba205602630a5eb071d14bb89c3d64556f2a41c7",
+    "predictedAppTree": "99c5a38349855efbb3dc0d16a8b5811f6bea0827",
+    "actualAppTree": "99c5a38349855efbb3dc0d16a8b5811f6bea0827",
+    "nonAppDifferences": 0,
+    "deletedAppFiles": 0,
+    "preflight": "PASS",
+    "independentReadback": "PASS",
+    "trustBoundary": "Trusted R113 manifest blob identity and verified live tree; SHA-1 is Git object identity, not modern adversarial cryptographic authentication."
+  },
+  "sources": {
+    "preflight": "8bfbb0c0fa11185b3ec72be57983b86242363394",
+    "test": "801f16769c9c4e93b328e8dadc09cf273b478d4a",
+    "manifest": "e49ade1811b4f234c5ff8494acc54b85e9b507c8",
+    "planner": "79b12c67da30f171f0491ef14cf0b78fd786650a"
+  },
+  "tests": {
+    "environment": "V8 pure tool on real live Git tree and manifest, synthetic mutation negative tests; actual GitHub tree recreated after preflight",
+    "new": {
+      "pass": 20,
+      "total": 20
+    },
+    "priorApplicationEvidence": {
+      "pass": 150,
+      "total": 150,
+      "status": "PRESERVED_IDENTICAL_APP_TREE_NOT_RERUN"
+    },
+    "priorRecoveryEvidence": {
+      "pass": 21,
+      "total": 21,
+      "status": "UNCHANGED_R113_TOOL_AND_MANIFEST_NOT_RERUN"
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL; 53 overlay carriers verified, not exhaustive historical semantic recovery",
+  "publication": "passive tool/test/evidence; active app unchanged",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "20 nested connector calls through independent candidate verification (5 initial,3 inspection,7 preflight/recovery,5 independent). Successful preflight execution measured source/JSON JS character lengths only; no global token estimate.",
+    "callsThroughCandidate": 20,
+    "successfulPreflightSourceAndTreeChars": 499620,
+    "successfulPreflightResultCoreChars": 450,
+    "repeatAudit": "R113 tool and manifest reread after inspection; live and recovered tree reread for independent candidate verification. No historical candidate or base tree fetched. No full tree dump. No archive duplication.",
+    "nextChars": 4147,
+    "previousNextChars": 4076,
+    "historyPrefixPreserved": true
+  }
+}
