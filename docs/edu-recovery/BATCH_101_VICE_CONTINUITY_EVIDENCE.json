@@ -1,0 +1,91 @@
+{
+  "revision": "R101",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — Mengeneler ve Özellikleri",
+  "base": "3c8f519ff24a72acb234ffe649b3e6b4591c13e1",
+  "baseTree": "383cf4e84e5b25bdc818ef492b2053c4b1770ee7",
+  "previousCandidate": "30c4e33175007d6d82dd06575bfc7e342350317f",
+  "candidate": "b0051992e4cf508ae542f69f4950f8e47e7450a3",
+  "candidateTree": "02841b042bf7ea84377d28a7d65d5cf953749287",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r23/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "72c85f75fea99792c893c0ac3962d062caeac76a",
+  "test": "a69b7c28d54b09de7b2e217c313609f3b37e6f80",
+  "inputs": {
+    "runtime": "0fc9af01a5ceb35d245ab162d773363053b9296e",
+    "content": "9cfe553d26d118be5ac1fb13bfd7bb85f44b4a21",
+    "model": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da"
+  },
+  "tests": {
+    "environment": "V8 mock DOM/RAF/speech, actual runtime/content/model",
+    "before": {
+      "pass": 12,
+      "total": 27,
+      "fail": [
+        "settings locked before first frame",
+        "zero-frame config blocked",
+        "run active",
+        "speech preserves run",
+        "progress during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next prev preserve run",
+        "section view preserves run",
+        "disabled movement cannot interrupt or jump",
+        "natural geometric contact",
+        "contact result correct",
+        "locked prediction preserved",
+        "open after contact",
+        "maintenance only after opening"
+      ]
+    },
+    "after": {
+      "pass": 27,
+      "total": 27
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "instruction": "14.12.2026 kullanıcı uygulama talimatı (yeni protokol değil): Mevcut NİHAİ (LOCKED) ve çalışma sistemi aynen korunur. Kaynak okuma, karşılaştırma, hash, arşiv, JSON, Base64 ve test mümkün olduğunca araç seviyesinde; modele yalnız gerekli kod kesitleri, farklar, sonuçlar ve hatalar döndürülür. Teslim öncesi gereksiz okumalar, mükerrer işlemler ve tarihsel tekrarlar araçta denetlenir. Ölçülebilen çağrı/çıktı miktarları mevcut kanıt kaydında saklanır; kapsam ve ölçüm birimi açıklanır. Bu uygulama sonraki sohbetlere aktarılır. Geliştirme, kurtarma, kalite, mühendislik, test, güvenlik ve teslim şartları azaltılmaz.",
+    "scope": "Measured through candidate verification, before evidence blob creation; counts are nested connector calls, not model tokens. Only source-inspection/test phases have measured output characters; excludes envelope and other phases.",
+    "priorCalls": 16,
+    "currentCallsThroughCandidate": 10,
+    "measuredCallsThroughCandidate": 26,
+    "sourceReadChars": [
+      28399,
+      18262,
+      28399
+    ],
+    "filteredPayloadChars": [
+      3826,
+      4895,
+      648
+    ],
+    "sourceReadCharsTotal": 75060,
+    "filteredPayloadCharsTotal": 9369,
+    "sourceReadsRepeated": "Runtime/model read in separate isolated inspection and test calls; future combine inspection/test/creation where feasible. No repeated history output.",
+    "audit": {
+      "treeComparedInTool": true,
+      "sourceAndTestInTool": true,
+      "historyCopiedToNext": false,
+      "existingHandoffPrefixPreserved": true,
+      "nextChars": 3935,
+      "priorNextChars": 3444,
+      "oneInstructionCopy": true,
+      "unexpectedAppDiff": 0,
+      "unexpectedNonAppDiff": 0
+    }
+  }
+}
