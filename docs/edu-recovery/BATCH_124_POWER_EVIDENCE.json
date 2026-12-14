@@ -1,0 +1,86 @@
+{
+  "batch": 124,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "base": "6cd0163c0dd14754cbce06c2d89d92d33ef66abb",
+  "candidate": "e804ccb7412b4a18ca475be9f601661832cf841e",
+  "candidateTree": "7961c9c9cc6e319e5aee2f4daeb1b985d1b36437",
+  "appTree": "02a94701a1fbc129e4c75ddeb0141847568b4d98",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 55,
+  "changed": [
+    {
+      "path": "app/measurement/models.js",
+      "old": "633dc9b53b76690fbaf22118e617d9964aec07e4",
+      "new": "31ad2bf64566359848a7378ba3cac55791e1a7ca",
+      "carrier": "docs/edu-recovery/candidates/R124/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "b5c1068efab3d3b7693c58d6342d82d8de856215",
+      "new": "700baee1ec416351b9f498fe117f5ded1fa7e75f",
+      "carrier": "docs/edu-recovery/candidates/R124/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "7af85ba865d445a6d022703b27af092b09aac920",
+      "new": "af8a89189517792f8ba7c139b799f6c1e7d48aa4",
+      "carrier": "docs/edu-recovery/candidates/R124/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 18423,
+    "readback": 18423,
+    "panelMock": 22,
+    "panelChecks": [
+      "four cases",
+      "positive reactive",
+      "negative reactive",
+      "average matches active",
+      "triangle accessible",
+      "inductive upward",
+      "capacitive downward",
+      "two application rows",
+      "calculation matches",
+      "pens ampere unit",
+      "DC no triangle or AC application",
+      "zero no triangle",
+      "zero PF undefined",
+      "off",
+      "main open",
+      "blocked",
+      "five options",
+      "correct conversion",
+      "wrong rejected",
+      "reset answer",
+      "decimal comma",
+      "invalid input"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated helper/SVG mock; not real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot suites"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 151817,
+    "initialSourceCharacters": 80279,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  }
+}
