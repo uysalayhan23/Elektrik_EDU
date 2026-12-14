@@ -1,0 +1,73 @@
+{
+  "revision": "R98",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik 2. öğrenme birimi Ölçme ve Değerlendirme (s.56–57)",
+  "base": "e73fee6ae885dca77d1789c253279c36dbf5728c",
+  "baseTree": "dafb1ecfdad6fb01704470af7ae0a153c31bbbef",
+  "previousCandidate": "bedc10e68e99c9ba1c5545d46ebc5d2632c8ea94",
+  "candidate": "3d5e043db1a74e94a90a740fd740a6c851c8c76c",
+  "candidateTree": "f9c2521757fa507015333a83a7e617d459931ef6",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r20/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "inputs": {
+    "runtime": "2b9088f9e754586beb300b2cfe3661448c7e5bb3",
+    "content": "3a062596f8ae4cb329accef371c4fd69bb107425",
+    "r14Content": "9fd7836bcc472a891db60c191d758edaa3f63af3",
+    "r11": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "r12": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a",
+    "r13": "9e3969f23a6b9b5bb5f940a3c6746664458441dc",
+    "r14": "96fb6d74996b5b59351fdf840f814cf1c2b52472",
+    "r15": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+    "r16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "r18": "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8",
+    "r19": "4fe6d362fcd4ba488c2730f63887edf893eb4601",
+    "r20": "91552f00f79e8547a9bd73b15a1b249471d9dab5",
+    "r84test": "cb5d16c999a238f393d37ba3cd38b406a52a031f"
+  },
+  "source": "74782e0e4accd4f217c7fee9a406b346f702906b",
+  "test": "1c75dd3239254fc799353bf68af153282ebe2e68",
+  "tests": {
+    "environment": "V8 mock DOM, actual content and nine models",
+    "before": {
+      "pass": 57,
+      "total": 69,
+      "fail": [
+        "first objective initially empty",
+        "first tree first decision",
+        "first path complete",
+        "tree reset preserves initial",
+        "tree retry changes current only",
+        "first grid attempt",
+        "grid editing preserves first",
+        "grid correct retry current only",
+        "grid revisit retains first",
+        "first MC attempt",
+        "MC retry current only",
+        "full first and current separation"
+      ]
+    },
+    "after": {
+      "pass": 69,
+      "total": 69
+    },
+    "r84Preserved": 56,
+    "firstObjective": "10/14",
+    "currentObjective": "14/14",
+    "firstMini": "3/7",
+    "currentMini": "7/7",
+    "scope": "page session; first tree response by depth",
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN"
+}
