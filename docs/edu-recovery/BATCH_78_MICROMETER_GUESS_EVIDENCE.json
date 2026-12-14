@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.3.2 Mikrometreyle Çap Ölçümleri",
+  "base": "08892db687c1a3aacf2c40e09525d2e8175e27f7",
+  "previousCandidate": "3731325817fc954ed0186fc98ff0d6e1ee2955d4",
+  "candidate": "54194be9a5e092ce7fee9bb3a83e47277095fc4a",
+  "tree": "3fce32d77825edb96fabd950aef946e41b7a669f",
+  "parent": "08892db687c1a3aacf2c40e09525d2e8175e27f7",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "41f6cb4ec3a7301da466dd27cc5690cd7d9397f7",
+  "newRuntime": "4f6c1026927f30f38d5cd51bcd5d2f268f8316e5",
+  "content": "9fd7836bcc472a891db60c191d758edaa3f63af3",
+  "model": "96fb6d74996b5b59351fdf840f814cf1c2b52472",
+  "dependency": "9e3969f23a6b9b5bb5f940a3c6746664458441dc",
+  "checks": {
+    "oldPassed": 13,
+    "newPassed": 26,
+    "total": 26,
+    "failedBefore": [
+      "answer edit clears",
+      "example change clears",
+      "carry example clears",
+      "half mm transition clears",
+      "section clears",
+      "section controls disabled",
+      "section evaluation guarded",
+      "revealed handler guarded",
+      "empty guidance cleared",
+      "practice clears",
+      "zero change clears",
+      "sample change clears",
+      "reset clears"
+    ]
+  },
+  "scope": "Actual content, R14 measurement model and R13 model dependency; V8 mock DOM. Canvas, CGI, media and storage not accepted. Feedback bound to example or practice reading, cleared on edits and section mode; section and revealed evaluation guarded. No change to physics, content or CGI.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
