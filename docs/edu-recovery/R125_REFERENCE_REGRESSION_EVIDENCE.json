@@ -1,0 +1,37 @@
+{
+  "source": "34491dcdaca89d42a079c17b769abd9a3b15165d",
+  "priorCandidate": "7b2caa443d4772e7d9ad31968518ddbdc739afce",
+  "candidate": "b277fa67a5af0e4fb0e73f4dcc42519bf4d91a6d",
+  "modelPass": 30178,
+  "panelPass": 23,
+  "baselineResolution": "Two initial comparisons to active root and historical parent rejected unrelated historical content differences. Full model regression executed using immediately preceding R125 visual candidate and identical R125 content with unchanged source core and independent numeric assertions. No historical content regression asserted by those rejected comparisons.",
+  "geometry": "intentional delta; exact pre-material core and snapshot-to-conversion source preserved; separate 40/40 geometry tests",
+  "panel": "same checks relocated after explanatory paragraph; reference mounting separately native tested",
+  "priorSourceBlobs": [
+    [
+      "visual models",
+      "7148d29b7f6a83289105ef14f438ddf59256927f"
+    ],
+    [
+      "visual runtime",
+      "3b18f03d5208b20875bfad03dcc9ed736156c250"
+    ],
+    [
+      "content",
+      "17e178c666fd1f161a0057107ae494b3e584a624"
+    ],
+    [
+      "batch",
+      "768d95ebf2413266c1c76df7b0cc88b37a6039e4"
+    ],
+    [
+      "reference models",
+      "2acfa1235a242d08b985e656459e8b53aba27b12"
+    ],
+    [
+      "reference runtime",
+      "a9fb0326d96e22c7a496e554557311dc9d69e06f"
+    ]
+  ],
+  "scope": "exact-source candidate, not full release"
+}

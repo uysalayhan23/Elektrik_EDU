@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "topicId": "edu9-tee-4-7",
+  "contentBlob": "17e178c666fd1f161a0057107ae494b3e584a624",
+  "registryBlob": "142956779bc5dd201e993390241ecfeaa6c5d35d",
+  "model": "Enpeai/enpe-ai-tts",
+  "voice": "erkek_4",
+  "mode": "studio16",
+  "speakerId": 435,
+  "scope": "spoken rendering only; display text and cue IDs immutable; original first clip reused",
+  "parts": [
+    {
+      "id": "tee-4-7-1-1",
+      "text": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
+      "spoken": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim."
+    },
+    {
+      "id": "tee-4-7-2-1",
+      "text": "4.7.1 Enerji birimleri: 1 Wh=3600 J; 1 kWh=1000 Wh; 1 MWh=1000 kWh; 1 GWh=1000 MWh. Watt güç, watt-saat enerjidir.",
+      "spoken": "Dört yedi bir. Enerji birimleri. Bir vat saat, üç bin altı yüz juldür. Bir kilovat saat, bin vat saattir. Bir megavat saat, bin kilovat saattir. Bir gigavat saat, bin megavat saattir. Vat güç, vat saat enerjidir."
+    },
+    {
+      "id": "tee-4-7-3-1",
+      "text": "4.7.2 Sayaç türleri: elektronik sayaç gerilim ve akım örneklerinden aktif enerjiyi toplar. Akıllı sayaç ek kayıt ve iletişim içerebilir. Gerçek uç numaraları üreticiye özeldir.",
+      "spoken": "Dört yedi iki. Sayaç türleri. Elektronik sayaç gerilim ve akım örneklerinden aktif enerjiyi toplar. Akıllı sayaç ek kayıt ve iletişim içerebilir. Gerçek uç numaraları üreticiye özeldir."
+    },
+    {
+      "id": "tee-4-7-4-1",
+      "text": "4.7.3 E=P×t. P kW, t saat olduğunda E kWh olur. 1000 W yük 10 dakikada 1/6 kWh≈0,166667 kWh tüketir. İlk ve son endeksin farkı tüketimdir.",
+      "spoken": "Dört yedi üç. Enerji, güç ile sürenin çarpımına eşittir. Güç kilovat, süre saat olduğunda enerji kilovat saat olur. Bin vat yük on dakikada altıda bir kilovat saat, yani yaklaşık sıfır virgül bir altı altı altı altı yedi kilovat saat tüketir. İlk ve son endeksin farkı tüketimdir."
+    },
+    {
+      "id": "tee-4-7-5-1",
+      "text": "İlk endeksi 100 kWh olan sanal sayaçta farklı güçlerle 1 veya 10 sanal dakika ekle. Enerji kesilince tüketim artmaz. Süre hızlandırılmış sayısal adımdır. Gerçek sayaç bağlantısı veya mühürlü sayaç müdahalesi yapılmaz.",
+      "spoken": "İlk endeksi yüz kilovat saat olan sanal sayaçta farklı güçlerle bir veya on sanal dakika ekle. Enerji kesilince tüketim artmaz. Süre hızlandırılmış sayısal adımdır. Gerçek sayaç bağlantısı veya mühürlü sayaç müdahalesi yapılmaz."
+    },
+    {
+      "id": "tee-4-7-6-1",
+      "text": "İlk endeks örneğin 100 kWh, son endeks 100,166667 kWh ise fark 0,166667 kWh olur. 1000 W yük 10 dakikada teorik olarak 1/6 kWh tüketir; gösterge yuvarlaması küçük fark doğurabilir.",
+      "spoken": "İlk endeks örneğin yüz kilovat saat, son endeks yüz virgül bir altı altı altı altı yedi kilovat saat ise fark sıfır virgül bir altı altı altı altı yedi kilovat saat olur. Bin vat yük on dakikada teorik olarak altıda bir kilovat saat tüketir. Gösterge yuvarlaması küçük fark doğurabilir."
+    },
+    {
+      "id": "tee-4-7-6-2",
+      "text": "Son endeks küçülürse aynı sayaç oturumu varsayımı doğrulanamaz; otomatik tüketim hesabı yapılmaz. Gerçek sayaç uçları ve mühürlü tesisata müdahale bu sanal uygulamanın dışındadır.",
+      "spoken": "Son endeks küçülürse aynı sayaç oturumu varsayımı doğrulanamaz; otomatik tüketim hesabı yapılmaz. Gerçek sayaç uçları ve mühürlü tesisata müdahale bu sanal uygulamanın dışındadır."
+    },
+    {
+      "id": "tee-4-7-7-1",
+      "text": "Her sabit güç adımı için E=P×t; toplam enerji adımların toplamıdır. Örneğin 1000 W ile 10 dakika, 0 W ile 10 dakika ve 500 W ile 30 dakika toplam 416,666667 Wh tüketir. Güç kapalıyken zaman geçebilir ama enerji artmaz.",
+      "spoken": "Her sabit güç adımı için enerji, güç çarpı süredir. Toplam enerji adımların toplamıdır. Örneğin bin vat ile on dakika, sıfır vat ile on dakika ve beş yüz vat ile otuz dakika toplam dört yüz on altı virgül altı altı altı altı altı yedi vat saat tüketir. Güç kapalıyken zaman geçebilir ama enerji artmaz."
+    },
+    {
+      "id": "tee-4-7-7-2",
+      "text": "Ayrı senaryo mevcut sayaç kaydını değiştirmez.",
+      "spoken": "Ayrı senaryo mevcut sayaç kaydını değiştirmez."
+    },
+    {
+      "id": "tee-4-7-8-1",
+      "text": "4500 Wh=4,5 kWh; 3,2 kWh=3200 Wh; 5 MWh=5000 kWh; 2,5 GWh=2500 MWh. 1 kWh=3 600 000 J. Elektronik sayaç aktif enerjiyi biriktirir; akıllı sayaç ek haberleşme ve zaman dilimi kayıtları içerebilir.",
+      "spoken": "Dört bin beş yüz vat saat, dört virgül beş kilovat saate eşittir. Üç virgül iki kilovat saat, üç bin iki yüz vat saat. Beş megavat saat, beş bin kilovat saat. İki virgül beş gigavat saat, iki bin beş yüz megavat saat. Bir kilovat saat, üç milyon altı yüz bin jul. Elektronik sayaç aktif enerjiyi biriktirir. Akıllı sayaç ek haberleşme ve zaman dilimi kayıtları içerebilir."
+    },
+    {
+      "id": "tee-4-7-8-2",
+      "text": "Fatura tutarı sadece enerji miktarıyla belirlenmez.",
+      "spoken": "Fatura tutarı sadece enerji miktarıyla belirlenmez."
+    }
+  ]
+}

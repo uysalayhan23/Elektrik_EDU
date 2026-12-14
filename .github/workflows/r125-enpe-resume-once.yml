@@ -1,0 +1,63 @@
+name: R125 resume Turkish teacher audio only
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-enpe-resume-once.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native:
+    if: github.event.head_commit.message == 'R125 resume exact Enpe Turkish narration'
+    runs-on: windows-2025
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Retrieve previously verified package and one real paragraph
+        uses: actions/download-artifact@v4
+        with:
+          name: R125-reference-audio-evidence
+          run-id: 49375156343
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-prev
+      - name: Prepare audio-only generation copy
+        shell: pwsh
+        run: |
+          $root = Join-Path $env:RUNNER_TEMP 'r125-resume'
+          New-Item -ItemType Directory $root | Out-Null
+          $env:R125_APP=Join-Path $root 'app'
+          $env:R125_PREVIOUS=Join-Path $env:RUNNER_TEMP 'r125-prev'
+          $env:R125_EVIDENCE=Join-Path $root 'evidence'
+          foreach ($key in @('R125_APP','R125_PREVIOUS','R125_EVIDENCE')) { "$key=$([Environment]::GetEnvironmentVariable($key))" | Out-File $env:GITHUB_ENV -Append -Encoding utf8 }
+          python docs/edu-recovery/tests/R125_ENPE_RESUME_PREPARE.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item docs/edu-recovery/tests/R125_ENPE_RESUME_NATIVE.cjs $root
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Resume only missing paragraphs then verify real offline playback
+        timeout-minutes: 8
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_ENPE_RESUME_NATIVE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Verify audio archive and recovered paragraph
+        if: always()
+        shell: pwsh
+        run: |
+          python docs/edu-recovery/tests/R125_ENPE_RESUME_VERIFY.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Preserve actual generated audio and test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: R125-enpe-resume-evidence
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 30
