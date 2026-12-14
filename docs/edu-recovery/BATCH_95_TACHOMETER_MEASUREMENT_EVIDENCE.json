@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.5.2 Dijital Takometreyle Devir Ölçümleri",
+  "base": "c00623f3ef59aed647949c7c86dfdad5a74c7a1b",
+  "previousCandidate": "39dd59675074bfde001569b9dc17f172740798dd",
+  "candidate": "d5b9311eb488c398e40430a1cb6a84770f693378",
+  "tree": "32b430fc450ee99a599b3fbc1b75921ae6a032c2",
+  "parent": "c00623f3ef59aed647949c7c86dfdad5a74c7a1b",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "6dee0279b9d748e7ad7de7bfba42c9fcc0e52116",
+  "newRuntime": "8a60f0fd173a920319a41a9081cd0a42222c14d1",
+  "content": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18",
+  "model": "33fdf0c03e91f6f9bdb6210051633d5c9a81f9e9",
+  "dependency": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+  "checks": {
+    "oldPassed": 23,
+    "newPassed": 29,
+    "total": 29,
+    "oldFailures": [
+      "speech preserves running window",
+      "speech window advances",
+      "cue preserves running window",
+      "repeat preserves running window",
+      "disabled step cannot interrupt",
+      "disabled finish cannot complete early"
+    ]
+  },
+  "scope": "Actual runtime, content, model and dependency; V8 mock DOM, deterministic RAF and speech fixture. R81 21 checks retained; 8 new checks. Narration and cue continuity, disabled step/finish event guard, natural two-window completion. Native browser, real speech and GPU not tested.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
