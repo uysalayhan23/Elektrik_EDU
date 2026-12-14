@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.1 Metre Ölçümleri (s.34–37; giriş s.32–33)",
+  "base": "b8ad7d3bc38f24a2833dfa87a348854c3642bfc8",
+  "previousCandidate": "a6b45ab7695a522c16693cec7172b96ef198bd41",
+  "candidate": "27472ddb2304dd58df91d2afff718d523caa7a04",
+  "tree": "8cce50da71a0c34cbafff604cbb95c8466f7d16c",
+  "parent": "b8ad7d3bc38f24a2833dfa87a348854c3642bfc8",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "8ae18829bc3279b92e71d907d916d069d5272812",
+  "newRuntime": "e73db8413e29e959c3d182fc728e739638256785",
+  "content": "e893261f7c804e850d459834e2c57ddeadc8d43b",
+  "model": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+  "checks": {
+    "oldPassed": 9,
+    "newPassed": 17,
+    "total": 17,
+    "oldFailures": [
+      "both missing and width selected",
+      "length selected explicitly",
+      "length measurement and pending width",
+      "both measurements and area",
+      "room reset width and both missing",
+      "new width reading",
+      "next length selected",
+      "cached frame suspended"
+    ]
+  },
+  "scope": "Actual runtime, lesson content and numerical model; V8 mock DOM, deterministic RAF and renderer/audio fixtures. Area measurement guidance, dimension reset, measured lengths and area, cached page lifecycle. Not native browser, GPU or audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
