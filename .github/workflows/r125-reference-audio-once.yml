@@ -1,0 +1,66 @@
+name: R125 reference package and audio intake
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-reference-audio-once.yml'
+permissions:
+  contents: read
+jobs:
+  native:
+    if: github.event.head_commit.message == 'R125 reference package and audio intake acceptance'
+    runs-on: windows-2025
+    timeout-minutes: 13
+    steps:
+      - name: Checkout exact test harness
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare exact immutable R125 and Playwright without browser download
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r125-functional'
+          New-Item -ItemType Directory $root | Out-Null
+          $zip = Join-Path $root 'candidate.zip'
+          Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/uysalayhan23/Elektrik_EDU/3b2b188031fff248755931fba5f76619598663e2/docs/edu-recovery/test-only/Elektrik_EDU_R125_TEST_ONLY.zip' -OutFile $zip
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'cc0962a40408556ec1df4326ae36f97580b8b9ca42684fa264ba4420d099d37d') { throw 'Candidate mismatch' }
+          $app = Join-Path $root 'app'
+          Expand-Archive $zip $app
+          if (!(Test-Path (Join-Path $app 'index.html'))) { $app = @(Get-ChildItem $app -Filter index.html -Recurse | Where-Object { Test-Path (Join-Path $_.DirectoryName 'BASLAT.bat') })[0].DirectoryName }
+          "R125_APP=$app" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_EVIDENCE=$(Join-Path $root 'evidence')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item 'docs/edu-recovery/tests/R125_REFERENCE_NATIVE.cjs' $root
+          Copy-Item 'docs/edu-recovery/tests/R125_ENPE_INTAKE_NATIVE.cjs' $root
+          "R125_ORIGINAL=$zip" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { throw 'Playwright install failed' }
+      - name: Rebuild full test-only package and verify exact changed bytes
+        shell: pwsh
+        run: |
+          python docs/edu-recovery/tests/R125_REFERENCE_PACKAGE.py $env:R125_ORIGINAL
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Verify new reference model behavior
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_REFERENCE_NATIVE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Generate exact R125 teacher narration via existing workshop
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 6
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_ENPE_INTAKE_NATIVE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: R125-reference-audio-evidence
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 30
