@@ -1,0 +1,102 @@
+{
+  "revision": "R112",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "69622bf0ab0acf562a503f5cfc0e4c3f074cc7ba",
+  "baseTree": "ebb301bd30cff9ab9a25929f65cd53d4d32def1e",
+  "previousCandidate": "af0dc0d449e22d66ab95ea322ffd5320d3f47c23",
+  "candidate": "f575f2d6e274241026fab881f07a43a2a488ee47",
+  "candidateTree": "5d9b4996b2e2d5738f4a08a56b5b36dbbc1c657c",
+  "appDelta": 53,
+  "priorAppDelta": 53,
+  "changedApp": [
+    "app/r28/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "e4b7554bfafe23e2c9b0c651fd13430bcd87072d",
+  "test": "8ac9f529ce90eccec6d95e424cd3fd88213acd89",
+  "inputs": {
+    "runtime": "e0e1f0f0d18bb1557a28444f9204e6ae07a7a945",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "priorTest108": "3b5122e241f16b6f94ffd789ec15bfaac3f12b1e",
+    "priorTest109": "a7cef79beac44e8220e0adeaaee94b4c873006bf",
+    "priorTest110": "2b28f217e5b86de13918320a2338c64a37a6651d",
+    "priorTest111": "e6a4180504f7a0ee913d4f19a5921e258f0401a0"
+  },
+  "tests": {
+    "environment": "V8 actual model/notebook/reference/drive sources, mocked DOM/RAF/WebGL renderer/lifecycle/storage/asynchronous file read",
+    "retained": {
+      "pass": 130,
+      "total": 130,
+      "groups": [
+        27,
+        12,
+        30,
+        17,
+        22,
+        22
+      ]
+    },
+    "targetedBefore": {
+      "pass": 8,
+      "total": 20,
+      "fail": [
+        "out of range cue rejected",
+        "fractional cue rejected",
+        "invalid rate rejected",
+        "blank volume rejected",
+        "invalid volume rejected",
+        "note length synchronized",
+        "hidden cue ignored",
+        "hidden note restored",
+        "hidden voice restored",
+        "hidden learner data unchanged",
+        "suspended writes ignored",
+        "closed writes ignored"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 20,
+      "total": 20
+    },
+    "totalAfter": {
+      "pass": 150,
+      "total": 150
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate and retained regression verification, including materialization. Source JS characters counted in inspection and test phases; filtered core counts only where measured; not total tokens.",
+    "countedCallsThroughRegressions": 45,
+    "sourceReadChars": [
+      13752,
+      13752,
+      34662,
+      58478,
+      56203,
+      52319
+    ],
+    "sourceReadCharsTotal": 229166,
+    "measuredFirstInspectionCoreChars": 8984,
+    "unmeasuredInspection": "second inspection payload not measured; excluded from reduction claim",
+    "finalTargetAndRetainedSourceChars": 201662,
+    "finalTargetAndRetainedCoreChars": 806,
+    "repeatAudit": "Runtime inspected twice to confirm exact settings handlers, reread for targeted and candidate regression; repeated dependencies for separate retained tests. No archive duplication.",
+    "nextChars": 3925,
+    "previousNextChars": 3973,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
