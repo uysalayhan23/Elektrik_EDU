@@ -1,0 +1,123 @@
+{
+  "status": "ELEVEN_AUDIO_CLIPS_VERIFIED_TEST_ONLY",
+  "checkpoint": {
+    "commit": "9f9139e14a5e3160c83382421fb2b594a2c1fcbc",
+    "sourceBlob": "bca6a0cc6342cf07212b9857f955fb2ceea9d2b5",
+    "testCommit": "b23ac3c8ef137c0ff16505f6572d986ce777d8e2",
+    "sourcePass": 13,
+    "run": 49378583024,
+    "shards": [
+      {
+        "name": "A",
+        "job": 151970666525,
+        "clips": 3,
+        "artifact": 16802638740,
+        "library": "file_0000000053f88210a58d645276b457c5",
+        "sha256": "47a752b1153f4e91bd11ad5e1b0eca3be2b521ffeaa4da960fb14926e0d34f5f"
+      },
+      {
+        "name": "B",
+        "job": 151970667234,
+        "clips": 3,
+        "artifact": 16802922296,
+        "library": "file_0000000083148210b1ac67b01bcb521a",
+        "sha256": "5e6df834e9a6e3b9a7217ce71950e94d575b3a31bef073738df6727adc7170ec"
+      },
+      {
+        "name": "C",
+        "job": 151970667736,
+        "clips": 4,
+        "artifact": 16803491795,
+        "library": "file_00000000d57c81f4aeeab97a7cdbd3cd",
+        "sha256": "8294a5dcf35b3d9148bd6a4d14adef5622429afaa0898f4d94b477c5004c5a73"
+      }
+    ],
+    "allReadback": "BYTE_EQUAL_CRC_PASS",
+    "scope": "per-clip fsync/validate/rename before in-memory acceptance; artifact uploaded per shard; not protected from total runner loss before artifact upload"
+  },
+  "audio": {
+    "received": 11,
+    "expected": 11,
+    "firstReused": true,
+    "firstSha256": "c1414be430004bb91df15d930d4aa3ba5ab312cc17b700581a48c421ced3a844",
+    "profile": "Enpe Erkek 4 Studio 16 ID435",
+    "sampleRate": 24000,
+    "spokenSeconds": 175.71,
+    "combinedSeconds": 183.61,
+    "mergedArtifact": 16802544401,
+    "mergedLibrary": "file_000000001f6081f49c1a5eda62524a2e",
+    "mergedOuterSha": "d29a0404a91d74e62dd05751ce6c43b646790088e9b7df58aeb195ff32e916dc",
+    "intakeSha": "6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85",
+    "allWavShaAndCrc": "PASS",
+    "peakRange": [
+      22832,
+      30621
+    ],
+    "rmsDbfsRange": [
+      -18.81,
+      -17.68
+    ],
+    "leadTail": "PASS",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN; model card search indicates Apache-2.0, full output rights not independently confirmed"
+  },
+  "package": {
+    "baseCandidate": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+    "baseSha": "03d629971cf122a6d9bb081ce9cc06b0433ec25d2efa06850509689861c3a864",
+    "entries": 286,
+    "oldEntriesExact": 283,
+    "newFiles": 3,
+    "bytes": 8133607,
+    "sha256": "a7ff685d10b6db471864f16f54592be0b38709380967cc839574984a7995377c",
+    "library": "file_00000000e72881f4a2ec446730cb1523",
+    "rawReadback": "BYTE_EQUAL_CRC_PASS",
+    "assetSha": "7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0",
+    "pointerSha": "4e28fd89d2080c614a61bba980e2b5c15423ce7137d91cdb9f8bc1dd60ef2887",
+    "exactSourceValidator": "PASS",
+    "partialGuard": "1/11 refused package",
+    "status": "LOCAL_PREVIEW_TEST_ONLY"
+  },
+  "central": {
+    "run": 49380444153,
+    "job": 151977345859,
+    "status": "completed",
+    "conclusion": "success",
+    "pass": 9,
+    "logs": [
+      "2026-12-14T20:05:40.0017292Z {\"status\":\"LOCAL_PREVIEW_ONLY\",\"cues\":11,\"duration\":183.61,\"assetSha256\":\"7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0\",\"assetBytes\":8813324,\"pointerSha256\":\"4e28fd89d2080c614a61bba980e2b5c15423ce7137d91cdb9f8bc1dd60ef2887\",\"files\":[\"audio\\\\9\\\\temel-elektrik-elektronik\\\\edu9-tee-4-7\\\\local-7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0.wav\",\"audio\\\\9\\\\temel-elektrik-elektronik\\\\edu9-tee-4-7\\\\local-recording.js\"],\"rights\":\"OPEN\",\"naturalListening\":\"NOT_RUN\"}\r",
+      "2026-12-14T20:05:53.9906862Z {\"name\":\"central manifest button enabled independent of collapsed details\",\"pass\":true,\"detail\":{\"status\":\"Merkezi klasördeki ses etkin. Tarayıcıdaki ZIP kaydı korunuyor.\",\"source\":\"Enpe Erkek 4 (435) · Merkezi klasör\",\"manifest\":\"edu9-tee-4-7\"}}\r",
+      "2026-12-14T20:05:53.9909602Z {\"name\":\"automatic central recording selected\",\"pass\":true,\"detail\":\"Merkezi klasördeki ses etkin. Tarayıcıdaki ZIP kaydı korunuyor.\"}\r",
+      "2026-12-14T20:05:53.9946728Z {\"name\":\"11 cue manifest\",\"pass\":true}\r",
+      "2026-12-14T20:05:54.5324450Z {\"name\":\"actual local WAV playback\",\"pass\":true,\"detail\":{\"duration\":183.61,\"time\":0.108626,\"src\":\"file:///D:/a/_temp/r125-central/app/audio/9/temel-elektrik-elektronik/edu9-tee-4-7/local-7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0.wav\"}}\r",
+      "2026-12-14T20:05:54.5716293Z {\"name\":\"pause\",\"pass\":true}\r",
+      "2026-12-14T20:05:54.6168226Z {\"name\":\"resume\",\"pass\":true}\r",
+      "2026-12-14T20:05:54.6530418Z {\"name\":\"stop\",\"pass\":true}\r",
+      "2026-12-14T20:05:54.6530890Z {\"name\":\"offline no HTTP\",\"pass\":true,\"detail\":[]}\r",
+      "2026-12-14T20:05:54.6531240Z {\"name\":\"no page errors\",\"pass\":true,\"detail\":[]}\r",
+      "2026-12-14T20:05:54.6531910Z CENTRAL_AUDIO_PASS=9\r",
+      "2026-12-14T20:05:56.4451410Z Artifact R125-central-audio-evidence.zip successfully finalized. Artifact ID 16805300567\r",
+      "2026-12-14T20:05:56.4452931Z Artifact R125-central-audio-evidence has been successfully uploaded! Final size is 684 bytes. Artifact ID is 16805300567\r"
+    ],
+    "testBlob": "77d49a89ce95c50fc536693cf67f246dbfae272d",
+    "priorRun": 49380054904,
+    "priorFailure": "waitFor visible on button inside collapsed details; corrected to attached and !hidden assertion",
+    "intakeImport": "prior merge run failed import; not declared PASS",
+    "scope": "actual media controls and offline context only, not listening"
+  },
+  "visual": {
+    "priorSourcePass": 42,
+    "priorNativePass": 8,
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN"
+  },
+  "ana": {
+    "head": "33429a99cfd5a8da91511a4e4245dcf61fec4d22",
+    "protocol": "ffeb9f54ef49215c85fda98b6e2a6450e09262c1",
+    "exactCandidateSearch": 0,
+    "acceptance": "NOT_RUN"
+  },
+  "activeApp": "UNCHANGED",
+  "section3": "FROZEN",
+  "publication": "BLOCKED",
+  "next": "Preserve full 11/11 speech without regeneration; check central playback run, fix only verified remaining issue, natural listening/rights, full visual physical GPU and ANA gate; publish only after all required gates; shared guided engine then relevant previous lessons except unit3, then R126."
+}

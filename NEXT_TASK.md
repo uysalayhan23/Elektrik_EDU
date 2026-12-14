@@ -1,3 +1,8 @@
+# R125 11/11 kalıcı Türkçe ses — tam kabul açık
+
+
+R125 — 11/11 gerçek Enpe Erkek4 Studio16 ID435 kayıt kalıcı; ilk SHA c1414be430004bb91df15d930d4aa3ba5ab312cc17b700581a48c421ced3a844 aynen. 13/13 checkpoint kaynak regresyonu; 3 bağımsız shard 3+3+4 PASS, run 49378583024; Library üç shard ve merged arşiv byte/CRC/hash geri okuma PASS. Tam intake 6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85, 175.71 s konuşma, 183.61 s birleşik WAV, 7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0. Tam paket a7ff685d10b6db471864f16f54592be0b38709380967cc839574984a7995377c, 286 giriş, eski 283 aynen, iki ses varlığı + kabul manifesti, Library file_00000000e72881f4a2ec446730cb1523; test-only LOCAL_PREVIEW, exact source prepare/validateLocal PASS, 1/11 paket reddi PASS. Merge run ZIP import FAIL; ilk merkezi run 49380054904 testin kapalı details düğmesi visible beklemesiyle durdu; düzeltme run 49380444153 status=completed, conclusion=success, native merkezi PASS=9. Doğal dinleme, çıktı hakları, fiziksel GPU/Q2 ve ANA NOT_RUN/OPEN; kök app ve Bölüm 3 değişmedi. Aktif yayın BLOCKED. Kanıt docs/edu-recovery/R125_CHECKPOINT_AUDIO_DELIVERY_EVIDENCE.json. Sesleri tekrar üretme; yalnız kalan yeni kabul kapıları. Ardından rehberli motor ve geçmiş uygun dersler, R126.
+
 # R125 kaynaklı görsel ve ses delta — tam kabul açık
 
 
