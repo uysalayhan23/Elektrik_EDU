@@ -1,0 +1,63 @@
+{
+  "batch": 117,
+  "scope": "unit 4 entry pages 82–84",
+  "unit3": "DEFERRED_USER_REQUEST_INCOMPLETE_RETAIN",
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "printedPages": [
+    82,
+    83,
+    84
+  ],
+  "base": "3f2be7648f99dec5614ad8e03374e70cd33cccb7",
+  "candidate": "2765a81a17d424ec693f1a476212ffb88973997a",
+  "candidateTree": "4d4c803193d376eb626fd5fde60449f0a5949f35",
+  "appTree": "f9338ffa1729b8d8b0842e825b41510a13959ca5",
+  "changed": [
+    "app/batch/content.js"
+  ],
+  "oldBlob": "1a268a30dd7faede4c6521dd9cea8bb979894cca",
+  "newBlob": "227c2f07338940efc9bfad9f848573db07f0f50a",
+  "overlayCount": 55,
+  "unchangedPriorEntries": 54,
+  "appCount": 276,
+  "nonAppDiff": 0,
+  "tests": {
+    "firstPass": 15,
+    "readbackPass": 15,
+    "checks": [
+      "same IDs and order",
+      "all non-target lessons identical",
+      "unit 3 unchanged",
+      "old question indices unchanged",
+      "old sections retained",
+      "old cues retained",
+      "page 82 entry and page 84 lesson",
+      "quiz indexes valid",
+      "three new answers",
+      "no mechanical prerequisite in lesson",
+      "seven unit topics",
+      "open state safety",
+      "current",
+      "power",
+      "energy"
+    ],
+    "scope": "executed JS content invariants and arithmetic; not browser tests",
+    "nodeCLI": "not run; same verify function executed in tool runtime"
+  },
+  "retainedR116": 185,
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "audio",
+    "native",
+    "ANA",
+    "full prior regressions"
+  ],
+  "historical": "PARTIAL",
+  "contextOptimization": {
+    "readbackSourceCharacters": 62745,
+    "manifestEntries": 55,
+    "emittedSummaryOnly": true,
+    "unit": "JS string characters; not tokens"
+  }
+}
