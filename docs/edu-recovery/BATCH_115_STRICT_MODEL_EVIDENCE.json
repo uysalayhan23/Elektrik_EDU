@@ -1,0 +1,125 @@
+{
+  "revision": "R115",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "ca3d55c071d9e721e86bbc70e8667bf7624c057b",
+  "baseTree": "69528190a8cc626f5905549e0c982465f40a7997",
+  "previousCandidate": "5851c142c951f5b044e8106178b30d37f7039d9d",
+  "candidate": "6bacf1858bdcec31f2bb7ce730252c7a141aaf1d",
+  "candidateTree": "478ef6e1d622afc62516a2aa84d69d8b3270220b",
+  "appTree": "e618f6d9c34af73e12c798362223fa4ac3b084c0",
+  "appDelta": 54,
+  "priorAppDelta": 53,
+  "changedApp": [
+    "app/r28/model.js"
+  ],
+  "nonAppChanges": 0,
+  "source": "6d4ad64f27381bf582b23a8f4e57f3704f40ad51",
+  "test": "a860b2739e918033f5bb46e2ecb1185bd091eae5",
+  "manifest": "2d6cf8568fbf5fb601541e6e2937d0d02dc29987",
+  "inputs": {
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "historicalTest": "4fba33d00a8d18daa2a6f1a9cbdf7ba5c4c285e0",
+    "cgi": "41e376a446bfa29b7e1144d02ddb5f46038cab01",
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe"
+  },
+  "tests": {
+    "environment": "V8 actual source/model/CGI geometry; retained mocked browser lifecycle/RAF/storage/renderer. Historical test body executed with actual CGI and model.",
+    "targetedBefore": {
+      "pass": 5,
+      "total": 18,
+      "fail": [
+        "null rejected",
+        "undefined rejected",
+        "missing exploded rejected",
+        "numeric exploded rejected",
+        "string cut rejected",
+        "missing light rejected",
+        "sparse safety flags rejected",
+        "mixed sparse flags rejected",
+        "malformed state cannot be changed",
+        "invalid state visual change blocked",
+        "flag array copied",
+        "near endpoint not completed",
+        "near endpoint not recorded"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 18,
+      "total": 18
+    },
+    "retained": {
+      "pass": 150,
+      "total": 150,
+      "groups": [
+        27,
+        12,
+        30,
+        17,
+        20,
+        22,
+        22
+      ]
+    },
+    "totalAfter": {
+      "pass": 168,
+      "total": 168
+    },
+    "historical": {
+      "gateCombinations": 20736,
+      "kinematicCases": 63,
+      "phaseChecks": 252,
+      "meshCases": 36,
+      "additionalChecks": 7,
+      "maxVerticesObserved": 90504
+    },
+    "priorRecovery": {
+      "pass": 41,
+      "total": 41,
+      "status": "UNCHANGED_TOOL_SOURCE_NOT_RERUN"
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "recovery": {
+    "method": "R113 manifest extended by one exact new carrier, staged tree verified with R114 preflight then independently recreated",
+    "oldManifest": "e49ade1811b4f234c5ff8494acc54b85e9b507c8",
+    "manifestEntries": 54,
+    "prior53Preserved": true,
+    "appFiles": 276,
+    "nonAppDifferences": 0,
+    "stage": "b70ea9dcb12a1af51761cdc388e649d705f00e40",
+    "independentRecoveryTree": "43103d91d149ce77638da98a8d1080a96f088d7a",
+    "appTree": "e618f6d9c34af73e12c798362223fa4ac3b084c0",
+    "historicalCoverage": "PARTIAL; no newly missing historical file located in scoped inspection"
+  },
+  "publication": "passive sources/test/manifest/evidence only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested calls through recovery verification; 5 initial + 2 inspection + 3 historical test inspection + 8 targeted + 8 candidate + 24 retained + 9 recovery = 59. JS source chars and core results measured for test stages only; excludes tree payloads, not tokens.",
+    "callsThroughRecovery": 59,
+    "testSourceChars": [
+      34255,
+      63005,
+      56203,
+      52484
+    ],
+    "testCoreChars": [
+      914,
+      92,
+      64,
+      64
+    ],
+    "testSourceCharsTotal": 205947,
+    "testCoreCharsTotal": 1134,
+    "repeatAudit": "Historical model test and model reread for targeted run; actual model/content dependencies reread for candidate regressions. New manifest checked using staging tree and independently recreated tree; no archive duplication.",
+    "nextChars": 4342,
+    "previousNextChars": 4147,
+    "historyPrefixPreserved": true
+  }
+}
