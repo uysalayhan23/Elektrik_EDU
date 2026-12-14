@@ -1,0 +1,80 @@
+{
+  "batch": 123,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    101,
+    102,
+    103
+  ],
+  "base": "5a7ca464b08f167cfc8f8e0408b238dc9f078ba3",
+  "candidate": "7c4a90468b4f66ca8741ce91f43fb5697e168901",
+  "candidateTree": "4739dd349798489647f4cd0f91360e7000f8ae96",
+  "appTree": "0c3f76dde36bb3f245cbe5159d2933719c53ddb4",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 55,
+  "changed": [
+    {
+      "path": "app/measurement/models.js",
+      "old": "03515c8c70085148b7bf37730b96f383ed1b02a7",
+      "new": "633dc9b53b76690fbaf22118e617d9964aec07e4",
+      "carrier": "docs/edu-recovery/candidates/R123/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "b421e1cd12d5f96986c5739bc67522087b56a5f9",
+      "new": "b5c1068efab3d3b7693c58d6342d82d8de856215",
+      "carrier": "docs/edu-recovery/candidates/R123/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "b1954a26483d0a517f923a37e1b275f50dd0410b",
+      "new": "7af85ba865d445a6d022703b27af092b09aac920",
+      "carrier": "docs/edu-recovery/candidates/R123/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 15162,
+    "readback": 15162,
+    "panelMock": 18,
+    "panelChecks": [
+      "two book rows",
+      "invariant frequency",
+      "load current changes",
+      "three count windows",
+      "250 ms count",
+      "one second count",
+      "counter limitation",
+      "no signal",
+      "DC suppressed",
+      "off suppressed",
+      "blocked suppressed",
+      "range suppressed",
+      "five options",
+      "correct conversion",
+      "textbook erroneous value rejected",
+      "reset answer",
+      "GHz conversion",
+      "invalid input"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated helper mock; not real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot suites"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 140935,
+    "initialSourceCharacters": 75862,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  }
+}
