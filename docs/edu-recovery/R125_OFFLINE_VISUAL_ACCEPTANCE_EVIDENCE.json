@@ -1,0 +1,119 @@
+{
+  "status": "R125_PARTIAL_ACCEPTANCE_VISUAL_READOUT_REPAIRED_ACTIVE_PUBLICATION_BLOCKED",
+  "baseline": {
+    "commit": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+    "tree": "aac7ab0912104d1e3e505100b1628a6fcaa2226b",
+    "archiveCommit": "3b2b188031fff248755931fba5f76619598663e2",
+    "archiveSha256": "cc0962a40408556ec1df4326ae36f97580b8b9ca42684fa264ba4420d099d37d",
+    "offline": {
+      "commit": "505b2684fefdb3ac08eec1bc05108778d60a6080",
+      "run": 49367941104,
+      "job": 151932644998,
+      "pass": 17,
+      "failedHarness": "waitForURL glob **?lesson=volt timed out; failed request already showed volt lesson, not an established app defect",
+      "artifact": {
+        "id": 16798743296,
+        "libraryFile": "file_0000000045288210b6e9c07cd5a66824",
+        "bytes": 518497,
+        "sha256": "84690b7b54b58f940fdbe56e195b1885e1f6f76714021c6ea00e5b147ec57694",
+        "readbackByteEqual": true,
+        "crc": true
+      }
+    },
+    "navigation": {
+      "commit": "944dfd9fe2899c70b48fcbebb6cbe4df2d629f1e",
+      "run": 49368565248,
+      "job": 151934832702,
+      "pass": 4,
+      "total": 4,
+      "backForward": true,
+      "errors": 0,
+      "http": 0,
+      "artifact": {
+        "id": 16799290291,
+        "libraryFile": "file_0000000085888210afe30dddef9820f8",
+        "bytes": 968,
+        "sha256": "19c94622218d1440df113e75daa2f2c4ca232b849302a8d614e8b5cc91c0fdad",
+        "readbackByteEqual": true,
+        "crc": true
+      }
+    },
+    "targetedPass": 21,
+    "scope": "original immutable ZIP; offline context, actual measurements, record/export/import, navigation, software WebGL; not full app acceptance"
+  },
+  "voice": {
+    "existingLocalTurkish": [],
+    "tolga": false,
+    "windowsCapability": "NotPresent",
+    "installationAttempt": "disposable standard Windows runner only; 4 minute timeout; no user device changed",
+    "missingLocalRecording": true,
+    "naturalListening": "NOT_RUN"
+  },
+  "visual": {
+    "originalScreenInspected": true,
+    "red": "geometry was identical before/after energy time step; generic I/U displays only",
+    "candidate": "7b2caa443d4772e7d9ad31968518ddbdc739afce",
+    "candidateTree": "bf3cf3191b9129d753d71c18ae0ce6257448066e",
+    "parent": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+    "sourceBlobs": {
+      "models": "7148d29b7f6a83289105ef14f438ddf59256927f",
+      "runtime": "3b18f03d5208b20875bfad03dcc9ed736156c250"
+    },
+    "sourcePass": 569,
+    "neighborGeometryKeysUnchanged": 7,
+    "native": {
+      "commit": "2c82cd61e2041b29219c09ca06f0c3b90d207d8c",
+      "run": 49369613152,
+      "job": 151938569581,
+      "pass": 5,
+      "total": 5,
+      "modelSha256": "02a4c2a0fbdac425961f1e1ca63cb4fa8c37925447f4dd386d074ce5b6338929",
+      "runtimeSha256": "f71fc6887844f0bc70c5dec2fdb950a0142cf2c7360cf9d18c0bae58933065a6",
+      "before": "8657ab0048090985c7de8b12522b06d03976b8458add3f4b26ecf5109fb2a181",
+      "after": "733d32d0f72a951bd883668dbe347382ed0233c16f6fc316085b753e2f9d1e00",
+      "artifact": {
+        "id": 16796219374,
+        "libraryFile": "file_00000000a2e081f4a5b00397c1222baa",
+        "bytes": 634985,
+        "sha256": "7105e206d264c10509a9aaaee6444270d74d8d96903e6e82662e51a9bf08f8f9",
+        "readbackByteEqual": true,
+        "crc": true
+      }
+    },
+    "screenshotInspection": "readout and closer isometric view visible; pedagogical virtual panel, not verified industrial device; some digits near source from isometric view, industrial photo realism and physical GPU NOT_RUN/REVIEW",
+    "fullVisualQ2": "REVIEW"
+  },
+  "ana": {
+    "head": "18694667b8f403a5ca2f01f45889d14b72939e87",
+    "protocolBlob": "ffeb9f54ef49215c85fda98b6e2a6450e09262c1",
+    "acceptance": "NOT_RUN",
+    "searchExactR125NoResults": true
+  },
+  "publication": {
+    "activeAppChanges": 0,
+    "unit3Frozen": true,
+    "fullAcceptance": "NOT_RUN",
+    "release": "BLOCKED",
+    "next": "R125 remaining audio/natural listening, full visual engineering, full regression/package, ANA then active release; common guided motor and previous relevant lessons except frozen unit 3; R126 p113"
+  },
+  "actionsThisTurn": 3,
+  "scopeOfActions": "user explicit authority for R125 acceptance only; exact commit and path triggers, no recurring schedules",
+  "testFiles": [
+    {
+      "path": "docs/edu-recovery/tests/R125_VISUAL_READOUT_REGRESSION.cjs",
+      "blob": "e1a381d831919a2d6947da1555f904654778c7cc"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_VISUAL_READOUT_NATIVE.cjs",
+      "blob": "74e36c2f16d5d2f0bd2a173aba470036fe014f42"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_OFFLINE_NATIVE.cjs",
+      "blob": "83c7372364d5d3f87789b3cbe96f9d248332dba8"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_NAV_VOICE_NATIVE.cjs",
+      "blob": "ecaeda41a489db4877d6e6ed67d19ba7d8db0c25"
+    }
+  ]
+}

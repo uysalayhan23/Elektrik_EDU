@@ -1,3 +1,7 @@
+# Elektrik EDU — R125 işlevsel ve 3D delta kabulü; yayın açık
+
+R125 — özgün ZIP üzerinde Windows/Edge çevrimdışı 17 PASS + navigasyon 4/4 PASS (run 49367941104, 49368565248). İlk harness URL glob zaman aşımı hedefli predicate ile kapandı. Kaydetme/JSON yedek/geri dönüş, güvenlik, sayaç hesabı ve sıfır HTTP gerçek kontrolleri. Tolga yok; geçici runner Türkçe TTS capability NotPresent ve kurulum 4 dk timeout, doğal dinleme açık. Yeni görsel kusur RED: sayaç süre artışı 3D mesh değiştirmiyor. Dar düzeltme, I/U ve devre korunarak ayrı pedagojik 6 ondalık kWh ekranı + enerjiye özel izometrik kamera; 569/569 gerçek kaynak regresyonu, 7 komşu geometri aynen; aday 7b2caa443d4772e7d9ad31968518ddbdc739afce tree bf3cf3191b9129d753d71c18ae0ce6257448066e parent a8c4802d59e5994e51f329e9560d41c18b1d050b; iki kaynak pasif taşıyıcı; native delta 5/5 run 49369613152, gerçek önce/sonra PNG. Tam fotogerçekçilik/üretici model, fiziksel GPU, doğal Türkçe ses, tam regresyon/paket, ANA ve aktif yayın açık. Üç ZIP Library ve byte/hash doğrulandı; kanıt docs/edu-recovery/R125_OFFLINE_VISUAL_ACCEPTANCE_EVIDENCE.json. Bölüm 3, kök app değişmedi. Yeni aday yalnız pasif; eski özgün ZIP değişmez, iki dosya delta ile yeniden bütünleşik paket ve gerekli yeni kabul. Kullanıcı onaylı sıra: R125 tam kabul → aktif yayın → ortak rehberli motor → geçmiş ilgili dersler (Bölüm 3 hariç) → R126 s.113.
+
 # Elektrik EDU — R125 Windows/Edge hedefli kabul, tam kabul açık
 
 
