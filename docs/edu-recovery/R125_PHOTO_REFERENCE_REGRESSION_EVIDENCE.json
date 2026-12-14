@@ -1,0 +1,55 @@
+{
+  "source": "475ae8c970423ae2924c6ec378854224ce1f7edc",
+  "candidate": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+  "candidateTree": "ffa2807f8af00531da2c10013a7f99317c2db7f8",
+  "modelPass": 30178,
+  "panelPass": 23,
+  "referenceSourceChecks": 42,
+  "sourceBlobs": [
+    {
+      "path": "docs/edu-recovery/candidates/R125-PHOTO-REFERENCE/measurement-models.js",
+      "sha": "5ad233cc522352d745d50174c867f45091165ce7"
+    },
+    {
+      "path": "docs/edu-recovery/candidates/R125-PHOTO-REFERENCE/measurement-runtime.js",
+      "sha": "5149d65183d71d8d3da1205e01f0fea29de2cb78"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_REFERENCE_PACKAGE.py",
+      "sha": "2dfb6cf82f8e2a10fd33c8d970b7bb742747e64d"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_REFERENCE_NATIVE.cjs",
+      "sha": "5cc3c49aa40eae766dfe9f01982970a13c910dc4"
+    },
+    {
+      "path": ".github/workflows/r125-reference-audio-once.yml",
+      "sha": "87430b6b54a9d09e235c3076d8284a3df25c546b"
+    },
+    {
+      "path": "docs/edu-recovery/candidates/R125-VISUAL-READOUT/measurement-models.js",
+      "sha": "7148d29b7f6a83289105ef14f438ddf59256927f"
+    },
+    {
+      "path": "docs/edu-recovery/candidates/R125-VISUAL-READOUT/measurement-runtime.js",
+      "sha": "3b18f03d5208b20875bfad03dcc9ed736156c250"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/measurement/content.js",
+      "sha": "17e178c666fd1f161a0057107ae494b3e584a624"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/batch/models.js",
+      "sha": "768d95ebf2413266c1c76df7b0cc88b37a6039e4"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_REFERENCE_FULL_MODEL.cjs",
+      "sha": "5d9d04afb6ee761afc0bbd2225f8b4ec0bcbb9d1"
+    },
+    {
+      "path": "docs/edu-recovery/tests/R125_REFERENCE_PANEL.cjs",
+      "sha": "8ba637f688e4b8f5a970ce5f4b48ae23cdba9594"
+    }
+  ],
+  "scope": "final photo exterior candidate model+mock checks; native package separately; no full ANA or final visual/voice claim"
+}
