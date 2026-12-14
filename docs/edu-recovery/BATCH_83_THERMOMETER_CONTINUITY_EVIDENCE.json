@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.7 Termometre Ölçümleri",
+  "base": "eccaa1151db509e2258a1a71af59e38e501d5f52",
+  "previousCandidate": "e799b6d2a432581cd97965d11aa89364a75b5ef7",
+  "candidate": "21021ecf0fb11a005096e06526a79dbcc793a5ed",
+  "tree": "8446fa700b24eff2e3f283e22a85d24574c8efdf",
+  "parent": "eccaa1151db509e2258a1a71af59e38e501d5f52",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "5d82f25a11c08afa9ee571a35e97eaef59615a09",
+  "newRuntime": "8f07c7261613199c19de3bad3ec7f606004a2af5",
+  "content": "0ec7d259348933e036c09941c49553f990c745a4",
+  "model": "4fe6d362fcd4ba488c2730f63887edf893eb4601",
+  "dependencies": [
+    "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "99f6298377a1f3c4e6a3cf93d6fc6873bf0166c8"
+  ],
+  "checks": {
+    "oldPassed": 9,
+    "newPassed": 21,
+    "total": 21,
+    "previousFailed": [
+      "unit preserves run",
+      "scene preserves run",
+      "cut preserves run",
+      "premature trigger preserves run",
+      "blocked record preserves run",
+      "clear records preserves run",
+      "blocked practice preserves run",
+      "practice preparation preserves run",
+      "practice advance preserves run",
+      "locked practice preparation cannot change",
+      "blocked closure preserves run",
+      "practice completes independently"
+    ]
+  },
+  "scope": "Actual R19 lesson content and numerical R19/R16/R18 models, V8 mock DOM and deterministic animation frames. Contact run continuity, unit conversion, display actions, blocked recording, independent practice sequence and closure gate, IR reading, duplicate record. Numerical models, content and CGI unchanged. No native browser/GPU/audio/physical acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
