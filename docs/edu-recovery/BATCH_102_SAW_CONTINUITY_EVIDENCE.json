@@ -1,0 +1,82 @@
+{
+  "revision": "R102",
+  "lesson": "El Testeresi ve Özellikleri",
+  "base": "49f979ba7737db24900792585e6bd52794d9b14b",
+  "baseTree": "9017af7eef2f347e148de30f4ed92bf70109f45a",
+  "previousCandidate": "b0051992e4cf508ae542f69f4950f8e47e7450a3",
+  "candidate": "e874468aef81c4291b34a1b591e535ce613275f4",
+  "candidateTree": "90c336dbb697458f515f96a415b8f9cd4d17ba5a",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r24/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "fc0fc20a123b378b635271c04994b94a295562ae",
+  "test": "c9109f9b63443b55b5efd84c827ac695835a8f18",
+  "inputs": {
+    "runtime": "bd52d1e727cd094da7455f2400d474f0e86cd8a3",
+    "content": "f310807b854cbdeda3d1668c634e4761fd9bcb10",
+    "r24": "d1b9a6452791c5cda5d952cb4e5a3ea802a4cf63",
+    "r11": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "r12": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a",
+    "r21": "82f7d398904a1db2565bf84c2d73b65bbdc1c999",
+    "r23": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da"
+  },
+  "tests": {
+    "environment": "V8 actual content/five models, mock DOM/RAF/speech",
+    "before": {
+      "pass": 16,
+      "total": 27,
+      "fail": [
+        "speech preserves run",
+        "progress during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next prev preserve run",
+        "cutaway preserves run",
+        "locked setup preserves run",
+        "disabled movement cannot interrupt",
+        "locked prediction restored",
+        "natural completion",
+        "final result"
+      ]
+    },
+    "after": {
+      "pass": 27,
+      "total": 27
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification (including initial R101 verification); source inspection/test payload JS character counts exclude envelopes and other phases; not tokens.",
+    "callsThroughCandidate": 28,
+    "sourceReadChars": [
+      32857,
+      20934,
+      54451
+    ],
+    "filteredPayloadChars": [
+      6215,
+      4081,
+      686
+    ],
+    "sourceReadCharsTotal": 108242,
+    "filteredPayloadCharsTotal": 10982,
+    "repeatAudit": "Runtime/model read again across isolated inspection and test phases; no repeated historical output. Next instruction retained once.",
+    "nextChars": 3910,
+    "previousNextChars": 3935,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
