@@ -1,0 +1,39 @@
+{
+  "status": "SOURCE_REVIEW_PARTIAL",
+  "model": "Enpeai/enpe-ai-tts Public v1.0",
+  "source": "https://huggingface.co/Enpeai/enpe-ai-tts",
+  "retrieved": "2026-12-14",
+  "declared": {
+    "modelAndInference": "Apache-2.0",
+    "commercialUse": "publisher states commercial usability",
+    "syntheticDisclosure": true,
+    "restrictions": "no impersonation, fraud, deception, unauthorized voice misuse"
+  },
+  "attribution": [
+    {
+      "name": "Antalia Turkish voice corpus",
+      "url": "https://huggingface.co/datasets/cloud0day3/antalia-voice-corpus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Alania Turkish Synthetic Speech by PatientDesk AI; 24k subset by alperiox",
+      "url": "https://huggingface.co/datasets/alperiox/alania-tr-250h-24k",
+      "upstream": "https://huggingface.co/datasets/cloud0day3/alania-synthetic-speech-tr",
+      "license": "CC BY 4.0 subset, per model card"
+    },
+    {
+      "name": "Vocos",
+      "url": "https://huggingface.co/charactr/vocos-mel-24khz",
+      "license": "MIT, per model card"
+    },
+    {
+      "name": "normalizer-tr by Erdem Tuna",
+      "license": "Apache-2.0, per model card"
+    }
+  ],
+  "licenseTexts": [
+    "https://www.apache.org/licenses/LICENSE-2.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "limits": "Model card indexed text accessible; direct README/API fetch blocked. Exact generation-time revision, license file, individual built-in voice provenance and output-specific permission not independently confirmed. No claim of legal clearance. No audio added to public source tree. Human natural listening remains separate."
+}
