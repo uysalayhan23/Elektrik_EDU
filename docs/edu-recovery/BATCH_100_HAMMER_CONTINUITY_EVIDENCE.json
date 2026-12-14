@@ -1,0 +1,65 @@
+{
+  "revision": "R100",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik 3.1.2 Uzunluk Ölçümü — Çekiç Ölçüm Atölyesi",
+  "base": "d9a3ab48a4751b57ddc742e3ec0089c492f38160",
+  "baseTree": "803ac284270355035360c588451851d6f368cdce",
+  "previousCandidate": "4f405e532b6f74c07fcafb2d14970cb6ac0ebe6f",
+  "candidate": "30c4e33175007d6d82dd06575bfc7e342350317f",
+  "candidateTree": "f96ff1020799b26c28266d3a2313292db6f9be5a",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r22/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "inputs": {
+    "runtime": "7c8735cbaa5ba6d88a2f56a9a0fdc38560ded250",
+    "content": "197ac45a1a5892a3d7f51b006fbd75f6d465030f",
+    "r22": "093ed5db6c9409e6168cd3103233292b5515da3b",
+    "r11": "ac1d4521539c41077ed6441c866cf931baf4d1d5",
+    "r12": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a"
+  },
+  "source": "427d5de9c85f62662f8bca960446a713a331ad22",
+  "test": "07a7b889c9c2ecccea1f7109235ea06f303b888c",
+  "tests": {
+    "environment": "V8 mock DOM, RAF and speech fixture, actual content and three models",
+    "before": {
+      "pass": 29,
+      "total": 46,
+      "fail": [
+        "speech preserves run",
+        "advance during speech",
+        "cue preserves run",
+        "repeat preserves run",
+        "next preserves run",
+        "prev preserves run",
+        "disabled step cannot jump",
+        "disabled record cannot interrupt",
+        "clear records preserves run",
+        "disabled caliper control preserves run",
+        "natural completion",
+        "correct answer unique",
+        "disabled angle preserves run",
+        "unsafe step unchanged",
+        "comma caliper answer accepted",
+        "sample records isolated",
+        "other sample retained"
+      ]
+    },
+    "after": {
+      "pass": 46,
+      "total": 46
+    },
+    "modelCases": 18,
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN"
+}
