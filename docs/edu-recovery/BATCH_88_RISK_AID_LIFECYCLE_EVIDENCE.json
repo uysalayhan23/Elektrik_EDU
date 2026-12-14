@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 1.1.4 Riskler ve Kazalar; 1.1.5 İlk Yardım",
+  "base": "ddda1dabf37a1f605bca3459b6bbc625cdfa7590",
+  "previousCandidate": "33faf5324e985fe25dca50d31342ca4f666d0140",
+  "candidate": "a6b45ab7695a522c16693cec7172b96ef198bd41",
+  "tree": "d31632753d1cded3c236e3a937b8203c5437545d",
+  "parent": "ddda1dabf37a1f605bca3459b6bbc625cdfa7590",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "checks": {
+    "oldPassed": 14,
+    "newPassed": 26,
+    "total": 26
+  },
+  "results": [
+    {
+      "k": 5,
+      "name": "risk",
+      "title": "1.1.4 Riskler ve Kazalar",
+      "oldRuntime": "647b9bd4fbfe8504f2d2694af6463015e3a8b8af",
+      "newRuntime": "51c9e255342147fa22b2b22d8aa36f8872888f57",
+      "content": "7ebb1c1a22148ae04a9c338cafb5b559f87f9d40",
+      "oldPassed": 7,
+      "newPassed": 13,
+      "total": 13,
+      "oldFailures": [
+        "cache preserves renderer",
+        "restore redraw",
+        "restore single frame",
+        "duplicate show single frame",
+        "second restore renderer alive",
+        "all hides cancel audio"
+      ]
+    },
+    {
+      "k": 6,
+      "name": "aid",
+      "title": "1.1.5 İlk Yardım",
+      "oldRuntime": "4a3a4668efa1942b8f11cbbb92d4a129cf146f28",
+      "newRuntime": "fd8b72ed9916329186d81d5494362034de54f38c",
+      "content": "ed8e726dc28ad911710a7d0cc3f15b06089bbd21",
+      "oldPassed": 7,
+      "newPassed": 13,
+      "total": 13,
+      "oldFailures": [
+        "cache preserves renderer",
+        "restore redraw",
+        "restore single frame",
+        "duplicate show single frame",
+        "second restore renderer alive",
+        "all hides cancel audio"
+      ]
+    }
+  ],
+  "scope": "Actual R5/R6 runtime and content, V8 mock DOM, deterministic RAF, renderer/audio fixtures. Cached pagehide suspends frame without disposal, cached pageshow redraws with one frame, cue and progress unchanged, paused state retained, no time jump, terminal cleanup. Not actual browser navigation, real GPU or actual audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
