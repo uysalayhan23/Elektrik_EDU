@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.4 Lüksmetre Ölçümleri",
+  "base": "3d5fe5216e6e7dd6c564d99226a392b8cba2b16c",
+  "previousCandidate": "89c15b532834fff19200f9ae27405d1e5120f9be",
+  "candidate": "58bf22d5f3cf28db035e45ad07d69af7011058c7",
+  "tree": "57ca6b684e1638fde678b4577c6a9e0b7178d61d",
+  "parent": "3d5fe5216e6e7dd6c564d99226a392b8cba2b16c",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "af351bbd0bed9dc030c0cfe262646f383f101156",
+  "newRuntime": "bfa9828d74155c68c831dba987d9797cb14e26f8",
+  "content": "2fc11d50c9a176accda8306367a17b742bf1c4f7",
+  "model": "076440ffc80ca189915be7f82c6ed7630c08c71d",
+  "checks": {
+    "oldPassed": 10,
+    "newPassed": 20,
+    "total": 20,
+    "oldFailures": [
+      "backlight retains animation",
+      "safety toggle retains animation blocks record",
+      "battery check retains animation",
+      "hold retains animation and blocks record",
+      "blocked analog retains animation and restores control",
+      "hold release retains animation",
+      "analog blocks record but retains animation",
+      "hidden cut does not change state",
+      "stable reading immediate on return",
+      "terminal no timers or renderer"
+    ]
+  },
+  "scope": "Actual runtime, content, numerical model; V8 mock DOM, deterministic RAF/timers and renderer/audio fixtures. Stable cached reading, pending timer restart, display controls retain animation, record restrictions retained, 1000 lx at 20 cm, 250 lx at 40 cm, inverse-square ratio. Not native browser, GPU or audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
