@@ -1,0 +1,81 @@
+{
+  "batch": 121,
+  "sourceFile": "file_00000000742c8210a55159b8fd1008b2",
+  "pages": [
+    92,
+    96,
+    97
+  ],
+  "base": "9884b4c7aa44b1308e8cdda72198a8d4d926f9db",
+  "candidate": "36a537f9ebc8d1a017c227d4a57547d0c5f7e8c4",
+  "candidateTree": "cd5835836e91067288749f1ab9a50f1b1cbe8dc3",
+  "appTree": "cc5829e2fcb2e1a1a0d5c22444da4f6f77dbe9be",
+  "appCount": 276,
+  "overlayCount": 58,
+  "unchangedPriorEntries": 55,
+  "changed": [
+    {
+      "path": "app/measurement/models.js",
+      "old": "ad5d4af0a7b2ec72409759666a44326828cbdaca",
+      "new": "ee353c8af84442fb078461c75d0e2397fd5463c0",
+      "carrier": "docs/edu-recovery/candidates/R121/measurement-models.js"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "old": "97696ba35ca607797b753d45e439c4ad1ce5d958",
+      "new": "4eb654ca1ab8fa528e9d2672fe70832c1fffc432",
+      "carrier": "docs/edu-recovery/candidates/R121/measurement-runtime.js"
+    },
+    {
+      "path": "app/measurement/content.js",
+      "old": "438f760fff1e27ef6f93f93a29bd59936cd792c1",
+      "new": "6ff2477d212f4a2e6685bcd109dbb8bbeef7acf8",
+      "carrier": "docs/edu-recovery/candidates/R121/measurement-content.js"
+    }
+  ],
+  "nonAppDiff": 0,
+  "tests": {
+    "first": 11014,
+    "readback": 11014,
+    "panelMock": 18,
+    "panelChecks": [
+      "DC reverse sign",
+      "AC magnitude invariant",
+      "AC phase and peak",
+      "floating suppressed",
+      "blocked suppressed",
+      "branch table",
+      "both branches total",
+      "second branch only",
+      "off suppressed",
+      "blocked current suppressed",
+      "exercise options volt",
+      "correct feedback volt",
+      "invalid feedback volt",
+      "reset answer volt",
+      "exercise options units",
+      "correct feedback units",
+      "invalid feedback units",
+      "reset answer units"
+    ],
+    "scope": "actual JS source execution in tool runtime; isolated panel/helper exercise mock; not real DOM/Node CLI"
+  },
+  "unit3": "DEFERRED_UNCHANGED",
+  "historical": "PARTIAL",
+  "notRun": [
+    "Windows/file://",
+    "GPU",
+    "real DOM",
+    "BFCache",
+    "audio",
+    "ANA",
+    "prior full snapshot suites"
+  ],
+  "contextOptimization": {
+    "sourceCharactersReadback": 119673,
+    "initialSourceCharacters": 64092,
+    "unit": "JS string characters; not tokens",
+    "summaryOnly": true
+  },
+  "manifestRepair": "two missing baseSha fields filled from verified live tree"
+}
