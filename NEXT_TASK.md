@@ -1,3 +1,8 @@
+# R125 — bağımsız ses tanıma ve hak incelemesi; kalan kabul açık
+
+
+R125 — Enpe model kartı lisans/atıf/etik bölümüne erişildi; Apache-2.0 model ve çıkarım kodu, CC BY 4.0 veri kaynakları, MIT Vocos ve Apache-2.0 normalizer-tr; kesin çıktı hakları ve üretim sürümü açık. Özgün 183.61 sn WAV paketten değişmeden çıkarıldı, SHA256 7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0. Bağımsız ASR ilk koşu 49384465565 PyAV metadata_errors uyumsuzluğu; PCM okuma/resample düzeltmesi 49384714047 job 151992520337 status=completed conclusion=success; sonuç {"status":"ASR_DIAGNOSTIC_ONLY","model":"Systran/faster-whisper-small","revision":"536b0662742c02347bc0e980a01041f333bce120","engine":"1.1.1","intakeSha256":"6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85","clips":11,"rawWER":0.45454545454545453,"normalizedWER":0.19602272727272727,"normalization":"Turkish case, punctuation, integer and decimal expansion, common electrical units; no reference-guided recognition","naturalListening":"NOT_RUN"}. ASR doğal dinleme kabulü değildir. ANA tam paket SHA araması 0 (kesin yokluk kanıtı değil), gerçek fiziksel GPU, nihai Q2 ve doğal dinleme/çıktı hakları açık. Ses üretimi ve kök app değişikliği 0, Bölüm 3 dondurulmuş, aktif yayın BLOCKED. Yeni kanıt docs/edu-recovery/R125_REMAINING_ACCEPTANCE_EVIDENCE.json; yalnız yeni doğrulanabilir kabul yolları, mevcut ASR koşusunu kontrol et, yeniden üretme. Onaylı sıra korunur.
+
 # R125 — ZIP içe aktarma kabulü 9/9
 
 

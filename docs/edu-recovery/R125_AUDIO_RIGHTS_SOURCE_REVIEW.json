@@ -35,5 +35,19 @@
     "https://www.apache.org/licenses/LICENSE-2.0",
     "https://creativecommons.org/licenses/by/4.0/"
   ],
-  "limits": "Model card indexed text accessible; direct README/API fetch blocked. Exact generation-time revision, license file, individual built-in voice provenance and output-specific permission not independently confirmed. No claim of legal clearance. No audio added to public source tree. Human natural listening remains separate."
+  "limits": "Model card indexed text accessible; direct README/API fetch blocked. Exact generation-time revision, license file, individual built-in voice provenance and output-specific permission not independently confirmed. No claim of legal clearance. No audio added to public source tree. Human natural listening remains separate.",
+  "additionalIndependentSources": [
+    {
+      "url": "https://huggingface.co/charactr/vocos-mel-24khz",
+      "license": "MIT"
+    },
+    {
+      "url": "https://github.com/erdemtuna/normalizer-tr",
+      "license": "Apache-2.0 with third-party notices"
+    },
+    {
+      "url": "https://huggingface.co/datasets/alperiox/alania-tr-250h-24k",
+      "license": "CC BY 4.0 derivative"
+    }
+  ]
 }

@@ -1,0 +1,54 @@
+{
+  "status": "REMAINING_GATES_OPEN",
+  "asr": {
+    "initialRun": 49384465565,
+    "initialJob": 151991651567,
+    "initialFailure": "PyAV open metadata_errors incompatibility; no speech recognition result",
+    "fixedRun": 49384714047,
+    "job": 151992520337,
+    "status": "completed",
+    "conclusion": "success",
+    "report": {
+      "status": "ASR_DIAGNOSTIC_ONLY",
+      "model": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "engine": "1.1.1",
+      "intakeSha256": "6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85",
+      "clips": 11,
+      "rawWER": 0.45454545454545453,
+      "normalizedWER": 0.19602272727272727,
+      "normalization": "Turkish case, punctuation, integer and decimal expansion, common electrical units; no reference-guided recognition",
+      "naturalListening": "NOT_RUN"
+    },
+    "sourceBlob": "4e2da1de78e8e18894c2c74c6952793d71a3139f",
+    "fix": "PCM16 mono 24kHz read with wave; resample_poly 2/3; local independent recognition; no resynthesis",
+    "logs": [
+      "2026-12-14T20:27:24.7114116Z ASR_SUMMARY={\"status\": \"ASR_DIAGNOSTIC_ONLY\", \"model\": \"Systran/faster-whisper-small\", \"revision\": \"536b0662742c02347bc0e980a01041f333bce120\", \"engine\": \"1.1.1\", \"intakeSha256\": \"6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85\", \"clips\": 11, \"rawWER\": 0.45454545454545453, \"normalizedWER\": 0.19602272727272727, \"normalization\": \"Turkish case, punctuation, integer and decimal expansion, common electrical units; no reference-guided recognition\", \"naturalListening\": \"NOT_RUN\"}",
+      "2026-12-14T20:27:26.0979503Z Artifact R125-independent-asr-evidence.zip successfully finalized. Artifact ID 16806776056",
+      "2026-12-14T20:27:26.0981776Z Artifact R125-independent-asr-evidence has been successfully uploaded! Final size is 5775 bytes. Artifact ID is 16806776056"
+    ]
+  },
+  "rights": "SOURCE_REVIEW_PARTIAL",
+  "listening": {
+    "status": "NOT_RUN",
+    "wavSha256": "7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0",
+    "duration": 183.61,
+    "bytes": 8813324,
+    "sourcePackage": "a7ff685d10b6db471864f16f54592be0b38709380967cc839574984a7995377c",
+    "unchangedExtraction": true
+  },
+  "ana": {
+    "head": "ae938187bae6cf7a9bc08000795a55c3187deea2",
+    "protocol": "ffeb9f54ef49215c85fda98b6e2a6450e09262c1",
+    "exactFinalPackageSearch": 0,
+    "status": "NOT_RUN_NO_ACCEPTANCE_FOUND",
+    "scope": "code search not proof of absence"
+  },
+  "physicalGpu": "NOT_RUN",
+  "Q2": "OPEN",
+  "activePublication": "BLOCKED",
+  "appChanges": 0,
+  "voiceRegeneration": 0,
+  "actions": 2,
+  "section3": "FROZEN"
+}
