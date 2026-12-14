@@ -1,0 +1,109 @@
+{
+  "revision": "R111",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "388ab0d3273f6566bf19fffade21c3af2384df9c",
+  "baseTree": "960c766e5829fb82fd778c002c4766a2f90fb737",
+  "previousCandidate": "d65ad6645538eae239990c67a608ae1f0d0a7f5b",
+  "candidate": "af0dc0d449e22d66ab95ea322ffd5320d3f47c23",
+  "candidateTree": "93e0ea1e40233005e5e16211d1d592f2a5eb408f",
+  "appDelta": 53,
+  "priorAppDelta": 53,
+  "changedApp": [
+    "app/r28/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "e0e1f0f0d18bb1557a28444f9204e6ae07a7a945",
+  "test": "e6a4180504f7a0ee913d4f19a5921e258f0401a0",
+  "inputs": {
+    "runtime": "109bc986f5e70177aed375730d98a5a329a19eed",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe",
+    "model": "b459fe0fc4e419941eecd6b563e5ee42f1d1374a",
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "priorTest108": "3b5122e241f16b6f94ffd789ec15bfaac3f12b1e",
+    "priorTest109": "a7cef79beac44e8220e0adeaaee94b4c873006bf",
+    "priorTest110": "2b28f217e5b86de13918320a2338c64a37a6651d"
+  },
+  "tests": {
+    "environment": "V8 actual model/notebook/reference/drive sources, mocked DOM/RAF/WebGL renderer/lifecycle/storage/asynchronous file read",
+    "retained": {
+      "pass": 113,
+      "total": 113,
+      "groups": [
+        27,
+        12,
+        30,
+        22,
+        22
+      ]
+    },
+    "targetedBefore": {
+      "pass": 2,
+      "total": 17,
+      "fail": [
+        "stopped frame cannot join new run",
+        "new run advances normally",
+        "visibility stops motion",
+        "hidden actions do not advance or reset",
+        "hidden resize does not draw",
+        "visible return does not autoplay",
+        "suspended redraw blocked",
+        "BFCache redraw once",
+        "older import ignored",
+        "hidden import ignored",
+        "pre-suspend import ignored after return",
+        "new import after resume accepted",
+        "closed import ignored",
+        "closed callbacks cannot restart",
+        "close idempotent"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 17,
+      "total": 17
+    },
+    "totalAfter": {
+      "pass": 130,
+      "total": 130
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate and retained regression verification, including materialization. Source JS characters counted in inspection and test phases; filtered core counts only where measured; not total tokens.",
+    "countedCallsThroughRegressions": 45,
+    "sourceReadChars": [
+      12935,
+      24197,
+      33845,
+      53054,
+      56203,
+      52319
+    ],
+    "sourceReadCharsTotal": 232553,
+    "measuredCoreChars": [
+      7035,
+      731,
+      84,
+      64,
+      64
+    ],
+    "unmeasuredInspection": "second inspection payload not measured; excluded from reduction claim",
+    "finalTargetAndRetainedSourceChars": 195421,
+    "finalTargetAndRetainedCoreChars": 943,
+    "repeatAudit": "Runtime inspected twice, reread for targeted and candidate regression; repeated dependencies for separate retained tests. No archive duplication. Prior test fixture read for adaptation.",
+    "nextChars": 3973,
+    "previousNextChars": 4096,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
