@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   native:
-    if: github.event.head_commit.message == 'R125 one-time Windows acceptance probe'
+    if: github.event.head_commit.message == 'R125 fix reserved PowerShell HOME variable'
     runs-on: windows-2025
     timeout-minutes: 12
     steps:
@@ -49,10 +49,10 @@ jobs:
             Write-Host "$label DOM_LENGTH=$($dom.Length) EXIT=$($p.ExitCode)"
             return $dom
           }
-          $home = Dump 'home' ([uri]$index).AbsoluteUri
+          $homeDom = Dump 'home' ([uri]$index).AbsoluteUri
           $lesson = Join-Path $app 'app\measurement\lesson.html'
           $energy = Dump 'energy' (([uri]$lesson).AbsoluteUri + '?lesson=energy')
-          $homeOk = $home -match 'Elektrik EDU' -and $home -match 'class="[^"]*grade-card'
+          $homeOk = $homeDom -match 'Elektrik EDU' -and $homeDom -match 'class="[^"]*grade-card'
           $energyOk = $energy -match '<h1 id="title">[^<]*Elektrik Sayac' -and $energy -match 'Endeks' -and $energy -match 'kWh' -and $energy -match '<div id="quiz">\s*<'
           Write-Host "DASHBOARD_RENDER=$homeOk"
           Write-Host "ENERGY_DOM_RENDER=$energyOk"
