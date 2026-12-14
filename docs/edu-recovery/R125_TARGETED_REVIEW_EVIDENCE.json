@@ -1,0 +1,72 @@
+{
+  "status": "REVIEW_READY_NOT_ACCEPTED",
+  "sourcePackage": "a7ff685d10b6db471864f16f54592be0b38709380967cc839574984a7995377c",
+  "intake": "6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85",
+  "asrSource": "3ac1452989f0b33d6791de816b09c3ff6035a4d3",
+  "newIndependentArithmeticChecks": 15,
+  "mathMethod": "exact rational and decimal half-up six-place; no audio correctness inferred",
+  "priority": [
+    {
+      "id": "tee-4-7-2-1",
+      "risk": "J, kilo/mega/giga"
+    },
+    {
+      "id": "tee-4-7-4-1",
+      "risk": "0.166667 kWh vs ASR 0.6667"
+    },
+    {
+      "id": "tee-4-7-6-1",
+      "risk": "100.166667 minus 100 equals 0.166667 kWh"
+    },
+    {
+      "id": "tee-4-7-7-1",
+      "risk": "416.666667 Wh, zero interval"
+    },
+    {
+      "id": "tee-4-7-8-1",
+      "risk": "GWh/MWh and joule"
+    },
+    {
+      "id": "tee-4-7-3-1",
+      "risk": "uç vs güç"
+    },
+    {
+      "id": "tee-4-7-7-2",
+      "risk": "negative verb meaning"
+    }
+  ],
+  "reviewKit": {
+    "file": "R125_BAGIMSIZ_KABUL_INCELEME.zip",
+    "library": "file_0000000033c08210a63b3a0415b52620",
+    "sha256": "ab3dbc4c2baf53ca47892db6dc40d67033a43e41284de5b2f6fdda24338af374",
+    "bytes": 7088369,
+    "entries": 16,
+    "originalClips": 11,
+    "originalScreenshots": 3,
+    "rawReadback": "BYTE_EQUAL_CRC_PASS",
+    "staticHtmlAndJsSyntax": "PASS",
+    "nativeReviewTool": "NOT_RUN",
+    "allListeningResults": "NOT_RUN"
+  },
+  "visual": {
+    "review": "existing macro and iso PNG directly inspected; digit legibility improved but material and lighting basic; macro LCD lacks visible unit label; adjacent application text supplies kWh",
+    "Q2": "OPEN",
+    "physicalGpu": "NOT_RUN"
+  },
+  "rights": {
+    "modelCard": "https://huggingface.co/Enpeai/enpe-ai-tts",
+    "newDirectLicenseAndApi": "ACCESS_BLOCKED",
+    "outputPermission": "OPEN",
+    "publicAudioUpload": false
+  },
+  "ana": {
+    "manifest": "d2ce71ecdccc1cb94802b86f516e76fc6eaa3d11",
+    "externalDtsHead": "87e83a3c0e85a1d76edcea2855c33f73256476d6",
+    "scope": "Manifest §0 independent EDU repo; DTS read-only historical, no writes. ANA requested independent integration acceptance remains open; not inferred from DTS commits."
+  },
+  "appChanges": 0,
+  "voiceRegeneration": 0,
+  "actions": 0,
+  "section3": "FROZEN",
+  "publication": "BLOCKED"
+}

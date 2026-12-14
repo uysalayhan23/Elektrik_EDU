@@ -1,3 +1,8 @@
+# R125 — hedefli bağımsız inceleme hazır; kabul açık
+
+
+R125 — bağımsız kabul incelemesi: 15/15 yeni kesin rasyonel/Decimal matematik kontrolü; beş sayısal + iki anlam kritik paragraf, 11 özgün WAV ve üç mevcut PNG, ayrı oynatma/değerlendirme/JSON dışa aktarma aracı. Library file_0000000033c08210a63b3a0415b52620, SHA256 ab3dbc4c2baf53ca47892db6dc40d67033a43e41284de5b2f6fdda24338af374, 16 giriş, CRC ve byte readback PASS; HTML/JS statik kontrol PASS, native inceleme aracı ve insan dinleme NOT_RUN. Görsel PNG incelemesi: makro okunabilir, LCD üzerinde birim görünmüyor; bitişik metin kWh, malzeme ve ışıklandırma basit, Q2 ve fiziksel GPU açık. Model LICENSE/API doğrudan erişim engelli; kesin çıktı hakları açık. Manifest §0 bağımsız EDU ve DTS salt okunur; kullanıcı istediği ANA kabulü açık, DTS'ye yazılmadı. Ses, kök app, Bölüm 3 değişmedi, 0 Actions, aktif yayın BLOCKED. Kanıt docs/edu-recovery/R125_TARGETED_REVIEW_EVIDENCE.json. Yalnız yeni gerçek dinleme/hak/görsel/ANA kanıtıyla devam; onaylı sıra korunur.
+
 # R125 — bağımsız ses tanıma ve hak incelemesi; kalan kabul açık
 
 
