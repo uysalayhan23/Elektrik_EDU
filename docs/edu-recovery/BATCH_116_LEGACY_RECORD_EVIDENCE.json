@@ -1,0 +1,121 @@
+{
+  "revision": "R116",
+  "lesson": "3.2.2 Vidalar ve Vidalama İşlemleri",
+  "base": "191ac21652e250e0e4435a1531c72ebef466c9e7",
+  "baseTree": "f5a992f9375f5bf5c4e94b8d7727e06a9176e8a9",
+  "previousCandidate": "6bacf1858bdcec31f2bb7ce730252c7a141aaf1d",
+  "candidate": "a2aaa1547ce44764002efccd7a85c1ff35758224",
+  "candidateTree": "37e196380b9be3565c497acf08af2266acb8102b",
+  "appTree": "818dde9bc009427b3821fe667e2f66848b194189",
+  "appDelta": 54,
+  "priorAppDelta": 54,
+  "changedApp": [
+    "app/r28/notebook.js",
+    "app/r28/runtime.js",
+    "app/r28/study-compare.js"
+  ],
+  "nonAppChanges": 0,
+  "sources": {
+    "r28-notebook.js": "ce90c58bf283992da68a33b62747fa627c1c5e2c",
+    "r28-study-compare.js": "505b5106d0d85af7139a0c99185bd5764656171e",
+    "r28-runtime.js": "6146eeb7daf88483e8e746838c28e8591103e83d"
+  },
+  "test": "bb4c7d139ef4190d209716d685c12e8480e34b74",
+  "manifest": "3c2b8c67d5b486f6a5e04632e96b9bec0788a773",
+  "inputs": {
+    "notebook": "6e34a6995caf834228686b47d19581755497d383",
+    "compare": "87ab95b4cee30e7a35c25d16f0d58049a1593916",
+    "runtime": "e4b7554bfafe23e2c9b0c651fd13430bcd87072d",
+    "model": "6d4ad64f27381bf582b23a8f4e57f3704f40ad51",
+    "content": "0fdfc0749be217a57892839d3ca0b78b059276fe"
+  },
+  "tests": {
+    "environment": "V8 actual model/notebook/compare/runtime sources; mock DOM/RAF/storage/renderer; synthetic legacy records retaining original values",
+    "targetedBefore": {
+      "pass": 7,
+      "total": 17,
+      "fail": [
+        "legacy pair rejected",
+        "legacy prediction cannot match",
+        "null model add rejected",
+        "undefined model add rejected",
+        "sparse direct record replacement rejected",
+        "sparse direct note replacement rejected",
+        "historical record labeled in summary",
+        "historical record labeled in table",
+        "historical option disabled and labeled",
+        "forced legacy pair blocks comparison"
+      ]
+    },
+    "targetedAfter": {
+      "pass": 17,
+      "total": 17
+    },
+    "retained": {
+      "pass": 168,
+      "total": 168,
+      "groups": [
+        27,
+        12,
+        30,
+        17,
+        20,
+        22,
+        18,
+        22
+      ]
+    },
+    "totalAfter": {
+      "pass": 185,
+      "total": 185
+    },
+    "priorBroadModelEvidence": "R115 preserved; model source unchanged, broad original test not rerun",
+    "priorRecovery": {
+      "pass": 41,
+      "total": 41,
+      "status": "UNCHANGED_TOOL_SOURCE_NOT_RERUN"
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "recovery": {
+    "method": "R115 manifest updates 3 exact carriers, stage preflight and independent reconstruction",
+    "oldManifest": "2d6cf8568fbf5fb601541e6e2937d0d02dc29987",
+    "manifestEntries": 54,
+    "unchanged51": true,
+    "appFiles": 276,
+    "nonAppDifferences": 0,
+    "stage": "17b24b7e4ba4f1d4ec348685ad03b6f614a455c5",
+    "independentRecoveryTree": "51a6177d308a1b9cdf0a7f63203998cd96e054ca",
+    "appTree": "818dde9bc009427b3821fe667e2f66848b194189",
+    "historicalCoverage": "PARTIAL; legacy data fixture synthetic; no newly missing historical source located"
+  },
+  "publication": "passive sources/test/manifest/evidence only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Measured source chars and core JSON results of four test phases; excludes tree JSON/inspections and is not token reduction",
+    "testSourceChars": [
+      42537,
+      63238,
+      65934,
+      56203
+    ],
+    "testCoreChars": [
+      679,
+      92,
+      82,
+      64
+    ],
+    "testSourceCharsTotal": 227912,
+    "testCoreCharsTotal": 917,
+    "repeatAudit": "Targeted inspection then test; repeated dependencies for retained regressions; staging and independently reconstructed tree verified. No full historical archive duplication.",
+    "nextChars": 4541,
+    "previousNextChars": 4342,
+    "historyPrefixPreserved": true
+  }
+}
