@@ -1,0 +1,58 @@
+{
+  "status": "WINDOWS_EDGE_FILE_DOM_PARTIAL_PASS_ACTIVE_PUBLICATION_BLOCKED",
+  "userAuthorization": "2026-12-14: engeli kaldır. tüm yetkiler senin; scoped use of standard public Windows GitHub Actions for R125 acceptance; no acceptance criteria waived",
+  "archive": {
+    "commit": "3b2b188031fff248755931fba5f76619598663e2",
+    "sha256": "cc0962a40408556ec1df4326ae36f97580b8b9ca42684fa264ba4420d099d37d",
+    "verifiedBothRuns": true
+  },
+  "candidate": {
+    "commit": "a8c4802d59e5994e51f329e9560d41c18b1d050b",
+    "appTree": "86e99f04ee4ce964965133bb0dc3a5e382a6deac"
+  },
+  "workflow": {
+    "path": ".github/workflows/r125-native-acceptance-once.yml",
+    "blob": "5a98c003cc8798f24d2b2f02aba0487deb74f056",
+    "first": {
+      "commit": "90d75a748b2becef2c36f68bfb2298e6a7e9fdd4",
+      "run": 49365177817,
+      "job": 151922776989,
+      "conclusion": "failure",
+      "reason": "Cannot overwrite variable HOME because it is read-only or constant.",
+      "homeDomLength": 3086
+    },
+    "second": {
+      "commit": "be8cdba40a1bc3bf18ee1b19419f2fffd5e1c281",
+      "run": 49365355643,
+      "job": 151923412820,
+      "conclusion": "success",
+      "os": "Microsoft Windows NT 10.0.26100.0",
+      "edge": "158.0.4370.61",
+      "homeDomLength": 3086,
+      "energyDomLength": 27094,
+      "capabilityDomLength": 1065,
+      "dashboardRender": true,
+      "energyDomRender": true,
+      "protocol": "file:",
+      "webgl": true,
+      "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "localTurkish": [],
+      "tolga": false
+    },
+    "runCount": 2,
+    "scope": "headless Windows runner; targeted DOM and capability probe; no physical GPU, audio listening, network-disconnected assertion, BASLAT execution, full functional navigation, BFCache or ANA acceptance claimed",
+    "futureTrigger": "only matching workflow path and exact commit message; no schedule"
+  },
+  "remaining": {
+    "hardwareGpuVisualQuality": "NOT_RUN",
+    "naturalAudioListening": "NOT_RUN",
+    "offlineNetworkDisconnected": "NOT_RUN",
+    "fullAcceptance": "NOT_RUN",
+    "ANA": "NOT_RUN",
+    "activePublication": "BLOCKED_PENDING_MANDATORY_ACCEPTANCE"
+  },
+  "appChanges": 0,
+  "unit3Frozen": true,
+  "next": "finish R125 acceptance, publish, common guided education engine, previous relevant lessons except frozen Unit 3, then R126 p113",
+  "contextOptimization": "only one targeted failure fix; raw logs retained in GitHub run IDs; compact outputs"
+}
