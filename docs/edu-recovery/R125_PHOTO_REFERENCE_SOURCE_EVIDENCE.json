@@ -1,0 +1,25 @@
+{
+  "candidate": "8668a2f74065a1686ea36b543f16c2f5169acf42",
+  "candidateTree": "ffa2807f8af00531da2c10013a7f99317c2db7f8",
+  "parent": "b277fa67a5af0e4fb0e73f4dcc42519bf4d91a6d",
+  "reference": {
+    "officialManual": "https://es.eastrongroup.com/eastrongroup/2025/03/22/eastronsdm120-musermanualv1.0.pdf",
+    "photo": "https://www.eastrongroup.com/eastrongroup/2024/04/25/sdm120-m-5-1.png",
+    "confirmed": "18 x 118 x 64 mm envelope, 35 mm rail, white housing, stepped silhouette, longitudinal display, button, visible screw recess appearance",
+    "unverified": "secondary sizes approximate, no real terminal numbering, bore, interior, firmware or certification claims"
+  },
+  "sourceChecks": 42,
+  "extMm": [
+    18,
+    63.99999999999999,
+    118
+  ],
+  "priorTriangles": 3564,
+  "triangles": 15852,
+  "mainMeshPreserved": true,
+  "macro": {
+    "maxX": 0.7796428571428571,
+    "maxY": 0.19821428571428584
+  },
+  "native": "NOT_RUN"
+}
