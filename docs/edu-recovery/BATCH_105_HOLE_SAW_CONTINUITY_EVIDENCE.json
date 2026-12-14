@@ -1,0 +1,85 @@
+{
+  "revision": "R105",
+  "lesson": "Pançlar — Dairesel Kesme Atölyesi",
+  "base": "de61f1fb529b36d8ede60e53b42d2086cef3c8b8",
+  "baseTree": "6146082e072280a6eb241f2a7ff6f7a7840ec300",
+  "previousCandidate": "be026e7f82f7a849b088ada66a5149b9a580b9d8",
+  "candidate": "f76738dc28c9de20a23a4bd5c4ed77157752e8b2",
+  "candidateTree": "fd85e900d561fc663a11182d1e186b459c130985",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r27/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "94d1677d6deb3f38a6bd1cf5cabc59f747e10795",
+  "test": "e8ff7632889794d82550422012d5fd3d639c15a9",
+  "inputs": {
+    "runtime": "138abab008aa87c03680c4d4f56510de0a3abcb9",
+    "content": "e887930f6c8289ff020a2798c6c40a9671464277",
+    "r27": "6999f664c423da9cf2464af411847599f08a8419",
+    "r16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "r23": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da",
+    "r25": "7c6d51961675ba3eb19bc6a02097a0c00226a461"
+  },
+  "tests": {
+    "environment": "V8 actual content/four models, mock DOM/RAF/speech",
+    "before": {
+      "pass": 12,
+      "total": 29,
+      "fail": [
+        "pilot narration continues",
+        "pilot progresses during narration",
+        "cutaway cue continues pilot",
+        "repeat continues pilot",
+        "next prev continue pilot",
+        "cutaway toggle continues pilot",
+        "locked diameter restored",
+        "disabled movement ignored",
+        "locked prediction restored",
+        "pilot completes",
+        "ring starts after approach",
+        "ring narration continues",
+        "ring completes",
+        "release starts",
+        "release narration continues",
+        "release completes without rotation",
+        "record enabled"
+      ]
+    },
+    "after": {
+      "pass": 29,
+      "total": 29
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification; JS character counts of two source inspection/test payloads exclude envelopes and other phases; not tokens.",
+    "callsThroughCandidate": 25,
+    "sourceReadChars": [
+      30005,
+      48789
+    ],
+    "filteredPayloadChars": [
+      7682,
+      827
+    ],
+    "sourceReadCharsTotal": 78794,
+    "filteredPayloadCharsTotal": 8509,
+    "repeatAudit": "Runtime/model/content read again across isolated inspection and test phases; no repeated historical output. Next instruction retained once.",
+    "nextChars": 3966,
+    "previousNextChars": 4004,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
