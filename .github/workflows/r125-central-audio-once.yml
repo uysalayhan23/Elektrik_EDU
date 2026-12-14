@@ -9,7 +9,7 @@ permissions:
   actions: read
 jobs:
   native:
-    if: github.event.head_commit.message == 'R125 exact central audio offline acceptance'
+    if: github.event.head_commit.message == 'R125 fix central audio acceptance hidden details selector'
     runs-on: windows-2025
     timeout-minutes: 8
     steps:
