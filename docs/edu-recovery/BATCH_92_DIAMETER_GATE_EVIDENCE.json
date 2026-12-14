@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.3.2 Mikrometreyle Çap Ölçümleri",
+  "base": "04225254fd45dc65ddf74e5925a0060d0b6a682e",
+  "previousCandidate": "fed18417ca4a3fcd87e8a29018490a5f90d00bda",
+  "candidate": "89c15b532834fff19200f9ae27405d1e5120f9be",
+  "tree": "09a436246c9bc3338753941c1e9a1865b063999b",
+  "parent": "04225254fd45dc65ddf74e5925a0060d0b6a682e",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "4f6c1026927f30f38d5cd51bcd5d2f268f8316e5",
+  "newRuntime": "7f7ff1b744ecbc2af3d63e895009e4034ba964f8",
+  "content": "9fd7836bcc472a891db60c191d758edaa3f63af3",
+  "model": "96fb6d74996b5b59351fdf840f814cf1c2b52472",
+  "dependency": "9e3969f23a6b9b5bb5f940a3c6746664458441dc",
+  "checks": {
+    "oldPassed": 8,
+    "newPassed": 18,
+    "total": 18,
+    "oldFailures": [
+      "initial scene gate",
+      "multiple unmet conditions",
+      "contact and ratchet pending",
+      "lock pending",
+      "record enabled",
+      "first recorded",
+      "narration preserves practice scene",
+      "other scene blocks recording",
+      "new sample gate",
+      "bare gate"
+    ]
+  },
+  "scope": "Actual runtime/content/models; V8 mock DOM and renderer/speech fixtures. Record guidance, three coated prerequisite, paired diameter and 50 µm thickness, repeat update and narration state. Not actual browser, GPU, audio acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "linuxFullFile": "PREVIOUSLY_BLOCKED",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
