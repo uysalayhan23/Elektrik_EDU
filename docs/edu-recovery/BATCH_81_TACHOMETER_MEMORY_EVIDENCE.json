@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.5.2 Dijital Takometreyle Devir Ölçümleri",
+  "base": "81a10627b0ed58d95f4452b146c1aae9ca571775",
+  "previousCandidate": "473ab5cb29b1c5492699217300a03f7ec58294d2",
+  "candidate": "2e51eafa000d77e273c6848a28f4e5e225563864",
+  "tree": "54072e5eb2f8597964d28d209149c5a6a6567891",
+  "parent": "81a10627b0ed58d95f4452b146c1aae9ca571775",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "9f5b1af21825d383f28bb3a85f2dafb63cd97754",
+  "newRuntime": "6dee0279b9d748e7ad7de7bfba42c9fcc0e52116",
+  "content": "4b294c53daa07d365cd41dd8f7e0b5f5e4c11c18",
+  "model": "33fdf0c03e91f6f9bdb6210051633d5c9a81f9e9",
+  "dependency": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+  "checks": {
+    "oldPassed": 13,
+    "newPassed": 21,
+    "total": 21,
+    "previousFailed": [
+      "memory record retains running",
+      "memory record continues time",
+      "clear memory retains run",
+      "clear continues time",
+      "disabled live record cannot stop",
+      "disabled record time continues",
+      "invalid formula explicit",
+      "interrupted formula explicit"
+    ]
+  },
+  "scope": "Actual R17 content, R17/R16 models; V8 mock DOM and deterministic simulated animation frames. Memory recording and clearing preserve active measurement; disabled actions no longer interrupt; invalid formula explicit. A/B/C/D/E and interrupted scenarios, duplicate guard and records. No actual browser, CGI, audio or physical acceptance.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
