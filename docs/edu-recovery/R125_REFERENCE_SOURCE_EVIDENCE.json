@@ -1,0 +1,23 @@
+{
+  "source": "6f4bf7b6895666ad6a485589a192bf6fee38abae",
+  "priorCandidate": "7b2caa443d4772e7d9ad31968518ddbdc739afce",
+  "candidate": "b277fa67a5af0e4fb0e73f4dcc42519bf4d91a6d",
+  "candidateTree": "ba53f7210eb0e83e42bac5c1ddc2d50273502a7a",
+  "manufacturer": {
+    "widthMm": 18,
+    "heightMm": 118,
+    "depthMm": 64,
+    "railMm": 35,
+    "scaleMm": 20,
+    "source": "https://es.eastrongroup.com/eastrongroup/2025/03/22/eastronsdm120-musermanualv1.0.pdf"
+  },
+  "sourceScope": "official manual V1.0 mechanics and LCD display; screenshot retrieval unavailable; approximate exterior styling, no terminal/internal claims",
+  "tests": 40,
+  "extMm": [
+    18,
+    63.99999999999999,
+    118
+  ],
+  "mainMeshAndModelPreserved": true,
+  "remaining": "native visual, audio, full acceptance, ANA"
+}
