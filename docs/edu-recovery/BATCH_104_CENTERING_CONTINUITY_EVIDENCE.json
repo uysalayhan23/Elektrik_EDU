@@ -1,0 +1,82 @@
+{
+  "revision": "R104",
+  "lesson": "Matkap Uçları ve Merkezleme Atölyesi",
+  "base": "e96bde9e7e16b3985c88df91312ea259dc558845",
+  "baseTree": "c365fcf8d8f6cc8b8581dd9d4765a71936183712",
+  "previousCandidate": "09c471200935f834f450a6d5fda9de1df3d2a280",
+  "candidate": "be026e7f82f7a849b088ada66a5149b9a580b9d8",
+  "candidateTree": "b69725f51bac30e366c349f0dbf2d11b23b8d029",
+  "appDelta": 49,
+  "changedApp": [
+    "app/r26/runtime.js"
+  ],
+  "otherAppChanges": 0,
+  "nonAppChanges": 0,
+  "source": "d93e6b89c45f24384af332335a5763c88385cdae",
+  "test": "0ea6dbbb97e9ce38a44ec8813f8720a53cacd578",
+  "inputs": {
+    "runtime": "f25478a17700a9860b5fa89c30e3287542c120e1",
+    "content": "81b63d60af5b917ada0141cfd58f0b11b9c9d333",
+    "r26": "71ccbc94b13e3f8e5348f001bdc739ada121cda3",
+    "r16": "3854fe0ac431777409e0cf6c13bc61f1b68c2e7d",
+    "r23": "1c6d1da6b82559dc5d7f0ac295f61c81712bb1da",
+    "r25": "7c6d51961675ba3eb19bc6a02097a0c00226a461"
+  },
+  "tests": {
+    "environment": "V8 actual content/four models, mock DOM/RAF/speech",
+    "before": {
+      "pass": 16,
+      "total": 28,
+      "fail": [
+        "inspection narration continues",
+        "inspection phase progresses",
+        "inspection cue keeps view",
+        "mark narration continues",
+        "flute cue preserves marking",
+        "safety cue preserves marking",
+        "cutaway preserves marking",
+        "locked coordinate restored",
+        "disabled movement ignored",
+        "paused marking view preserved",
+        "natural completion",
+        "clean final control"
+      ]
+    },
+    "after": {
+      "pass": 28,
+      "total": 28
+    },
+    "windowsFile": "NOT_RUN",
+    "realBFCache": "NOT_RUN",
+    "GPU": "NOT_RUN",
+    "realAudio": "NOT_RUN",
+    "ANA": "NOT_VERIFIED"
+  },
+  "historicalCoverage": "PARTIAL",
+  "publication": "passive carrier only",
+  "lockSources": "PASS",
+  "visualChanges": false,
+  "Q2": "NOT_RUN",
+  "contextOptimization": {
+    "scope": "Nested connector calls through candidate verification; JS character counts of three source inspection/test payloads exclude envelopes and other phases; not tokens.",
+    "callsThroughCandidate": 28,
+    "sourceReadChars": [
+      31214,
+      31214,
+      49998
+    ],
+    "filteredPayloadChars": [
+      7250,
+      2480,
+      711
+    ],
+    "sourceReadCharsTotal": 112426,
+    "filteredPayloadCharsTotal": 10441,
+    "repeatAudit": "Runtime/model/content read again across isolated inspection and test phases; no repeated historical output. Next instruction retained once.",
+    "nextChars": 4004,
+    "previousNextChars": 3950,
+    "historyPrefixPreserved": true,
+    "unexpectedAppDiff": 0,
+    "unexpectedNonAppDiff": 0
+  }
+}
