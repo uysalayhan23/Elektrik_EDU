@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "lesson": "9. sınıf Temel Elektrik-Elektronik — 2.2 Kumpas",
+  "base": "dfde597926972e55e68f7a5459d72d0030571442",
+  "previousCandidate": "7ba7e50d983fef6beca2d74d54454b791a97e8ff",
+  "candidate": "3731325817fc954ed0186fc98ff0d6e1ee2955d4",
+  "tree": "8ba9869425bcd6848a80d5a36d5d3a024f9e9279",
+  "parent": "dfde597926972e55e68f7a5459d72d0030571442",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "oldRuntime": "e29bba72775db566508def12006b9c384e79bc1f",
+  "newRuntime": "6607f932c0374c987153c80b690745dd5daecac4",
+  "content": "f002940bbef8ee9a06baa3cdd3bee043a8eec66e",
+  "model": "1b016a2ab1ebbcfa3dc1206c450f46261f4f393a",
+  "checks": {
+    "oldPassed": 10,
+    "newPassed": 20,
+    "total": 20,
+    "failedBefore": [
+      "edited answer neutral",
+      "changed opening neutral",
+      "changed zero neutral",
+      "changed resolution neutral",
+      "digital clears feedback",
+      "return analog neutral",
+      "example reveals and clears",
+      "new specimen neutral",
+      "new measuring mode neutral",
+      "hidden guess handler guarded when revealed"
+    ]
+  },
+  "scope": "Actual lesson content and numerical reading model, runtime handlers in V8 mock DOM; canvas, renderer, audio and storage not accepted. No changes to model, content or CGI. Feedback invalidated on new reading or answer, retained for visualization-only change; hidden-answer handler guarded in revealed/digital mode.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
