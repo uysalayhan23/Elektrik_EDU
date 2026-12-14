@@ -1,0 +1,14 @@
+'use strict';
+function exercise(kind,source,content){
+ class E{constructor(tag){this.tag=tag;this.children=[];this.attrs={};this.value='';this.checked=false;this.disabled=false;this.hidden=false;this.className='';this.textContent=''}append(...v){this.children.push(...v);if(this.tag==='select'&&!this.value&&v[0]?.tag==='option')this.value=v[0].value}replaceChildren(...v){this.children=[...v]}setAttribute(k,v){this.attrs[k]=String(v)}addEventListener(){}querySelectorAll(t){return this.children.filter(e=>e?.tag===t)}}
+ const elements=new Map(),get=id=>{if(!elements.has(id))elements.set(id,new E(['gridSelect','labSelect','labPrediction','cue'].includes(id)?'select':'div'));return elements.get(id)},doc={getElementById:get,createElement:t=>new E(t),createTextNode:s=>s,addEventListener(){},hidden:false},storage={getItem(){return null},setItem(){}};
+ const w={EDU_GUIDED_AUDIO:{attach(){},afterCue(){},stop(){}},EDU_R7_3D:{createWorkshop(){return {draw(){},dispose(){}}}},EDU_R20_MODEL:{items:[['Test fixture','2-1','', 'mm','']],scenario(i,good){return {row:this.items[i],value:good?2:1,reference:2,extra:''}},create(){return {draw(){},dispose(){}}}},addEventListener(){}};
+ new Function('window',content)(w);new Function('window','document','localStorage',source)(w,doc,storage);
+ const L=w['EDU_'+kind.toUpperCase()],results=[],check=(name,ok)=>results.push({name,ok:!!ok}),select=i=>{get('gridSelect').value=String(i);get('gridSelect').onchange()},cards=()=>get('gridCards').children.map(l=>l.children[0]),set=(i,v)=>{const c=cards()[i];c.checked=v;c.onchange()},feedback=()=>get('gridFeedback').children.map(x=>x.textContent).join(' '),summary=()=>get('summary').textContent,submit=()=>get('gridCheck').onclick(),pending=()=>feedback().includes('henüz değerlendirilmedi');
+ for(const [i,q] of L.gridQs.entries()){
+ select(i);const expected=L.grid.map((r,j)=>(q[0]==='false'?!r[1]:r[1]&&r[2].includes(q[0]))?j:-1).filter(j=>j>=0);for(const j of expected)set(j,true);submit();const scored=summary(),correct=feedback();check(i+' graded correct',correct.includes('bütün uygun')&&scored.startsWith((i+1)+' / 14'));
+ const j=expected[0];set(j,false);check(i+' pending edit',pending()&&summary().startsWith(i+' / 14'));select((i+1)%L.gridQs.length);select(i);check(i+' pending restored',pending()&&!cards()[j].checked&&summary().startsWith(i+' / 14'));set(j,true);check(i+' exact reversion',feedback()===correct&&summary()===scored);
+ set(j,false);submit();const wrong=feedback(),wrongScore=summary();check(i+' wrong graded',wrong.includes('Eksik')&&wrongScore.startsWith(i+' / 14'));select((i+1)%L.gridQs.length);select(i);check(i+' wrong restored',feedback()===wrong&&summary()===wrongScore&&!cards()[j].checked);set(j,true);check(i+' corrected pending',pending());submit();check(i+' corrected graded',feedback()===correct&&summary()===scored);
+ }return results;
+}
+if(typeof module!=='undefined')module.exports={exercise};

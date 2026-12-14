@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "lessons": [
+    "9. sınıf Temel Elektrik-Elektronik — 1. öğrenme birimi ölçme ve değerlendirme (s.30–31)",
+    "9. sınıf Temel Elektrik-Elektronik — 2. öğrenme birimi ölçme ve değerlendirme (s.56–57)"
+  ],
+  "base": "1b0a24161c479935ca87229f30d186541c6157f0",
+  "previousCandidate": "6b60281e2844077b774a4b2cea6f0013458f5bf9",
+  "candidate": "7ba7e50d983fef6beca2d74d54454b791a97e8ff",
+  "tree": "a8ec385bf186f025ce500e3ebed34d693261d1ed",
+  "parent": "1b0a24161c479935ca87229f30d186541c6157f0",
+  "appDeltaCount": 49,
+  "otherCandidateAppBlobsPreserved": true,
+  "mainNonAppBlobsPreserved": true,
+  "modules": [
+    {
+      "dir": "r10",
+      "path": "app/r10/runtime.js",
+      "passivePath": "docs/edu-recovery/candidates/R76/r10-runtime.js",
+      "oldRuntime": "9822ccd5096209c57bb3008a0056d49184f1d10c",
+      "newRuntime": "5b2109d01381a0dae506c5fc301f1445dd26c7e3",
+      "content": "5f666d97708c965ea489c956570ec788128e3046",
+      "oldPassed": 20,
+      "newPassed": 40,
+      "failedBefore": [
+        "0 pending edit",
+        "0 pending restored",
+        "0 exact reversion",
+        "0 corrected pending",
+        "1 pending edit",
+        "1 pending restored",
+        "1 exact reversion",
+        "1 corrected pending",
+        "2 pending edit",
+        "2 pending restored",
+        "2 exact reversion",
+        "2 corrected pending",
+        "3 pending edit",
+        "3 pending restored",
+        "3 exact reversion",
+        "3 corrected pending",
+        "4 pending edit",
+        "4 pending restored",
+        "4 exact reversion",
+        "4 corrected pending"
+      ]
+    },
+    {
+      "dir": "r20",
+      "path": "app/r20/runtime.js",
+      "passivePath": "docs/edu-recovery/candidates/R76/r20-runtime.js",
+      "oldRuntime": "21a1d32e7d4cb976bb2c0fcf3cf59296a132b96c",
+      "newRuntime": "34f3b682f315c0004c9b1887cb2c46dc75433f87",
+      "content": "3a062596f8ae4cb329accef371c4fd69bb107425",
+      "oldPassed": 20,
+      "newPassed": 40,
+      "failedBefore": [
+        "0 pending edit",
+        "0 pending restored",
+        "0 exact reversion",
+        "0 corrected pending",
+        "1 pending edit",
+        "1 pending restored",
+        "1 exact reversion",
+        "1 corrected pending",
+        "2 pending edit",
+        "2 pending restored",
+        "2 exact reversion",
+        "2 corrected pending",
+        "3 pending edit",
+        "3 pending restored",
+        "3 exact reversion",
+        "3 corrected pending",
+        "4 pending edit",
+        "4 pending restored",
+        "4 exact reversion",
+        "4 corrected pending"
+      ]
+    }
+  ],
+  "checks": {
+    "oldPassed": 40,
+    "newPassed": 80,
+    "total": 80,
+    "failedBefore": 40
+  },
+  "scope": "Actual lesson definitions and runtime handlers executed in V8 mock DOM; R20 mini-lab model fixture is stubbed and not assessed, render/audio/storage stubbed. Edited card set remains ungraded; exact return to last graded set restores previous assessment; other changes must be submitted. No lesson content, CGI or voice changes.",
+  "acceptance": {
+    "windowsFile": "NOT_RUN",
+    "gpu": "NOT_RUN",
+    "media": "NOT_RUN",
+    "ana": "NOT_VERIFIED",
+    "historical": "PARTIAL"
+  }
+}
