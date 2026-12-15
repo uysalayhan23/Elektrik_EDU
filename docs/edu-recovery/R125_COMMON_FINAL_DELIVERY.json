@@ -28,55 +28,81 @@
   "cumulativeFromFixedV2": [
     {
       "path": "app/guided-engine/engine.js",
-      "status": "modified"
+      "status": "modified",
+      "sha": "f13da9b282d7ce8738c53b0b0f85e5edac2ad690",
+      "carrier": "docs/edu-recovery/candidates/R125-COMMON-FINAL/app/guided-engine/engine.js"
     },
     {
       "path": "app/guided-engine/fixed-panel.js",
-      "status": "modified"
+      "status": "modified",
+      "sha": "ab7f233a62e55f174a66eec549ec1d3d4318ff90",
+      "carrier": "docs/edu-recovery/candidates/R125-COMMON-FINAL/app/guided-engine/fixed-panel.js"
     },
     {
       "path": "app/guided-engine/golden-shell.js",
-      "status": "modified"
+      "status": "modified",
+      "sha": "e3798cf6d805bdfaac65192a55477ff5fa8732ba",
+      "carrier": "docs/edu-recovery/candidates/R125-COMMON-FINAL/app/guided-engine/golden-shell.js"
     },
     {
       "path": "app/guided-engine/r125-3d-cue.js",
-      "status": "added"
+      "status": "added",
+      "sha": "426d9370e8eb48d9b98ffb7e38a4c36e569c5689",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V4/app/guided-engine/r125-3d-cue.js"
     },
     {
       "path": "app/guided-engine/r125-meter-finish.js",
-      "status": "added"
+      "status": "added",
+      "sha": "236b4ac04c098e73ab39d67ffee27be9cc9ed026",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V5/app/guided-engine/r125-meter-finish.js"
     },
     {
       "path": "app/guided-engine/r125-pilot.js",
-      "status": "modified"
+      "status": "modified",
+      "sha": "dc8ff83c5c81122a0995a56f9ce4cc03040de181",
+      "carrier": "docs/edu-recovery/candidates/R125-COMMON-FINAL/app/guided-engine/r125-pilot.js"
     },
     {
       "path": "app/guided-engine/r125-rich-narration.js",
-      "status": "added"
+      "status": "added",
+      "sha": "bc53ce03c5c3daef9feed458b77850981f12214a",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V2/app/guided-engine/r125-rich-narration.js"
     },
     {
       "path": "app/guided-engine/r125-rich-panel.js",
-      "status": "added"
+      "status": "added",
+      "sha": "d294bbbb84ed878b231a3d66819b0b0a89a54a54",
+      "carrier": "docs/edu-recovery/candidates/R125-COMMON-FINAL/app/guided-engine/r125-rich-panel.js"
     },
     {
       "path": "app/guided-engine/r125-sentence-visual.js",
-      "status": "added"
+      "status": "added",
+      "sha": "848ec32e1b3d1cff74ff113403bd4e71f872bf31",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V3/app/guided-engine/r125-sentence-visual.js"
     },
     {
       "path": "app/measurement/lesson.html",
-      "status": "modified"
+      "status": "modified",
+      "sha": "e8271129181be6d02b798ce86ef38572e1d4d4bb",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V5/app/measurement/lesson.html"
     },
     {
       "path": "app/measurement/runtime.js",
-      "status": "modified"
+      "status": "modified",
+      "sha": "22eacec78bdbf43d0a68a7383c3a3a6d3e70077d",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V5/app/measurement/runtime.js"
     },
     {
       "path": "app/voice/index.html",
-      "status": "modified"
+      "status": "modified",
+      "sha": "0d5488e1367d94e2d3ec41396254b08fa5ae1735",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V2/app/voice/index.html"
     },
     {
       "path": "app/voice/r125-rich-workshop.js",
-      "status": "added"
+      "status": "added",
+      "sha": "f4892406632b9c82f322c4a1effac480f93b7ea2",
+      "carrier": "docs/edu-recovery/candidates/R125-RICH-V2/app/voice/r125-rich-workshop.js"
     }
   ],
   "actionsUsed": 0,
@@ -88,5 +114,14 @@
     "common system freeze, eligible conversion, active publication"
   ],
   "release": "BLOCKED",
-  "legacy": "Previous V2 37/37 native is historical; main root app and previous eleven audio recordings untouched."
+  "legacy": "Previous V2 37/37 native is historical; main root app and previous eleven audio recordings untouched.",
+  "assembly": {
+    "baseCandidate": "26970852c4c03022793a54663fface55209b58f0",
+    "basePackageEntries": 301,
+    "baseCanonicalSha256": "78e0df6fe6bc3cb642f81f733e829085c98c94dfcc6f7345d9578098e1cd93fa",
+    "targetEntries": 306,
+    "addedPaths": 5,
+    "changedPaths": 8,
+    "sourceClosure": "13/13 exact candidate/main carrier blob matches from complete recursive trees; package not assembled or accepted in this turn"
+  }
 }
