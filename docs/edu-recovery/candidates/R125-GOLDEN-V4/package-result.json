@@ -1,0 +1,28 @@
+{
+  "status": "TEST_ONLY_NOT_RELEASED",
+  "baseSha256": "2caad7c80947fa2f34b1d799ca299530b9296d7b9cf1d5c0c3c2d0359fcd4007",
+  "changes": {
+    "app/guided-engine/golden-shell.css": {
+      "gitBlob": "517d8e8a1717ae46d67e7accde5c4ce9b0a41fbf",
+      "sha256": "8c17d206d1e7ac700c117f95916a3ee4b7e49e7a4e4ed9493f397899a588aa4b"
+    },
+    "app/measurement/lesson.html": {
+      "gitBlob": "3ecc0e4df2d928a364c52f6bccbb58c08525ffd8",
+      "sha256": "6ca8e99df4b4e95405bbc64ead3601e7718b27ee8d1a0b1f3a436e198b70ac08"
+    },
+    "app/measurement/runtime.js": {
+      "gitBlob": "10d91e0a1eeda0c95ddb2daecee491b2c2a14c16",
+      "sha256": "7e1dfa7b29d9a0a624b852912e9af62bd6565e68a3fd0bfa756e91cc73ef8959"
+    },
+    "app/guided-engine/direct-camera.js": {
+      "gitBlob": "7a3482a32d2ab702f3ffb8d9495c399f08695ccc",
+      "sha256": "c651efc5226215cc8c10a9073752529e9be9fa241a641cf9a9dcd5532e12d8fc"
+    }
+  },
+  "scope": "Direct mouse and keyboard camera only; native acceptance NOT_RUN; first three reference lessons unchanged.",
+  "entries": 297,
+  "unchanged": 292,
+  "sha256": "afb9ccda0b1c2c11847293aa3589c6061827ac8b8d81242230cfa5c8510c2a75",
+  "bytes": 8151725,
+  "canonicalSha256": "43b33a0947ca48631c9e56836c0a512ca8d59227874c27a2558ca84666d05387"
+}

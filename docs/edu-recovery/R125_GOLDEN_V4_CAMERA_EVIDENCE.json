@@ -1,0 +1,45 @@
+{
+  "status": "V4_DIRECT_CAMERA_TEST_ONLY_AND_V3_NATIVE_PARTIAL",
+  "candidate": "eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686",
+  "tree": "c6ad5f2ae77bf05bc6d7bc03e490e34929b74bfd",
+  "parent": "ef7f1314707c9194b0ac67f4aa7c76eb8dd99a07",
+  "source": {
+    "direct-camera.js": "7a3482a32d2ab702f3ffb8d9495c399f08695ccc",
+    "measurement-runtime.js": "10d91e0a1eeda0c95ddb2daecee491b2c2a14c16",
+    "measurement-lesson.html": "3ecc0e4df2d928a364c52f6bccbb58c08525ffd8",
+    "golden-shell.css": "517d8e8a1717ae46d67e7accde5c4ce9b0a41fbf"
+  },
+  "checks": 36,
+  "scope": "Mock pointer/keyboard events and source integration only; V4 browser NOT_RUN. Direct rotation/zoom, double-click reset, scoped visible focus CSS, main canvas above experiment controls, old camera panel hidden. No physical GPU claim.",
+  "package": {
+    "library": "file_000000004b0c8210853021791008cbe2",
+    "sha256": "afb9ccda0b1c2c11847293aa3589c6061827ac8b8d81242230cfa5c8510c2a75",
+    "bytes": 8151725,
+    "entries": 297,
+    "unchanged": 292,
+    "canonicalSha256": "43b33a0947ca48631c9e56836c0a512ca8d59227874c27a2558ca84666d05387"
+  },
+  "sourceBundle": "file_000000007510821087cdb4fbac4a8df3",
+  "v3Native": {
+    "run": 49477021380,
+    "job": 152310969355,
+    "artifact": 16850201079,
+    "library": "file_00000000359881f4b81d5d53c073fa79",
+    "sha256": "be7c869fdfe8cd9325f20e517bde861deeac47c84366b3760256bbc4e3b3866f",
+    "bytes": 171055,
+    "exactFileMatch": 295,
+    "welcome": "PASS",
+    "blocker": "guidedCueFocus hidden by first-pilot .keypoint CSS; locator timeout",
+    "remaining": "NOT_RUN",
+    "errors": [],
+    "http": [],
+    "conclusion": "failure"
+  },
+  "actionsUsed": 1,
+  "actionsRemaining": 0,
+  "firstThree": "UNCHANGED",
+  "chapter3": "FROZEN",
+  "audio": "11/11 unchanged",
+  "release": "BLOCKED",
+  "R126": "BLOCKED"
+}

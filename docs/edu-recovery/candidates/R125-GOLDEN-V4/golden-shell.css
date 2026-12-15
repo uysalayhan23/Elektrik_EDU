@@ -1,0 +1,18 @@
+/* R4 golden layout; scoped to opted-in candidate lessons. */
+.edu-golden-pilot .edu-golden-shell{display:grid;grid-template-columns:232px minmax(0,1fr);max-width:1720px;margin:auto;padding:18px 22px;gap:18px}
+.edu-golden-pilot .edu-golden-shell .stage{min-width:0}
+.edu-golden-pilot .edu-golden-shell .card{margin:0 0 14px}
+.edu-golden-pilot .edu-golden-shell .visual>section,.edu-golden-pilot .edu-golden-shell .teach>section,.edu-golden-pilot #eduNineStage{padding:0;margin:0;border:0;background:transparent;max-width:none}
+.edu-golden-pilot .edu-golden-shell .columns{align-items:start}
+.edu-golden-pilot .edu-golden-shell .edu-practice-columns{grid-template-columns:minmax(0,1fr)}
+.edu-golden-pilot #eduNineStage button{margin:4px 6px 4px 0}
+.edu-golden-pilot .edu-golden-shell .bottom{bottom:8px}
+.edu-golden-pilot .edu-golden-shell .teach #caption{max-height:32vh;overflow:auto}
+.edu-golden-pilot .edu-golden-shell .controls{display:flex;flex-wrap:wrap;gap:8px}
+.edu-golden-pilot .edu-golden-shell .visual canvas{height:auto;max-height:48vh;object-fit:contain}
+.edu-golden-pilot .edu-golden-shell .rail nav button{white-space:normal;text-align:left}
+.edu-golden-pilot .edu-golden-shell .rail nav button[aria-current=step]{opacity:1}
+@media(max-width:1080px){.edu-golden-pilot .edu-golden-shell .columns{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.edu-golden-pilot .edu-golden-shell{grid-template-columns:minmax(0,1fr);padding:13px}.edu-golden-pilot .edu-golden-shell .bottom{flex-wrap:wrap}}
+
+.edu-direct-camera{cursor:grab;touch-action:none}.edu-direct-camera.edu-camera-dragging{cursor:grabbing}.edu-direct-camera:focus-visible{outline:3px solid #ba7619;outline-offset:3px}.edu-golden-pilot #guidedCueFocus.keypoint{display:block}

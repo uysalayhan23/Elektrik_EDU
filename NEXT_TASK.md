@@ -1,3 +1,7 @@
+# R125 — ALTIN REFERANS V4 doğrudan kamera
+
+
+R125 GOLDEN V4 — Kullanıcı 3D sahne içinde fareyle serbest döndürme ve zoom+/zoom- istedi; ayrı kamera paneli gereksiz. Ortak direct-camera.js: sol tuş pointer capture sürükleme, tekerlek yalnız sahnede, çift tık ders görünümü, klavye ok/+/-/Home; ana ve sayaç yakın plan bağımsız, gerçek deney state/ses/kayıt değişmez. 36/36 hedefli mock olay/kaynak testi PASS. Ana 3D sahne kontrol alanı önüne alındı; V3 native zaman aşımının görünmez .keypoint CSS nedeni scoped olarak düzeltildi. V3 tek onaylı Actions 49477021380 job152310969355: 295/295 dosya hash eşit, başlangıç PASS; #guidedCueFocus gizli, zaman aşımı, geri kalan native NOT_RUN. Kanıt Library file_00000000359881f4b81d5d53c073fa79 SHA256 be7c869fdfe8cd9325f20e517bde861deeac47c84366b3760256bbc4e3b3866f. V4 aday eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686 tree c6ad5f2ae77bf05bc6d7bc03e490e34929b74bfd; 297 giriş, 292 eski byte eşit; Library file_000000004b0c8210853021791008cbe2 SHA256 afb9ccda0b1c2c11847293aa3589c6061827ac8b8d81242230cfa5c8510c2a75; 11/11 ses aynen. V4 native NOT_RUN; yeni Actions ancak açık kullanıcı onayı. İlk üç ALTIN REFERANS ve Bölüm3 değişmedi; geçmiş dönüşüm, R126 ve yayın kilitli. §0.1/§0.2/§23 docs/VISUAL_STANDARD_V1.0.md Q1–Q4 ve LOCKED korunur.
 # R125 — ALTIN REFERANS V3 bütünleşik aday
 
 

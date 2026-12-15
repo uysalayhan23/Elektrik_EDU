@@ -1,0 +1,37 @@
+PASS initial exact view
+PASS keyboard focus
+PASS canvas cursor scope
+PASS wheel prevents page scrolling on canvas
+PASS right mouse ignored
+PASS left drag starts
+PASS pointer capture
+PASS drag cursor
+PASS foreign pointer ignored
+PASS two axis rotation
+PASS real redraw callback
+PASS independent reference view
+PASS pitch clamp
+PASS release capture
+PASS no movement after release
+PASS wheel zoom in
+PASS wheel zoom out
+PASS minimum distance
+PASS maximum distance
+PASS invalid wheel ignored
+PASS double click reset
+PASS teacher preset reset
+PASS keyboard rotate
+PASS keyboard zoom
+PASS keyboard reset
+PASS tab not trapped
+PASS pointer cancellation
+PASS teacher reset cancels drag
+PASS camera snapshot immutable
+PASS cleanup
+PASS other canvas retained
+PASS main canvas above controls, separate camera panel hidden
+PASS reference direct view
+PASS teacher cue resets direct view
+PASS load order
+PASS native CSS blocker fixed by scoped selector
+{"checks":36,"scope":"mock pointer/keyboard events and source integration; real browser NOT_RUN"}
