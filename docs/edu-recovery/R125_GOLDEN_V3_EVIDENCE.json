@@ -1,0 +1,65 @@
+{
+  "status": "GOLDEN_V3_EXACT_INTEGRATED_TEST_ONLY_PACKAGE_SOURCE_MODEL_MOCK_UI_PASS",
+  "candidate": "ef7f1314707c9194b0ac67f4aa7c76eb8dd99a07",
+  "tree": "237ea3898c44a8b6c62885317bcf02bb6ab588fe",
+  "parent": "3d4e18330ba675d998765d0520c93e3845ae9a44",
+  "blobs": {
+    "golden-shell.js": "dcdcadd1efcdcab805da7e4fe61d0fce68373fd0",
+    "r125-pedagogy.js": "14e08e9c6430ecf6d91e070a15bb25bdc05cc87f",
+    "r125-pilot.js": "a5f9e7e610d46fba294a34d92261f23ff5ac20a5",
+    "measurement-runtime.js": "3870c7a1251a7666b57d66c56f5868c6051a6388",
+    "measurement-lesson.html": "4960682b255b87c696a9ddfb17fff9dafe8f03db",
+    "guided-audio-adapter.js": "20505f943898ab7895512658927458a199561780"
+  },
+  "regression": "2c39e0213de8fe20981239a5836545977a4422f2",
+  "resultBlob": "3ce08f49aef378149f534da9e1683ccfa30d6ba1",
+  "checks": 60,
+  "scope": "Real original model and pilot source with mock DOM/audio/frame doubles; native NOT_RUN",
+  "package": {
+    "library": "file_00000000954c8210875b9bfd9bf59f11",
+    "bytes": 8146490,
+    "sha256": "2caad7c80947fa2f34b1d799ca299530b9296d7b9cf1d5c0c3c2d0359fcd4007",
+    "canonicalSha256": "65a307e807227e74e99406c4ed7d5ef9d488725c9094f9ece0e9321505952d74",
+    "entries": 295,
+    "unchanged": 286,
+    "changed": 3,
+    "added": 6,
+    "baseline": "772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472",
+    "audioEntriesUnchanged": 3,
+    "originalNarrationParts": 11,
+    "readback": "BYTE_EQUAL_CRC_PASS"
+  },
+  "evidence": {
+    "library": "file_00000000cea081f488a08233265904cf",
+    "bytes": 34701,
+    "sha256": "0efd6adb120793468490ebaf6eee199ccdd2d171f7ce10956ca1bfbf9f098ca6",
+    "entries": 4,
+    "readback": "BYTE_EQUAL_CRC_PASS"
+  },
+  "sourceBundle": {
+    "library": "file_00000000881c81f4af3a9a01f4a4858d",
+    "readback": "BYTE_EQUAL_EXACT_GIT_BLOBS"
+  },
+  "improvements": [
+    "11 lesson-specific focus plans",
+    "current audio paragraph acknowledgment guard",
+    "fresh main and reference frame result required",
+    "explicit safe recovery of validated first experiment checkpoint; no automatic energization or journal writes",
+    "readonly review hides extra controls"
+  ],
+  "remaining": {
+    "native": "NOT_RUN",
+    "actualAudioCGISync": "NOT_RUN",
+    "physicalGpu": "NOT_RUN",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "pastMigration": "NOT_STARTED",
+    "R126": "BLOCKED",
+    "publication": "BLOCKED"
+  },
+  "section3": "FROZEN",
+  "actions": 0,
+  "next": "One targeted Windows Actions requires explicit user approval."
+}

@@ -1,3 +1,7 @@
+# R125 — ALTIN REFERANS V3 bütünleşik aday
+
+
+R125 GOLDEN V3 — gerçek 295 girişli TEST ONLY paket, 286 eski giriş byte eşit, 3 değişmiş + 6 yeni. 11 özgün paragraf için konuya özel sahne/LCD odağı, mevcut ses paragrafı kimliği ile ilerleme kilidi, gerçek draw() frame sonucu üzerinden iki CGI kontrolü, kesilen deneyin doğrulanmış 1Wh/10dk noktasına açık kullanıcı işlemiyle güvenli dönüş (enerji kapalı, hazırlık yeniden; kayıt değiştirilmez), salt okunur incelemede ek kontroller gizli. 60/60 gerçek kaynak/özgün M.step ve mock DOM/voice/frame kontrolü PASS, native NOT_RUN. Aday ef7f1314707c9194b0ac67f4aa7c76eb8dd99a07 tree 237ea3898c44a8b6c62885317bcf02bb6ab588fe; paket Library file_00000000954c8210875b9bfd9bf59f11 SHA256 2caad7c80947fa2f34b1d799ca299530b9296d7b9cf1d5c0c3c2d0359fcd4007 8146490 B; canonical 65a307e807227e74e99406c4ed7d5ef9d488725c9094f9ece0e9321505952d74. Kanıt file_00000000cea081f488a08233265904cf SHA256 0efd6adb120793468490ebaf6eee199ccdd2d171f7ce10956ca1bfbf9f098ca6 34701 B; kaynak bundle file_00000000881c81f4af3a9a01f4a4858d. Üçünde raw readback byte eşit; ZIP CRC PASS. 11/11 ses ve ilk üç ALTIN REFERANS/Bölüm3 aynen, 0 Actions. Bir hedefli Windows/Edge Actions için açık kullanıcı onayı gerekli; önceki başarılı testleri tekrarlama. Pilot native, gerçek ses-CGI, Q1–Q4/insan dinleme/hak/fiziksel GPU/ANA kabulü açık. Geçmiş dönüşüm ve R126 kilitli. §0.1/§0.2/§23 docs/VISUAL_STANDARD_V1.0.md, LOCKED.
 # R125 — ALTIN REFERANS merkezi kabuk V2
 
 
