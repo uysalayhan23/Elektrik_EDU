@@ -1,3 +1,7 @@
+# R125 FIXED V2 — yerleşim düzeltmesi
+
+Aday 26970852c4c03022793a54663fface55209b58f0, iki kaynak değişti, 299/301 önceki dosya aynı. Native hata ekranından implicit grid row kaynağı giderildi. 20/20 izole gerçek Chromium pointer fixture PASS; tam Windows/Edge, WAV/Enpe ve kalan kabul NOT_RUN. Önceki 301/301 ve 13/14 yalnız önceki adaya ait; 0 yeni Actions. Yeni tek hedefli koşu için açık onay. §0.3/0.4/0.5 LOCKED; ilk üç, Bölüm3, 11 ses korunur; R126/yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_V2_DELIVERY.json.
+
 # R125 FIXED — exact paket PASS, native kısmi FAIL
 
 Run 49487683173 job 152346325303 artifact 16853434702; 301/301 canonical ve 294/297 korunumu PASS. 13/14 kontrol PASS; otomatik takip yeniden açma gerçek pointer tıklaması panel-bar/section.card çakışması nedeniyle timeout. Kalan ses, ZIP, dar ekran, Enpe ayarlar NOT_RUN. 1/1 Actions tüketildi. Sonraki: artifact/DOM/CSS kanıtına dayalı gerçek yerleşim düzeltmesi, kalan kabul; yeni Actions yalnız açık onay. Kök app/ilk üç/Bölüm3 korunur, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_NATIVE_DELIVERY.json. §0.3/0.4/0.5 LOCKED.

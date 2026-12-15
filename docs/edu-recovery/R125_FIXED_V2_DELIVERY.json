@@ -1,0 +1,37 @@
+{
+  "candidate": "26970852c4c03022793a54663fface55209b58f0",
+  "parent": "79e9c080d26245f3e464dc87a69a62ccc282a63f",
+  "tree": "e596d391ee5a25c777374e16275c91524f475c9c",
+  "cause": "Actual failure screenshot shows orphan Kaynak ve sınırlar section creates implicit grid row; source sections relocated into existing rail info, fixed explicit grid row and containment.",
+  "changes": {
+    "app/guided-engine/golden-shell.js": "10ecfe7398ce756794615ba5acb89173665f0fc4",
+    "app/guided-engine/fixed-viewport.css": "9392e525c86e13d317db3e2a5bad679e1597a53b"
+  },
+  "priorArtifact": {
+    "id": 16853434702,
+    "sha256": "e0564808ce68d5aabe2223820a77f42238c59da11d851d9a56511e11956a940e",
+    "verified": true
+  },
+  "package": {
+    "entries": 301,
+    "unchanged": 299,
+    "canonicalSha256": "78e0df6fe6bc3cb642f81f733e829085c98c94dfcc6f7345d9578098e1cd93fa"
+  },
+  "fixture": {
+    "scope": "isolated Chromium real pointer, mock audio, synthetic lesson content",
+    "pass": 20,
+    "fail": 0,
+    "viewports": [
+      "1440x900",
+      "1024x768",
+      "390x844",
+      "900x500"
+    ]
+  },
+  "native": "NOT_RUN",
+  "voiceAndEnpe": "NOT_RUN",
+  "actionsUsedThisCycle": 0,
+  "activeRelease": "BLOCKED",
+  "deltaLibrary": "file_000000009a5481f49c6fd8c9e349a3b9",
+  "deltaSha256": "10462b8aaeef25733e266c95856ae9e658a1450761166f3d323c5a992e0afe04"
+}
