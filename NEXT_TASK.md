@@ -1,3 +1,8 @@
+# R125 — yeni LCD arka ışığı EGL kanıtı; yayın açık değil
+
+
+R125 — yeni özgün LCD arka ışığı ayrı pasif aday: 0ced4e2a6475173c6f7af09578187d9ffc01b7c3, tree 55926bba5c6e88d529826122941ce910d7167d08. Üretici kılavuzundaki beyaz arka ışık için eğitim amaçlı sabit emisyon, gerçek cihaz parlaklığı/enerji durumu iddiası yok. 48/48 kaynak kontrolü ve 4/4 gerçek EGL llvmpipe yazılımsal çizim karşılaştırması PASS; yalnız 324 LCD vertex tag3, ek üçgen/packed byte 0; makro 16444 piksel ortalama parlaklık 179.8→209.3, izometrik 3975 piksel, düşük ışık 146.5→199.3, ana ölçüm sahnesi 0 değişen piksel. Exact kaynak bloblar models 000affb2c19ae35d4b1a0142b643c3419c8eb7a6, runtime 68eef1c1e1c9412d1c9d66046dd4537a1ef27f55, pbr 35416cc0e52590068b1285fec83476b10d64ff03. Library kanıt file_00000000dc4081f48845b1978a18a013 SHA256 9ebfdeaf17e5aee014c51ed19b63aba26ec8e4e158449757b1f3898a15da298d 346176 B, 21 giriş ve byte/CRC PASS; kaynaklar, test kodları, PNG/JSON dahil. Önceki 288 dosyalı 7/7 native kabul görmüş paket ve 11/11 ses aynen, yeni aday için browser native NOT_RUN, fiziksel GPU/Q2/insan dinleme/çıktı hakları/ANA/tam kabul OPEN; aktif yayın BLOCKED, bölüm3 FROZEN. 0 Actions, 0 kök app değişikliği. Başarılı testleri tekrarlama. Yeni doğrulanabilir kabul imkânı ile devam; onaylı sıra LOCKED.
+
 # R125 — ses atıf bildirimi hazır; nihai kabul açık
 
 

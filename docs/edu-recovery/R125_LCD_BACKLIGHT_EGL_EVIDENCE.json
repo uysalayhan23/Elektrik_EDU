@@ -1,0 +1,57 @@
+{
+  "status": "NEW_ISOLATED_LCD_BACKLIGHT_SOFTWARE_RENDER_TEST_ONLY",
+  "candidate": "0ced4e2a6475173c6f7af09578187d9ffc01b7c3",
+  "tree": "55926bba5c6e88d529826122941ce910d7167d08",
+  "parent": "42c5f94cd78642f02f71664749efb2af233318f4",
+  "source": {
+    "models": "000affb2c19ae35d4b1a0142b643c3419c8eb7a6",
+    "runtime": "68eef1c1e1c9412d1c9d66046dd4537a1ef27f55",
+    "pbr": "35416cc0e52590068b1285fec83476b10d64ff03",
+    "checks": 48,
+    "taggedLCDVertices": 324,
+    "addedTriangles": 0,
+    "extraPackedBytes": 0
+  },
+  "render": {
+    "engine": "EGL 1.5 / OpenGL ES 3.2 Mesa 25.0.7-2 llvmpipe",
+    "checks": 4,
+    "macroChanged": 16444,
+    "macroBeforeMean": 179.80045406632613,
+    "macroAfterMean": 209.27365604475796,
+    "isoChanged": 3975,
+    "dimMacroChanged": 16444,
+    "dimMacroBeforeMean": 146.46712073299278,
+    "dimMacroAfterMean": 199.29230519743777,
+    "mainIsoChanged": 0,
+    "scope": "Actual offscreen software rendering of exact shaders and packed vertices, not native browser or physical GPU. White backlight educational constant illustrative emission, not measured device brightness or state."
+  },
+  "evidence": {
+    "library": "file_00000000dc4081f48845b1978a18a013",
+    "sha256": "9ebfdeaf17e5aee014c51ed19b63aba26ec8e4e158449757b1f3898a15da298d",
+    "bytes": 346176,
+    "entries": 21,
+    "readback": "BYTE_EQUAL_CRC_PASS",
+    "includes": "old/new source, executable tests, images and JSON"
+  },
+  "baseline": {
+    "candidate": "42c5f94cd78642f02f71664749efb2af233318f4",
+    "package": "a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913",
+    "entries": 288,
+    "previousIntegration": "7/7 remains valid only for unchanged baseline",
+    "audio": "11/11 preserved"
+  },
+  "remaining": {
+    "newCandidateNative": "NOT_RUN",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED"
+  },
+  "actions": 0,
+  "appChanges": 0,
+  "voiceRegeneration": 0,
+  "section3": "FROZEN"
+}
