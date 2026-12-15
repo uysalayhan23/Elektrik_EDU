@@ -1,0 +1,255 @@
+{
+  "status": "TEST_ONLY_TARGETED_NATIVE_PASS",
+  "candidate": "26970852c4c03022793a54663fface55209b58f0",
+  "workflowCommit": "62931056c112f27481b282ef6d54ed1b27ebe4d9",
+  "run": 49489608624,
+  "job": 152352742804,
+  "artifact": {
+    "id": 16855830285,
+    "sha256": "c3ef938cfe215302533b78fba28c59521fecaea3ba0d0a4b141b427348847b91",
+    "bytes": 397741,
+    "entries": 12,
+    "rawZipCRCVerified": true,
+    "library": "quota exceeded; no prior archives deleted",
+    "expires": "2027-03-15T07:37:15Z"
+  },
+  "package": {
+    "entries": 301,
+    "unchangedFromFixed": 299,
+    "canonicalSha256": "78e0df6fe6bc3cb642f81f733e829085c98c94dfcc6f7345d9578098e1cd93fa",
+    "independentCanonicalAndTwoChangedPathsVerified": true
+  },
+  "native": {
+    "pass": 37,
+    "fail": 0,
+    "checks": [
+      {
+        "group": "layout",
+        "name": "only two direct grid children",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "source limits retained",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "full transcript 11 exact paragraphs",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "desktop scene and teacher",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "desktop bounded",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "desktop bottom",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "manual label",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "expand",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "restore",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "width control",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "font control",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "manual follow off",
+        "pass": true
+      },
+      {
+        "group": "layout",
+        "name": "follow on",
+        "pass": true
+      },
+      {
+        "group": "audio",
+        "name": "real recorded paragraph",
+        "pass": true,
+        "detail": {
+          "s": {
+            "kind": "recorded",
+            "state": "playing",
+            "time": 0.993252,
+            "verified": true,
+            "partId": "tee-4-7-1-1",
+            "audioSha256": "7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0"
+          },
+          "duration": 183.61,
+          "src": "file:///D:/a/_temp/r125-fixed-v2-native/app/audio/9/temel-elektrik-elektronik/edu9-tee-4-7/local-7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0.wav"
+        }
+      },
+      {
+        "group": "audio",
+        "name": "pause position",
+        "pass": true
+      },
+      {
+        "group": "audio",
+        "name": "resume",
+        "pass": true
+      },
+      {
+        "group": "audio",
+        "name": "stop manual label",
+        "pass": true
+      },
+      {
+        "group": "settings",
+        "name": "settings access",
+        "pass": true
+      },
+      {
+        "group": "settings",
+        "name": "invalid ZIP preserves audio",
+        "pass": true
+      },
+      {
+        "group": "settings",
+        "name": "workshop link identity",
+        "pass": true,
+        "detail": "file:///D:/a/_temp/r125-fixed-v2-native/app/app/voice/index.html?topic=edu9-tee-4-7"
+      },
+      {
+        "group": "narrow",
+        "name": "390x844 bounded",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "390x844 navigation",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "390 transcript tab",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "390 scene tab",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "900x500 bounded",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "900x500 navigation",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "900 transcript tab",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "900 scene tab",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "1024x768 bounded",
+        "pass": true
+      },
+      {
+        "group": "narrow",
+        "name": "1024x768 navigation",
+        "pass": true
+      },
+      {
+        "group": "enpe",
+        "name": "Enpe voice workshop correct topic",
+        "pass": true
+      },
+      {
+        "group": "enpe",
+        "name": "multiple Enpe voices",
+        "pass": true
+      },
+      {
+        "group": "enpe",
+        "name": "voice profile selectable",
+        "pass": true
+      },
+      {
+        "group": "enpe",
+        "name": "quality and speed settings",
+        "pass": true
+      },
+      {
+        "group": "enpe",
+        "name": "production and import controls retained",
+        "pass": true
+      },
+      {
+        "group": "global",
+        "name": "zero page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "group": "global",
+        "name": "zero HTTP during offline UI test",
+        "pass": true,
+        "detail": []
+      }
+    ],
+    "groups": {
+      "layout": 13,
+      "audio": 4,
+      "settings": 3,
+      "narrow": 10,
+      "enpe": 5,
+      "global": 2
+    },
+    "scope": "Windows Edge offline file://, actual pointer and local WAV, offline Enpe voice profile and settings only"
+  },
+  "actionsAuthorized": 1,
+  "actionsUsed": 1,
+  "activeRelease": "BLOCKED",
+  "open": [
+    "book-grounded enriched full narration",
+    "version-bound verified sentence timing and matching CGI focus",
+    "new Enpe synthesis and natural human listening",
+    "physical GPU and final Q1–Q4",
+    "exact audio redistribution rights",
+    "integrated pilot and prior eligible lesson conversion, ANA/full publication"
+  ],
+  "locked": [
+    "PROJECT_MANIFESTO §0.3/0.4/0.5",
+    "first three golden reference lessons",
+    "Chapter 3 FROZEN",
+    "11 original voice recordings",
+    "R126 and active release"
+  ]
+}

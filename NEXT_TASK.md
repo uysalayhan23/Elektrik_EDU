@@ -1,3 +1,7 @@
+# R125 FIXED V2 — hedefli Windows/Edge native 37/37 PASS
+
+Run 49489608624 job 152352742804 artifact 16855830285; 301/301 canonical ve 299/301 aynen PASS. 37/37 native, tüm beş grup tamamlandı; panel çakışması gerçek pointer ile kapandı. WAV 183.61s, paragraf odağı ve pause/resume/stop, bozuk ZIP koruma, dar ekran, Enpe profil/kalite/hız ve üretim düğmeleri PASS. 0 HTTP/pageerror. 1/1 yeni Actions tüketildi. Kanıt docs/edu-recovery/R125_FIXED_V2_NATIVE_DELIVERY.json. Ham kanıt Library kotası nedeniyle kaydedilemedi, ZIP CRC/SHA doğrulandı, GitHub artifact saklama süresi 90 gün. Aktif yayın değil. Sonraki gerçek üretim: R125 s.109–112 kitabın doğrulanmış sayfa izine göre zengin tam anlatımı oluştur; önceki 11 ses ve kayıtları değiştirmeden ayrı metin/ses sürümü ve doğrulanmış cümle zamanlama/CGI odak sözleşmesini bağla. Yeni sentez, doğal insan dinlemesi, hak, fiziksel GPU/Q1–Q4, bütünleşik pilot/uygun geçmiş dönüşüm/ANA/yayın açık. §0.3/0.4/0.5 ve özgün LOCKED; ilk üç ve Bölüm3 FROZEN; R126 kilitli. Yeni Actions yalnız ayrı onayla.
+
 # R125 FIXED V2 — yerleşim düzeltmesi
 
 Aday 26970852c4c03022793a54663fface55209b58f0, iki kaynak değişti, 299/301 önceki dosya aynı. Native hata ekranından implicit grid row kaynağı giderildi. 20/20 izole gerçek Chromium pointer fixture PASS; tam Windows/Edge, WAV/Enpe ve kalan kabul NOT_RUN. Önceki 301/301 ve 13/14 yalnız önceki adaya ait; 0 yeni Actions. Yeni tek hedefli koşu için açık onay. §0.3/0.4/0.5 LOCKED; ilk üç, Bölüm3, 11 ses korunur; R126/yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_V2_DELIVERY.json.
