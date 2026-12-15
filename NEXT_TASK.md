@@ -1,3 +1,7 @@
+# R125 kullanıcı inceleme erişimi tamamlandı — ergonomi kaynakları
+
+Normal ana repo ZIP, BASLAT.bat, 9. sınıf → Temel Elektrik-Elektronik → 4. Elektriksel Ölçme Uygulamaları → 4.7 Elektrik Sayacıyla Enerji Ölçümleri. Ekran gerçek panel yüksekliğine göre 3D tuvali sınırlar; görev şeridi ayrı kaydırma oluşturmaz. Diğer konular ana özgün uygulamaya döner. Enpe kullanıcı tarafından sonra üretilecek; ses kalite kapısı finalde korunur, tasarım incelemesini bekletmez. Aktif kullanıcı incelemesi ve final yayın ayrı. Yeni native/görsel kabul yok (yerel Chromium file/http engeli), Actions 0. Eski 54/54 kabul tarihsel olarak korundu. §0.1–0.7 ve özgün LOCKED, R126 kilidi aynen.
+
 # R125 — ana ZIP içinden kullanıcı tasarım incelemesi
 
 Ekran görüntüsündeki yer kaybı üzerine kompakt başlık/kapalı navigasyon, öğrenme görev şeridi, 3D öncelik, tek metin kaydırma ve kapalı ses ayrıntıları gerçek kaynakta düzeltildi. Ana kitaplık R125 için doğrudan zengin anlatımlı ayrı inceleme ağacına yönlendirir. Nihai yayın değil; root eski dersler/ALTIN REFERANS/Bölüm 3/sesler korunur. Kullanıcı Enpe seslerini sonra üretecek; yeni ses sentezi için bekleme yok, ses kalite kapısı sonradan açık. 54/54 önceki native kabul yalnız tarihsel; yeni yerleşim native/görsel kabul açık. Actions 0. Yeni özellik yok; ekran kabulünü tamamla, ortak sistemi dondur ve uygun ders dönüşümü. LOCKED ve R126/yayın kilidi aynen.

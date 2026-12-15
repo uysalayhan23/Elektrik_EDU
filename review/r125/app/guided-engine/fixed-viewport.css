@@ -97,3 +97,8 @@ body.edu-fixed-viewport.edu-owner-review>.edu-golden-shell{gap:8px;padding:7px;g
 .edu-owner-review .edu-rich-settings input{max-width:100%}
 .edu-owner-review .edu-rich-narration audio{flex:none;width:100%;max-height:40px}
 @media(max-width:850px),(max-height:560px){body.edu-fixed-viewport.edu-owner-review>.edu-golden-shell{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.edu-owner-review .rail{max-height:10dvh;padding:4px}.edu-owner-review .stagehead>p{display:none}.edu-owner-review .stagehead h1{font-size:17px}.edu-owner-review .edu-panel-bar{gap:4px}.edu-owner-review .edu-panel-bar label{font-size:11px}.edu-owner-review .stage[data-phase=learn]>.columns:not([hidden])~.card{max-height:50px}.edu-owner-review .stage[data-phase=learn] #scene{max-height:clamp(100px,calc(100dvh - 230px),470px)}.edu-owner-review>header{gap:6px;padding:5px 8px}.edu-owner-review .edu-lesson-menu>summary{font-size:11px}}
+
+/* Size the canvas from its real available column, including short desktop viewports.
+   The learning task is a compact wrapping strip, not another scrollable panel. */
+.edu-owner-review .stage[data-phase=learn]>.columns:not([hidden])~.card{max-height:none;overflow:visible}
+@supports(height:1cqh){.edu-owner-review .stage[data-phase=learn] .columns>.visual{container-type:size}.edu-owner-review .stage[data-phase=learn] #scene{max-height:clamp(84px,calc(100cqh - 96px),620px)}}
