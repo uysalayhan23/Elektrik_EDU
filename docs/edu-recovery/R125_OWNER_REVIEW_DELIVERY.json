@@ -1,5 +1,5 @@
 {
-  "status": "OWNER_REVIEW_SIMPLIFIED_VOICE_PANEL_FINAL_GATES_OPEN",
+  "status": "OWNER_REVIEW_FIXED_TOOLBAR_VOICE_FINAL_GATES_OPEN",
   "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
   "priorNative": {
     "run": 49518168778,
@@ -259,6 +259,32 @@
     "manifest": "docs/edu-recovery/tests/R125_VOICE_UI_SOURCE_MANIFEST.json",
     "nativeRunner": "docs/edu-recovery/tests/R125_APPROVED_DELTA_NATIVE.cjs",
     "native": "NOT_RUN",
-    "actions": 0
+    "actions": 0,
+    "toolbar": {
+      "candidate": "0ea926dbbdeb34cd7d9988a647cc735b6f5d4ebf",
+      "tree": "d6437fe2b393235d7fee8f6ec5ca63d844a44492",
+      "delta": [
+        {
+          "path": "review/r125/app/guided-engine/compact-voice.css",
+          "before": "38fafe6f6d0926134645a709a4ec7ae4a386f2a2",
+          "sha": "c2930ac8873ac109aafbef7298f9dbd2d98ea309"
+        },
+        {
+          "path": "review/r125/app/guided-engine/compact-voice.js",
+          "before": "6dbc1a28ee26a00b37a0cb24b3a17d2d8804157d",
+          "sha": "e33589c6aa5166d5fc14eca45f3927c02bf8f6a0"
+        },
+        {
+          "path": "review/r125/app/guided-engine/fixed-panel.js",
+          "before": "51a3d2648d7bd805d408d1a4691b80a096cb47c5",
+          "sha": "f79b5af7b495082dfde2adb908e30036e2bece58"
+        }
+      ],
+      "checks": 9,
+      "passed": 9,
+      "scope": "Controlled DOM/adapter fixture only; actual Windows layout/audio not yet verified",
+      "placement": "existing upper panel-control strip, exact marked screenshot location not independently verified",
+      "actions": 0
+    }
   }
 }

@@ -19,7 +19,7 @@ function mount({main,stage,rail,columns,visual,teach,teacher,redraw,focusPart,st
  const parts=ctx.groups.flatMap(g=>g);
  const focus=root.EDU_TRANSCRIPT_FOCUS.mount({host,parts,subscribe:f=>audio.subscribePart(f),getPlayback:()=>audio.playbackSnapshot(),timing:null,identity:null});
  const rich=root.EDU_R125_RICH_PANEL?.mount({teacher,focusPart,stopVoice});
- let voiceConsole=null;if(rich){const richNode=teacher.querySelector('.edu-rich-narration'),legacy=el('details'),summary=el('summary','Önceki ses ve gelişmiş ayarlar');legacy.className='edu-legacy-teacher';legacy.append(summary);for(const n of Array.from(teacher.children))if(n!==richNode)legacy.append(n);teacher.append(legacy);voiceConsole=root.EDU_COMPACT_VOICE?.mount({teach,teacher,host,legacy,rich});}
+ let voiceConsole=null;if(rich){const richNode=teacher.querySelector('.edu-rich-narration'),legacy=el('details'),summary=el('summary','Önceki ses ve gelişmiş ayarlar');legacy.className='edu-legacy-teacher';legacy.append(summary);for(const n of Array.from(teacher.children))if(n!==richNode)legacy.append(n);teacher.append(legacy);voiceConsole=root.EDU_COMPACT_VOICE?.mount({teach,teacher,host,legacy,rich,toolbar:bar});}
  const media=doc.getElementById('guidedMedia');
  const events=['timeupdate','playing','pause','seeking','seeked','waiting','ended','emptied','error','loadeddata'];
  const refresh=()=>focus.refresh();for(const event of events)media?.addEventListener(event,refresh);
@@ -27,7 +27,7 @@ function mount({main,stage,rail,columns,visual,teach,teacher,redraw,focusPart,st
  stage.insertBefore(bar,columns);body.classList.add('edu-fixed-viewport');
  function update(draw=false){const visible=!columns.hidden,practice=teach.hidden;
   if(!visible||practice){if(voiceConsole)voiceConsole.suspend();else rich?.suspend();}
-  bar.hidden=!visible;scene.hidden=text.hidden=practice||!mq.matches;expand.hidden=!visible||practice;
+  bar.hidden=!visible;voiceConsole?.setVisible(visible&&!practice);scene.hidden=text.hidden=practice||!mq.matches;expand.hidden=!visible||practice;
   if(!visible||practice)expanded=false;
   columns.classList.toggle('edu-visual-only',visible&&!practice&&(expanded||mq.matches&&selected==='visual'));
   columns.classList.toggle('edu-teach-only',visible&&!practice&&!expanded&&mq.matches&&selected==='teach');

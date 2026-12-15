@@ -22,3 +22,12 @@
 @media(max-width:1050px){.edu-owner-review .edu-voice-console select,.edu-owner-review .edu-voice-console .edu-voice-source{grid-column:1/-1;max-width:none}}
 
 .edu-owner-review .edu-voice-common{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid #d6e2e4}.edu-owner-review .edu-voice-common label{display:flex;align-items:center;gap:8px;margin:0;font-size:15px}.edu-owner-review .edu-voice-common select{min-height:36px}.edu-owner-review .edu-voice-common input[type=range]{accent-color:#17675e;width:160px}
+
+/* User-requested fixed top toolbar: voice commands no longer consume transcript height. */
+.edu-owner-review .edu-panel-bar .edu-voice-console{display:flex;align-items:center;flex:0 0 auto;margin-inline-start:auto;padding:0;border:0;border-radius:0;background:transparent;min-width:0}
+.edu-owner-review .edu-panel-bar .edu-voice-actions{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.edu-owner-review .edu-panel-bar .edu-voice-actions button{min-height:30px;padding:4px 9px;font-size:13px}
+.edu-owner-review .edu-panel-bar .edu-voice-actions .primary{min-width:104px}
+.edu-owner-review .edu-voice-console[hidden],.edu-owner-review .edu-voice-actions button[hidden],.edu-owner-review .edu-rich-narration[hidden],.edu-owner-review .edu-transcript-host[hidden]{display:none!important}
+.edu-owner-review .edu-voice-dialog select{min-height:34px;max-width:100%}.edu-owner-review .edu-voice-dialog .edu-voice-source{font-size:14px;color:#315d54}
+@media(max-width:1050px){.edu-owner-review .edu-panel-bar .edu-voice-console{margin-inline-start:0}.edu-owner-review .edu-panel-bar .edu-voice-actions button{font-size:12px;padding:3px 7px}}

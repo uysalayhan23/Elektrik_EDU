@@ -1,3 +1,7 @@
+# R125 üst sabit ses kumandası
+
+R125 ses düğmeleri sabit üst kontrol şeridine taşındı; metinden yükseklik tüketmez. Dinle/Duraklat/Devam, Durdur, Ses ayarları; eski metin dönüşü gerektiğinde. Ayarlar tek modal. 9/9 yeni hedefli fixture, önceki 16/16 fixture tarihsel. Native NOT_RUN, yeni Actions 0. Onaylı tasarım, Enpe ve LOCKED korunur. İşaretlenen görselin tam konumu doğrulanamadı; üst şerit esas alındı. Q1–Q4/ANA/nihai yayın ve R126 açık. 
+
 # R125 ses paneli — kullanıcı geri bildirimi düzeltildi
 
 Kullanıcı videosunda eski ses düğmeleri ayrı iç içe kutulardaydı. Onaylı ekranı bozmadan 4 ürün kaynağı değişti: üst tek ses kumandası, duraklat/devam/durdur, otomatik veya açık kaynak seçimi, tek ayarlar penceresi, mevcut hız/ses seviyesi, özgün/yeni metin ayrımı. Eski sesler/Enpe/CGI/ilk üç/Bölüm3/LOCKED korunur. Aday 6bf0023e8e49ef3953737c66768ca71622734d81, tree aaee160dd54067ea52de1e5cba8173e4bac83353. 16/16 hedefli DOM/media fixture PASS, native NOT_RUN. docs/edu-recovery/tests/R125_VOICE_UI_SOURCE_MANIFEST.json güncel kesin dosya manifesti; docs/edu-recovery/tests/R125_APPROVED_DELTA_NATIVE.cjs ses arayüzü kabulüne uyarlanmış, henüz çalışmadı. 0 yeni Actions. Fiziksel GPU/Q1–Q4/ANA, nihai dondurma/yayın/R126 açık. Enpe kullanıcı sonra; özgün ses veya Tolga'nın metni yeni anlatıma eşleştirilmez. §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0, DTS ANA salt okunur PROTOCOL.md ve tüm NİHAİ LOCKED korunur.
