@@ -8,6 +8,11 @@ Kullanıcının PDF ve tüm kazanımların repoda korunması talebi bağlayıcı
 Work/Codex/Actions/PR/yeni dal/force-push/izinsiz silme/ücretli hizmet/otomasyon değişikliği yasak. Kullanıcıdan cihazına kurulum isteme. TESPİT ET → ÜRET → GELİŞTİR → DOĞRULA → REPOYA TESLİM ET.
 Aşağıdaki önceki manifesto ve kullanıcı ses standardı tarihsel ifadeleriyle korunur. §0 yalnız repo konumu/bağımsızlık çelişkilerinde önceliklidir.
 
+
+## 0.1. Rehberli eğitim önceliği — 2026-12-15 kullanıcı onayı (LOCKED)
+Kullanıcı kararı: ONAYLIYORUM. Yeni geliştirme sırasını LOCKED olarak kaydet. R125 kazanımlarını koru. Merkezi dokuz aşamalı rehberli eğitim motorunun gerçek geliştirmesine hemen başla. İlk üç rehberli dersi referans al. R125 pilot ders olsun. Bölüm 3 dondurulmuş kalsın. Motor ve geçmiş ilgili derslerin dönüşümü tamamlanmadan R126'ya geçme.
+Bağlayıcı yeni sıra: (1) R125 mevcut 289 dosyalı TEST ONLY ve 11/11 ses/kabul kanıtlarını koru, açık kapıları geçilmiş sayma; (2) ilk üç R4 dersinin gerçek kaynaklarına dayanan merkezi dokuz aşamalı eğitim motoru; (3) R125 pilot gerçek bütünleşmesi; (4) geçmiş ilgili derslerin kayıpsız dönüşümü, Bölüm 3 hariç; (5) bütünleşik kalite/kabul ve aktif yayın, Q1–Q4 ve doğal dinleme/çıktı hakkı/fiziksel GPU/ANA kapıları gerçek kanıtla; (6) ancak bundan sonra R126 s.113. Dokuz aşama: hedef, doğal öğretmen anlatımı, eş zamanlı CGI gözlem, adım adım rehberlik, tahmin, kontrollü deney, neden-sonuç, ölçme-değerlendirme, yeni durumda kazanım doğrulama. Bu değişiklik yalnız geliştirme sırasını değiştirir; kabul standardını, yayın kilidini, §0/§23 ve diğer LOCKED hükümleri gevşetmez. Aktif kaynaklar ve Bölüm 3 değişmeden pasif adaylar üretilebilir. R126 ve toplu dönüşüm, motor/pilot gerçek kabulüne kadar kapalı.
+
 ---
 
 # DTS V3 EDU — MESLEKİ EĞİTİM ANAYASASI V2.0 LOCKED

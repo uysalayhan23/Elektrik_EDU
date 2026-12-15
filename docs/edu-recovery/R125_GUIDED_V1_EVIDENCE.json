@@ -1,0 +1,46 @@
+{
+  "status": "GUIDED_ENGINE_V1_WORKING_SOURCE_CANDIDATE_NOT_RELEASED",
+  "candidate": "34cb1e96809659daecd1e83ca94219b386c5ea27",
+  "tree": "f9252b7896cc89c699c758e22159052048c78cd7",
+  "parent": "0ced4e2a6475173c6f7af09578187d9ffc01b7c3",
+  "policy": "2026-12-15 user approved reordered LOCKED sequence",
+  "referenceLessons": {
+    "lessons": "9b218b9329c4c6b616834a6dc3281ac8b0ca0c7d",
+    "runtime": "319eb130833e7b79ec63428b495e5904736758c4",
+    "guide": "4edaef37cba3506a319994c2eeef571684718da9",
+    "experiment": "a92853ee42e82813bd7aad2e20bdcbfffbd146cf",
+    "study": "449cec2d6920b0059361ff012a7b7c5568b3ed3a"
+  },
+  "blobs": {
+    "engine.js": "0eb9c58501560771325bba011666b2db4893a781",
+    "r125-pilot.js": "33cf9a6893e22edc54dc02545953efc4f9481a0f",
+    "measurement-runtime.js": "fd765b26e09cac590bdea5e8c1f5126218a98dcd",
+    "measurement-lesson.html": "a37a6b73c346d20b01f9478148cfbef08dccba25",
+    "guided-audio-adapter.js": "b7fe3b0ac363aad8a6229cc56c5a5467e28327ed"
+  },
+  "result": {
+    "checks": 69,
+    "stages": 9,
+    "paragraphs": 11,
+    "questions": 8,
+    "originalModelUsed": true,
+    "scope": "exact JS core and pilot rule tests; simulated UI and native not claimed"
+  },
+  "baseline": "772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472",
+  "priorNative": "10/10 retained on baseline",
+  "audio": "11/11 retained; no audio regenerated or uploaded",
+  "remaining": {
+    "native": "NOT_RUN",
+    "guidedPilotUI": "NOT_RUN",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "pastLessonMigration": "NOT_STARTED",
+    "release": "BLOCKED",
+    "R126": "BLOCKED"
+  },
+  "section3": "FROZEN",
+  "actions": 0
+}

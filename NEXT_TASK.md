@@ -1,3 +1,8 @@
+# R125 — merkezi rehberli eğitim V1 gerçek aday
+
+
+R125 GUIDED V1 — Kullanıcı 15.12.2026 yeni sıralamayı LOCKED onayladı. PROJECT_MANIFESTO §0.1 ve AGENTS güncellendi. İlk üç R4 dersinin özgün kaynakları referans; 9 aşamalı ortak çekirdek, R125 pilot bağlayıcısı, 11 özgün paragraf, canlı kontrollü 6W/10dk + 0W/10dk deneyi, gerekçe, 8 özgün soru, yeni durum kazanım sorusu, revision-bound replay ve oturum çakışması koruması. 69/69 gerçek JS kaynak kontrolü PASS. Aday 34cb1e96809659daecd1e83ca94219b386c5ea27 tree f9252b7896cc89c699c758e22159052048c78cd7. Yeni native ve UI kabulü NOT_RUN; ilk çekirdek, motor tamamlandı değil. 289 dosyalı önceki paket/11 ses/10 native PASS korunur, kök app ve Bölüm3 değişmedi, 0 Actions. Motor ve geçmiş ilgili derslerin dönüşümü tamamlanmadan R126 yok; yayın kapıları açık. docs/edu-recovery/R125_GUIDED_V1_EVIDENCE.json. §23 docs/VISUAL_STANDARD_V1.0.md Q1–Q4 korunur. LOCKED.
+
 # R125 — 289 dosyalı arka ışık native delta PASS
 
 
