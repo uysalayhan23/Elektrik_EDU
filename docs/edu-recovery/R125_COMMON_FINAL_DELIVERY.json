@@ -119,12 +119,25 @@
     "baseCandidate": "26970852c4c03022793a54663fface55209b58f0",
     "basePackageEntries": 301,
     "baseCanonicalSha256": "78e0df6fe6bc3cb642f81f733e829085c98c94dfcc6f7345d9578098e1cd93fa",
-    "targetEntries": 306,
-    "addedPaths": 5,
-    "changedPaths": 8,
+    "targetEntries": 307,
+    "addedPaths": 6,
+    "changedPaths": 7,
     "sourceClosure": "13/13 exact candidate/main carrier blob matches from complete recursive trees; package not assembled or accepted in this turn",
     "runner": "docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py",
-    "runnerStatus": "SOURCE_READY_NOT_RUN",
-    "baseLocalCanonicalVerified": true
+    "runnerStatus": "CORRECTED_AFTER_FAILED_ASSEMBLY_NOT_RUN",
+    "baseLocalCanonicalVerified": true,
+    "unchangedPaths": 294
+  },
+  "nativeAttempt": {
+    "run": 49516692563,
+    "job": 152445088369,
+    "conclusion": "failure",
+    "actionsAuthorized": 1,
+    "actionsUsed": 1,
+    "baseCanonicalVerified": true,
+    "all13CarrierBlobChecksReachedDeltaGate": true,
+    "failed": "Unexpected delta: previous arithmetic 306/293 contradicted exact 6 added/7 modified",
+    "native": "NOT_RUN",
+    "artifact": "NONE; evidence path not set before failure"
   }
 }

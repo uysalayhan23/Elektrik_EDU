@@ -1,3 +1,7 @@
+# ULTRA HIZ — birleşik kabul paket sayacı düzeltildi
+
+Run 49516692563 job 152445088369: 301/301 canonical taban ve 13 kaynak hash kontrolleri delta kapısına ulaştı. 6 yeni + 7 değişen dosya = 307, 294 değişmeden. Eski 306/293 hesabı hatalıydı; assembler artık kesin eklenen/değişen path kümelerini doğrular. 1/1 Actions tüketildi; native NOT_RUN, artifact yok. Yeni koşu ancak ayrı onay. §0.1–0.7, özgün konuşma, tüm LOCKED ve dört kalite standardı korunur. Yeni Enpe sentezi/hak/doğal dinleme/GPU/ANA açık; aktif yayın/R126 kilitli. Yeni özellik yok.
+
 # ULTRA HIZ — tek bütünleşik kabul ve dondurma
 
 §0.7 LOCKED. 301 dosyalı FIXED V2 tabanın yerel canonical SHA256 eşitliği doğrulandı. 13/13 kesin kaynak taşıyıcısı mevcut. Tek 306 dosyalı TEST_ONLY paket üretimi için docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py hazır; paket henüz üretilmedi. Tek açık Actions onayıyla bütünleşik native kabul; gerçek Enpe ses/insan dinleme/hak/GPU/Q1–Q4/ANA açık. Yeni özellik ve kozmetik tur yok. §0.6 ve tüm LOCKED aynen; ardından ortak sistem dondurma ve uygun derslerin toplu dönüşümü. R126 ve aktif yayın kilitli.

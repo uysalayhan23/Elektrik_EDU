@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the exact 306-file TEST_ONLY common candidate from the accepted FIXED V2 package.
+"""Build the exact 307-file TEST_ONLY common candidate from the accepted FIXED V2 package.
 Run in the existing developer/acceptance environment, not on the student's PC.
 No source generation, network, synthesis, publish, or overwrite.
 """
@@ -22,7 +22,10 @@ def build(base,rows,read):
         b=read(row['carrier'])
         require(gitsha(b)==row['sha'],'Blob mismatch: '+name)
         out[name]=b
-    require(len(out)==306 and sum(out[k]==v for k,v in base.items())==293,'Unexpected delta')
+    added={r['path'] for r in rows if r['status']=='added'}
+    modified={r['path'] for r in rows if r['status']=='modified'}
+    require(len(added)==6 and len(modified)==7,'Overlay classification')
+    require(set(out)-set(base)==added and {k for k in base if out[k]!=base[k]}==modified and len(out)==307,'Unexpected exact path delta')
     require(all(out[k]==v for k,v in base.items() if k.startswith('audio/')),'Original audio changed')
     return out
 def main():
@@ -42,5 +45,5 @@ def main():
         for k in sorted(out):z.writestr(k,out[k])
     with zipfile.ZipFile(dest) as z:
         require(z.testzip() is None and all(z.read(k)==v for k,v in out.items()),'Output byte verification')
-    print(json.dumps({'status':'TEST_ONLY_ASSEMBLED','entries':len(out),'unchanged':293,'overlay':13,'canonicalSha256':canonical(out),'zipSha256':sha(dest.read_bytes()),'native':'NOT_RUN'},ensure_ascii=False))
+    print(json.dumps({'status':'TEST_ONLY_ASSEMBLED','entries':len(out),'unchanged':294,'overlay':13,'canonicalSha256':canonical(out),'zipSha256':sha(dest.read_bytes()),'native':'NOT_RUN'},ensure_ascii=False))
 if __name__=='__main__': main()
