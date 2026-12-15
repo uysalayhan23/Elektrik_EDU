@@ -1,0 +1,85 @@
+name: R125 COMMON final integrated native acceptance
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-common-native-once.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native:
+    if: github.event.head_commit.message == 'R125 COMMON final integrated native acceptance'
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-checkpoint-merged
+          run-id: 49378583024
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-merged
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-photo-reference-evidence
+          run-id: 49376802565
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-photo
+      - name: Assemble from exact validated sources, no synthesis
+        shell: pwsh
+        run: |
+          $root=Join-Path $env:RUNNER_TEMP 'r125-common-native'
+          New-Item -ItemType Directory $root | Out-Null
+          $app=Join-Path $root 'app'
+          $out=Join-Path $root 'evidence'
+          New-Item -ItemType Directory $out | Out-Null
+          $pkg=Join-Path $env:RUNNER_TEMP 'r125-photo/Elektrik_EDU_R125_PHOTO_REFERENCE_TEST_ONLY.zip'
+          $intake=Join-Path $env:RUNNER_TEMP 'r125-merged/R125_CHECKPOINT_INTAKE.zip'
+          if ((Get-FileHash $pkg -Algorithm SHA256).Hash.ToLowerInvariant() -ne '03d629971cf122a6d9bb081ce9cc06b0433ec25d2efa06850509689861c3a864') { throw 'Candidate mismatch' }
+          if ((Get-FileHash $intake -Algorithm SHA256).Hash.ToLowerInvariant() -ne '6f776a38531c022287154e5851166e0063384fab467d00bc2bc2790aff468e85') { throw 'Intake mismatch' }
+          Expand-Archive $pkg $app
+          node docs/edu-recovery/tests/R125_ASSEMBLE_LOCAL_AUDIO.cjs $app $intake $app
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $audio=Join-Path $app 'audio/9/temel-elektrik-elektronik/edu9-tee-4-7'
+          if ((Get-FileHash (Join-Path $audio 'local-7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0.wav') -Algorithm SHA256).Hash.ToLowerInvariant() -ne '7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0') { throw 'WAV mismatch' }
+          if ((Get-FileHash (Join-Path $audio 'local-recording.js') -Algorithm SHA256).Hash.ToLowerInvariant() -ne '4e28fd89d2080c614a61bba980e2b5c15423ce7137d91cdb9f8bc1dd60ef2887') { throw 'Pointer mismatch' }
+          python docs/edu-recovery/tests/R125_FINAL_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python docs/edu-recovery/tests/R125_BACKLIGHT_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python docs/edu-recovery/tests/R125_GOLDEN_V3_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python docs/edu-recovery/tests/R125_GOLDEN_V4_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python docs/edu-recovery/tests/R125_FIXED_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python docs/edu-recovery/tests/R125_FIXED_V2_PACKAGE_IDENTITY.py $app $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $final=Join-Path $out "Elektrik_EDU_R125_COMMON_TEST_ONLY.zip"
+          python docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py $app $final
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $app=Join-Path $root "common"
+          Expand-Archive $final $app
+          "R125_APP=$app" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_EVIDENCE=$out" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item 'docs/edu-recovery/tests/R125_COMMON_NATIVE.cjs' $root
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Verify integrated common guided education candidate
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_COMMON_NATIVE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R125-common-native-evidence
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 90
