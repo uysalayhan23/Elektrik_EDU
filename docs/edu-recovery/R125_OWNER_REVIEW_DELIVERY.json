@@ -207,5 +207,21 @@
     "referenceCommit": "c502ba56d440619d9051638ede37cdf1bcb074de",
     "scope": "User-reviewed R125 screen/design direction accepted; preserve visual layout and workflow as reference. Does not certify untested Windows regression, all four quality gates, audio or release.",
     "noMoreCosmeticIterations": true
+  },
+  "approvedPreservation": {
+    "reviewFiles": 291,
+    "approvedExact": 291,
+    "priorCandidateUnchanged": 281,
+    "priorCandidateChanged": 10,
+    "missing": 0,
+    "goldenReferenceFiles": 23,
+    "goldenExact": 23,
+    "sourceManifest": "docs/edu-recovery/tests/R125_APPROVED_SOURCE_MANIFEST.json",
+    "manifestCount": 570,
+    "deltaRunner": "docs/edu-recovery/tests/R125_APPROVED_DELTA_NATIVE.cjs",
+    "runnerStatus": "SOURCE_READY_SYNTAX_CHECKED_NOT_RUN",
+    "native": "BLOCKED_NO_NEW_ACTIONS_AUTHORIZATION",
+    "localBrowser": "Current environment navigation blocked by administrator; no new native run",
+    "actionsUsed": 0
   }
 }

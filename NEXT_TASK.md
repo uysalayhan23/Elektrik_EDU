@@ -1,3 +1,7 @@
+# R125 onaylı ekran — hedefli zorunlu kabul paketi hazır
+
+291/291 onaylı review kaynak, 281 önceki ortak adayla aynı, 10 değişen, eksik 0; ilk üç ALTIN REFERANS 23/23 exact. docs/edu-recovery/tests/R125_APPROVED_SOURCE_MANIFEST.json tüm uygulama blobları sabit; docs/edu-recovery/tests/R125_APPROVED_DELTA_NATIVE.cjs yalnız yeni yönlendirme, gerçek ekran alanı/panel-fit/CGI kamera, taşınan deney kontrolleri ve merkezi ses dönüşü için hazır. JavaScript syntax PASS, yeni Windows NOT_RUN; yerel yönetici engeli; 1 yeni Actions açık onayı gerekli. ANA devir güncellendi, alım doğrulanmadı. Enpe kullanıcı sonra. §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 19 bölüm ilk yeni görsel üretim öncesi oku; Q1–Q4/LOCKED ve nihai yayın/R126 kilidi. Tasarım değişmedi. Seri dönüşüm ortak kabulden sonra.
+
 # R125 kullanıcı tasarım onayı — referans sabitlendi
 
 Kullanıcı güncel ekranı beğendi ve aynı şekilde devam onayı verdi. Referans c502ba56d440619d9051638ede37cdf1bcb074de. Kozmetik iterasyon yok; yalnız zorunlu kusur/kabul, sonra uygun derslere aynı ortak düzenin uygulanması. Yeni Actions 0; Enpe kullanıcı sonra. Nihai kalite ve yayın/R126 kilidi aynen.
