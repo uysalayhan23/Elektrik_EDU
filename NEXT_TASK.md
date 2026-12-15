@@ -1,3 +1,7 @@
+# ULTRA HIZ — tek bütünleşik kabul ve dondurma
+
+§0.7 LOCKED. 301 dosyalı FIXED V2 tabanın yerel canonical SHA256 eşitliği doğrulandı. 13/13 kesin kaynak taşıyıcısı mevcut. Tek 306 dosyalı TEST_ONLY paket üretimi için docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py hazır; paket henüz üretilmedi. Tek açık Actions onayıyla bütünleşik native kabul; gerçek Enpe ses/insan dinleme/hak/GPU/Q1–Q4/ANA açık. Yeni özellik ve kozmetik tur yok. §0.6 ve tüm LOCKED aynen; ardından ortak sistem dondurma ve uygun derslerin toplu dönüşümü. R126 ve aktif yayın kilitli.
+
 # Ortak eğitim nihai tamamlama — birleşik R125 aday
 
 §0.6 kullanıcı onayı LOCKED. Aday 33450dd3189d5b83a454ffd24c5c01814398181a; 5 kaynakla zengin 11 bölüm/47 cümle dokuz aşamalı ortak motora bağlandı, ayrı sürüm ilerleme kaydı, eski kayıt korunumu, 18/18 gerçek kaynak ve kontrollü shell fixture PASS, native NOT_RUN. Cumulative exact-source overlay docs/edu-recovery/R125_COMMON_FINAL_DELIVERY.json. Yeni özellik/kozmetik mikro tur yok. Sonraki: tek bütünleşik kabul koşusu (Actions için ayrı onay), mevcut Enpe üretim yolunda gerçek ses ve senkronizasyon, zorunlu Q1–Q4/hak/GPU/ANA, sonra ortak sistem dondurma ve uygun geçmiş dönüşüm. DNS ancak erişim koşulu değişirse yeniden dene. 37/37 V2 tarihsel, yeni aday kabulü değil. İlk üç/Bölüm3/11 ses/LOCKED koru; R126 ve aktif yayın kilitli.

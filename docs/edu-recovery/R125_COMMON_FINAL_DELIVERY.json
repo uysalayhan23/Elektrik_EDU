@@ -122,6 +122,9 @@
     "targetEntries": 306,
     "addedPaths": 5,
     "changedPaths": 8,
-    "sourceClosure": "13/13 exact candidate/main carrier blob matches from complete recursive trees; package not assembled or accepted in this turn"
+    "sourceClosure": "13/13 exact candidate/main carrier blob matches from complete recursive trees; package not assembled or accepted in this turn",
+    "runner": "docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py",
+    "runnerStatus": "SOURCE_READY_NOT_RUN",
+    "baseLocalCanonicalVerified": true
   }
 }
