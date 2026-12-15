@@ -1,0 +1,62 @@
+name: R125 isolated material finish acceptance
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r125-material-finish-once.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native:
+    if: github.event.head_commit.message == 'R125 isolated material finish native acceptance'
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: R125-photo-reference-evidence
+          run-id: 49376802565
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r125-photo
+      - name: Prepare exact baseline and two-file delta
+        shell: pwsh
+        run: |
+          $root=Join-Path $env:RUNNER_TEMP 'r125-finish'
+          New-Item -ItemType Directory $root | Out-Null
+          $pkg=Join-Path $env:RUNNER_TEMP 'r125-photo/Elektrik_EDU_R125_PHOTO_REFERENCE_TEST_ONLY.zip'
+          if ((Get-FileHash $pkg -Algorithm SHA256).Hash.ToLowerInvariant() -ne '03d629971cf122a6d9bb081ce9cc06b0433ec25d2efa06850509689861c3a864') { throw 'Baseline mismatch' }
+          $old=Join-Path $root 'old'
+          $app=Join-Path $root 'app'
+          $out=Join-Path $root 'evidence'
+          Expand-Archive $pkg $old
+          Expand-Archive $pkg $app
+          New-Item -ItemType Directory $out | Out-Null
+          Copy-Item 'docs/edu-recovery/candidates/R125-LCD-UNIT/measurement-models.js' (Join-Path $old 'app/measurement/models.js') -Force
+          Copy-Item 'docs/edu-recovery/candidates/R125-MATERIAL-FINISH/measurement-models.js' (Join-Path $app 'app/measurement/models.js') -Force
+          Copy-Item 'docs/edu-recovery/candidates/R125-LCD-UNIT/measurement-runtime.js' (Join-Path $old 'app/measurement/runtime.js') -Force
+          Copy-Item 'docs/edu-recovery/candidates/R125-MATERIAL-FINISH/measurement-runtime.js' (Join-Path $app 'app/measurement/runtime.js') -Force
+          "R125_OLD=$old" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_APP=$app" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_EVIDENCE=$out" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "R125_TEST=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          Copy-Item 'docs/edu-recovery/tests/R125_MATERIAL_FINISH_NATIVE.cjs' $root
+          Set-Location $root
+          $env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD='1'
+          npm install --no-audit --no-fund --ignore-scripts playwright@1.51.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Compare new metal finish only
+        shell: pwsh
+        run: |
+          node (Join-Path $env:R125_TEST 'R125_MATERIAL_FINISH_NATIVE.cjs')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R125-material-finish-evidence
+          path: ${{ env.R125_EVIDENCE }}
+          if-no-files-found: warn
+          retention-days: 90
