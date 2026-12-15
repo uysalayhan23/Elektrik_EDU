@@ -1,0 +1,57 @@
+{
+  "status": "TEST_ONLY_RICH_PREVIEW",
+  "candidate": "d2dc5b0610c5836a84877ce19936bba595a8472a",
+  "parent": "26970852c4c03022793a54663fface55209b58f0",
+  "tree": "e5ec91ae3e50f6b3a4c24cc53be4da32b0d0c589",
+  "changes": {
+    "app/guided-engine/golden-shell.js": "e3c8f7323773a551d7f3d81537645afd9654b178",
+    "app/guided-engine/r125-rich-panel.js": "9342baf9b2a03a36803328ac686f3842d3499614",
+    "app/guided-engine/fixed-panel.js": "126ed4cb4568fcc1680aaeb4d35e672520dc0fbe",
+    "app/guided-engine/r125-rich-narration.js": "be2d8aa293cea5bada438d1c4f6d1e2329b07e68",
+    "app/measurement/lesson.html": "122bf08f90b2950a55fa2eb2b0a2090446f5ab7f"
+  },
+  "source": {
+    "isbn": "978-975-11-9107-6",
+    "printedPages": [
+      109,
+      110,
+      111,
+      112
+    ],
+    "scope": "Original explanations and original examples; no verbatim textbook publication. Coverage is not yet full textbook outcomes acceptance."
+  },
+  "narration": {
+    "version": "r125-energy-rich-v1",
+    "paragraphs": 11,
+    "sentences": 47,
+    "words": 571,
+    "previewQuery": "?lesson=energy&narration=rich-v1",
+    "legacyAudio": "unchanged",
+    "CGI": "existing view focus IDs; no new geometry or animation acceptance",
+    "timing": "actual media clock supported only for separately supplied identity-checked WAV and complete alignment manifest; linguistic alignment acceptance OPEN"
+  },
+  "package": {
+    "entries": 303,
+    "unchanged": 298,
+    "canonicalSha256": "6d9d0742eb72115cf4a8514b2e639211159ddb5f3d4822877df1d71cac26c1e7"
+  },
+  "tests": {
+    "pass": 31,
+    "scope": "local Node source contract; synthetic timings and bytes only",
+    "native": "NOT_RUN"
+  },
+  "library": "quota blocked additional source transfer; previous archive retained",
+  "delta": {
+    "sha256": "a40bbb38b4601f6838dc3a38c0b9bf0f3d2d4f02277c42d3e31562a2234bf3a2",
+    "conversationFile": "file_00000000e64c81f4bb4fb06b139cafea"
+  },
+  "actionsUsed": 0,
+  "activeRelease": "BLOCKED",
+  "open": [
+    "rich preview actual browser acceptance",
+    "new Enpe version-bound producer",
+    "new natural recording and actual linguistic alignment",
+    "topic-specific improved CGI and animation",
+    "full pilot integration and acceptance"
+  ]
+}
