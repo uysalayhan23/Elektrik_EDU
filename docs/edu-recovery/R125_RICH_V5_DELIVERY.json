@@ -1,0 +1,24 @@
+{
+  "candidate": "7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5",
+  "parent": "6a2aa7589cef3a200e43f50c43104f370518d1f6",
+  "tree": "1f53a0f0854852839cb8824911aaa83e9c836c7b",
+  "status": "TEST_ONLY_SOURCE_DELIVERED",
+  "sources": {
+    "app/guided-engine/r125-meter-finish.js": "236b4ac04c098e73ab39d67ffee27be9cc9ed026",
+    "app/measurement/runtime.js": "22eacec78bdbf43d0a68a7383c3a3a6d3e70077d",
+    "app/measurement/lesson.html": "e8271129181be6d02b798ce86ef38572e1d4d4bb"
+  },
+  "scope": "Opt-in rich-v1 meter reference finish: illustrative polymer color/roughness variations, six trim meshes, 1944 added vertices; preserved reference dimensions, metal and emissive display tags; no manufacturer CAD or GPU visual claim.",
+  "checks": {
+    "actualGeometry": "34/34 grouped checks, four energy values and three animation phases; real C.box, M.energyReferenceGeometry and P.pack; local source Git blob equals remote",
+    "native": "NOT_RUN",
+    "realSynthesis": "BLOCKED_DNS",
+    "photorealisticAcceptance": "NOT_RUN",
+    "sourceReadback": "3/3"
+  },
+  "enpe": "curl (6) Could not resolve host: huggingface.co; no actual synthesis; existing workshop retained",
+  "actionsUsed": 0,
+  "release": "BLOCKED",
+  "legacy": "Prior 37/37 V2 evidence, 11 recordings, 47 sentences, V4 animation preserved; root app main unchanged.",
+  "next": "Native visual acceptance, genuine Enpe synthesis in existing browser workshop, WAV/JSON and synchronized CGI; do not repeat successful source checks. New Actions only explicit permission."
+}

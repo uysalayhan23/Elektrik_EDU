@@ -1,3 +1,7 @@
+# R125 RICH V5 — sayaç yüzey ve gövde ayrıntıları
+
+Aday 7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5; rich-v1 seçmeli referans sayaçta polimer PBR yüzey, ön birleşim ve LCD çerçeve; 1944 ek vertex, mevcut zarf ve metal/LCD korunur. 34/34 gerçek geometri/paketleme grup kontrolü PASS, 3/3 kaynak; native/GPU/fotogerçekçi kabul açık. Enpe curl DNS engelli, gerçek sentez yok, eski atölye korunur. 0 Actions. §0.3/0.4/0.5 LOCKED, ilk üç/Bölüm3 FROZEN, 11 ses, R126/yayın kilitli; önceki 37/37 kabul korunur, yeni aday kabulü değildir. Kanıt docs/edu-recovery/R125_RICH_V5_DELIVERY.json. Sonraki gerçek Enpe üretimi ve native eşzamanlı CGI kabulü; gereksiz tekrar yok.
+
 # R125 RICH V4 — 3D sahne işaretleri ve Enpe erişimi
 
 Aday 6a2aa7589cef3a200e43f50c43104f370518d1f6; üç kaynak, mevcut PBR 3D tezgâh ve sayaç LCD/gövde üzerinde 5 hedef ve 12 ses zamanına bağlı geometri fazı; salt render snapshot, ana deney değişmez. 16/16 ara aday sentetik kontrolü; final reference redraw düzeltmesi ve gerçek primitive/PBR test dosyası hazır, native NOT_RUN. Doğrudan Enpe curl DNS engelli, yerel ONNX yok; gerçek sentez yapılmadı. Tarayıcıdaki mevcut Enpe atölyesi üretim yolu, GitHub'da sentez yok. Yeni fotogerçekçi CAD/geometri kabulü, insan dinleme ve gerçek WAV/CGI native açık. 0 Actions. 37/37 V2 önceki kabul, §0.3/0.4/0.5 LOCKED, ilk üç/Bölüm3 FROZEN, 11 özgün ses, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_RICH_V4_DELIVERY.json.
