@@ -17,7 +17,26 @@
     "native": "NOT_RUN",
     "realSynthesis": "NOT_RUN",
     "linguisticAlignment": "NOT_RUN",
-    "newCGIGeometry": "NOT_RUN"
+    "newCGIGeometry": "NOT_RUN",
+    "finalNarrationPCM": {
+      "sourceBlob": "bc53ce03c5c3daef9feed458b77850981f12214a",
+      "scope": "Node actual WebCrypto SHA256; synthetic PCM, not speech; exact final source blob verified",
+      "pass": 11,
+      "fail": 0,
+      "checks": [
+        "47 exact synthetic frame ranges",
+        "first and next sample boundary",
+        "frame gap",
+        "wrong sample rate",
+        "wrong total frame count",
+        "text changed",
+        "focus changed",
+        "wrong segment digest",
+        "wrong full digest",
+        "altered PCM with rehashed whole file",
+        "altered RIFF header with rehashed file"
+      ]
+    }
   },
   "legacy": "Default workshop/legacy records untouched by opt-in execution; four-path diff; root app unchanged in main; earlier 37/37 evidence remains V2 only.",
   "actionsUsed": 0,
