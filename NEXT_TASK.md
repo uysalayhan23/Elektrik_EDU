@@ -1,3 +1,7 @@
+# R125 — dört kalite direği LOCKED
+
+R125 — 2026-12-15 kullanıcı dört kalite direğini standart olarak onayladı. PROJECT_MANIFESTO §0.3 LOCKED. Yeni öncelik: sabit viewport + bağımsız panel kaydırma + tam metin ve gerçek cümle odağı; ardından kitap temelli 14 yaşa uygun zengin anlatım, sürüm bağlı doğal ses ve konu uyumlu CGI. V4 33/33 native, 297/297, 11/11 ses immutable. İlk üç ALTIN REFERANS/Bölüm3 korunur. R126 ve yayın kilitli. Uygulama henüz değiştirilmedi; yeni Actions onayı yok.
+
 # R125 — ALTIN REFERANS V4 native 33/33 PASS
 
 
