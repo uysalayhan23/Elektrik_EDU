@@ -1,0 +1,62 @@
+{
+  "status": "MATERIAL_FINISH_DELTA_ACCEPTED_TEST_ONLY",
+  "candidate": "42c5f94cd78642f02f71664749efb2af233318f4",
+  "tree": "55ab7d4a363dd48beff23dcdedb1edf4b225d5fc",
+  "parent": "aaa5ed26d961cb5449e0839fd70254d4cfa88455",
+  "source": {
+    "models": "945433cdad825cb11f5102a67614f27abe9442f1",
+    "runtime": "0a7556547941d4be2cc709a28b46cd1305f245ad",
+    "tests": 62,
+    "activeMetalVertices": 11520,
+    "addedTriangles": 0,
+    "extraPackedBytes": 0,
+    "unchangedMainKeys": 8
+  },
+  "native": {
+    "commit": "c92dc2c26bbf949288277230690fe0e4acf11b15",
+    "run": 49460367091,
+    "job": 152255635297,
+    "testBlob": "7aa7bc344300bd38e735cbe537754aa74c4d4249",
+    "pass": 6,
+    "total": 6,
+    "artifact": 16840869612,
+    "pixelComparison": {
+      "isoChanged": 988,
+      "macroChanged": 4297,
+      "totalPerImage": 1249920,
+      "maxChannelDifference": 11
+    },
+    "library": "file_000000006b5881f4a6eda4955bc5fcae",
+    "bytes": 189538,
+    "sha256": "ad96ede2d00cb4067c0b6a642d3aafb754618c7b822929c748d6bfd9ea53be6c",
+    "readback": "BYTE_EQUAL_CRC_PASS",
+    "scope": "Subtle real software-rendered visual change, not final photorealistic acceptance. Educational metal finish, no measured roughness claim."
+  },
+  "package": {
+    "file": "Elektrik_EDU_R125_MATERIAL_SESLI_TEST_ONLY.zip",
+    "library": "file_0000000082ac81f48bc1411d5401415b",
+    "sha256": "a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913",
+    "bytes": 8135653,
+    "entries": 288,
+    "unchangedEntries": 285,
+    "changedEntries": 2,
+    "newManifest": 1,
+    "sourceBlobEquality": "PASS",
+    "readback": "BYTE_EQUAL_CRC_PASS",
+    "unchangedWav": "7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0",
+    "scope": "Test only; isolated native delta without full-package native acceptance."
+  },
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED"
+  },
+  "voiceRegeneration": 0,
+  "activeAppChanges": 0,
+  "actions": 1,
+  "section3": "FROZEN"
+}

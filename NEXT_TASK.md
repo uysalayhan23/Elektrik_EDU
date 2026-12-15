@@ -1,3 +1,8 @@
+# R125 metal yüzey dokusu ve güncel sesli test adayı
+
+
+R125 15.12.2026 — Metal yüzey dokusu mevcut PBR finish kanalına bağlandı, 62/62 kaynak, 6/6 yeni Windows Edge native PASS (run 49460367091). 11520 metal vertex, ek üçgen ve packed byte 0; 8 ana model/hesap/snapshot aynen. Makro 4297, izometrik 988 değişen piksel, fark ince; nihai Q2 değil. Pasif aday 42c5f94cd78642f02f71664749efb2af233318f4, tree 55ab7d4a363dd48beff23dcdedb1edf4b225d5fc. 288 girişli sesli TEST ONLY Library file_0000000082ac81f48bc1411d5401415b SHA256 a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913; 285 önceki giriş aynen, iki kaynak + manifest, 11/11 ses korunmuş. Kanıt Library file_000000006b5881f4a6eda4955bc5fcae SHA256 ad96ede2d00cb4067c0b6a642d3aafb754618c7b822929c748d6bfd9ea53be6c; iki arşiv raw byte/CRC PASS. 1 Actions yalnız yeni delta; doğal dinleme, çıktı hakları, fiziksel GPU/Q2, tam kabul ve ANA açık, kök app/Bölüm 3 değişmedi. Aktif yayın BLOCKED. Kanıt docs/edu-recovery/R125_MATERIAL_FINISH_DELIVERY_EVIDENCE.json. Onaylı sıra korunur; önceki ses ve başarılı testleri tekrar etme.
+
 # R125 LCD birim etiketi ve yeni sesli TEST ONLY paket
 
 
