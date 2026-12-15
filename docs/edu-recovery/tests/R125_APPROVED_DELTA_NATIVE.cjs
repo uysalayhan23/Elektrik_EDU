@@ -4,7 +4,7 @@
 // No synthesis, publication, changes to application source, or old suite repetition.
 const fs=require('node:fs'),path=require('node:path'),{createHash}=require('node:crypto'),{pathToFileURL}=require('node:url');
 const root=path.resolve(process.env.R125_APP||'.'),out=path.resolve(process.env.R125_EVIDENCE||'r125-approved-evidence');
-const M=JSON.parse(fs.readFileSync(path.join(root,'docs/edu-recovery/tests/R125_APPROVED_SOURCE_MANIFEST.json'),'utf8'));
+const M=JSON.parse(fs.readFileSync(path.join(root,'docs/edu-recovery/tests/R125_VOICE_UI_SOURCE_MANIFEST.json'),'utf8'));
 const checks=[],errors=[],http=[];let browser,group='identity';
 const hash=(b,alg='sha256')=>createHash(alg).update(b).digest('hex');
 const blob=b=>hash(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b]),'sha1');
@@ -48,7 +48,7 @@ async function run(){
   const ev=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)).events.filter(x=>x.stage==='experiment'),journalKey);ck('actual moved experiment retains 6 W / 10 min calculation',ev.length===1&&ev[0].data.after.minutes===10&&Math.abs(ev[0].data.after.energy-.001)<1e-12,ev);await shot(p,'approved-practice');
  });
  await section('central-audio-and-workshop-return',async p=>{
-  await open(p);await p.locator('.edu-legacy-teacher>summary').click();await p.locator('#speak').click();await p.waitForFunction(()=>EDU_GUIDED_AUDIO.playbackSnapshot().verified,{},{timeout:20000});const s=await p.evaluate(()=>EDU_GUIDED_AUDIO.playbackSnapshot());ck('original central WAV actually plays from main audio tree',s.audioSha256===M.fixture.wavSha256&&s.verified);await p.locator('#stopVoice').click();
+  await open(p);await p.locator('#eduVoicePlay').click();await p.waitForFunction(()=>EDU_GUIDED_AUDIO.playbackSnapshot().verified,{},{timeout:20000});const s=await p.evaluate(()=>EDU_GUIDED_AUDIO.playbackSnapshot());ck('original central WAV actually plays from main audio tree',s.audioSha256===M.fixture.wavSha256&&s.verified);ck('visible original transcript only while previous audio plays',await p.locator('.edu-transcript-host').isVisible()&&await p.locator('.edu-rich-narration').isHidden());await p.locator('#eduVoicePlay').click();await p.waitForFunction(()=>EDU_GUIDED_AUDIO.playbackSnapshot().state==='paused');await p.locator('#eduVoicePlay').click();await p.waitForFunction(()=>EDU_GUIDED_AUDIO.playbackSnapshot().verified);await p.locator('#eduVoiceStop').click();await btn(p,'Yeni metne dön').click();ck('rich text restored without mixing audio',await p.locator('.edu-rich-narration').isVisible()&&await p.locator('.edu-transcript-host').isHidden());await p.locator('#eduVoiceSettings').click();ck('single settings dialog contains preserved controls',await p.locator('.edu-voice-dialog').isVisible()&&await p.locator('.edu-voice-dialog #rate').isVisible()&&await p.locator('.edu-voice-dialog #volume').isVisible());await btn(p,'Kapat').click();await shot(p,'approved-voice-console');
   await p.goto(workshop);await p.locator('#richVoiceWorkshop').waitFor({state:'visible'});ck('existing Enpe workshop and return preserved',await p.locator('#richVoiceWorkshop select').nth(2).locator('option').count()===47);await p.locator('#lessonReturn').click();await p.waitForURL(target);await p.locator('.edu-golden-shell').waitFor();
  });
  group='global';ck('offline and page error boundary',http.length===0&&errors.length===0,{http,errors});

@@ -1,0 +1,24 @@
+/* R125 user-requested voice ergonomics only. Preserve the approved workspace. */
+.edu-owner-review .edu-voice-console{flex:none;background:#eaf5f0;border:1px solid #bbd5c9;border-radius:10px;padding:7px 9px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center}
+.edu-owner-review .edu-voice-actions{display:flex;gap:5px;flex-wrap:wrap;grid-column:1/-1}
+.edu-owner-review .edu-voice-actions button{min-height:36px;padding:5px 11px;font-size:14px;white-space:nowrap}
+.edu-owner-review .edu-voice-actions .primary{min-width:112px;background:#17675e;color:white;border-color:#17675e}
+.edu-owner-review .edu-voice-console select{grid-column:1;min-height:31px;padding:3px 6px;font-size:13px;max-width:100%;background:white}
+.edu-owner-review .edu-voice-console p{grid-column:1/-1;margin:0;font-size:12px;line-height:1.3;color:#315d54;overflow-wrap:anywhere}
+.edu-owner-review .edu-voice-console>button{grid-column:1/-1;justify-self:start;min-height:30px;padding:3px 8px;font-size:12px}
+.edu-owner-review .teach .edu-rich-narration audio{display:none}
+.edu-owner-review .teach .edu-transcript-host:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0;overflow:hidden;margin:0;padding:4px;background:transparent;border:0}
+.edu-owner-review .teach .edu-transcript-host>h3,.edu-owner-review .teach .edu-transcript-host>p{flex:none;margin:3px 0;font-size:13px}
+.edu-owner-review .teach .edu-transcript-host>button{flex:none;align-self:start;min-height:30px;font-size:12px}
+.edu-owner-review .teach .edu-transcript-host .edu-full-transcript{flex:1 1 0;min-height:0;max-height:none;overflow:auto;font-size:var(--edu-transcript-size,112%);line-height:1.62}
+.edu-owner-review .edu-voice-dialog{width:min(670px,calc(100vw - 24px));max-height:85dvh;padding:16px;overflow:auto;color:#19343e;background:#fff;border:1px solid #b9ccce;border-radius:12px}
+.edu-owner-review .edu-voice-dialog::backdrop{background:#153c4266}
+.edu-owner-review .edu-voice-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:-16px;background:#fff;padding:6px 0;z-index:1}
+.edu-owner-review .edu-voice-dialog .edu-rich-settings,.edu-owner-review .edu-voice-dialog .edu-legacy-teacher{max-height:none;overflow:visible;padding:10px 0}
+.edu-owner-review .edu-voice-dialog label{display:block;margin:7px 0}.edu-owner-review .edu-voice-dialog input{max-width:100%}
+@media(max-width:850px),(max-height:560px){.edu-owner-review .edu-voice-console{padding:4px;gap:2px}.edu-owner-review .edu-voice-actions button{min-height:30px;font-size:12px;padding:4px 7px}.edu-owner-review .edu-voice-console select{min-height:27px}}
+
+.edu-owner-review .edu-voice-console .edu-voice-source{grid-column:2;max-width:15em}.edu-owner-review .edu-voice-dialog>[role=status]{font-size:14px;color:#315d54;margin:8px 0;overflow-wrap:anywhere}
+@media(max-width:1050px){.edu-owner-review .edu-voice-console select,.edu-owner-review .edu-voice-console .edu-voice-source{grid-column:1/-1;max-width:none}}
+
+.edu-owner-review .edu-voice-common{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid #d6e2e4}.edu-owner-review .edu-voice-common label{display:flex;align-items:center;gap:8px;margin:0;font-size:15px}.edu-owner-review .edu-voice-common select{min-height:36px}.edu-owner-review .edu-voice-common input[type=range]{accent-color:#17675e;width:160px}

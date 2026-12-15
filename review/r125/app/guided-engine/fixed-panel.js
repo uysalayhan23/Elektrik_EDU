@@ -19,14 +19,14 @@ function mount({main,stage,rail,columns,visual,teach,teacher,redraw,focusPart,st
  const parts=ctx.groups.flatMap(g=>g);
  const focus=root.EDU_TRANSCRIPT_FOCUS.mount({host,parts,subscribe:f=>audio.subscribePart(f),getPlayback:()=>audio.playbackSnapshot(),timing:null,identity:null});
  const rich=root.EDU_R125_RICH_PANEL?.mount({teacher,focusPart,stopVoice});
- if(rich){const richNode=teacher.querySelector('.edu-rich-narration'),legacy=el('details'),summary=el('summary','Özgün anlatım ve eski ses ayarları');legacy.className='edu-legacy-teacher';legacy.append(summary);for(const n of Array.from(teacher.children))if(n!==richNode)legacy.append(n);teacher.append(legacy);}
+ let voiceConsole=null;if(rich){const richNode=teacher.querySelector('.edu-rich-narration'),legacy=el('details'),summary=el('summary','Önceki ses ve gelişmiş ayarlar');legacy.className='edu-legacy-teacher';legacy.append(summary);for(const n of Array.from(teacher.children))if(n!==richNode)legacy.append(n);teacher.append(legacy);voiceConsole=root.EDU_COMPACT_VOICE?.mount({teach,teacher,host,legacy,rich});}
  const media=doc.getElementById('guidedMedia');
  const events=['timeupdate','playing','pause','seeking','seeked','waiting','ended','emptied','error','loadeddata'];
  const refresh=()=>focus.refresh();for(const event of events)media?.addEventListener(event,refresh);
  const observer=new MutationObserver(refresh);const voice=doc.getElementById('voiceStatus');if(voice)observer.observe(voice,{childList:true,characterData:true,subtree:true});
  stage.insertBefore(bar,columns);body.classList.add('edu-fixed-viewport');
  function update(draw=false){const visible=!columns.hidden,practice=teach.hidden;
-  if(!visible||practice)rich?.suspend();
+  if(!visible||practice){if(voiceConsole)voiceConsole.suspend();else rich?.suspend();}
   bar.hidden=!visible;scene.hidden=text.hidden=practice||!mq.matches;expand.hidden=!visible||practice;
   if(!visible||practice)expanded=false;
   columns.classList.toggle('edu-visual-only',visible&&!practice&&(expanded||mq.matches&&selected==='visual'));
@@ -35,8 +35,8 @@ function mount({main,stage,rail,columns,visual,teach,teacher,redraw,focusPart,st
   if(draw&&visible&&!columns.classList.contains('edu-teach-only'))redraw();
  }
  const resize=()=>update(true);mq.addEventListener('change',resize);
- root.addEventListener('pagehide',e=>{if(e.persisted)return;observer.disconnect();mq.removeEventListener('change',resize);for(const event of events)media?.removeEventListener(event,refresh);focus.dispose();rich?.dispose()},{once:false});
- update();return Object.freeze({update,focusRichPart:id=>rich?.selectPart(id)===true,currentRichPart:()=>rich?.currentPart()||null});
+ root.addEventListener('pagehide',e=>{if(e.persisted)return;observer.disconnect();mq.removeEventListener('change',resize);for(const event of events)media?.removeEventListener(event,refresh);voiceConsole?.dispose();focus.dispose();rich?.dispose()},{once:false});
+ update();return Object.freeze({update,focusRichPart:id=>{voiceConsole?.showRich();return rich?.selectPart(id)===true},currentRichPart:()=>rich?.currentPart()||null});
 }
 root.EDU_FIXED_PANEL=Object.freeze({mount});
 })(window);

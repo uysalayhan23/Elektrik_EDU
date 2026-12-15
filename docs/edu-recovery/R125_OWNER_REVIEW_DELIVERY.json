@@ -1,5 +1,5 @@
 {
-  "status": "OWNER_APPROVED_LAYOUT_REFERENCE_FINAL_GATES_OPEN",
+  "status": "OWNER_REVIEW_SIMPLIFIED_VOICE_PANEL_FINAL_GATES_OPEN",
   "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
   "priorNative": {
     "run": 49518168778,
@@ -223,5 +223,42 @@
     "native": "BLOCKED_NO_NEW_ACTIONS_AUTHORIZATION",
     "localBrowser": "Current environment navigation blocked by administrator; no new native run",
     "actionsUsed": 0
+  },
+  "voicePanel": {
+    "userFeedback": "ses paneli çok kötü. kullanım kolaylığı yok. bu şekilde zor. onu da kolaylaştıralım.",
+    "video": "20261215-1544-44.7701450.mp4 (83.4 s); user navigates nested voice controls in R125, scrolls and changes system volume",
+    "candidate": "6bf0023e8e49ef3953737c66768ca71622734d81",
+    "tree": "aaee160dd54067ea52de1e5cba8173e4bac83353",
+    "changes": [
+      {
+        "path": "review/r125/app/guided-engine/compact-voice.css",
+        "sha": "38fafe6f6d0926134645a709a4ec7ae4a386f2a2",
+        "before": null
+      },
+      {
+        "path": "review/r125/app/guided-engine/compact-voice.js",
+        "sha": "6dbc1a28ee26a00b37a0cb24b3a17d2d8804157d",
+        "before": null
+      },
+      {
+        "path": "review/r125/app/guided-engine/fixed-panel.js",
+        "sha": "51a3d2648d7bd805d408d1a4691b80a096cb47c5",
+        "before": "05a9b3a2f55b52835ef04f2e41c1599165446acc"
+      },
+      {
+        "path": "review/r125/app/measurement/lesson.html",
+        "sha": "8592168016e7922190bbe17b4b9c872b3ab03e50",
+        "before": "e9cc119dffcbf5679d5cc73ddcfd07ef28b2f8c9"
+      }
+    ],
+    "scope": "top play/pause/resume/stop, source selection, single settings dialog, shared existing rate and volume controls, original/new transcript separation, original Enpe imports and workshop preserved",
+    "checks": 16,
+    "passed": 16,
+    "method": "Exact candidate JS with controlled DOM/media/adapter fixture; no native audio, browser layout or Windows claim",
+    "preserved": "Approved R125 shell, CSS and CGI source unchanged; original narration, adapter, rich panel validation, engine, old records and first three remain identical",
+    "manifest": "docs/edu-recovery/tests/R125_VOICE_UI_SOURCE_MANIFEST.json",
+    "nativeRunner": "docs/edu-recovery/tests/R125_APPROVED_DELTA_NATIVE.cjs",
+    "native": "NOT_RUN",
+    "actions": 0
   }
 }
