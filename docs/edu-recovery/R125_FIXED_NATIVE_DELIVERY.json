@@ -1,0 +1,49 @@
+{
+  "status": "TEST_ONLY_NATIVE_PARTIAL_FAIL",
+  "candidate": "79e9c080d26245f3e464dc87a69a62ccc282a63f",
+  "workflowCommit": "ec9b5d1c50293ad1fb59ec19e372f3e76770b4c9",
+  "run": 49487683173,
+  "job": 152346325303,
+  "artifact": 16853434702,
+  "artifactSha256": "e0564808ce68d5aabe2223820a77f42238c59da11d851d9a56511e11956a940e",
+  "artifactBytes": 190802,
+  "package": {
+    "entries": 301,
+    "unchanged": 294,
+    "canonicalSha256": "88b642049fb1ebbe1e8362fd6298885cc79ef687c937880da81a60a9e573ae56",
+    "status": "PASS"
+  },
+  "native": {
+    "pass": 13,
+    "fail": 1,
+    "checks": [
+      "fixed shell",
+      "full transcript 11 exact paragraphs",
+      "desktop scene and teacher",
+      "desktop bounded",
+      "desktop bottom",
+      "manual label",
+      "expand",
+      "restore",
+      "width control",
+      "font control",
+      "manual follow off",
+      "zero page errors",
+      "zero HTTP during offline UI test"
+    ],
+    "failure": "Actual click on Otomatik takip: kapalı intercepted by edu-panel-bar and section.card; timeout 8000ms",
+    "notRun": [
+      "follow on",
+      "real local audio and pause/resume",
+      "voice settings and invalid ZIP protection",
+      "narrow viewport",
+      "Enpe workshop profiles and settings"
+    ]
+  },
+  "actionsUsed": 1,
+  "actionsAuthorized": 1,
+  "activeRelease": "BLOCKED",
+  "sentenceTiming": "OPEN",
+  "naturalListening": "NOT_RUN",
+  "physicalGPU": "NOT_RUN"
+}

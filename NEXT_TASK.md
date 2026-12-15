@@ -1,3 +1,7 @@
+# R125 FIXED — exact paket PASS, native kısmi FAIL
+
+Run 49487683173 job 152346325303 artifact 16853434702; 301/301 canonical ve 294/297 korunumu PASS. 13/14 kontrol PASS; otomatik takip yeniden açma gerçek pointer tıklaması panel-bar/section.card çakışması nedeniyle timeout. Kalan ses, ZIP, dar ekran, Enpe ayarlar NOT_RUN. 1/1 Actions tüketildi. Sonraki: artifact/DOM/CSS kanıtına dayalı gerçek yerleşim düzeltmesi, kalan kabul; yeni Actions yalnız açık onay. Kök app/ilk üç/Bölüm3 korunur, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_NATIVE_DELIVERY.json. §0.3/0.4/0.5 LOCKED.
+
 # R125 FIXED — merkezi ekran kaynak teslimi
 
 Pasif aday 79e9c080d26245f3e464dc87a69a62ccc282a63f, V4 parent eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686; yalnız altı kaynak. Carrier docs/edu-recovery/candidates/R125-FIXED/app/. 22/22 önceki kaynak kabulü; native NOT_RUN, 1 Actions onaylı, 0 kullanıldı. §0.3/0.4/0.5 LOCKED, 11 kayıt/Enpe AI, ilk üç ders ve Bölüm 3 korunur, R126 ve yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_SOURCE_DELIVERY.json.
