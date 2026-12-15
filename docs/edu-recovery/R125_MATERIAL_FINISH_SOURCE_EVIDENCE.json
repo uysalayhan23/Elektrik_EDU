@@ -1,0 +1,38 @@
+{
+  "source": "6f27342cb0d0fde64afb3c246c566938062469f5",
+  "prior": "aaa5ed26d961cb5449e0839fd70254d4cfa88455",
+  "candidate": "42c5f94cd78642f02f71664749efb2af233318f4",
+  "tree": "55ab7d4a363dd48beff23dcdedb1edf4b225d5fc",
+  "sourceBlobs": [
+    {
+      "path": "docs/edu-recovery/candidates/R125-LCD-UNIT/measurement-models.js",
+      "sha": "9872a9a741272e584475c67ce0c4544784c6c9c7"
+    },
+    {
+      "path": "docs/edu-recovery/candidates/R125-LCD-UNIT/measurement-runtime.js",
+      "sha": "3f0484a631abd1c3ecedcee6b63dc75927b8ab2d"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/cgi/renderer.js",
+      "sha": "41e376a446bfa29b7e1144d02ddb5f46038cab01"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/batch/models.js",
+      "sha": "768d95ebf2413266c1c76df7b0cc88b37a6039e4"
+    },
+    {
+      "path": "docs/edu-recovery/test-only/R125/app/r28/pbr.js",
+      "sha": "253860c57255f7f1ee63fef56db1522dac051a46"
+    }
+  ],
+  "result": {
+    "checks": 62,
+    "activeMetalVertices": 11520,
+    "otherVertices": 36294,
+    "maxLocalMm": 1.5800000000000036,
+    "geometryAddedTriangles": 0,
+    "extraPackedBytes": 0,
+    "unchangedMainKeys": 8
+  },
+  "scope": "Existing PBR renderer uses per-vertex local millimetre coordinates only for metal. Reference meter only; no extra triangles or GPU packed bytes; illustrative machining finish not measured product finish. Native and Q2 not claimed."
+}
