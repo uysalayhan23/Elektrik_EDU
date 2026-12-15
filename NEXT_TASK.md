@@ -1,3 +1,7 @@
+# R125 — ALTIN REFERANS V4 native 33/33 PASS
+
+
+R125 GOLDEN V4 — gerçek 297 girişli aday Windows/Edge file:// 33/33 hedefli native PASS, bağımsız 297/297 dosya SHA256 eşit. Run 49478356494 job 152315406482 artifact 16849664263. Ana ve sayaç yakın plan kamera fare sürükleme, tekerlek +/- ve çift tıkla başlangıç piksel birebir PASS; eski kamera alanları gizli, ölçüm/journal değişmez. 183.61s gerçek yerel WAV, gerçek geçiş tee-4-7-3-1 27.866385s ile doğru CGI/altyazı/iso sayaç odak; 11/11 sıralı anlatım inceleme, 9/9 eğitim aşaması, 8/8 soru, 27 journal olay, yanlış paragraf engeli, 6W/10dk 1Wh, reload ve güvenli kontrol noktasına dönüş enerji kapalı, hazırlık sıfır, ikinci 0W/10dk 0Wh, toplam 20dk endeks 100.001 kWh, salt okunur inceleme, tamamlanmış replay, 0 HTTP/pageerror. Kanıt Library file_00000000f7ec82109406e48e00b1bab2 SHA256 269dfe69199d94839df48f69303f5c6fef9fbfaf6951098b4be932d7628d7fa2 575948 B 19 giriş, raw byte/CRC PASS. 1 onaylı Actions kullanıldı; yenisi için açık onay şart. İlk üç ALTIN REFERANS ve Bölüm3 aynen, 11/11 ses değişmedi, aktif app değişikliği 0. Fiziksel GPU, doğal insan dinlemesi, kesin hak, nihai Q2, ANA/tam yayın kabulü açık; tüm sesin insan dinleme veya tüm cue otomatik oynatma kabulü değil. Yeni öncelik: merkezi kabuğun yeniden kullanım sözleşmesi ve uygun geçmiş derslerin envanter/uygulama planı; pilot korunarak kayıpsız dönüşüm, R126 kilitli. §0.1/§0.2/§23 docs/VISUAL_STANDARD_V1.0.md Q1–Q4 ve LOCKED.
 # R125 — ALTIN REFERANS V4 doğrudan kamera
 
 

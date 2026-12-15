@@ -1,0 +1,75 @@
+{
+  "status": "V4_DIRECT_CAMERA_AND_NINE_STAGE_TARGETED_WINDOWS_EDGE_ACCEPTED_TEST_ONLY",
+  "candidate": "eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686",
+  "tree": "c6ad5f2ae77bf05bc6d7bc03e490e34929b74bfd",
+  "package": {
+    "library": "file_000000004b0c8210853021791008cbe2",
+    "sha256": "afb9ccda0b1c2c11847293aa3589c6061827ac8b8d81242230cfa5c8510c2a75",
+    "canonicalSha256": "43b33a0947ca48631c9e56836c0a512ca8d59227874c27a2558ca84666d05387",
+    "entries": 297,
+    "independentFileMatch": 297
+  },
+  "native": {
+    "commit": "4274d1205a721a542d37facee6c4aeb3b63aeb94",
+    "run": 49478356494,
+    "job": 152315406482,
+    "artifact": 16849664263,
+    "pass": 33,
+    "total": 33,
+    "stages": 9,
+    "journalEvents": 27,
+    "paragraphs": 11,
+    "questions": 8,
+    "audioDuration": 183.61,
+    "actualAudioTransition": {
+      "id": "tee-4-7-3-1",
+      "focus": "tee-4-7-3-1",
+      "time": 27.866385,
+      "view": "iso",
+      "refView": "iso"
+    },
+    "camera": {
+      "main": "pointer rotation, wheel +/- changes image; double click exact initial image; measurement/journal unchanged",
+      "reference": "pointer rotation, wheel +/- changes image; double click exact initial image",
+      "oldControls": "hidden"
+    },
+    "recovery": {
+      "firstWh": 1,
+      "firstMinutes": 10,
+      "secondWh": 0,
+      "totalMinutes": 20,
+      "endex": 100.001,
+      "energyOffAfterRecovery": true,
+      "preparationChecksCleared": true
+    },
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "http": 0,
+    "pageErrors": 0
+  },
+  "evidence": {
+    "library": "file_00000000f7ec82109406e48e00b1bab2",
+    "sha256": "269dfe69199d94839df48f69303f5c6fef9fbfaf6951098b4be932d7628d7fa2",
+    "bytes": 575948,
+    "entries": 19,
+    "rawReadback": "BYTE_EQUAL_CRC_PASS"
+  },
+  "scope": "Actual Windows Edge file:// offline targeted V4 guided sequence, two cameras and recorded transition. All 11 manually acknowledged matching paragraphs; actual recorded transition observed at third paragraph, not listening to all 183.61s. No physical GPU or human natural listening acceptance.",
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "pastMigration": "NOT_STARTED",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED",
+    "R126": "BLOCKED"
+  },
+  "actions": 1,
+  "actionsRemaining": 0,
+  "actionsPolicy": "new explicit user approval required",
+  "activeAppChanges": 0,
+  "voiceRegeneration": 0,
+  "firstThree": "UNCHANGED",
+  "section3": "FROZEN"
+}
