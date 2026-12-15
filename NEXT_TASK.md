@@ -1,3 +1,7 @@
+# R125 kullanıcı tasarım onayı — referans sabitlendi
+
+Kullanıcı güncel ekranı beğendi ve aynı şekilde devam onayı verdi. Referans c502ba56d440619d9051638ede37cdf1bcb074de. Kozmetik iterasyon yok; yalnız zorunlu kusur/kabul, sonra uygun derslere aynı ortak düzenin uygulanması. Yeni Actions 0; Enpe kullanıcı sonra. Nihai kalite ve yayın/R126 kilidi aynen.
+
 # R125 tek giriş ve merkezi ses yolu düzeltmesi
 
 Eski ana 4.7 adresi erken rich-v1 yönlendirmesi; review doğrudan açıldığında rich zorunlu, başka ölçüm konuları ana uygulamaya döner. 9/9 yönlendirme kaynak fixture; yeni native yok. İnceleme eski sesleri ana audio klasöründen okur, yeni Enpe kullanıcı sonra. Kitap sayfası başlıkta görünür; okunabilir anlatım ve kontrol kontrastı. İlk üç/Bölüm3/özgün kayıtlar/LOCKED korunur. Yeni Actions 0. Nihai kalite kapıları açık.

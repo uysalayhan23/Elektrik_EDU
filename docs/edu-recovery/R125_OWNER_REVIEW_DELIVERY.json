@@ -1,5 +1,5 @@
 {
-  "status": "OWNER_REVIEW_CANONICAL_ENTRY_AND_CENTRAL_AUDIO_PATH_FIXED_FINAL_OPEN",
+  "status": "OWNER_APPROVED_LAYOUT_REFERENCE_FINAL_GATES_OPEN",
   "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
   "priorNative": {
     "run": 49518168778,
@@ -200,5 +200,12 @@
     "visibleBookPage": true,
     "actionsUsed": 0,
     "native": "NOT_RUN"
+  },
+  "ownerApproval": {
+    "date": "2026-12-15",
+    "verbatim": "inceledim, çok güzel. bu şekilde devam edebiliriz.",
+    "referenceCommit": "c502ba56d440619d9051638ede37cdf1bcb074de",
+    "scope": "User-reviewed R125 screen/design direction accepted; preserve visual layout and workflow as reference. Does not certify untested Windows regression, all four quality gates, audio or release.",
+    "noMoreCosmeticIterations": true
   }
 }
