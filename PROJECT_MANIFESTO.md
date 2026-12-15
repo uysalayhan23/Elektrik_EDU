@@ -587,3 +587,7 @@ Bu standart mevcut ve gelecekteki bütün geliştirme turlarında korunacaktır.
 
 ## 0.4. Eksiksiz sohbet devri — 2026-12-15 (LOCKED)
 Her geliştirme turu sonunda güncel yetki, sorumluluk, kazanım, kaynak kimliği, gerçek kabul durumu, açık kapılar ve sonraki görev eksiksiz kalıcı aktarım dosyasında korunur. Özgün NİHAİ LOCKED metni değiştirilmeden bir kez taşınır. Kullanıcıya ayrıca kısa, kopyalanabilir yeni sohbet promptu verilir; mevcutsa doğrulanmış Library dosya ID ve SHA256 ile GitHub aday/teslim commit kimliği içerilir. Eksik teslim açıkça belirtilir; olmayan kimlik veya kabul uydurulmaz. DEVAM ET düğmesi ve kullanıcıdan beklenen işlem açıkça belirtilir. Bu ek diğer kabul ve yayın kilitlerini gevşetmez.
+
+
+## 0.5. Ses üretimi ve değiştirme kazanımlarının korunması — LOCKED
+Enpe AI ses üretimi, Ses Üretim Atölyesi, mevcut öğretmen ses profilleri, ses seçimi/değiştirme, ses ayarları, ZIP kayıt yükleme, merkezi kayıt ve tarayıcı kayıt yönetimi korunur. Merkezi ekran ve anlatım geliştirmesi bu işlevleri kaldırmaz. Yeni ses ve metin sürümü ayrı kimlikle doğrulanır; eski ses zamanlaması yeni kayda uygulanmaz. Kanıtlı cümle aralığı yoksa paragraf düzeyi ve açık durum kullanılır. Özgün 11 kayıt değişmez; kabul/yayın kapıları aynen sürer.

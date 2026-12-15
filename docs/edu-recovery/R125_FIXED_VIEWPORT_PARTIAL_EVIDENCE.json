@@ -1,0 +1,16 @@
+{
+  "status": "TEST_ONLY",
+  "baseline": "eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686",
+  "package_entries": 301,
+  "unchanged": 294,
+  "changed": 3,
+  "added_sources": 3,
+  "source_checks": "22/22",
+  "native": "BLOCKED_BY_ADMINISTRATOR",
+  "sentence_timing": "not supplied",
+  "library_delta": "file_000000005df881f484153c29c712573f",
+  "delta_sha256": "9b9bc0fa3aac787a237af659fc7237cec68945f1d8162cfd3d1a754759f5c59c",
+  "package_sha256": "c21b628047d800bc20e3eaa645b27e9a3dc65977afbfd6361e1ee508ba762c2c",
+  "full_library": "quota blocked",
+  "actions": 0
+}
