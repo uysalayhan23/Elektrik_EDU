@@ -1,3 +1,7 @@
+# ULTRA HIZ — 307 dosyalı birleşik ürün teslimi
+
+Aday 33450dd3189d5b83a454ffd24c5c01814398181a; gerçek yerel ZIP 8.176.357 bayt SHA256 20f03d72629aa2751381ef060f047288b2b7a83efb17ad88c45cb3af69b7d60e; canonical 46ba3dffe4699c9000283fd847936199e2ee20029305124e37be27f2b2cb20e3. 13/13 exact Git blob, 294 değişmez, 6 yeni/7 değişen, ZIP CRC ve tüm byte PASS. Önceki Windows koşusu 49516692563 yalnız yanlış 306/293 delta sayacında durdu; düzeltilmiş 307/294 paket yerelde üretildi. 1/1 Actions tüketildi; native NOT_RUN, yeni onay gerekli. Yeni koşu yalnız hazır kesin paketi ve bütünleşik kabulü sınar; önceki kaynak kontrollerini tekrarlama. Hata durumunda artifact path başlangıçta tanımlanmalı. Gerçek Enpe/hak/doğal dinleme/GPU/Q1–Q4/ANA açık. İlk üç ders, Bölüm3, 11 kayıt, §0.1–0.7 ve özgün konuşma LOCKED, R126/yayın kilitli.
+
 # ULTRA HIZ — birleşik kabul paket sayacı düzeltildi
 
 Run 49516692563 job 152445088369: 301/301 canonical taban ve 13 kaynak hash kontrolleri delta kapısına ulaştı. 6 yeni + 7 değişen dosya = 307, 294 değişmeden. Eski 306/293 hesabı hatalıydı; assembler artık kesin eklenen/değişen path kümelerini doğrular. 1/1 Actions tüketildi; native NOT_RUN, artifact yok. Yeni koşu ancak ayrı onay. §0.1–0.7, özgün konuşma, tüm LOCKED ve dört kalite standardı korunur. Yeni Enpe sentezi/hak/doğal dinleme/GPU/ANA açık; aktif yayın/R126 kilitli. Yeni özellik yok.

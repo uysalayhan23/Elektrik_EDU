@@ -2,7 +2,7 @@
   "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
   "parent": "7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5",
   "tree": "ff754c6ff2f19dd50380ba80fb81f6bb33a8b019",
-  "status": "INTEGRATED_TEST_ONLY",
+  "status": "TEST_ONLY_ASSEMBLED_NATIVE_PENDING",
   "sources": {
     "app/guided-engine/r125-pilot.js": "dc8ff83c5c81122a0995a56f9ce4cc03040de181",
     "app/guided-engine/fixed-panel.js": "ab7f233a62e55f174a66eec549ec1d3d4318ff90",
@@ -124,9 +124,16 @@
     "changedPaths": 7,
     "sourceClosure": "13/13 exact candidate/main carrier blob matches from complete recursive trees; package not assembled or accepted in this turn",
     "runner": "docs/edu-recovery/tests/R125_COMMON_ASSEMBLE.py",
-    "runnerStatus": "CORRECTED_AFTER_FAILED_ASSEMBLY_NOT_RUN",
+    "runnerStatus": "LOCAL_EXACT_PACKAGE_ASSEMBLED",
     "baseLocalCanonicalVerified": true,
-    "unchangedPaths": 294
+    "unchangedPaths": 294,
+    "targetCanonicalSha256": "46ba3dffe4699c9000283fd847936199e2ee20029305124e37be27f2b2cb20e3",
+    "zipSha256": "20f03d72629aa2751381ef060f047288b2b7a83efb17ad88c45cb3af69b7d60e",
+    "zipBytes": 8176357,
+    "sourceReadback": "13/13 exact Git blob identities locally verified; 294/301 base files unchanged; 6 added, 7 modified; full ZIP CRC and per-file byte equality PASS",
+    "originalAudioPreserved": true,
+    "artifactFilename": "Elektrik_EDU_R125_COMMON_TEST_ONLY.zip",
+    "native": "NOT_RUN"
   },
   "nativeAttempt": {
     "run": 49516692563,

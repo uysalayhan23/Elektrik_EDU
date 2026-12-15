@@ -27,6 +27,7 @@ def build(base,rows,read):
     require(len(added)==6 and len(modified)==7,'Overlay classification')
     require(set(out)-set(base)==added and {k for k in base if out[k]!=base[k]}==modified and len(out)==307,'Unexpected exact path delta')
     require(all(out[k]==v for k,v in base.items() if k.startswith('audio/')),'Original audio changed')
+    require(canonical(out)=='46ba3dffe4699c9000283fd847936199e2ee20029305124e37be27f2b2cb20e3','Target canonical mismatch')
     return out
 def main():
     require(len(sys.argv)==3,'Usage: R125_COMMON_ASSEMBLE.py <V2 ZIP or extracted folder> <new output ZIP>')
