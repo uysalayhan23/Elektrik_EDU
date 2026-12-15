@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "referenceCommit": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "sourceCommit": "0ebfd9e7c55e162c6dfefba6ba1f9eaa15c5ebf5",
-  "sourceTree": "9dd65b6fed9d050b63e4e93953db1c9f123ccec3",
+  "sourceCommit": "cefaab86bc7b1c077040f545307dd3fbacb549b7",
+  "sourceTree": "ff706ee3f5aa04381cc4de082be64b68674a7479",
   "files": [
     {
       "path": "BASLAT.bat",
@@ -102,7 +102,7 @@
     },
     {
       "path": "app/dashboard.js",
-      "sha": "5c8dd030dedcb2f0335c8c05e78f868c05814d95"
+      "sha": "7186ad476bfbd5363a5dfe24c2c89ba78caeb12c"
     },
     {
       "path": "app/draw9/content.js",
@@ -2205,16 +2205,20 @@
       "sha": "b7072f8640031cec8a3f9059df574c843b4ea78e"
     },
     {
+      "path": "review/r125/app/simple/energy-quiz.js",
+      "sha": "a7e4fd65fb355308da067c9c85d1b46d8c891018"
+    },
+    {
       "path": "review/r125/app/simple/index.html",
-      "sha": "b63944cc3a7e4f3a0b860fb8b32e7117fcca756b"
+      "sha": "c5a6bab454d1ebff7309bbc67660da485f15fe43"
     },
     {
       "path": "review/r125/app/simple/simple.css",
-      "sha": "3d33fd1c42a2f9070937cc20fceefc656ad282d4"
+      "sha": "c718ac6b00fc1eaab5d71bf0efc78392e0c960d4"
     },
     {
       "path": "review/r125/app/simple/simple.js",
-      "sha": "d76bdeb95621ec7024227fdc73835b512254397a"
+      "sha": "3408e4bd49d7f3a906673f6effb2d2af49b38f32"
     },
     {
       "path": "review/r125/app/tools9/content.js",
@@ -2313,5 +2317,5 @@
     "source": "Existing private test-only accepted 307-file package; copy to disposable runner, never public repo. No new speech synthesis."
   },
   "ownerApprovedLayoutReference": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "authorizedDelta": "Optional simple lecture pilot; normal R125 and all prior sources retained"
+  "authorizedDelta": "User-approved simple teaching pilot quiz and continuation navigation only; detailed laboratory unchanged"
 }

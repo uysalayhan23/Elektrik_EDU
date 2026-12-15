@@ -811,3 +811,11 @@ Aday e7ae9afcae429194bd405a93a2d36e0a929fa539, tree 58a25a1e6e6766d2fe2868e2a301
 
 ## R125 sade anlatım pilotu
 Aday 0ebfd9e7c55e162c6dfefba6ba1f9eaa15c5ebf5, tree 9dd65b6fed9d050b63e4e93953db1c9f123ccec3, parent 6fc2009539d9f6ee26475b88db90edba974b1f3e. Kullanıcı video referansıyla isteğe bağlı sade anlatım. 59/59 kaynak DOM/speech fixture; native NOT_RUN. Özgün laboratuvar ve Enpe korunur, ANA alımı doğrulanmadı, DTS ayrı repo LOCKED. Nihai yayın ve R126 açık.
+
+
+## Sade ders alıştırma ve devam
+# R125 sade ders — kitap alıştırmaları ve sonraki adım
+
+Kullanıcının beğendiği sade görünüm korunur. Kitap s.109–112: 13 soru (4 dönüşüm, 1 örnek, 4 Sıra Sizde, 2 Tablo 4.11 uyarlaması, 1 yorum, 1 özgün pekiştirme). Sayısal cevap/virgül, açıklama, ilk deneme sonucu, yanlışları tekrar çözme, özet, sıradaki uygulama s.111–112, mevcut ünite değerlendirmesi s.113 ve tam kitap indeksi. 40/40 hedefli DOM fixture PASS; gerçek Windows NOT_RUN. Enpe kullanıcı sonra; sade pilotun Enpe aktarımı henüz açık. Ayrıntılı laboratuvar, LOCKED, ANA, Q1–Q4, R126/yayın koşulları aynen. Yeni Actions 0.
+
+Aday cefaab86bc7b1c077040f545307dd3fbacb549b7, tree ff706ee3f5aa04381cc4de082be64b68674a7479, parent 5a335904c9496b7e6abcd1ef721832dcf30fe656. ANA alımı doğrulanmadı; DTS salt okunur.

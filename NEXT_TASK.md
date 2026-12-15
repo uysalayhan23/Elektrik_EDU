@@ -1,3 +1,7 @@
+# R125 sade ders — kitap alıştırmaları ve sonraki adım
+
+Kullanıcının beğendiği sade görünüm korunur. Kitap s.109–112: 13 soru (4 dönüşüm, 1 örnek, 4 Sıra Sizde, 2 Tablo 4.11 uyarlaması, 1 yorum, 1 özgün pekiştirme). Sayısal cevap/virgül, açıklama, ilk deneme sonucu, yanlışları tekrar çözme, özet, sıradaki uygulama s.111–112, mevcut ünite değerlendirmesi s.113 ve tam kitap indeksi. 40/40 hedefli DOM fixture PASS; gerçek Windows NOT_RUN. Enpe kullanıcı sonra; sade pilotun Enpe aktarımı henüz açık. Ayrıntılı laboratuvar, LOCKED, ANA, Q1–Q4, R126/yayın koşulları aynen. Yeni Actions 0.
+
 # R125 sade anlatım pilotu
 
 Kullanıcı Derslig videosundaki gibi daha basit anlatım ve çalışma paneli istedi. Mevcut onaylı laboratuvar değişmez. Kitaplık 4.7 satırında Sade anlatım · Dene bağlantısı; 11 bölüm, 47 özgün cümle, görsel şema/formüller, önceki/sonraki, Tolga varsa cihaz sesi, isteğe bağlı tek soru. Enpe atölyesi ve eski kayıtlar korunur; yeni pilot Enpe kayıt aktarımı henüz yok. Kullanıcı/güncel native kabul açık. LOCKED ve R126/yayın kilidi aynen. Yeni Actions 0.

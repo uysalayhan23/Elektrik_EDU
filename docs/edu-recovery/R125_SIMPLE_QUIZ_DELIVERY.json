@@ -1,0 +1,87 @@
+{
+  "status": "SIMPLE_PILOT_QUIZ_CONTINUATION_SOURCE_PASS_NATIVE_OPEN",
+  "candidate": "cefaab86bc7b1c077040f545307dd3fbacb549b7",
+  "tree": "ff706ee3f5aa04381cc4de082be64b68674a7479",
+  "parent": "5a335904c9496b7e6abcd1ef721832dcf30fe656",
+  "questions": 13,
+  "bookSource": {
+    "fileId": "file_00000000742c8210a55159b8fd1008b2",
+    "title": "Temel Elektrik-Elektronik 9",
+    "printedPages": [
+      109,
+      110,
+      111,
+      112
+    ],
+    "scope": "Four conversions, worked calculation, all four Sıra Sizde problems, two adapted Tablo 4.11 numerical exercises, adapted power-consumption interpretation, one original reinforcement. Source values preserved; wording paraphrased; illustrative table index values; no PDF/images republished."
+  },
+  "checks": [
+    "13 source-based questions",
+    "lecture remains first screen",
+    "lecture completion enters quiz",
+    "invalid input remains unanswered",
+    "question and source units-1",
+    "feedback units-1",
+    "question and source units-2",
+    "feedback units-2",
+    "question and source units-3",
+    "feedback units-3",
+    "question and source units-4",
+    "feedback units-4",
+    "question and source example",
+    "feedback example",
+    "question and source practice-1",
+    "feedback practice-1",
+    "question and source practice-2",
+    "feedback practice-2",
+    "question and source practice-3",
+    "feedback practice-3",
+    "question and source practice-4",
+    "feedback practice-4",
+    "question and source table-1",
+    "feedback table-1",
+    "question and source table-2",
+    "feedback table-2",
+    "question and source interpret",
+    "feedback interpret",
+    "question and source extra",
+    "feedback extra",
+    "summary no dead end",
+    "retry only wrong",
+    "retry mastery preserves original score",
+    "review starts first sentence",
+    "completed result preserved",
+    "restart clears previous score",
+    "return keeps lecture",
+    "next exact catalog application",
+    "unit assessment route",
+    "index deep link"
+  ],
+  "passed": 40,
+  "fixture": "Exact candidate JS controlled DOM; real browser/Windows not run",
+  "delta": [
+    {
+      "path": "app/dashboard.js",
+      "sha": "7186ad476bfbd5363a5dfe24c2c89ba78caeb12c"
+    },
+    {
+      "path": "review/r125/app/simple/energy-quiz.js",
+      "sha": "a7e4fd65fb355308da067c9c85d1b46d8c891018"
+    },
+    {
+      "path": "review/r125/app/simple/index.html",
+      "sha": "c5a6bab454d1ebff7309bbc67660da485f15fe43"
+    },
+    {
+      "path": "review/r125/app/simple/simple.css",
+      "sha": "c718ac6b00fc1eaab5d71bf0efc78392e0c960d4"
+    },
+    {
+      "path": "review/r125/app/simple/simple.js",
+      "sha": "3408e4bd49d7f3a906673f6effb2d2af49b38f32"
+    }
+  ],
+  "protected": "47 original narration sentences and diagrams unchanged; detailed lab, first three, frozen chapter, Enpe, history, LOCKED preserved; R126 unchanged existing route only",
+  "actions": 0,
+  "native": "NOT_RUN"
+}
