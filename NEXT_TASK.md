@@ -1,3 +1,8 @@
+# R125 — ses atıf bildirimi hazır; nihai kabul açık
+
+
+R125 — yeni atıf/yayın bildirimi hazır, 20/20 yeni kaynak-bildirim ve paket lisansı bağlama kontrolü PASS. Paket LICENSE özgün tarihsel upstream LICENSE ile bayt eşit. Öğrenciye sentetik ses açıklaması, Enpe/Antalia/Alania/Vocos/normalizer-tr atıfları ve üreticiye 3 izin sorusu hazırlanmış; gönderilmedi, kesin çıktı hakkı OPEN. Bildirim Library file_000000007eec81f4897592d24f84d5e0 SHA256 0608cdb553034f878a41fa854d952805d4e58ff0dc0d172eed21ceca07890a08; doğrulama JSON Library file_0000000062048243805a3c3c993d45fb SHA256 6ec10bd8cf67b839bc9b0d8b08123a6de094c12cbc5280e671b2e19ba46d3c7c. Raw readback byte eşit. 288 dosyalı paket ve 11/11 ses değişmedi; 327/327 audit, 7/7 native ve 11/11 tarihsel belge korunur. 0 Actions, 0 app değişikliği, 0 ses üretimi. ANA HEAD 127fadba01c73fe848c9edd3686b9afa649d42cf SEN teslimi, EDU kabulü doğrulanmadı. Fiziksel GPU/nihai Q2, doğal dinleme, kesin hak, tam kabul ve ANA OPEN; aktif yayın BLOCKED; Bölüm 3 FROZEN. Yalnız yeni gerçek kabul kanıtı ile devam; mükerrer belge veya test üretme. Onaylı sıra ve LOCKED korunur.
+
 # R125 tarihsel lisans kaynakları doğrulandı; kesin çıktı kabulü açık
 
 
