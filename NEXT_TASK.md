@@ -1,3 +1,8 @@
+# R125 tarihsel lisans kaynakları doğrulandı; kesin çıktı kabulü açık
+
+
+R125 15.12.2026 — Yeni yetkili public kaynak retrieval: 11/11 özgün belge HTTP 200 + SHA256 doğrulandı; model Apache-2.0 LICENSE doğrudan alındı, SHA256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30. HF revision 45d601afa3b88f06445a4f0d43e14d9b0d096eae 13.12.2026; lisans ekleme 29.11.2026; tarihsel görünür son revision üretimden önce. Üretim mutable resolve/main ile yapıldığı için exact runtime model hash ve speaker435 eğitim kaynağı eşlemesi doğrulanmadı. Antalia veri sahibi dağıtım rızası/ticari kullanım beyan ediyor; Alania tasarlanmış sentetik sesler ve CC BY altküme atıf şartları belgeli. Sözleşmeler/çıktı hakkı kesinliği iddia edilmez. Kaynak lisansı belge kontrolü PASS, kesin çıktı hakkı OPEN. Run 49462441389 job 152262576043 artifact 16842592305; Library file_000000000a1c821081a58b8a68357a19 SHA256 b81601436678257cd78537562c190bce6296842f600a76de6ca611e0a0f467d4 46090 B, byte eşit CRC PASS. 11/11 ses ve 288 paket aynen, önceki 327/327 + 7/7 kabul korunur. 1 yeni Actions yalnız belge; ses verisi gönderilmedi, model ağırlığı indirilmedi. ANA HEAD a52b14e92e124fe5b2a5bac8bdb1e4fe00241b57 LAB teslim, EDU kabulü doğrulanmadı. Doğal dinleme, fiziksel GPU/Q2, tam kabul ve ANA açık; yayın BLOCKED; Bölüm 3 dondurulmuş. Kanıt docs/edu-recovery/R125_HISTORICAL_RIGHTS_DELIVERY_EVIDENCE.json. Başarılı retrieval ve önceki testleri tekrar etme; yalnız yeni kesin çıktı/insan dinleme/fiziksel GPU/ANA kanıtıyla ilerle.
+
 # R125 son paket hedefli bütünleşik kabul PASS; nihai kabul açık
 
 

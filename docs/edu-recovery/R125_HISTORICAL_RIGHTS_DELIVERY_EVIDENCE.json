@@ -1,0 +1,70 @@
+{
+  "status": "DIRECT_HISTORICAL_LICENSE_SOURCES_VERIFIED_OUTPUT_CLEARANCE_OPEN",
+  "run": 49462441389,
+  "job": 152262576043,
+  "artifact": 16842592305,
+  "retrievalScript": "afdd16dbb19158988c0ce47459245da8fca0641d",
+  "verifiedPublicSourceFiles": 11,
+  "httpErrors": 0,
+  "archive": {
+    "library": "file_000000000a1c821081a58b8a68357a19",
+    "sha256": "b81601436678257cd78537562c190bce6296842f600a76de6ca611e0a0f467d4",
+    "bytes": 46090,
+    "crc": "PASS",
+    "rawReadback": "BYTE_EQUAL",
+    "sourceHashes": "11/11 PASS"
+  },
+  "model": {
+    "repo": "https://huggingface.co/Enpeai/enpe-ai-tts",
+    "revision": "45d601afa3b88f06445a4f0d43e14d9b0d096eae",
+    "revisionDate": "2026-12-13T10:45:12Z",
+    "licenseAddedCommit": "00f4a4e40087ccd6c4b19c2f53a8cb3d2a4b0738",
+    "licenseAddedDate": "2026-11-29T10:43:32Z",
+    "license": "Apache-2.0",
+    "licenseSHA256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "readmeSHA256": "67bac53673c1b10337352b832891ea23e2833c0023c602df025de0ccf81edb0a",
+    "historySHA256": "b17d3c360bbcbc4d43a5fa598ac33f2684c78935f9896c3c38150a95bfe50b35",
+    "publisherClaims": "Model weights/inference code Apache-2.0; commercial usability; synthetic disclosure and prohibition of misuse.",
+    "historicalInference": "Same revision shown by public history before both specified cutoffs. Production used resolve/main; exact response commit, model bytes and speaker 435 training-source mapping not recorded. Historical inference is not exact runtime attestation."
+  },
+  "datasets": [
+    {
+      "repo": "cloud0day3/antalia-voice-corpus",
+      "revision": "63d6cd3081b3298d6ba719a3256f604f0131046c",
+      "declaredLicense": "CC BY 4.0",
+      "readmeSHA256": "9526ee0d52ae51334df39192f9f94d700790a3fb22111f637f80034607bb3222",
+      "publisherClaim": "Professional speaker signed public redistribution addendum; commercial use allowed, no impersonation or presentation as human recording; agreement itself not inspected."
+    },
+    {
+      "repo": "alperiox/alania-tr-250h-24k",
+      "revision": "6ef7f6377da97afb94fc84d5f6815b1f21a5ce97",
+      "declaredLicense": "CC BY 4.0",
+      "readmeSHA256": "923e278c9628d8b55278895b7016c71a77faac67e5458388a7538d40e2f2dd71",
+      "publisherClaim": "Derived CC BY subset; upstream attribution PatientDesk AI."
+    },
+    {
+      "repo": "cloud0day3/alania-synthetic-speech-tr",
+      "revision": "4a29ebb01dbd988b4c7e38d255c8b8afd28d0287",
+      "declaredLicense": "CC BY 4.0 and CC BY-SA 4.0 separate subsets",
+      "readmeSHA256": "4eef4d223db8d6d4dc9f4ea0408a3fe32b7a918de4028919f45912e3a19ab920",
+      "publisherClaim": "Designed synthetic voices; CC BY subset and voices allow commercial use with attribution. No real-person voices per dataset owner."
+    }
+  ],
+  "remaining": "Source-license documentary check PASS; exact generated-output rights and speaker 435 provenance not independently established. No legal guarantee, publication not approved.",
+  "package": "a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913",
+  "priorIntegration": "7/7 PASS preserved",
+  "voiceRegeneration": 0,
+  "appChanges": 0,
+  "actions": 1,
+  "ana": {
+    "head": "a52b14e92e124fe5b2a5bac8bdb1e4fe00241b57",
+    "message": "ANA 714 LAB verified candidate carriers and integration records [skip ci]",
+    "status": "NO_NEW_EDU_ACCEPTANCE_ESTABLISHED"
+  },
+  "naturalListening": "NOT_RUN",
+  "physicalGpu": "NOT_RUN",
+  "Q2": "OPEN",
+  "fullAcceptance": "OPEN",
+  "publication": "BLOCKED",
+  "section3": "FROZEN"
+}
