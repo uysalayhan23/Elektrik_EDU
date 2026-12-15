@@ -1,0 +1,39 @@
+{
+  "status": "GOLDEN_REFERENCE_SHARED_SHELL_SOURCE_CANDIDATE_NOT_RELEASED",
+  "candidate": "3d4e18330ba675d998765d0520c93e3845ae9a44",
+  "tree": "eac4fd8566b43e8e231ef5fe0167581a096ed405",
+  "parent": "34cb1e96809659daecd1e83ca94219b386c5ea27",
+  "goldenRef": "f5130eddfc71e2c5423fee046da385a7c94431be",
+  "blobs": {
+    "golden-shell.js": "decbf5663fd086be5e9d031ac2354067bb5641a6",
+    "golden-shell.css": "1bca8fcefb67b886deebf2cb2c8464725c2fccb8",
+    "r125-pilot.js": "0c80be6b513499d1f30425c2dd8b5bb8ac249860",
+    "measurement-runtime.js": "03e5a7449299685b0d08a79414ec491cd7a4e4df",
+    "measurement-lesson.html": "18c5d832a4fb2e789618965b87b9f90e301f7afc",
+    "guided-audio-adapter.js": "86f4cd0617e7f8855e653d321a6bd36051505def"
+  },
+  "regression": "423180ecb18f5896dff1c47beb8a40066bbda15a",
+  "result": {
+    "checks": 25,
+    "scope": "mock DOM shared shell; syntax checked on pilot/adapter/runtime; no actual native integration claimed"
+  },
+  "scope": "exact existing R4 CSS, existing controls relocated not cloned, nine-stage engine retained, audio paragraph notifications mapped to scene view; actual browser acceptance not run",
+  "baseline": "772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472",
+  "audio": "11/11 retained in immutable baseline",
+  "remaining": {
+    "native": "NOT_RUN",
+    "fullAudioCGISync": "NOT_RUN",
+    "pilot": "OPEN",
+    "pastMigration": "NOT_STARTED",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "ANA": "OPEN",
+    "publication": "BLOCKED",
+    "R126": "BLOCKED"
+  },
+  "actions": 0,
+  "actionsPolicy": "explicit user approval required for future Actions",
+  "section3": "FROZEN"
+}

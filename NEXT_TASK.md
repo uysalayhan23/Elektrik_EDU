@@ -1,3 +1,7 @@
+# R125 — ALTIN REFERANS merkezi kabuk V2
+
+
+R125 GOLDEN V2 — kullanıcı 15.12.2026 ALTIN REFERANS yaklaşımını LOCKED onayladı; PROJECT_MANIFESTO §0.2 ve AGENTS. İlk üç R4 arayüzü/öğretim korunur, ortak dokuz aşamalı çekirdek altyapı. Yeni merkezi kabuk R4 exact CSS + öğrenme yolu, Keşfet/Uygula/Pekiştir, yan yana canlı 3D/öğretmen, alt ilerleme, geçmiş adım salt okunur inceleme; mevcut tezgâh/ses/quiz DOM düğümleri kopyalanmadan taşınır. Paragraf kimliği üzerinden kamera odağı bildirimi; mevcut ses dosyaları ve kayıtlar değişmez. 25/25 mock DOM izolasyon/işlev testi PASS; gerçek native ve ses-CGI senkron kabul NOT_RUN. Aday 3d4e18330ba675d998765d0520c93e3845ae9a44 tree eac4fd8566b43e8e231ef5fe0167581a096ed405; 289 girişli önceki test paketi değişmedi. 0 Actions, kök app değişikliği 0, Bölüm3 FROZEN. Kullanıcı tam geliştirme yetkisi verdi; yeni Actions için ayrıca açık onay şart. Pilot kabul, geçmiş uygun derslerin dönüşümü, tüm açık Q1–Q4/insan dinleme/hak/fiziksel GPU/ANA kabulü; R126 kilitli. §23 docs/VISUAL_STANDARD_V1.0.md ve LOCKED. Kanıt docs/edu-recovery/R125_GOLDEN_V2_EVIDENCE.json.
 # R125 — merkezi rehberli eğitim V1 gerçek aday
 
 
