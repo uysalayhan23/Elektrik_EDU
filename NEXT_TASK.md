@@ -1,3 +1,8 @@
+# R125 — 289 dosyalı arka ışık native delta PASS
+
+
+R125 — yeni 289 girişli arka ışıklı adayın gerçek Windows Edge hedefli kabulü 10/10 PASS. Run 49471453610 job 152292607475 artifact 16847760909; 289/289 bağımsız tekil SHA256 eşit. Makro 24255 değişen piksel ortalama 175.8→204.1; izometrik 6108 piksel 169.5→198.7. Ana deney ve üç R28 sahnesi 0 değişen piksel, 47814 vertex aynen, 324 LCD tag, 0 HTTP/JS/GL hata. Microsoft Basic Render Driver, fiziksel GPU NOT_RUN. Kanıt Library file_0000000099a081f4a68bfec087e98541 SHA256 3ae992343ea75cecc07d3c57e328dbbced60a6ae496441d9254698a8ad0db6d9 1011748 B, CRC/byte readback PASS. 1 Actions yalnız yeni delta; 11/11 ses ve 289 paket aynen, aktif app değişikliği 0. Önceki 7/7 bütünleşik kabul baseline için geçerli, tekrar edilmedi. İnsan dinleme, kesin çıktı hakkı, fiziksel GPU/Q2, ANA ve tam kabul açık; aktif yayın BLOCKED, Bölüm3 FROZEN. LOCKED, onaylı sıra korunur. Yalnız yeni gerçek kabul kanıtıyla devam.
+
 # R125 — yeni arka ışıklı sesli test adayı ve ortak PBR izolasyonu
 
 

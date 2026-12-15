@@ -1,0 +1,72 @@
+{
+  "status": "BACKLIGHT_TARGETED_NATIVE_ACCEPTED_TEST_ONLY",
+  "candidate": "0ced4e2a6475173c6f7af09578187d9ffc01b7c3",
+  "package": {
+    "library": "file_00000000388c82109c2e85f08ff610d7",
+    "sha256": "772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472",
+    "canonicalSha256": "e33033cbcd0fa0af6db563ec41b8d6c2fe9d6363ee64ec95443a946addc713de",
+    "entries": 289,
+    "independentFileMatch": 289
+  },
+  "native": {
+    "commit": "5855aa4aebdd62efb756f7664d607ea1a1e85d81",
+    "run": 49471453610,
+    "job": 152292607475,
+    "artifact": 16847760909,
+    "pass": 10,
+    "total": 10,
+    "macro": {
+      "changed": 24255,
+      "beforeMean": 175.80435649006978,
+      "afterMean": 204.1088160516767
+    },
+    "iso": {
+      "changed": 6108,
+      "beforeMean": 169.47680637415132,
+      "afterMean": 198.66306483300997
+    },
+    "mainChanged": 0,
+    "r28Changed": [
+      0,
+      0,
+      0
+    ],
+    "vertices": 47814,
+    "lcdTagged": 324,
+    "renderer": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "http": 0,
+    "pageErrors": 0,
+    "scripts": [
+      {
+        "path": "docs/edu-recovery/tests/R125_BACKLIGHT_NATIVE.cjs",
+        "blob": "8f95c5a349485749efb6b65d6f23d6aed653954c"
+      },
+      {
+        "path": "docs/edu-recovery/tests/R125_BACKLIGHT_PACKAGE_IDENTITY.py",
+        "blob": "b43e019e0e25bd78654535300e91829036e49bfb"
+      }
+    ]
+  },
+  "evidence": {
+    "library": "file_0000000099a081f4a68bfec087e98541",
+    "sha256": "3ae992343ea75cecc07d3c57e328dbbced60a6ae496441d9254698a8ad0db6d9",
+    "bytes": 1011748,
+    "entries": 15,
+    "crc": "PASS",
+    "rawReadback": "BYTE_EQUAL"
+  },
+  "scope": "Targeted new backlight and shared renderer native delta on exact 289 file contents. Previous cross-module 7/7 applies to baseline; not rerun. Not full final acceptance or hardware GPU.",
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED"
+  },
+  "actions": 1,
+  "activeAppChanges": 0,
+  "voiceRegeneration": 0,
+  "section3": "FROZEN"
+}
