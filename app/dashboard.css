@@ -8,3 +8,5 @@
 
 /* Recent study links use the same book numbering and action style as the catalogue. */
 .edu-recent-lessons .heading{margin-bottom:12px}.edu-recent-lessons .row{padding:11px 14px}.edu-recent-lessons .edu-recent-note{color:var(--muted);font-size:13px;margin-top:12px}.edu-recent-lessons .empty{margin:0}.edu-recent-lessons .action{font-size:14px}
+
+.edu-simple-pilot{border-color:#78aaa1;background:#e5f5ef;color:#155b52;white-space:normal;text-align:center;font-size:14px!important}

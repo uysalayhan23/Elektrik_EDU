@@ -807,3 +807,7 @@ Kullanıcı tüm sayfa listelerinde aynı kitap numarası ve indeks sırası ist
 
 ## Dashboard son 10 içerik
 Aday e7ae9afcae429194bd405a93a2d36e0a929fa539, tree 58a25a1e6e6766d2fe2868e2a301dceb67c72bdd, parent 33ab74d9d198859fbd6f1d82ce8ab2765ff9b098. Yalnız app/dashboard.js ve app/dashboard.css ürün deltası. Mevcut storage v1 alanı korunarak recent (en çok 10) eklenir; yalnız dashboard açılışları, eski last geçişi, tahmini geçmiş yok. 10/10 kaynak fixture; native NOT_RUN. docs/edu-recovery/RECENT_10_DASHBOARD_DELIVERY.json. ANA alımı doğrulanmadı; DTS ayrı repo salt okunur PROTOCOL.md LOCKED.
+
+
+## R125 sade anlatım pilotu
+Aday 0ebfd9e7c55e162c6dfefba6ba1f9eaa15c5ebf5, tree 9dd65b6fed9d050b63e4e93953db1c9f123ccec3, parent 6fc2009539d9f6ee26475b88db90edba974b1f3e. Kullanıcı video referansıyla isteğe bağlı sade anlatım. 59/59 kaynak DOM/speech fixture; native NOT_RUN. Özgün laboratuvar ve Enpe korunur, ANA alımı doğrulanmadı, DTS ayrı repo LOCKED. Nihai yayın ve R126 açık.

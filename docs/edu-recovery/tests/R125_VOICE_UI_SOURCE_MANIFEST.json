@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "referenceCommit": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "sourceCommit": "e7ae9afcae429194bd405a93a2d36e0a929fa539",
-  "sourceTree": "58a25a1e6e6766d2fe2868e2a301dceb67c72bdd",
+  "sourceCommit": "0ebfd9e7c55e162c6dfefba6ba1f9eaa15c5ebf5",
+  "sourceTree": "9dd65b6fed9d050b63e4e93953db1c9f123ccec3",
   "files": [
     {
       "path": "BASLAT.bat",
@@ -98,11 +98,11 @@
     },
     {
       "path": "app/dashboard.css",
-      "sha": "8174d3f5f9a24127f3293278b5930f47febb9a6c"
+      "sha": "5db330c6ff92ccf4ed24cadaadaf4605fb860823"
     },
     {
       "path": "app/dashboard.js",
-      "sha": "0e18b1b996be2391440f796db437c2774b9daace"
+      "sha": "5c8dd030dedcb2f0335c8c05e78f868c05814d95"
     },
     {
       "path": "app/draw9/content.js",
@@ -2205,6 +2205,18 @@
       "sha": "b7072f8640031cec8a3f9059df574c843b4ea78e"
     },
     {
+      "path": "review/r125/app/simple/index.html",
+      "sha": "b63944cc3a7e4f3a0b860fb8b32e7117fcca756b"
+    },
+    {
+      "path": "review/r125/app/simple/simple.css",
+      "sha": "3d33fd1c42a2f9070937cc20fceefc656ad282d4"
+    },
+    {
+      "path": "review/r125/app/simple/simple.js",
+      "sha": "d76bdeb95621ec7024227fdc73835b512254397a"
+    },
+    {
       "path": "review/r125/app/tools9/content.js",
       "sha": "bda24dc3ab85bdafad88c3bec86eba54405c18b0"
     },
@@ -2301,5 +2313,5 @@
     "source": "Existing private test-only accepted 307-file package; copy to disposable runner, never public repo. No new speech synthesis."
   },
   "ownerApprovedLayoutReference": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "authorizedDelta": "Recent ten catalog entries added to dashboard only; approved lesson and voice controls unchanged"
+  "authorizedDelta": "Optional simple lecture pilot; normal R125 and all prior sources retained"
 }

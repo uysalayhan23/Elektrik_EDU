@@ -1,3 +1,7 @@
+# R125 sade anlatım pilotu
+
+Kullanıcı Derslig videosundaki gibi daha basit anlatım ve çalışma paneli istedi. Mevcut onaylı laboratuvar değişmez. Kitaplık 4.7 satırında Sade anlatım · Dene bağlantısı; 11 bölüm, 47 özgün cümle, görsel şema/formüller, önceki/sonraki, Tolga varsa cihaz sesi, isteğe bağlı tek soru. Enpe atölyesi ve eski kayıtlar korunur; yeni pilot Enpe kayıt aktarımı henüz yok. Kullanıcı/güncel native kabul açık. LOCKED ve R126/yayın kilidi aynen. Yeni Actions 0.
+
 # Dashboard — son çalıştığım 10 ders
 
 Ana sayfada son açılan 10 farklı katalog içeriği; kitap adı, konu numarası, sayfa ve güncel ders bağlantısı. Yeniden açılan içerik başa gelir. Eski son içerik kaydı kayıpsız aktarılır; olmayan geçmiş uydurulmaz. 10/10 kaynak davranış kontrolü, native NOT_RUN. Yalnız dashboard üzerinden açılanlar izlenir. Onaylı ekran, Enpe, indeks, ilk üç ve Bölüm3 korunur. LOCKED, §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0, DTS ANA salt okunur PROTOCOL.md ve açık kalite kapıları aynen.
