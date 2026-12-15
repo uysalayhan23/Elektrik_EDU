@@ -1,3 +1,7 @@
+# R125 RICH V2 — Enpe AI cümle üretim bağlantısı
+
+Aday 2e7e5de8d30c2cf25c73d4c4d0d24c96f7ff43e1, RICH V1 tabanından dört kaynak; 47 cümle ayrı opt-in üretim, profil bankası, ZIP yedek/geri al, PCM örnek sınırından WAV+JSON, her PCM parçası SHA256 ve mevcut CGI odağı. 14/14 ilk çekirdek sentetik/anchor kontrolü (46e5cfe7); son aday atıf ve speaker guard ekledi, final native NOT_RUN. Gerçek Enpe sentezi/dilsel kabul/yeni CGI geometri NOT_RUN. 37/37 V2 önceki kabul korunur, yeni kabul değildir. 0 Actions. §0.3/0.4/0.5 LOCKED, ilk üç ders ve Bölüm3 FROZEN, 11 özgün ses, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_RICH_V2_DELIVERY.json. Sonraki gerçek ses üretimi ve medya/CGI geçiş kabulü, konuya özgü CGI; gereksiz tekrar yok.
+
 # R125 RICH V1 — ayrı anlatım/CGI odak önizleme
 
 Aday d2dc5b0610c5836a84877ce19936bba595a8472a. 11 bölüm, 47 cümle, 571 kelime özgün metin; kitap s.109–112, 31/31 yerel sözleşme testi (sentetik zamanlama), 303 dosya, 298/301 önceki dosya aynen. ?lesson=energy&narration=rich-v1 seçmeli önizleme, mevcut CGI odakları, yeni WAV/JSON kimlik ve zaman çizelgesi. Yeni gerçek ses ve dilsel hizalama yok; yeni Enpe üretici bağlama, bağımsız tam anlatım/CGI, gerçek tarayıcı kabulü açık. Varsayılan V2 ve önceki 37/37 kanıtı korunur; ilk üç/Bölüm3/11 kayıt değişmez. R126/yayın kilitli, 0 Actions. §0.3/0.4/0.5 ve özgün LOCKED. Kanıt docs/edu-recovery/R125_RICH_V1_DELIVERY.json.

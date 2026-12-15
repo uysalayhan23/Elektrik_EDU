@@ -1,0 +1,27 @@
+{
+  "candidate": "2e7e5de8d30c2cf25c73d4c4d0d24c96f7ff43e1",
+  "tree": "e63919afff2e3c3531d28e162f3d5bbc53e5577f",
+  "parentRichV1": "d2dc5b0610c5836a84877ce19936bba595a8472a",
+  "status": "TEST_ONLY_SOURCE_DELIVERED",
+  "sources": {
+    "app/voice/index.html": "0d5488e1367d94e2d3ec41396254b08fa5ae1735",
+    "app/voice/r125-rich-workshop.js": "f4892406632b9c82f322c4a1effac480f93b7ea2",
+    "app/guided-engine/r125-rich-narration.js": "bc53ce03c5c3daef9feed458b77850981f12214a",
+    "app/guided-engine/r125-rich-panel.js": "f21937c6e14ffd97afe1beb18c397c40ae52a00a"
+  },
+  "scope": "Opt-in rich-v1 Enpe workshop, 47 existing sentences, isolated voice/quality/speed banks, partial ZIP backup/recovery, WAV plus sample-bound JSON, verified PCM-segment digests, existing CGI focus mapping.",
+  "checks": {
+    "initialCoreAndAnchors": "14/14 synthetic mock PCM/digest and source-anchor checks on 46e5cfe7; final candidate adds attribution and speaker identity guard; no final native tests",
+    "initialCandidate": "46e5cfe7510e6251eb1714c1d8ffda68a6dc6526",
+    "finalReadback": "4/4 expected blobs",
+    "native": "NOT_RUN",
+    "realSynthesis": "NOT_RUN",
+    "linguisticAlignment": "NOT_RUN",
+    "newCGIGeometry": "NOT_RUN"
+  },
+  "legacy": "Default workshop/legacy records untouched by opt-in execution; four-path diff; root app unchanged in main; earlier 37/37 evidence remains V2 only.",
+  "actionsUsed": 0,
+  "release": "BLOCKED",
+  "rights": "VERIFY_BEFORE_PUBLICATION",
+  "next": "Execute real Enpe sample/47 sentence production and validate WAV+JSON against exact source; prove actual media/CGI transitions and natural listening, then enrich topic-specific CGI. Do not repeat synthetic source tests. Actions requires new explicit approval."
+}
