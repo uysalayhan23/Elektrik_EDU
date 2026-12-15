@@ -1,0 +1,99 @@
+/* Opt-in only. Existing golden references are not affected. */
+body.edu-fixed-viewport{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;margin:0;min-width:0}
+body.edu-fixed-viewport>header{flex:0 1 auto;max-height:24vh;overflow:auto;width:100%;padding:8px 16px}
+body.edu-fixed-viewport>.edu-golden-shell{flex:1 1 0;min-height:0;width:100%;max-width:none;grid-template-columns:minmax(150px,18%) minmax(0,1fr);padding:8px;gap:8px;overflow:hidden}
+.edu-fixed-viewport .edu-golden-shell>.rail{position:static;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain}
+.edu-fixed-viewport .stage{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.edu-fixed-viewport .stagehead,.edu-fixed-viewport .bottom{flex:none;position:static}
+.edu-fixed-viewport .stage>.columns{flex:1 1 0;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,42%);align-items:stretch;overflow:hidden;gap:8px}
+.edu-fixed-viewport .stage>.columns.edu-practice-columns{grid-template-columns:minmax(0,1fr)}
+.edu-fixed-viewport .columns>.card{min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;margin:0}
+.edu-fixed-viewport .stage>.card,.edu-fixed-viewport .stage>details{min-height:0;overflow:auto;max-height:25vh;flex:0 1 auto}
+.edu-fixed-viewport .stage>.card[hidden],.edu-fixed-viewport .columns[hidden],.edu-fixed-viewport .columns>[hidden]{display:none!important}
+.edu-fixed-viewport .edu-full-transcript{max-height:40vh;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;overflow-wrap:anywhere;font-size:var(--edu-transcript-size,1rem)}
+.edu-fixed-viewport .edu-active-narration{background:#ffe5a1;color:#382a0b;border-radius:3px}
+.edu-fixed-viewport :focus-visible{outline:3px solid #ba7619;outline-offset:2px}
+@media(max-width:850px),(max-height:560px){.edu-fixed-viewport .edu-golden-shell{grid-template-columns:minmax(0,1fr)}.edu-fixed-viewport .edu-golden-shell>.rail{max-height:12vh}.edu-fixed-viewport .stage>.columns{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)}.edu-fixed-viewport .stage>.columns.edu-practice-columns{grid-template-rows:minmax(0,1fr)}.edu-fixed-viewport .edu-full-transcript{max-height:24vh}}
+/* R125 pilot: keep navigation reachable, scope changes to the opted-in shell. */
+body.edu-fixed-viewport>.edu-golden-shell{grid-template-columns:minmax(125px,var(--edu-rail,18%)) minmax(0,1fr);margin:0;max-height:100%;}
+.edu-fixed-viewport .edu-golden-shell>.rail{align-self:stretch}
+.edu-fixed-viewport .stagehead{max-height:14vh;overflow:auto;padding:2px 4px}
+.edu-fixed-viewport .stagehead h1{font-size:clamp(18px,2vw,26px);margin:0 0 3px}
+.edu-fixed-viewport .stagehead .eyebrow{margin:0}
+.edu-fixed-viewport .stage>.columns{grid-template-columns:minmax(0,1fr) minmax(0,var(--edu-teach,42%))}
+.edu-fixed-viewport .stage>.columns.edu-practice-columns,.edu-fixed-viewport .stage>.columns.edu-visual-only,.edu-fixed-viewport .stage>.columns.edu-teach-only{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.edu-fixed-viewport .edu-visual-only>.teach,.edu-fixed-viewport .edu-teach-only>.visual{display:none!important}
+.edu-fixed-viewport .stage>.card{max-height:30vh;margin:4px 0}
+.edu-fixed-viewport .stage>.card:not([hidden]):first-of-type{flex:1 1 auto}
+.edu-fixed-viewport .stage>.columns:not([hidden])~.card{flex:0 1 auto;max-height:24vh}
+.edu-fixed-viewport .stage>.bottom{margin:3px 0;padding:4px 8px;gap:4px;flex-wrap:wrap}
+.edu-fixed-viewport .stage>.bottom button{min-height:38px;font-size:14px;padding:5px 9px;min-width:0}
+.edu-fixed-viewport .stage>.fine{margin:0;max-height:8vh;overflow:auto}
+.edu-fixed-viewport .stage>details{margin:3px 0;padding:3px 0;max-height:18vh}
+.edu-fixed-viewport .edu-panel-bar{display:flex;flex:0 0 auto;gap:6px;align-items:center;overflow:auto;max-width:100%;font-size:13px;padding:2px}
+.edu-fixed-viewport .edu-panel-bar label{display:flex;align-items:center;white-space:nowrap;gap:3px}
+.edu-fixed-viewport .edu-panel-bar input{width:74px}
+.edu-fixed-viewport .edu-panel-bar button{font-size:13px;min-height:34px;padding:4px 8px;white-space:nowrap}
+.edu-fixed-viewport .edu-transcript-host{margin:0 0 6px;padding:6px;border:0}
+.edu-fixed-viewport .edu-transcript-host h3{font-size:16px;margin:0}
+.edu-fixed-viewport .edu-transcript-host p{overflow-wrap:anywhere}
+.edu-fixed-viewport .edu-full-transcript{font-size:var(--edu-transcript-size,100%);max-height:34vh;min-height:70px}
+.edu-fixed-viewport .edu-full-transcript p{padding:4px;margin:0 0 8px}
+@media(max-width:850px),(max-height:560px){body.edu-fixed-viewport>.edu-golden-shell{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.edu-fixed-viewport .edu-golden-shell>.rail{padding:4px;max-height:10vh}.edu-fixed-viewport .stage>.columns{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}.edu-fixed-viewport .stagehead{max-height:10vh}.edu-fixed-viewport .stage>.card{max-height:25vh}.edu-fixed-viewport .edu-panel-bar label{font-size:12px}.edu-fixed-viewport>header{max-height:14vh}}
+
+/* FIXED V2: contain the actual grid and scrolling regions, not the pointer events. */
+body.edu-fixed-viewport>.edu-golden-shell{grid-template-rows:minmax(0,1fr);min-height:0}
+.edu-fixed-viewport .edu-golden-shell>.stage{min-height:0;min-width:0}
+.edu-fixed-viewport .stage>.columns{grid-template-rows:minmax(0,1fr);min-height:0;flex:1 1 0;contain:layout paint}
+.edu-fixed-viewport .columns>.card{min-height:0;min-width:0;overflow:auto;flex-shrink:0}
+.edu-fixed-viewport .columns>.teach>section{flex:0 0 auto;min-width:0}
+.edu-fixed-viewport .stage>.columns:not([hidden])~.card{flex:0 1 auto;max-height:18vh;min-height:0}
+.edu-fixed-viewport .stage>.columns:not([hidden])~details{max-height:12vh;flex:0 1 auto;min-height:0}
+.edu-fixed-viewport .stage>.edu-panel-bar{min-height:38px;flex:0 0 auto}
+.edu-fixed-viewport .rail .details>section{min-width:0;overflow-wrap:anywhere;padding:6px;margin:8px 0}
+@media(max-width:850px),(max-height:560px){body.edu-fixed-viewport>.edu-golden-shell{grid-template-rows:auto minmax(0,1fr)}.edu-fixed-viewport .stage>.columns:not([hidden])~.card{max-height:14vh}.edu-fixed-viewport .stage>.columns:not([hidden])~details{max-height:8vh}}
+
+/* R125 owner review: use actual working area, not scroll-height alone. */
+body.edu-fixed-viewport.edu-owner-review>header{position:relative;z-index:10;flex:0 0 auto;max-width:none;max-height:none;min-height:46px;overflow:visible;display:flex;align-items:center;gap:12px;padding:7px 14px;background:#153c42;color:white}
+.edu-owner-review>header>a{color:#d5f1e9;font-size:14px;white-space:nowrap}
+.edu-owner-review>header>h1{flex:1;min-width:0;font-size:clamp(16px,1.45vw,22px);margin:0;line-height:1.25;overflow-wrap:anywhere}
+.edu-owner-review>header>.edu-lesson-menu{flex:none;margin:0;font-size:13px;position:relative}
+.edu-owner-review .edu-lesson-menu>summary{cursor:pointer;padding:5px 8px;border:1px solid #8cb6b4;border-radius:6px;white-space:nowrap}
+.edu-owner-review .edu-lesson-menu>div{position:absolute;z-index:20;right:0;top:100%;width:min(480px,88vw);max-height:60dvh;overflow:auto;background:#fff;color:#19343e;border:1px solid #b5c5cf;padding:12px;border-radius:8px;box-shadow:0 8px 22px #102f3c30}
+.edu-owner-review .edu-lesson-menu nav{display:grid;gap:6px}.edu-owner-review .edu-lesson-menu p{margin:4px 0;font-size:13px}
+body.edu-fixed-viewport.edu-owner-review>.edu-golden-shell{gap:8px;padding:7px;grid-template-columns:minmax(145px,var(--edu-rail,16%)) minmax(0,1fr)}
+.edu-owner-review .rail{padding:10px}.edu-owner-review .rail h2{font-size:16px;margin:4px 0}.edu-owner-review .rail nav{gap:4px;margin:8px 0}.edu-owner-review .rail nav button{min-height:33px;padding:5px 7px;font-size:13px}.edu-owner-review .rail .fine{font-size:12px;margin:4px 0}
+.edu-owner-review .stagehead{flex:none;max-height:none;overflow:visible;padding:2px 5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.edu-owner-review .stagehead h1{font-size:20px;margin:0}.edu-owner-review .stagehead .eyebrow{font-size:11px}.edu-owner-review .stagehead>p{font-size:13px;margin:0;flex:1 1 180px}
+.edu-owner-review .edu-panel-bar{padding:2px 4px;min-height:33px;flex-wrap:wrap;overflow:visible;gap:6px}.edu-owner-review .edu-panel-bar button{min-height:29px}.edu-owner-review .edu-panel-bar label{font-size:12px}
+.edu-owner-review .stage[data-phase=learn]>.columns{flex:1 1 0;min-height:0;overflow:hidden}
+.edu-owner-review .stage[data-phase=learn]>.columns:not([hidden])~.card{flex:0 0 auto;max-height:66px;padding:5px 8px;margin:2px 0;overflow:auto}
+.edu-owner-review .stage[data-phase=learn] #eduNineStage>div{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;font-size:13px;line-height:1.35}
+.edu-owner-review .stage[data-phase=learn] #eduNineStage p{margin:0;font-size:12px}
+.edu-owner-review .stage[data-phase=learn] #eduNineStage button{min-height:30px;padding:4px 8px;font-size:13px;margin:0}
+.edu-owner-review .stage[data-phase=learn]>details{margin:2px 0;padding:2px 4px;font-size:12px;max-height:18vh}
+.edu-owner-review .stage>.bottom{min-height:42px;margin:2px 0;padding:3px 6px}
+.edu-owner-review .stage>.fine{font-size:12px;line-height:1.25}
+.edu-owner-review .columns>.visual{padding:8px;overflow:auto}.edu-owner-review .visual>.eyebrow{font-size:11px}
+.edu-owner-review #labTitle{font-size:17px;margin:2px 0 6px}
+.edu-owner-review #guidedCueFocus{padding:6px 8px;margin:4px 0;font-size:13px;line-height:1.35}
+.edu-owner-review .stage[data-phase=learn] #scene{width:100%;height:auto;aspect-ratio:5/3;max-height:clamp(130px,calc(100dvh - 310px),520px);object-fit:contain;margin:0}
+.edu-owner-review .stage[data-phase=learn] #richSentenceVisual{margin:4px 0!important;padding:6px!important;font-size:13px}.edu-owner-review #richSentenceVisual p{margin:2px 0}
+.edu-owner-review .columns>.teach{display:flex;flex-direction:column;overflow:hidden;padding:8px;gap:4px}
+.edu-owner-review .columns>.teach>section{display:flex;flex-direction:column;flex:1 1 0;min-height:0;overflow:hidden}
+.edu-owner-review .teach .edu-rich-narration[open]{display:flex;flex-direction:column;flex:1 1 0;min-height:0;gap:4px;margin:0;padding:0;border:0;background:transparent;overflow:hidden}
+.edu-owner-review .teach .edu-rich-narration>summary{font-size:15px;font-weight:700;flex:0 0 auto}
+.edu-owner-review .teach .edu-rich-narration>[role=status]{margin:0;font-size:12px;line-height:1.3;flex:none}
+.edu-owner-review .teach .edu-rich-narration>button{align-self:flex-start;min-height:30px;padding:4px 8px;font-size:12px;color:#19343e;flex:none}
+.edu-owner-review .teach .edu-rich-narration .edu-full-transcript{flex:1 1 0;min-height:0;max-height:none;overflow:auto;scrollbar-gutter:stable;padding-right:6px;font-size:var(--edu-transcript-size,100%);line-height:1.5}
+.edu-owner-review .edu-rich-narration .edu-full-transcript>section{margin:0 0 8px;padding:0;border:0;background:none}
+.edu-owner-review .edu-rich-narration .edu-full-transcript h3{font-size:14px;margin:6px 0;color:#17675e}
+.edu-owner-review .edu-rich-narration .edu-full-transcript button{border:1px solid transparent;background:transparent;color:#19343e;font-weight:400}
+.edu-owner-review .edu-rich-narration .edu-full-transcript button:hover{background:#eef4f4}
+.edu-owner-review .edu-rich-narration .edu-full-transcript button.edu-active-narration{background:#ffe5a1;color:#382a0b;border-color:#e6c56a}
+.edu-owner-review .edu-rich-settings,.edu-owner-review .edu-legacy-teacher{flex:0 0 auto;max-height:28dvh;overflow:auto;padding:4px 0;font-size:13px;border-top:1px solid #d6e2e4;margin:0}
+.edu-owner-review .edu-rich-settings summary,.edu-owner-review .edu-legacy-teacher summary{cursor:pointer;font-weight:650}
+.edu-owner-review .edu-rich-settings p{font-size:12px;margin:6px 0}
+.edu-owner-review .edu-rich-settings input{max-width:100%}
+.edu-owner-review .edu-rich-narration audio{flex:none;width:100%;max-height:40px}
+@media(max-width:850px),(max-height:560px){body.edu-fixed-viewport.edu-owner-review>.edu-golden-shell{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.edu-owner-review .rail{max-height:10dvh;padding:4px}.edu-owner-review .stagehead>p{display:none}.edu-owner-review .stagehead h1{font-size:17px}.edu-owner-review .edu-panel-bar{gap:4px}.edu-owner-review .edu-panel-bar label{font-size:11px}.edu-owner-review .stage[data-phase=learn]>.columns:not([hidden])~.card{max-height:50px}.edu-owner-review .stage[data-phase=learn] #scene{max-height:clamp(100px,calc(100dvh - 230px),470px)}.edu-owner-review>header{gap:6px;padding:5px 8px}.edu-owner-review .edu-lesson-menu>summary{font-size:11px}}

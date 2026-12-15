@@ -11,7 +11,7 @@ function rows(b,u){let r=d.topics.filter(t=>t.bookId===b.id&&t.order?.[0]===u.or
 const br=b=>units(b).flatMap(u=>rows(b,u)),available=b=>br(b).filter(valid),pg=r=>'s. '+(r.pageStart??'—')+(r.pageEnd&&r.pageEnd!==r.pageStart?'–'+r.pageEnd:''),name=b=>({'book-cdcff93a7971':'Temel Elektrik-Elektronik','book-b55537962563':'Teknik Resim','book-adca0efbc247':'Tesisat Atölyesi'}[b.id]||b.title);
 function button(t,f,c){let n=el('button',t,c);n.type='button';n.onclick=f;return n}
 function guided(r){return r.candidatePath?.startsWith('app/r4/lesson.html?lesson=')}
-function launch(r,b,t){let a=el('a',t||(guided(r)?'Rehberli derse başla →':'İçeriği aç →'),'action primary');a.href=r.candidatePath;a.onclick=()=>{st.book=b.id;st.last={book:b.id,path:r.candidatePath,id:r.id};if(!b.applicableGrades.includes(st.grade))st.grade=b.applicableGrades[0];save(['book','last','grade'])};return a}
+function launch(r,b,t){let a=el('a',t||(guided(r)?'Rehberli derse başla →':'İçeriği aç →'),'action primary');a.href=r.id==='edu9-tee-4-7'&&r.candidatePath==='app/measurement/lesson.html?lesson=energy'?'review/r125/app/measurement/lesson.html?lesson=energy&narration=rich-v1':r.candidatePath;a.onclick=()=>{st.book=b.id;st.last={book:b.id,path:r.candidatePath,id:r.id};if(!b.applicableGrades.includes(st.grade))st.grade=b.applicableGrades[0];save(['book','last','grade'])};return a}
 function header(k,t,p){let n=el('div',undefined,'page-title'),i=el('div');i.append(el('div',k,'eyebrow'),el('h1',t));if(p)i.append(el('p',p));n.append(i);return n}
 function navigate(r){route=r;render();screen.focus();window.scrollTo(0,0)}
 function chooseGrade(g,all=!st.ready){st.grade=g;st.book=null;st.ready=!all;save(['grade','book','ready']);navigate({view:'grade',grade:g,all})}

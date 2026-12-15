@@ -1,3 +1,7 @@
+# R125 — ana ZIP içinden kullanıcı tasarım incelemesi
+
+Ekran görüntüsündeki yer kaybı üzerine kompakt başlık/kapalı navigasyon, öğrenme görev şeridi, 3D öncelik, tek metin kaydırma ve kapalı ses ayrıntıları gerçek kaynakta düzeltildi. Ana kitaplık R125 için doğrudan zengin anlatımlı ayrı inceleme ağacına yönlendirir. Nihai yayın değil; root eski dersler/ALTIN REFERANS/Bölüm 3/sesler korunur. Kullanıcı Enpe seslerini sonra üretecek; yeni ses sentezi için bekleme yok, ses kalite kapısı sonradan açık. 54/54 önceki native kabul yalnız tarihsel; yeni yerleşim native/görsel kabul açık. Actions 0. Yeni özellik yok; ekran kabulünü tamamla, ortak sistemi dondur ve uygun ders dönüşümü. LOCKED ve R126/yayın kilidi aynen.
+
 # ULTRA HIZ — 307 dosyalı birleşik ortak eğitim native 54/54 PASS
 
 Run 49518168778, job 152450247019, artifact 16867142972. 307/307 exact byte eşitliği, 54/54 native, 9/9 aşama, 47 cümle, özgün WAV, gerçek pointer kamera, sabit ekran, kayıt koruma, Enpe UI ve sentetik PCM ile gerçek medya/CGI mekanizması PASS. 1/1 yeni Actions tüketildi. Başarılı native tekrar edilmez. Yeni Enpe sentezi, doğal dinleme/dilsel hizalama, hak, fiziksel GPU/Q1–Q4/ANA açık. Ortak sistem işlevsel kabulü tamamlandı; nihai dondurma ve yayın/R126 henüz kilitli. Yeni özellik/kozmetik tur yok. Gerçek kalan kalite kapılarını tamamla, uygun geçmiş ders dönüşümüne geç. §0.1–0.7, özgün konuşma ve tüm LOCKED korunur.

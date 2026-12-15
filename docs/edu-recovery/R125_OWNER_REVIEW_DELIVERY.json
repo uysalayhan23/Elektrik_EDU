@@ -1,0 +1,29 @@
+{
+  "status": "OWNER_REVIEW_ONLY_NOT_FINAL_RELEASE",
+  "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
+  "priorNative": {
+    "run": 49518168778,
+    "pass": 54,
+    "files": 307,
+    "appliesTo": "prior accepted source layout only"
+  },
+  "changes": [
+    "compact single-line header and collapsed navigation",
+    "stage-specific compact task strip",
+    "scene prioritized",
+    "single flexible transcript scroll",
+    "legacy voice and new voice intake collapsed but retained",
+    "R125-only dashboard route"
+  ],
+  "previewTree": "55887e5493e92e24991608df5bf81eaf91f5c0d6",
+  "menuRoute": "review/r125/app/measurement/lesson.html?lesson=energy&narration=rich-v1",
+  "audio": "User will produce Enpe later; root workshop and existing recordings untouched. No original WAV or new speech published in review tree; no synthetic audio distributed.",
+  "protected": "Root app sources unchanged except dashboard R125 launch link; first three lessons, frozen chapter 3, existing catalog, legacy routes and records unchanged.",
+  "open": [
+    "new layout Windows/Edge visual acceptance NOT RUN",
+    "Q1–Q4 visual/physical GPU and ANA acceptance",
+    "voice rights/listening after user generates audio",
+    "final freeze, eligible conversion, release and R126"
+  ],
+  "actionsUsed": 0
+}
