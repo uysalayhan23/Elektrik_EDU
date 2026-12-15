@@ -1,3 +1,7 @@
+# Tüm kitaplıkta kitap indeksine bağlı numaralandırma
+
+{"status":"GLOBAL_INDEX_NUMBERING_SOURCE_VERIFIED_NATIVE_OPEN","scope":"All available indexed books, not invented TOCs for unindexed books","booksTotal":46,"indexedBooks":5,"units":25,"existingRowsPreserved":218,"indexOnlyPlaceholders":32,"checks":"All existing row identities, printed pages, title, path and fields exact; monotonic known page order; same-page chapter numeric order; unique IDs; known index sections without lessons shown unprepared; JS syntax PASS","missingIndexes":41,"unknownPages":"Explicit unknown, not inferred","source":"Existing repository catalog metadata, not newly compared to PDF","native":"NOT_RUN","actions":0,"protected":"Voice toolbar, approved lesson shell, all original lesson sources and recordings unchanged; chapter3 content untouched (catalog numbering only)"}
+
 # R125 üst sabit ses kumandası
 
 R125 ses düğmeleri sabit üst kontrol şeridine taşındı; metinden yükseklik tüketmez. Dinle/Duraklat/Devam, Durdur, Ses ayarları; eski metin dönüşü gerektiğinde. Ayarlar tek modal. 9/9 yeni hedefli fixture, önceki 16/16 fixture tarihsel. Native NOT_RUN, yeni Actions 0. Onaylı tasarım, Enpe ve LOCKED korunur. İşaretlenen görselin tam konumu doğrulanamadı; üst şerit esas alındı. Q1–Q4/ANA/nihai yayın ve R126 açık. 

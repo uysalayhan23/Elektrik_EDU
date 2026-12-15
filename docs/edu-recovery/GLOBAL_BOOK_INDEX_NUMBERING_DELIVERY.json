@@ -1,0 +1,31 @@
+{
+  "status": "GLOBAL_INDEX_NUMBERING_SOURCE_VERIFIED_NATIVE_OPEN",
+  "scope": "All available indexed books, not invented TOCs for unindexed books",
+  "booksTotal": 46,
+  "indexedBooks": 5,
+  "units": 25,
+  "existingRowsPreserved": 218,
+  "indexOnlyPlaceholders": 32,
+  "checks": "All existing row identities, printed pages, title, path and fields exact; monotonic known page order; same-page chapter numeric order; unique IDs; known index sections without lessons shown unprepared; JS syntax PASS",
+  "missingIndexes": 41,
+  "unknownPages": "Explicit unknown, not inferred",
+  "source": "Existing repository catalog metadata, not newly compared to PDF",
+  "native": "NOT_RUN",
+  "actions": 0,
+  "protected": "Voice toolbar, approved lesson shell, all original lesson sources and recordings unchanged; chapter3 content untouched (catalog numbering only)",
+  "candidate": "c8aab905fe2bc9626506834c68acf06082ec2124",
+  "tree": "595a2dba5231f0b33b3ed8387e2324ed4ab37198",
+  "parent": "a2a26a79e5f7d5b26c6e639214765083a5317303",
+  "productDelta": [
+    {
+      "path": "app/dashboard.css",
+      "before": "68d487d47f69c71fbddd42f018a62f46ca383b68",
+      "sha": "67726db87d62df4d09805d29b9fd5230832ff579"
+    },
+    {
+      "path": "app/dashboard.js",
+      "before": "06f6626fc4475f7386e8b0d7b427b546343d5e2c",
+      "sha": "4fcc1d42271143dc16dc4e9dc4472e2c2b3c9ca5"
+    }
+  ]
+}
