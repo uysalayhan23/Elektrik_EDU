@@ -1,3 +1,7 @@
+# R125 FIXED — merkezi ekran kaynak teslimi
+
+Pasif aday 79e9c080d26245f3e464dc87a69a62ccc282a63f, V4 parent eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686; yalnız altı kaynak. Carrier docs/edu-recovery/candidates/R125-FIXED/app/. 22/22 önceki kaynak kabulü; native NOT_RUN, 1 Actions onaylı, 0 kullanıldı. §0.3/0.4/0.5 LOCKED, 11 kayıt/Enpe AI, ilk üç ders ve Bölüm 3 korunur, R126 ve yayın kilitli. Kanıt docs/edu-recovery/R125_FIXED_SOURCE_DELIVERY.json.
+
 # R125 — dört kalite direği LOCKED
 
 R125 — 2026-12-15 kullanıcı dört kalite direğini standart olarak onayladı. PROJECT_MANIFESTO §0.3 LOCKED. Yeni öncelik: sabit viewport + bağımsız panel kaydırma + tam metin ve gerçek cümle odağı; ardından kitap temelli 14 yaşa uygun zengin anlatım, sürüm bağlı doğal ses ve konu uyumlu CGI. V4 33/33 native, 297/297, 11/11 ses immutable. İlk üç ALTIN REFERANS/Bölüm3 korunur. R126 ve yayın kilitli. Uygulama henüz değiştirilmedi; yeni Actions onayı yok.

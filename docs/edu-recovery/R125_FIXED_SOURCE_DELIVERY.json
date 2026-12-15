@@ -1,0 +1,20 @@
+{
+  "candidate": "79e9c080d26245f3e464dc87a69a62ccc282a63f",
+  "tree": "6babbe88dcbf1f642858c42b0699439404cd6b88",
+  "parent": "eeb68cbd6b4a9cdf0b8eff2469f64fbf5e694686",
+  "sourceBlobs": {
+    "app/guided-audio/adapter.js": "b333e771a0f6f455f743811029cbfa1f2fb8b8f9",
+    "app/guided-engine/golden-shell.js": "7fc110eb821afe33d92854a4987789634578f92a",
+    "app/measurement/lesson.html": "c8556b27771c6bcdabfc72e9369c68d8fbba3dbd",
+    "app/guided-engine/fixed-panel.js": "d1410b076284043dda2b77cdd9a273e13bd7d6f2",
+    "app/guided-engine/fixed-viewport.css": "2a96958635b501e470a1d581d2be32dd82e40a60",
+    "app/guided-engine/transcript-focus.js": "aca21f827389164858187db459c001685028cbe6"
+  },
+  "status": "TEST_ONLY",
+  "sourceChecks": "22/22 historical",
+  "native": "NOT_RUN",
+  "actionsAuthorized": 1,
+  "actionsUsed": 0,
+  "deltaLibrary": "file_000000005df881f484153c29c712573f",
+  "deltaSha256": "9b9bc0fa3aac787a237af659fc7237cec68945f1d8162cfd3d1a754759f5c59c"
+}
