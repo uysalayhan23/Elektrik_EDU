@@ -1,0 +1,30 @@
+{
+  "candidate": "6a2aa7589cef3a200e43f50c43104f370518d1f6",
+  "tree": "2e6292a74b133f6f1209c1992f279e702a3c3aa0",
+  "parent": "9e892ab773c22a4ad4b484b4be6a1660bc1a6dc2",
+  "intermediate": "b76626445f4ee2e368595cce0cab5147e82c94f4",
+  "status": "TEST_ONLY_SOURCE_DELIVERED",
+  "sources": {
+    "app/guided-engine/r125-3d-cue.js": "426d9370e8eb48d9b98ffb7e38a4c36e569c5689",
+    "app/measurement/runtime.js": "4f4620413fc89f7f6edbd27a10bc2d9d2e95292f",
+    "app/measurement/lesson.html": "ebb1acd2764e9048a7c5e3db4350b78f8c67b49c"
+  },
+  "scope": "Actual scene-space PBR marker geometry for 5 component targets, reference LCD and meter, 12 bounded progress phases driven by verified WAV cue clock, cloned render state only, old marker clearing; not new manufacturer CAD or photorealistic acceptance.",
+  "checks": {
+    "intermediatePure": "16/16 synthetic pose/geometry-layout/anchor checks using mock mesh primitive; final candidate adds visible reference redraw at target changes, not native tested",
+    "native": "NOT_RUN",
+    "realSynthesis": "BLOCKED_DNS",
+    "speechAlignment": "NOT_RUN",
+    "gpu": "NOT_RUN"
+  },
+  "enpeAccess": {
+    "direct": "curl (6) Could not resolve host: huggingface.co",
+    "localOnnxRuntime": false,
+    "localModelCache": "not found in standard HF cache",
+    "resolution": "existing browser Enpe workshop remains the intended actual synthesis route; no GitHub synthesis and no fake WAV"
+  },
+  "actionsUsed": 0,
+  "release": "BLOCKED",
+  "legacy": "37/37 V2 previous evidence retained; no root app change on main, 11 original voices and all earlier sources retained",
+  "next": "Native WebGL geometry and exact real Enpe WAV/JSON production and acceptance. New Actions only explicit permission; synthesis in existing browser workshop, not GitHub. New manufacturer geometry and human listening remain open."
+}
