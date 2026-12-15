@@ -2,7 +2,7 @@
   "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
   "parent": "7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5",
   "tree": "ff754c6ff2f19dd50380ba80fb81f6bb33a8b019",
-  "status": "TEST_ONLY_ASSEMBLED_NATIVE_PENDING",
+  "status": "INTEGRATED_NATIVE_FUNCTIONAL_PASS_TEST_ONLY",
   "sources": {
     "app/guided-engine/r125-pilot.js": "dc8ff83c5c81122a0995a56f9ce4cc03040de181",
     "app/guided-engine/fixed-panel.js": "ab7f233a62e55f174a66eec549ec1d3d4318ff90",
@@ -107,11 +107,10 @@
   ],
   "actionsUsed": 0,
   "open": [
-    "Actual Enpe synthesis (prior DNS blocker; no repeat without changed access)",
-    "verified WAV/JSON and linguistic listening",
-    "actual integrated Windows/Edge and CGI visual/GPU/Q1–Q4",
-    "rights and ANA acceptance",
-    "common system freeze, eligible conversion, active publication"
+    "Genuine Enpe synthesis in existing browser workshop; DNS blocker until access changes",
+    "Natural human listening, linguistic alignment and rights",
+    "Physical GPU, visual/pedagogical Q1–Q4 and ANA acceptance",
+    "Common system final freeze, eligible prior lesson conversion and active publication"
   ],
   "release": "BLOCKED",
   "legacy": "Previous V2 37/37 native is historical; main root app and previous eleven audio recordings untouched.",
@@ -133,7 +132,7 @@
     "sourceReadback": "13/13 exact Git blob identities locally verified; 294/301 base files unchanged; 6 added, 7 modified; full ZIP CRC and per-file byte equality PASS",
     "originalAudioPreserved": true,
     "artifactFilename": "Elektrik_EDU_R125_COMMON_TEST_ONLY.zip",
-    "native": "NOT_RUN"
+    "native": "54/54 functional PASS"
   },
   "nativeAttempt": {
     "run": 49516692563,
@@ -146,5 +145,408 @@
     "failed": "Unexpected delta: previous arithmetic 306/293 contradicted exact 6 added/7 modified",
     "native": "NOT_RUN",
     "artifact": "NONE; evidence path not set before failure"
+  },
+  "nativeAcceptance": {
+    "run": 49518168778,
+    "job": 152450247019,
+    "workflowCommit": "ae69b1205ed75412c26f04fd8b02e416354fc989",
+    "conclusion": "success",
+    "checks": [
+      {
+        "group": "guided",
+        "name": "legacy actual journal established",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich mounted in shared shell",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "47 complete exact sentences",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "wrong rich part blocked",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 1 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 2 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 3 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 4 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 5 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 6 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 7 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 8 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 9 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 10 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "rich section 11 actual active sentence",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "11 exact rich journal entries",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "legacy journal byte identical",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "actual dual frame visual gate",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "unprepared experiment rejected",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "prepared real bench",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "prediction before experiment",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "first live 6 W step",
+        "pass": true,
+        "detail": [
+          {
+            "stage": "experiment",
+            "data": {
+              "before": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": true,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0,
+                "minutes": 0,
+                "prepared": true
+              },
+              "after": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": true,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0.001,
+                "minutes": 10,
+                "prepared": true
+              },
+              "minutes": 10
+            }
+          }
+        ]
+      },
+      {
+        "group": "guided",
+        "name": "reload preserves verified checkpoint",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "recovery leaves power off and checks cleared",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "restored exact energy endex",
+        "pass": true,
+        "detail": "Sanal kesin endeks: 100.001000 kWh · Örnek cihaz ekranı: 100.00 kWh"
+      },
+      {
+        "group": "guided",
+        "name": "second live zero-load step",
+        "pass": true,
+        "detail": [
+          {
+            "stage": "experiment",
+            "data": {
+              "before": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": true,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0,
+                "minutes": 0,
+                "prepared": true
+              },
+              "after": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": true,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0.001,
+                "minutes": 10,
+                "prepared": true
+              },
+              "minutes": 10
+            }
+          },
+          {
+            "stage": "experiment",
+            "data": {
+              "before": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": false,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0.001,
+                "minutes": 10,
+                "prepared": true
+              },
+              "after": {
+                "voltage": 12,
+                "resistance": 24,
+                "source": "DC",
+                "main": true,
+                "load1": false,
+                "enabled": true,
+                "connection": "correct",
+                "energy": 0.001,
+                "minutes": 20,
+                "prepared": true
+              },
+              "minutes": 10
+            }
+          }
+        ]
+      },
+      {
+        "group": "guided",
+        "name": "causal reasoning",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "eight correct assessments",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "all nine stages completed",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "readonly completed lesson review",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "completed journal replay",
+        "pass": true
+      },
+      {
+        "group": "guided",
+        "name": "legacy journal still exact at completion",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "rich mounted in shared shell",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "single viewport with both panes",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "actual direct camera drag",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "actual wheel zoom",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "camera reset pixels and journal",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "expand",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "restore",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "size controls bounded",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "rich follow reenabled",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "390 transcript and fixed bottom",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "390 scene tab",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "900 transcript and fixed bottom",
+        "pass": true
+      },
+      {
+        "group": "layout-camera",
+        "name": "900 scene tab",
+        "pass": true
+      },
+      {
+        "group": "media-fixture",
+        "name": "rich mounted in shared shell",
+        "pass": true
+      },
+      {
+        "group": "media-fixture",
+        "name": "exact synthetic WAV accepted",
+        "pass": true
+      },
+      {
+        "group": "media-fixture",
+        "name": "real media clock selects exact sentence and rendered CGI",
+        "pass": true
+      },
+      {
+        "group": "media-fixture",
+        "name": "pause retains exact active cue",
+        "pass": true
+      },
+      {
+        "group": "media-fixture",
+        "name": "closing rich panel clears visual cue",
+        "pass": true
+      },
+      {
+        "group": "enpe-controls",
+        "name": "47 sentence workshop mounted",
+        "pass": true
+      },
+      {
+        "group": "enpe-controls",
+        "name": "production and backup controls",
+        "pass": true
+      },
+      {
+        "group": "legacy-audio",
+        "name": "original local WAV preserved and playing",
+        "pass": true
+      },
+      {
+        "group": "global",
+        "name": "zero page errors and offline HTTP",
+        "pass": true,
+        "detail": {
+          "errors": [],
+          "http": []
+        }
+      }
+    ],
+    "pass": 54,
+    "fail": 0,
+    "groups": {
+      "guided": 32,
+      "layout-camera": 13,
+      "media-fixture": 5,
+      "enpe-controls": 2,
+      "legacy-audio": 1,
+      "global": 1
+    },
+    "package": {
+      "entries": 307,
+      "canonicalSha256": "46ba3dffe4699c9000283fd847936199e2ee20029305124e37be27f2b2cb20e3",
+      "windowsZipSha256": "947b0b10cb7d8f4f4478e2e5d0af168712f309a276b62c31ac9a742a625a72fd",
+      "all307FilesEqualToLocalDelivery": true
+    },
+    "artifact": {
+      "id": 16867142972,
+      "bytes": 8837577,
+      "sha256": "908322328be8d999e7cbea65ddd5bc5e1c1fe776e57f676725517ebcea7df3ee",
+      "crc": "PASS",
+      "expires": "2027-03-15T10:24:32Z"
+    },
+    "scope": "Actual Windows Edge functional acceptance, nine stages, original WAV, synthetic PCM media clock only; new speech and physical GPU/human visual quality not accepted",
+    "actionsAuthorized": 1,
+    "actionsUsed": 1
   }
 }

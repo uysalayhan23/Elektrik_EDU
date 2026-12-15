@@ -1,3 +1,7 @@
+# ULTRA HIZ — 307 dosyalı birleşik ortak eğitim native 54/54 PASS
+
+Run 49518168778, job 152450247019, artifact 16867142972. 307/307 exact byte eşitliği, 54/54 native, 9/9 aşama, 47 cümle, özgün WAV, gerçek pointer kamera, sabit ekran, kayıt koruma, Enpe UI ve sentetik PCM ile gerçek medya/CGI mekanizması PASS. 1/1 yeni Actions tüketildi. Başarılı native tekrar edilmez. Yeni Enpe sentezi, doğal dinleme/dilsel hizalama, hak, fiziksel GPU/Q1–Q4/ANA açık. Ortak sistem işlevsel kabulü tamamlandı; nihai dondurma ve yayın/R126 henüz kilitli. Yeni özellik/kozmetik tur yok. Gerçek kalan kalite kapılarını tamamla, uygun geçmiş ders dönüşümüne geç. §0.1–0.7, özgün konuşma ve tüm LOCKED korunur.
+
 # ULTRA HIZ — 307 dosyalı birleşik ürün teslimi
 
 Aday 33450dd3189d5b83a454ffd24c5c01814398181a; gerçek yerel ZIP 8.176.357 bayt SHA256 20f03d72629aa2751381ef060f047288b2b7a83efb17ad88c45cb3af69b7d60e; canonical 46ba3dffe4699c9000283fd847936199e2ee20029305124e37be27f2b2cb20e3. 13/13 exact Git blob, 294 değişmez, 6 yeni/7 değişen, ZIP CRC ve tüm byte PASS. Önceki Windows koşusu 49516692563 yalnız yanlış 306/293 delta sayacında durdu; düzeltilmiş 307/294 paket yerelde üretildi. 1/1 Actions tüketildi; native NOT_RUN, yeni onay gerekli. Yeni koşu yalnız hazır kesin paketi ve bütünleşik kabulü sınar; önceki kaynak kontrollerini tekrarlama. Hata durumunda artifact path başlangıçta tanımlanmalı. Gerçek Enpe/hak/doğal dinleme/GPU/Q1–Q4/ANA açık. İlk üç ders, Bölüm3, 11 kayıt, §0.1–0.7 ve özgün konuşma LOCKED, R126/yayın kilitli.
