@@ -583,3 +583,7 @@ Ortaya çıkan bütün içerikler profesyonel endüstriyel ürün katalogların�
 Nihai hedef yalnızca güzel görünen bir ürün değil; gerçek dünyadaki karşılığını doğru temsil eden, incelenebilen, çalıştırılabilen, ölçülebilen ve üzerinden eğitim alınabilen yüksek kaliteli bir dijital mühendislik modelidir.
 
 Bu standart mevcut ve gelecekteki bütün geliştirme turlarında korunacaktır. Mevcut proje manifestolarının, güvenlik kurallarının ve doğrulanmış teknik kaynakların yerine geçmeyecek; onları tamamlayacaktır.
+
+
+## 0.4. Eksiksiz sohbet devri — 2026-12-15 (LOCKED)
+Her geliştirme turu sonunda güncel yetki, sorumluluk, kazanım, kaynak kimliği, gerçek kabul durumu, açık kapılar ve sonraki görev eksiksiz kalıcı aktarım dosyasında korunur. Özgün NİHAİ LOCKED metni değiştirilmeden bir kez taşınır. Kullanıcıya ayrıca kısa, kopyalanabilir yeni sohbet promptu verilir; mevcutsa doğrulanmış Library dosya ID ve SHA256 ile GitHub aday/teslim commit kimliği içerilir. Eksik teslim açıkça belirtilir; olmayan kimlik veya kabul uydurulmaz. DEVAM ET düğmesi ve kullanıcıdan beklenen işlem açıkça belirtilir. Bu ek diğer kabul ve yayın kilitlerini gevşetmez.
