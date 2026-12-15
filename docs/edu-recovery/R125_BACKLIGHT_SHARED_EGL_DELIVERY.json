@@ -1,0 +1,87 @@
+{
+  "status": "BACKLIGHT_TEST_ONLY_PACKAGE_AND_SHARED_RENDER_ISOLATION_ACCEPTED",
+  "candidate": "0ced4e2a6475173c6f7af09578187d9ffc01b7c3",
+  "candidateTree": "55926bba5c6e88d529826122941ce910d7167d08",
+  "package": {
+    "file": "Elektrik_EDU_R125_BACKLIGHT_SESLI_TEST_ONLY.zip",
+    "library": "file_00000000388c82109c2e85f08ff610d7",
+    "bytes": 8136637,
+    "sha256": "772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472",
+    "canonicalSha256": "e33033cbcd0fa0af6db563ec41b8d6c2fe9d6363ee64ec95443a946addc713de",
+    "entries": 289,
+    "unchanged": 285,
+    "changed": 3,
+    "newManifest": 1,
+    "audioEntries": 3,
+    "combinedWavSha256": "7d5ec46ae4dbe574751a483a2fc112fb918e4a4daf103b2be72bf5f55e6e1db0",
+    "crc": "PASS",
+    "readback": "BYTE_EQUAL",
+    "exactCandidateGitBlobs": [
+      "000affb2c19ae35d4b1a0142b643c3419c8eb7a6",
+      "68eef1c1e1c9412d1c9d66046dd4537a1ef27f55",
+      "35416cc0e52590068b1285fec83476b10d64ff03"
+    ]
+  },
+  "sharedRenderer": {
+    "sourceChecks": 24,
+    "renderChecks": 16,
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "scenes": [
+      "fastener-bolt",
+      "fastener-wood",
+      "fastener-sheet",
+      "reference-bolt",
+      "reference-nut",
+      "reference-sheet",
+      "reference-wood",
+      "drive-default"
+    ],
+    "changedPixels": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nonBackgroundPixels": [
+      72842,
+      65723,
+      65216,
+      58348,
+      19619,
+      27342,
+      34993,
+      169705
+    ],
+    "scope": "New shared shader branch isolation across eight sampled existing scenes, not all renderer consumers or native browser."
+  },
+  "evidence": {
+    "file": "R125_BACKLIGHT_SHARED_EGL_KANIT.zip",
+    "library": "file_00000000941c8210a8a3ce9343c9e3f6",
+    "bytes": 775048,
+    "sha256": "5a4cab8313a9c8ff8afabf827554ac4966de9a696bd60533192196ea4f6ed486",
+    "entries": 30,
+    "crc": "PASS",
+    "readback": "BYTE_EQUAL"
+  },
+  "previousBaseline": "a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913",
+  "priorNativeScope": "7/7 accepted only on previous 288-entry package",
+  "remaining": {
+    "newCandidateNative": "NOT_RUN",
+    "physicalGpu": "NOT_RUN",
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN",
+    "publication": "BLOCKED"
+  },
+  "actions": 0,
+  "activeAppChanges": 0,
+  "voiceRegeneration": 0,
+  "section3": "FROZEN"
+}

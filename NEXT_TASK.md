@@ -1,3 +1,8 @@
+# R125 — yeni arka ışıklı sesli test adayı ve ortak PBR izolasyonu
+
+
+R125 — LCD backlight exact üç kaynak yeni 289 girişli TEST ONLY pakete alındı; 285 eski giriş byte eşit, 3 kaynak değişti + 1 manifest; 11/11 ses ve birleşik WAV hash aynen. Library file_00000000388c82109c2e85f08ff610d7, SHA256 772be51e5dd2ea8ba359bc6fc0a48eb714119aae9fc2c16d1ef98a3c4730c472, 8136637 B, CRC ve raw byte readback PASS. Yeni paylaşılan PBR izolasyonu 24/24 kaynak, 16/16 gerçek EGL kontrolü PASS: sekiz R28 vida/bağlantı/takım sahnesi, önce/sonra sıfır değişen piksel, boş olmayan çizimler; yeni tag3 çakışması yok. Kanıt Library file_00000000941c8210a8a3ce9343c9e3f6, SHA256 5a4cab8313a9c8ff8afabf827554ac4966de9a696bd60533192196ea4f6ed486, 775048 B, 30 giriş, CRC ve raw readback PASS. 0 Actions, aktif app değişikliği 0, ses üretimi 0. Önceki 7/7 native yalnız 288 girişli baseline için geçerli; yeni aday native NOT_RUN, fiziksel GPU NOT_RUN, nihai Q2, doğal dinleme, kesin çıktı hakkı, ANA ve tam kabul açık, yayın BLOCKED. Bölüm3 FROZEN, onaylı sıra LOCKED. Yalnız yeni gerçek kabul; başarılı testleri tekrarlama.
+
 # R125 — yeni LCD arka ışığı EGL kanıtı; yayın açık değil
 
 
