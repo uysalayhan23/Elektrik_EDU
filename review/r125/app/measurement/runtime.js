@@ -1,5 +1,6 @@
 'use strict';
 (function(){
+ if(window.__EDU_R125_REDIRECTING)return;
  const D=window.EDU_MEASURE,M=window.EDU_MEASURE_MODEL,P=window.EDU_R28_PBR,$=id=>document.getElementById(id),el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
  const selectedQuery=new URLSearchParams(location.search),requestedLesson=selectedQuery.get('lesson'),entryId=selectedQuery.get('entry'),entries=Object.freeze({"edu9-tee-u4-app2":{"lesson":"volt","title":"Gerilim ölçme uygulaması","order":"Uygulama 4.2","pages":[93,95]},"edu9-tee-u4-app3":{"lesson":"amp","title":"Akım ölçme uygulaması","order":"Uygulama 4.3","pages":[98,100]},"edu9-tee-u4-app4":{"lesson":"freq","title":"Frekans ölçme uygulaması","order":"Uygulama 4.4","pages":[102,103]},"edu9-tee-u4-app5":{"lesson":"cos","title":"Güç ve güç katsayısı uygulaması","order":"Uygulama 4.5","pages":[106,108]},"edu9-tee-u4-app6":{"lesson":"energy","title":"Elektrik sayacıyla enerji ölçme uygulaması","order":"Uygulama 4.6","pages":[111,112]}}),entry=entryId&&Object.hasOwn(entries,entryId)?entries[entryId]:null;
  const selected=D.find(x=>x.key===requestedLesson);

@@ -1,3 +1,7 @@
+# R125 tek giriş ve merkezi ses yolu düzeltmesi
+
+Eski ana 4.7 adresi erken rich-v1 yönlendirmesi; review doğrudan açıldığında rich zorunlu, başka ölçüm konuları ana uygulamaya döner. 9/9 yönlendirme kaynak fixture; yeni native yok. İnceleme eski sesleri ana audio klasöründen okur, yeni Enpe kullanıcı sonra. Kitap sayfası başlıkta görünür; okunabilir anlatım ve kontrol kontrastı. İlk üç/Bölüm3/özgün kayıtlar/LOCKED korunur. Yeni Actions 0. Nihai kalite kapıları açık.
+
 # Unit 4 kitap sayfası ve içerik kimliği düzeltmesi
 
 {"status":"UNIT4_CATALOG_ROUTE_CORRECTION_SOURCE_VERIFIED_NATIVE_OPEN","video":"51s: hover page 89 at ~40s then click page 87–88 at ~41s, URL lesson=five; no wrong href confirmed in video; confusing list ordinals and shared application URLs confirmed in source","checks":77,"pass":77,"scope":"20 catalog rows (13 topics, 6 applications, 1 assessment) cross-checked against actual lesson content; generated URL and label identity checks; JavaScript syntax; no native browser run","changes":["actual printed chapter/application identifiers instead of generic row ordinals, page labels on buttons","five shared application routes retain chosen identity, exact printed page and application title; shared laboratory remains explicitly shared","both energy entries route to existing owner review","explicit invalid measurement route rejected, no fallback to voltmeter"],"protected":"no chapter3, first three, Enpe, audio, model or CGI changes; final release remains blocked","actions":0}
