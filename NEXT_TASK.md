@@ -1,3 +1,8 @@
+# R125 son paket hedefli bütünleşik kabul PASS; nihai kabul açık
+
+
+R125 15.12.2026 — Son 288 girişli material sesli paketin tam dosya kimliği doğrulandı; canonical SHA256 b2542d048b3efee1be1ab24c5066d25f87c41297315b7b2d6649b95191551782, Windows üzerinde yeniden kurulan dosyalar teslim ZIP ile 288/288 tekil SHA256 eşit (ZIP sıkıştırma baytı yeniden kurulmadı). Bağımsız 327/327 denetim: 280 kaynak, 278 aynen ve iki overlay zinciri; 11/11 özgün PCM cue örnekleri birebir, aralıklar çakışmaz, sessiz padding sıfır, ilk kayıt aynen. Yeni 7/7 hedefli Windows Edge bütünleşik kabul: üç 3D sahne + ses + ölçüm + karşılaştırma eş zamanlı; kapat/aç izolasyonu, reload üç kayıt geri ve enerji kapalı, sıfır HTTP/sayfa hatası. Run 49461346460/job 152258910249/artifact 16842531643. Microsoft Basic Render Driver raporlandı, fiziksel GPU NOT_RUN. Kanıt ZIP Library file_00000000cf2c821082ea50015f50b373 SHA256 f8ff95c8ec4442ba3f712e80db1c5eb329d9c5d9f1f8bf9fee9f04c0485a13f8, raw byte/CRC PASS; bağımsız denetim kodu dahil. Paket ve 11 ses değişmedi, aktif app değişikliği 0, Bölüm 3 dondurulmuş, 1 yeni Actions. Doğal dinleme, haklar, fiziksel GPU/Q2, tam uygulama kabulü ve ANA açık; hedefli bütünleşik kabul PASS, aktif yayın BLOCKED. ANA yeni paket hash aramasında 0 (kesin yokluk kanıtı değil). Kanıt docs/edu-recovery/R125_FINAL_INTEGRATION_DELIVERY_EVIDENCE.json. Onaylı sıra ve LOCKED korunur; yalnız yeni gerçek kabul imkânı, başarılı testleri/11 sesi tekrar etme.
+
 # R125 metal yüzey dokusu ve güncel sesli test adayı
 
 

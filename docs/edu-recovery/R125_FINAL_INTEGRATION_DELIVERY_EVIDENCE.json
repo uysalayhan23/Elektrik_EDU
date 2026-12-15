@@ -1,0 +1,85 @@
+{
+  "status": "EXACT_FINAL_PACKAGE_TARGETED_INTEGRATION_ACCEPTED_TEST_ONLY",
+  "candidate": "42c5f94cd78642f02f71664749efb2af233318f4",
+  "tree": "55ab7d4a363dd48beff23dcdedb1edf4b225d5fc",
+  "package": {
+    "library": "file_0000000082ac81f48bc1411d5401415b",
+    "sha256": "a41e6f946750dc88ef349b704c39121d5fc41158e277aaac8fc14ae62a509913",
+    "entries": 288,
+    "canonicalSha256": "b2542d048b3efee1be1ab24c5066d25f87c41297315b7b2d6649b95191551782",
+    "windowsPerFileIndependentMatch": 288,
+    "compression": "reconstructed exact file contents, not original ZIP byte stream in runner"
+  },
+  "audit": {
+    "checks": 327,
+    "sourceEntries": 280,
+    "originalUnchanged": 278,
+    "overlaidSources": 2,
+    "cuesExactPCM": 11,
+    "firstClipRetained": true,
+    "paddingZero": true,
+    "nonoverlap": true,
+    "scope": "final archive lineage and exact sample-to-cue association, not perceptual speech quality"
+  },
+  "native": {
+    "commit": "15c6868a45e01be16b59db71b055d4be8f79f633",
+    "run": 49461346460,
+    "job": 152258910249,
+    "artifact": 16842531643,
+    "artifactBytes": 553135,
+    "artifactSha256": "2dd438b73fea9c379c153e0499e5e72c1215097e53e000b3d770d4a041ad761c",
+    "pass": 7,
+    "total": 7,
+    "checks": [
+      "three independent scenes plus active recorded narration",
+      "energy time step updates exact reading during narration",
+      "comparison results independent of captured observation",
+      "close and reopen independent scenes without resetting playback or measurement",
+      "lesson comparison and narration checkpoints restored together",
+      "simulated power off after reload with observation retained",
+      "zero HTTP requests and page errors"
+    ],
+    "gpu": "ANGLE (Microsoft, Microsoft Basic Render Driver (0x0000008C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "scope": "exact package targeted R125 energy lesson cross-module integration, not every lesson or physical GPU acceptance",
+    "scripts": [
+      {
+        "path": "docs/edu-recovery/tests/R125_FINAL_INTEGRATION_NATIVE.cjs",
+        "blob": "3f6ffd0371fc668d50a349f2da3b62d667efdc19"
+      },
+      {
+        "path": "docs/edu-recovery/tests/R125_FINAL_PACKAGE_IDENTITY.py",
+        "blob": "8bb8188375004a48b338d8afad74a86bccfdda8b"
+      }
+    ]
+  },
+  "evidence": {
+    "library": "file_00000000cf2c821082ea50015f50b373",
+    "file": "R125_FINAL_INTEGRATION_KANIT.zip",
+    "bytes": 559204,
+    "sha256": "f8ff95c8ec4442ba3f712e80db1c5eb329d9c5d9f1f8bf9fee9f04c0485a13f8",
+    "rawReadback": "BYTE_EQUAL_CRC_PASS",
+    "includes": [
+      "exact native evidence zip",
+      "independent audit script",
+      "327-check detailed JSON"
+    ]
+  },
+  "remaining": {
+    "naturalListening": "NOT_RUN",
+    "rights": "OPEN",
+    "physicalGpu": "NOT_RUN_SOFTWARE_RENDERER",
+    "Q2": "OPEN",
+    "ANA": "OPEN",
+    "fullAcceptance": "OPEN_TARGETED_INTEGRATION_PASSED",
+    "publication": "BLOCKED"
+  },
+  "ana": {
+    "head": "8564f11ecdde9605e314bb206c30d5084cbce3a5",
+    "exactPackageSearchMatches": 0,
+    "scope": "no matching indexed acceptance found; not proof of absence"
+  },
+  "actions": 1,
+  "voiceRegeneration": 0,
+  "appChanges": 0,
+  "section3": "FROZEN"
+}
