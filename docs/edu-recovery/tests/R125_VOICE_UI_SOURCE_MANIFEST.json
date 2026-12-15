@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "referenceCommit": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "sourceCommit": "c8aab905fe2bc9626506834c68acf06082ec2124",
-  "sourceTree": "595a2dba5231f0b33b3ed8387e2324ed4ab37198",
+  "sourceCommit": "e7ae9afcae429194bd405a93a2d36e0a929fa539",
+  "sourceTree": "58a25a1e6e6766d2fe2868e2a301dceb67c72bdd",
   "files": [
     {
       "path": "BASLAT.bat",
@@ -98,11 +98,11 @@
     },
     {
       "path": "app/dashboard.css",
-      "sha": "67726db87d62df4d09805d29b9fd5230832ff579"
+      "sha": "8174d3f5f9a24127f3293278b5930f47febb9a6c"
     },
     {
       "path": "app/dashboard.js",
-      "sha": "4fcc1d42271143dc16dc4e9dc4472e2c2b3c9ca5"
+      "sha": "0e18b1b996be2391440f796db437c2774b9daace"
     },
     {
       "path": "app/draw9/content.js",
@@ -2301,5 +2301,5 @@
     "source": "Existing private test-only accepted 307-file package; copy to disposable runner, never public repo. No new speech synthesis."
   },
   "ownerApprovedLayoutReference": "c502ba56d440619d9051638ede37cdf1bcb074de",
-  "authorizedDelta": "Fixed voice toolbar and global catalog book-index numbering; lesson content and CGI unchanged"
+  "authorizedDelta": "Recent ten catalog entries added to dashboard only; approved lesson and voice controls unchanged"
 }

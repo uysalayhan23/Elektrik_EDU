@@ -803,3 +803,7 @@ R125 ses düğmeleri sabit üst kontrol şeridine taşındı; metinden yüksekli
 
 ## Kitap indeksi ortak numaralandırma
 Kullanıcı tüm sayfa listelerinde aynı kitap numarası ve indeks sırası istedi. Aday `c8aab905fe2bc9626506834c68acf06082ec2124`, tree `595a2dba5231f0b33b3ed8387e2324ed4ab37198`, parent `a2a26a79e5f7d5b26c6e639214765083a5317303`. Delta: [{"path":"app/dashboard.css","before":"68d487d47f69c71fbddd42f018a62f46ca383b68","sha":"67726db87d62df4d09805d29b9fd5230832ff579"},{"path":"app/dashboard.js","before":"06f6626fc4475f7386e8b0d7b427b546343d5e2c","sha":"4fcc1d42271143dc16dc4e9dc4472e2c2b3c9ca5"}]. 46 kitap katalogda; 5 indeksli kitap, 25 birim, 218 özgün kayıt korundu; 32 yalnız indeks başlığı gösterildi, 41 kitabın indeksi eksik. Sayfalar kaynak katalogdan; yeni PDF doğrulaması yapılmadı. Native NOT_RUN. Ses düğmeleri üst şerit, mevcut ders/CGI/sesler değişmez. ANA alımı doğrulanmadı; DTS ayrı repo salt okunur PROTOCOL.md LOCKED. 
+
+
+## Dashboard son 10 içerik
+Aday e7ae9afcae429194bd405a93a2d36e0a929fa539, tree 58a25a1e6e6766d2fe2868e2a301dceb67c72bdd, parent 33ab74d9d198859fbd6f1d82ce8ab2765ff9b098. Yalnız app/dashboard.js ve app/dashboard.css ürün deltası. Mevcut storage v1 alanı korunarak recent (en çok 10) eklenir; yalnız dashboard açılışları, eski last geçişi, tahmini geçmiş yok. 10/10 kaynak fixture; native NOT_RUN. docs/edu-recovery/RECENT_10_DASHBOARD_DELIVERY.json. ANA alımı doğrulanmadı; DTS ayrı repo salt okunur PROTOCOL.md LOCKED.

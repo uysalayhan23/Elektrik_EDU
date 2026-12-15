@@ -1,0 +1,20 @@
+{
+  "status": "RECENT_10_DASHBOARD_SOURCE_READY_NATIVE_OPEN",
+  "scope": "Most recently opened distinct catalog records via dashboard, not proof of completed study. Only legacy last record can migrate; no invented prior visits. Direct file and lesson-to-lesson visits outside dashboard are not tracked.",
+  "checks": [
+    "empty storage",
+    "migration preserves old last",
+    "limit and most recent order",
+    "reopen deduplicates",
+    "different book identity retained",
+    "same path different applications retained",
+    "malformed history filtered",
+    "existing flags survive",
+    "legacy path retained without guessing",
+    "current last authoritative"
+  ],
+  "actions": 0,
+  "native": "NOT_RUN",
+  "storage": "Existing Elektrik_EDU:dashboard:v1 additive recent field; merge latest stored history on dashboard launch, same existing deletion protection, max ten, identity book+id, legacy ambiguous path not guessed",
+  "protected": "Only dashboard JS/CSS plus handoff records; R125/voice/CGI/lesson sources unchanged."
+}

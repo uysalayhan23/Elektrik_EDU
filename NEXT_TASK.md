@@ -1,3 +1,7 @@
+# Dashboard — son çalıştığım 10 ders
+
+Ana sayfada son açılan 10 farklı katalog içeriği; kitap adı, konu numarası, sayfa ve güncel ders bağlantısı. Yeniden açılan içerik başa gelir. Eski son içerik kaydı kayıpsız aktarılır; olmayan geçmiş uydurulmaz. 10/10 kaynak davranış kontrolü, native NOT_RUN. Yalnız dashboard üzerinden açılanlar izlenir. Onaylı ekran, Enpe, indeks, ilk üç ve Bölüm3 korunur. LOCKED, §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0, DTS ANA salt okunur PROTOCOL.md ve açık kalite kapıları aynen.
+
 # Tüm kitaplıkta kitap indeksine bağlı numaralandırma
 
 {"status":"GLOBAL_INDEX_NUMBERING_SOURCE_VERIFIED_NATIVE_OPEN","scope":"All available indexed books, not invented TOCs for unindexed books","booksTotal":46,"indexedBooks":5,"units":25,"existingRowsPreserved":218,"indexOnlyPlaceholders":32,"checks":"All existing row identities, printed pages, title, path and fields exact; monotonic known page order; same-page chapter numeric order; unique IDs; known index sections without lessons shown unprepared; JS syntax PASS","missingIndexes":41,"unknownPages":"Explicit unknown, not inferred","source":"Existing repository catalog metadata, not newly compared to PDF","native":"NOT_RUN","actions":0,"protected":"Voice toolbar, approved lesson shell, all original lesson sources and recordings unchanged; chapter3 content untouched (catalog numbering only)"}
