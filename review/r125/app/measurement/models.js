@@ -83,12 +83,18 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  function lcd(x,y,z,w,d,label,overrideText=null){const str=overrideText??lcdText(lcdValue(s,label)),ink=[.075,.13,.10,0,.86],glyph={'0':'abcdef','1':'bc','2':'abdeg','3':'abcdg','4':'bcfg','5':'acdfg','6':'acdefg','7':'abc','8':'abcdefg','9':'abcdfg','-':'g','.':'p'},step=w/(str.length+1),H=Math.min(d*.67,step*1.48),S=step*.68,K=Math.max(.004,Math.min(S,H)*.13),seg={a:[0,-H/2,S,K],b:[S/2,-H/4,K,H/2-K],c:[S/2,H/4,K,H/2-K],d:[0,H/2,S,K],e:[-S/2,H/4,K,H/2-K],f:[-S/2,-H/4,K,H/2-K],g:[0,0,S,K],p:[S*.42,H/2,K,K]};
   for(let i=0;i<str.length;i++)for(const k of glyph[str[i]]||''){const [dx,dz,ww,dd]=seg[k];box(x+(i-(str.length-1)/2)*step+dx,y,z+dz,ww,.004,dd,ink)}
  }
- const r=calc(s),y=.13;box(0,-.13,0,7.3,.26,4.8,mat.board);
+ const r=calc(s),y=.13;
+ // R125 training bench: illustrative laminated panel and underside supports; no electrical changes.
+ if(s.key==='energy'){const base=[.23,.28,.31,0,.69],edge=[.43,.48,.51,0,.62];box(0,-.22,0,7.3,.08,4.8,base);box(0,-.145,0,7.3,.07,4.8,edge);box(0,-.075,0,7.28,.15,4.78,mat.board);for(const x of [-3.15,3.15])for(const z of [-1.92,1.92])cyl(x,-.30,z,.15,.08,mat.black);}else box(0,-.13,0,7.3,.26,4.8,mat.board);
  function wire(a,b,m=mat.black){if(Math.hypot(a[0]-b[0],a[1]-b[1])>.001)tube([[a[0],y,a[1]],[b[0],y,b[1]]],.042,m)}
  for(const e of diagram(s)){const [a,b]=[e.a,e.b],x=(a[0]+b[0])/2,z=(a[1]+b[1])/2,dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),u=[dx/l,dz/l];if(e.type==='wire'){wire(a,b);continue}const h=e.type==='switch'?.20:e.type==='source'?.58:e.type==='meter'?.4:.34,p=[x-u[0]*h,z-u[1]*h],q=[x+u[0]*h,z+u[1]*h];wire(a,p,e.type==='source'?mat.red:mat.black);wire(q,b);
  if(e.type==='switch'){for(const t of [p,q])cyl(t[0],.22,t[1],.075,.24,mat.metal);tube([[p[0],.37,p[1]],[q[0],e.closed?.37:.68,q[1]]],.045,mat.metal)}
- if(e.type==='source'){box(x,.38,z,Math.abs(u[0])*1.15+.72,.74,Math.abs(u[1])*1.15+.72,mat.blue);box(x,.77,z,.55,.025,.33,mat.black)}
- if(e.type==='meter'){box(x,.32,z,.75,.57,.75,mat.black);box(x,.622,z,.55,.027,.37,mat.green);lcd(x,.638,z,.50,.32,e.label);for(const t of [p,q])cyl(t[0],.23,t[1],.065,.22,mat.metal)}
+ if(e.type==='source'){box(x,.38,z,Math.abs(u[0])*1.15+.72,.74,Math.abs(u[1])*1.15+.72,mat.blue);box(x,.77,z,.55,.025,.33,mat.black);
+ if(s.key==='energy'){const panel=[.22,.27,.30,0,.58],glass=[.55,.66,.48,0,.38];box(x,.79,z,.50,.012,.28,glass);lcd(x,.801,z,.46,.25,'V',lcdText(s.voltage));for(const side of [-1,1]){box(x,.754,z+side*.64,.50,.028,.30,panel);cyl(x,.786,z+side*.64,.095,.05,mat.black);cyl(x,.816,z+side*.64,.056,.012,side===-1?mat.red:mat.black);}cyl(x+.20,.76,z+.25,.055,.045,r.live?[.18,.64,.31,0,.40]:mat.black);}}
+
+ if(e.type==='meter'){box(x,.32,z,.75,.57,.75,mat.black);box(x,.622,z,.55,.027,.37,mat.green);lcd(x,.638,z,.50,.32,e.label);for(const t of [p,q])cyl(t[0],.23,t[1],.065,.22,mat.metal);
+ if(s.key==='energy'){const bezel=[.25,.30,.33,0,.49];for(const side of [-1,1])box(x+side*.31,.617,z,.044,.04,.59,bezel);for(const side of [-1,1])box(x,.617,z+side*.27,.58,.04,.036,bezel);}}
+
  if(e.type==='load'){const on=e.label==='R2'?s.load2:s.load1;box(x,.25,z,.6,.38,.67,mat.black);cyl(x,.49,z,.22,.13,mat.metal);ell(x,.72,z,.23,.27,.23,r.live&&on?mat.yellow:mat.white)}}
  // Separate pedagogical display, not a wired meter or a manufacturer-specific housing.
  if(s.key==='energy'){const x=-1.50,z=0,frame=[.18,.26,.33,0,.52],bezel=[.055,.075,.09,0,.48],display=[.56,.67,.47,0,.76];
