@@ -1,3 +1,7 @@
+# Ortak eğitim nihai tamamlama — birleşik R125 aday
+
+§0.6 kullanıcı onayı LOCKED. Aday 33450dd3189d5b83a454ffd24c5c01814398181a; 5 kaynakla zengin 11 bölüm/47 cümle dokuz aşamalı ortak motora bağlandı, ayrı sürüm ilerleme kaydı, eski kayıt korunumu, 18/18 gerçek kaynak ve kontrollü shell fixture PASS, native NOT_RUN. Cumulative exact-source overlay docs/edu-recovery/R125_COMMON_FINAL_DELIVERY.json. Yeni özellik/kozmetik mikro tur yok. Sonraki: tek bütünleşik kabul koşusu (Actions için ayrı onay), mevcut Enpe üretim yolunda gerçek ses ve senkronizasyon, zorunlu Q1–Q4/hak/GPU/ANA, sonra ortak sistem dondurma ve uygun geçmiş dönüşüm. DNS ancak erişim koşulu değişirse yeniden dene. 37/37 V2 tarihsel, yeni aday kabulü değil. İlk üç/Bölüm3/11 ses/LOCKED koru; R126 ve aktif yayın kilitli.
+
 # R125 RICH V5 — sayaç yüzey ve gövde ayrıntıları
 
 Aday 7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5; rich-v1 seçmeli referans sayaçta polimer PBR yüzey, ön birleşim ve LCD çerçeve; 1944 ek vertex, mevcut zarf ve metal/LCD korunur. 34/34 gerçek geometri/paketleme grup kontrolü PASS, 3/3 kaynak; native/GPU/fotogerçekçi kabul açık. Enpe curl DNS engelli, gerçek sentez yok, eski atölye korunur. 0 Actions. §0.3/0.4/0.5 LOCKED, ilk üç/Bölüm3 FROZEN, 11 ses, R126/yayın kilitli; önceki 37/37 kabul korunur, yeni aday kabulü değildir. Kanıt docs/edu-recovery/R125_RICH_V5_DELIVERY.json. Sonraki gerçek Enpe üretimi ve native eşzamanlı CGI kabulü; gereksiz tekrar yok.

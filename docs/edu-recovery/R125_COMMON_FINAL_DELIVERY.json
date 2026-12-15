@@ -1,0 +1,92 @@
+{
+  "candidate": "33450dd3189d5b83a454ffd24c5c01814398181a",
+  "parent": "7e6cc82f1d1c2bd0fbf592fc29b81dfeec7f49a5",
+  "tree": "ff754c6ff2f19dd50380ba80fb81f6bb33a8b019",
+  "status": "INTEGRATED_TEST_ONLY",
+  "sources": {
+    "app/guided-engine/r125-pilot.js": "dc8ff83c5c81122a0995a56f9ce4cc03040de181",
+    "app/guided-engine/fixed-panel.js": "ab7f233a62e55f174a66eec549ec1d3d4318ff90",
+    "app/guided-engine/golden-shell.js": "e3798cf6d805bdfaac65192a55477ff5fa8732ba",
+    "app/guided-engine/r125-rich-panel.js": "d294bbbb84ed878b231a3d66819b0b0a89a54a54",
+    "app/guided-engine/engine.js": "f13da9b282d7ce8738c53b0b0f85e5edac2ad690"
+  },
+  "scope": "Rich version is now connected to the existing nine-stage guided engine; 11 rich paragraphs and 47 sentences, per-version progress scope, old journal and voice retained; rich panel offers selected part ownership to the common shell. Prior V5 geometry unchanged.",
+  "checks": {
+    "pass": 18,
+    "fail": 0,
+    "scope": "Exact engine/pilot/rich narration sources, journal and controlled DOM/shell fixture; no native browser, media or GPU acceptance",
+    "exactSourceBlobs": [
+      "f13da9b282d7ce8738c53b0b0f85e5edac2ad690",
+      "dc8ff83c5c81122a0995a56f9ce4cc03040de181",
+      "bc53ce03c5c3daef9feed458b77850981f12214a"
+    ],
+    "legacyJournalBytesUnchanged": true,
+    "wrongRichParagraphBlocked": true,
+    "richReplay": true,
+    "legacyCallbackCannotStealFocus": true
+  },
+  "cumulativeFromFixedV2": [
+    {
+      "path": "app/guided-engine/engine.js",
+      "status": "modified"
+    },
+    {
+      "path": "app/guided-engine/fixed-panel.js",
+      "status": "modified"
+    },
+    {
+      "path": "app/guided-engine/golden-shell.js",
+      "status": "modified"
+    },
+    {
+      "path": "app/guided-engine/r125-3d-cue.js",
+      "status": "added"
+    },
+    {
+      "path": "app/guided-engine/r125-meter-finish.js",
+      "status": "added"
+    },
+    {
+      "path": "app/guided-engine/r125-pilot.js",
+      "status": "modified"
+    },
+    {
+      "path": "app/guided-engine/r125-rich-narration.js",
+      "status": "added"
+    },
+    {
+      "path": "app/guided-engine/r125-rich-panel.js",
+      "status": "added"
+    },
+    {
+      "path": "app/guided-engine/r125-sentence-visual.js",
+      "status": "added"
+    },
+    {
+      "path": "app/measurement/lesson.html",
+      "status": "modified"
+    },
+    {
+      "path": "app/measurement/runtime.js",
+      "status": "modified"
+    },
+    {
+      "path": "app/voice/index.html",
+      "status": "modified"
+    },
+    {
+      "path": "app/voice/r125-rich-workshop.js",
+      "status": "added"
+    }
+  ],
+  "actionsUsed": 0,
+  "open": [
+    "Actual Enpe synthesis (prior DNS blocker; no repeat without changed access)",
+    "verified WAV/JSON and linguistic listening",
+    "actual integrated Windows/Edge and CGI visual/GPU/Q1–Q4",
+    "rights and ANA acceptance",
+    "common system freeze, eligible conversion, active publication"
+  ],
+  "release": "BLOCKED",
+  "legacy": "Previous V2 37/37 native is historical; main root app and previous eleven audio recordings untouched."
+}
