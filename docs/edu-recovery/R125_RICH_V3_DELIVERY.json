@@ -1,0 +1,31 @@
+{
+  "candidate": "9e892ab773c22a4ad4b484b4be6a1660bc1a6dc2",
+  "tree": "5dd82801ee8aa240d54cefbf33e69e36bf197197",
+  "parentRichV2": "2e7e5de8d30c2cf25c73d4c4d0d24c96f7ff43e1",
+  "intermediate": "3e716efc25e5189c5f27b6b836ef2f793ba54364",
+  "status": "TEST_ONLY_SOURCE_DELIVERED",
+  "sources": {
+    "app/guided-engine/r125-sentence-visual.js": "848ec32e1b3d1cff74ff113403bd4e71f872bf31",
+    "app/guided-engine/r125-rich-panel.js": "63cca8552847f0e0ef30b12566b908c1c17ea137",
+    "app/measurement/runtime.js": "a04e1a6d60e99ad8acc481ebf7731eb50ce662c2",
+    "app/measurement/lesson.html": "dc57123f1dd86cd063e0e9a09470034c532258c6"
+  },
+  "scope": "47 separate sentence visual plans, existing real CGI camera presets and read-only source/switch/meter/load explanatory diagram, media currentTime progress within verified WAV interval, manual mode without audio progress; no model state mutation, no new photorealistic geometry.",
+  "checks": {
+    "intermediatePureAndAnchors": {
+      "pass": 15,
+      "fail": 0,
+      "scope": "Synthetic sentence IDs and cue clock, pure plan/frame and source anchors; not native media or CGI rendering."
+    },
+    "finalReadback": "4 expected source blobs",
+    "finalDelta": "buffering suppression, stale marker cleanup, render return size receipt; not native tested",
+    "native": "NOT_RUN",
+    "realSynthesis": "BLOCKED_DNS",
+    "realSpeechAlignment": "NOT_RUN",
+    "photorealGeometry": "NOT_RUN"
+  },
+  "actionsUsed": 0,
+  "release": "BLOCKED",
+  "legacy": "Main root app unchanged; earlier V2 37/37 remains historical; 11 original recordings unchanged; rich text unchanged; Enpe workshop V2 source retained.",
+  "next": "Real Enpe model access and generation, actual WAV/JSON and native pointer/audio/CGI acceptance; richer topic-specific CGI geometry and animations. No synthetic audio acceptance. New Actions requires explicit permission."
+}

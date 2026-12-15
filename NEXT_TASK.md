@@ -1,3 +1,7 @@
+# R125 RICH V3 — cümleye özgü CGI odak ve görsel açıklama
+
+Aday 9e892ab773c22a4ad4b484b4be6a1660bc1a6dc2; RICH V2 tabanından dört kaynak, 47 cümle planı, mevcut CGI kamera ve salt okunur açıklama/gösterim, doğrulanmış WAV aralığında media currentTime ilerlemesi; manuel mod gerçek ses değildir. 15/15 ara aday sentetik plan/frame ve anchor kontrolü; son tamponlama/receipt düzeltmesi native NOT_RUN. Enpe model erişimi DNS engelli, gerçek sentez/dilsel hizalama NOT_RUN; yeni fotogerçekçi geometri NOT_RUN. 0 Actions. 37/37 V2 önceki kabul korunur, yeni kabul değildir. §0.3/0.4/0.5 LOCKED, ilk üç/Bölüm3 FROZEN, 11 özgün ses, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_RICH_V3_DELIVERY.json. Sonraki: gerçek Enpe erişimi/sentez ve WAV/CGI kabulü, konuya özgü yeni CGI/animasyon; yeni Actions yalnız açık onay.
+
 # R125 RICH V2 — Enpe AI cümle üretim bağlantısı
 
 Aday 2e7e5de8d30c2cf25c73d4c4d0d24c96f7ff43e1, RICH V1 tabanından dört kaynak; 47 cümle ayrı opt-in üretim, profil bankası, ZIP yedek/geri al, PCM örnek sınırından WAV+JSON, her PCM parçası SHA256 ve mevcut CGI odağı. 14/14 ilk çekirdek sentetik/anchor kontrolü (46e5cfe7); son aday atıf ve speaker guard ekledi, final native NOT_RUN. Gerçek Enpe sentezi/dilsel kabul/yeni CGI geometri NOT_RUN. 37/37 V2 önceki kabul korunur, yeni kabul değildir. 0 Actions. §0.3/0.4/0.5 LOCKED, ilk üç ders ve Bölüm3 FROZEN, 11 özgün ses, R126/yayın kilitli. Kanıt docs/edu-recovery/R125_RICH_V2_DELIVERY.json. Sonraki gerçek ses üretimi ve medya/CGI geçiş kabulü, konuya özgü CGI; gereksiz tekrar yok.
