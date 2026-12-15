@@ -15,7 +15,18 @@
     "native": "NOT_RUN",
     "realSynthesis": "BLOCKED_DNS",
     "speechAlignment": "NOT_RUN",
-    "gpu": "NOT_RUN"
+    "gpu": "NOT_RUN",
+    "realGeometryPacking": {
+      "pass": 30,
+      "fail": 0,
+      "sourceBlob": "426d9370e8eb48d9b98ffb7e38a4c36e569c5689",
+      "baseModelBlob": "000affb2c19ae35d4b1a0142b643c3419c8eb7a6",
+      "pbrBlob": "35416cc0e52590068b1285fec83476b10d64ff03",
+      "scope": "Node VM actual C.box, M.geometry and M.energyReferenceGeometry from exact V4 baseline, actual P.pack, five targets × three phases × two models; no GPU",
+      "addedVerticesMin": 0,
+      "addedVerticesMax": 5184,
+      "stateUnchanged": true
+    }
   },
   "enpeAccess": {
     "direct": "curl (6) Could not resolve host: huggingface.co",
