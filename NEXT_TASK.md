@@ -288,3 +288,7 @@ V20 arşivinden 4 özgün ders JS dosyası Git blob kimliğiyle birebir taşınd
 
 ## V25 — Zil ve diyafon özgün kaynak kurtarması
 V20 bell-lessons.js Git blob dd299f74e9bc0e2d5e5354d5459eb156f49f3024 birebir alındı: 15 ders, 25 bölüm, 18 soru. Toplam 35/75 özgün ders. Özgün EDUBell modeli ile yeni canlı şema/işlev blokları, yalıtılmış trafo, bir/iki buton-zil, kapı otomatiği, iki/dört daire ve diyafon kontrolü bağlandı. Kitap resimleri ve kaynak sahne dosyaları birebir yüklenmedi; diyafon işlevsel blok modelidir, terminal/gerçek video ve ses simülasyonu değildir. 40 özgün ders, 41 kitap indeksi, fotoğraf/CGI, doğal öğretmen ses kaydı, Windows kabulü açıktır. Mevcut adaylar, Altın Referans ve LOCKED dosyaları korunur. Bu teslim nihai kalite kabulü değildir.
+
+
+## V26 — Aydınlatma ve priz tesisatları kaynak kurtarması
+V20 install-lessons.js c73b79037a3036c2f3e27ef74598e1c06bb52c69 birebir alındı: 21 ders, 35 bölüm, 21 soru, kitap s.159–188. Toplam 56/75 özgün ders. EDUInstall özgün modeli kullanılarak yeni teknik şemalar, vaviyen, komütatör, impuls, KAKR, dimmer, LED ve iki linye priz deneyleri eklendi. Priz N/PE bağlantıları adlandırılmış düğümlerle gösterilir. Kitap referansları yeniden çizilmiş kavram örnekleridir, özgün görsel veya nihai CGI değildir. 19 özgün ders, 41 kitap indeksi, görsel ve doğal ses aktarımı, Windows kabulü açıktır. LOCKED, eski ana uygulama ve geçmiş kaynaklar korunur.

@@ -1,0 +1,51 @@
+'use strict';
+(function(g){
+const $=id=>document.getElementById(id),E=g.EDUInstall,old=g.scene,resetOld=g.resetMeasurement;
+let active='',key='',s=E.initial();
+const ink='#19343e',L='#915124',N='#2466aa',PE='#218449',yellow='#ffd56b';
+const line=(d,c=ink,w=3,ex='')=>'<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'" fill="none" stroke-linecap="round" stroke-linejoin="round" '+ex+'/>';
+const txt=(x,y,t,z=14,c=ink)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+z+'" font-family="Arial,sans-serif" text-anchor="middle">'+t+'</text>';
+const dot=(x,y,c=ink)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+c+'"/>';
+const pin=(x,y)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="white" stroke="'+ink+'" stroke-width="2"/>';
+const box=(x,y,w,h,t,fill='white')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="5" fill="'+fill+'" stroke="'+ink+'" stroke-width="2"/>'+txt(x+w/2,y+h/2+5,t,12);
+const contact=(x,y,on,label)=>pin(x,y)+pin(x+48,y)+line('M'+(x+4)+' '+y+'L'+(x+44)+' '+(on?y:y-19),ink,2.6)+txt(x+24,y-26,label,12);
+const lamp=(x,y,on,label,level=100)=>'<circle cx="'+x+'" cy="'+y+'" r="19" fill="'+(on?yellow:'white')+'" fill-opacity="'+(on?Math.max(.22,level/100):1)+'" stroke="'+ink+'" stroke-width="2"/>'+line('M'+(x-12)+' '+(y-12)+'L'+(x+12)+' '+(y+12)+' M'+(x+12)+' '+(y-12)+'L'+(x-12)+' '+(y+12),ink,1.8)+txt(x,y-27,label,12);
+const fuse=(x,y,label)=>box(x,y-9,50,18,'')+line('M'+(x+4)+' '+y+'H'+(x+46),ink,1.5)+txt(x+25,y-15,label,12);
+const svg=(d,h=300)=>'<svg viewBox="0 0 800 '+h+'" role="img" aria-label="Sanal tesisat teknik şeması"><rect width="800" height="'+h+'" rx="8" fill="#f7fafb"/>'+d+'</svg>';
+function rails(h){return txt(25,45,'L',15,L)+txt(775,45,'N',15,N)+line('M40 40H80 M130 40H155V'+(h-35),L)+fuse(80,40,'F')+line('M760 40V'+(h-35),N)+txt(400,h-8,s.power?'230 V~ · sanal besleme':'Sanal besleme kesik',13)}
+function branch(y,flag,label,states,offset=0){let d=dot(155,y,L)+line('M155 '+y+'H200',L)+contact(200,y,flag,label)+line('M248 '+y+'H350',L);const ys=states.map((_,i)=>y+i*65);d+=line('M350 '+ys[0]+'V'+ys.at(-1),L);
+states.forEach((on,i)=>{let z=ys[i];d+=dot(350,z,L)+line('M350 '+z+'H491',L)+lamp(510,z,on,'L'+(offset+i+1))+line('M529 '+z+'H760',N)+dot(760,z,N)});return d}
+function diagram(k,m){
+if(k==='socket'){
+let d=txt(28,50,'L',14,L)+txt(28,110,'N',14,N)+txt(28,352,'PE',14,PE)+line('M45 45H78 M128 45H165',L)+fuse(78,45,'F0')+line('M45 105H165',N)+contact(165,45,!s.tripped,'KAKR')+contact(165,105,!s.tripped,'')+line('M189 59V91',ink,1.4,'stroke-dasharray="4 4"')+line('M213 45H250V145H410 M250 145V240H410',L)+dot(250,145,L)+line('M213 105H235V310H770',N)+line('M45 348H770',PE,3,'stroke-dasharray="8 4"');
+for(const [j,y,ids,flag] of [[0,145,[2,4],s.f1],[1,240,[1,3],s.f2]]){d+=contact(410,y,flag,'F'+(j+1))+line('M458 '+y+'H680',L);for(let i=0;i<2;i++){const x=560+i*120,id=ids[i],on=m.outlets[id-1];d+=dot(x,y,L)+line('M'+x+' '+y+'V'+(y+14),L)+box(x-25,y+14,50,34,'P'+id,on?'#ffe6a3':'white')+txt(x,y+63,on?'230 V':'0 V',12);/* terminals are named to avoid line crossings */d+=txt(x-17,y+45,'N',10,N)+txt(x+17,y+45,'PE',10,PE)}}
+d+=txt(500,329,'Her P noktasının N ucu ortak N barasına, PE ucu ayrı PE barasına bağlıdır.',12)+txt(400,374,'N ve PE düğüm adları bağlantıyı temsil eder; kesişen kablo çizilmez.',12);return svg(d,390)}
+if(k==='rcd'){let d=txt(28,50,'L',15,L)+txt(28,245,'N',15,N)+line('M45 45H130 M178 45H290',L)+contact(130,45,!s.tripped,'KAKR')+contact(290,45,s.a,'S1')+line('M338 45H650V121',L)+lamp(650,140,m.lamps[0],'L1')+line('M650 159V240H178 M130 240H45',N)+contact(130,240,!s.tripped,'')+line('M154 60V225',ink,1.5,'stroke-dasharray="4 4"')+txt(420,130,'Fark akımı '+s.leak+' mA',19)+txt(420,161,s.tripped?'İki kutup açık':'İki kutup kapalı',16);return svg(d,280)}
+if(k==='two-way'||k==='two-way-group'){let h=340,d=rails(h)+line('M155 85H200',L)+dot(155,85,L)+pin(200,85)+pin(270,60)+pin(270,110)+pin(440,60)+pin(440,110)+pin(510,85)+line('M270 60H440 M270 110H440',L)+line('M204 85L266 '+(s.a?110:60)+' M444 '+(s.b?110:60)+'L506 85')+txt(235,34,'S1 COM')+txt(475,34,'S2 COM')+line('M510 85H570V'+(150+(m.lamps.length-1)*65),L);
+m.lamps.forEach((on,i)=>{let y=150+i*65;d+=dot(570,y,L)+line('M570 '+y+'H631',L)+lamp(650,y,on,'L'+(i+1))+line('M669 '+y+'H760',N)+dot(760,y,N)});return svg(d,h)}
+if(k==='impulse'){let d=rails(380)+line('M155 95H225',L)+dot(155,95,L)+contact(225,95,s.relay,'K1')+line('M273 95H591',L)+lamp(610,95,m.lamps[0],'L1')+line('M629 95H760',N)+dot(760,95,N);
+for(let i=0;i<3;i++){let y=165+i*55;d+=dot(155,y,L)+line('M155 '+y+'H225',L)+contact(225,y,false,'B'+(i+1))+line('M273 '+y+'H440',L)+dot(440,y,L)}
+d+=line('M440 165V275 M440 275H500',L)+box(500,258,80,34,'K1 bobin')+line('M580 275H760',N)+dot(760,275,N)+line('M540 258V135H249V112',ink,1.4,'stroke-dasharray="5 4"')+txt(400,350,'Buton darbesi bitti; röle son konumunu korur.',13);return svg(d,380)}
+if(k==='led'){let d=txt(145,38,'230 V~ giriş (ideal)')+box(50,70,190,150,'AC/DC sürücü','#e6eef2')+txt(145,240,'AC ve DC tarafları ayrı')+line('M240 105H300', '#bc3932')+line('M240 185H690V155',ink)+box(300,80,150,55,'PWM dimmer')+line('M450 105H690V120','#bc3932')+box(640,120,100,35,'LED',m.lamps[0]?yellow:'white')+txt(275,95,'+',14,'#bc3932')+txt(275,205,'−')+txt(510,70,'12 V DC örnek')+txt(510,248,'Görev oranı: '+m.level+' %');return svg(d)}
+if(k==='dimmer'){let d=rails(280)+dot(155,120,L)+line('M155 120H230',L)+box(230,100,140,40,'Dimmer '+(s.a?s.level+'%':'kapalı'))+line('M370 120H531',L)+lamp(550,120,m.lamps[0],'L1',m.level)+line('M569 120H760',N)+dot(760,120,N)+txt(400,210,'Göreli ışık modeli; faz kesme hesabı değildir.',13);return svg(d,280)}
+if(k==='dual'||k==='dualgroup'){let h=k==='dualgroup'?420:280,d=rails(h);const n=k==='dualgroup'?2:1;d+=branch(95,s.a,'S1',m.lamps.slice(0,n),0)+branch(n===2?255:185,s.b,'S2',m.lamps.slice(n),n);return svg(d,h)}
+let h=320;return svg(rails(h)+branch(95,s.a,'S1',m.lamps),h)}
+const refs={49:'rcd',50:'dual',51:'socket',52:'socket',56:'impulse',58:'single',59:'single',60:'two-way',61:'single',62:'group',63:'dual',64:'dualgroup',65:'two-way',66:'two-way-group',67:'dimmer',68:'impulse',69:'impulse',70:'led',71:'led',72:'led',73:'socket'};
+const metrics=items=>'<div class="metrics">'+items.map(([l,v])=>'<div class="metric">'+l+'<strong>'+v+'</strong></div>').join('')+'</div>';
+function reference(n){
+if(n===48){const labels=['Bina girişi','Sayaçlar','Daire panosu','Alıcı grubu','Tek alıcı'];let d='';labels.forEach((v,i)=>{let x=10+i*158;d+=box(x,95,145,60,v,'#e6eef2');if(i<4)d+=line('M'+(x+145)+' 125H'+(x+158),ink,2)});return svg(d,250)+metrics([['Ana kolon','Bina girişi → sayaçlar'],['Kolon','Sayaç → pano'],['Linye','Pano → alıcı grubu'],['Sorti','Dağıtım noktası → alıcı']])+'<p>Örnek sigorta hattı aşırı akımda açar; bu bir fiziksel tesisat planı değildir.</p>'}
+if(n===53||n===54){return svg(box(200,60,400,150,n===53?'Duy · merkez ve dişli kontak ayrı':'Armatür · mekanik koruma','#e6eef2'),260)+metrics(n===53?[['Merkez','Anahtarlanan faz'],['Dişli','Nötr']]:[['Sınıf I','PE koruma bağlantısı'],['Sınıf II','Çift / takviyeli yalıtım']])+'<p>İşlevsel gösterim; üretici bağlantı şeması değildir.</p>'}
+if(n===55){return svg(box(60,100,240,70,'Uygun LED sürücüsü')+line('M300 135H500')+box(500,100,230,70,'LED modül','#ffe6a3'),260)+metrics([['Giriş','Sürücüye uygun'],['Çıkış','LED akım/gerilim uyumu']])}
+if(n===57){return svg(box(180,50,440,140,'Erişilebilir metal gövde','#e6eef2')+line('M400 190V240',PE,5)+txt(400,264,'PE · koruma iletkeni',15,PE),290)+metrics([['PE','Normal yük dönüşü değildir'],['N','Çalışma dönüş hattı']])}
+return null}
+function render(k){active=k;const el=$('scene');el.className='scene-content';$('toggle').hidden=true;$('readout').hidden=true;$('faultAction').hidden=true;let type=k.slice(8),ref=type.startsWith('ref'),n=ref?Number(type.slice(3)):0;
+if(ref){const view=reference(n);if(view){el.innerHTML=view+'<p class="muted">Görsel 5.'+n+' için özgün kavram çizimi; kitap resmi bu pakette yoktur.</p>';return}type=refs[n];if(!type)throw Error('Unknown install reference '+n)}
+const m=E.model(type,s),b=(ev,t)=>'<button data-ins="'+ev+'">'+t+'</button>',flag=(ev,label)=>b(ev,label+' · '+(s[ev]?'1':'0'));
+let controls=b('power',s.power?'Beslemeyi kes':'Beslemeyi aç');if(['single','group','dual','dualgroup','two-way','two-way-group','dimmer','led','rcd'].includes(type))controls+=flag('a','S1');if(['dual','dualgroup','two-way','two-way-group'].includes(type))controls+=flag('b','S2');if(type==='impulse')for(let i=1;i<=3;i++)controls+=b('pulse','B'+i+' darbe');if(type==='socket')controls+=flag('f1','F1 (P2/P4)')+flag('f2','F2 (P1/P3)');if(type==='socket'||type==='rcd')controls+=b('reset','KAKR sıfırla')+'<label>Kaçak <select id="insLeak">'+[0,15,30,60].map(v=>'<option value="'+v+'" '+(s.leak===v?'selected':'')+'>'+v+' mA</option>').join('')+'</select></label>';if(type==='dimmer'||type==='led')controls+='<label>Işık <input id="insLevel" type="range" min="0" max="100" value="'+s.level+'"> '+s.level+'%</label>';
+const items=[['Besleme',m.live?'Etkin':'Kesik'],...m.lamps.map((v,i)=>['L'+(i+1),v?'Yanıyor':'Sönük']),...m.outlets.map((v,i)=>['P'+(i+1),v?'230 V':'0 V'])];if(type==='rcd'||type==='socket')items.push(['KAKR',s.tripped?'Açtı':'Kapalı']);if(type==='dimmer'||type==='led')items.push(['Işık',m.level+' %']);
+el.innerHTML=(ref?'<p class="muted">Görsel 5.'+n+' yerine canlı öğretim örneği; özgün kitap resmi ve kapalı şema henüz aktarılmadı.</p>':'')+diagram(type,m)+'<div class="row">'+controls+'</div>'+metrics(items)+'<p class="muted">Sanal ideal devre. Gerçek şebekede uygulama yapılmaz. KAKR eşik modeli açma süresi veya üretici uygunluğu kabulü değildir.</p>';
+el.querySelectorAll('[data-ins]').forEach(e=>e.onclick=()=>{s=E.transition(s,e.dataset.ins);render(active)});const lk=$('insLeak'),lv=$('insLevel');if(lk)lk.onchange=e=>{s=E.transition(s,'leak',e.target.value);render(active)};if(lv)lv.oninput=e=>{s=E.transition(s,'level',e.target.value);render(active)}
+}
+g.scene=(k,l,p,i)=>{if(!k.startsWith('install-')){active=key='';old(k,l,p,i);return}if(!active)old('closed',l,p,i);const id=l+':'+p;if(id!==key){key=id;s=E.initial()}render(k)};
+g.resetMeasurement=()=>{if(active){s=E.initial();render(active)}else resetOld()};
+})(window);
