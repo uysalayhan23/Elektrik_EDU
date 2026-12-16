@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "auditDate": "2026-12-16",
+  "auditedMain": "1dcdad27439afde1b95f6281f311eec925e92b4a",
+  "originalArchive": {
+    "name": "Elektrik_EDU_V20_Unite4_5_4.zip",
+    "sha256": "ce37c7981abb6453f40f119eda7dcaae9365bc90e7141ef7882c0783616a6c3e",
+    "files": 187
+  },
+  "scope": "Exact Git blob presence in current main tree, not all historical commits. A rewritten replacement is not byte-identical archive preservation.",
+  "visuals": {
+    "manifest": "V28_VISUAL_ASSET_MANIFEST.json",
+    "count": 131,
+    "exact": 131,
+    "bytes": 17015940,
+    "manifestSHA256": "5ffca72d2d7ef3cf8e11642243e5e3ef9c0e93c1ae232482d86b58bed51ab4a3",
+    "linkedParts": 164,
+    "uniqueLinkedImages": 92,
+    "brokenReferencePaths": 0,
+    "partsWithoutStaticReference": 39,
+    "acceptance": "Source identity and relative paths verified; Windows/Edge and CGI acceptance open."
+  },
+  "nonImages": {
+    "total": 56,
+    "exact": 23,
+    "pending": 33,
+    "files": [
+      {
+        "path": "BASLAT.bat",
+        "bytes": 37,
+        "gitBlob": "53dea063a9b6281e183bf8460935ce5e6c1492f8",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "EDU_CGI_SCHEMATIC_STANDARD_V1.0.md",
+        "bytes": 1312,
+        "gitBlob": "2da9809b4fe3f7db48be102a88a72e6fdc4ab0b3",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "OKU.txt",
+        "bytes": 3256,
+        "gitBlob": "9f343922303cb790cede0f3aac0c8bc3a9983a50",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V10_AKTARIM.txt",
+        "bytes": 1097,
+        "gitBlob": "fe52f73f5270b861d7be337e29227aca23729328",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V11_AKTARIM.txt",
+        "bytes": 925,
+        "gitBlob": "a8dc64bb12a4f9e02a92dfb129c273425cd1f41a",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V12_AKTARIM.txt",
+        "bytes": 742,
+        "gitBlob": "371a9f22c56d95213883ab68ffaed860634c4efb",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V13_AKTARIM.txt",
+        "bytes": 548,
+        "gitBlob": "a8d729ae2d45d019a036f9402acefb9c93ab02a1",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V14_AKTARIM.txt",
+        "bytes": 1190,
+        "gitBlob": "2be0747e3a13b28662809ed85c24f4612c51abe7",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V15_AKTARIM.txt",
+        "bytes": 619,
+        "gitBlob": "04388108fb80ef1349771865922a618497b7cb97",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V16_AKTARIM.txt",
+        "bytes": 646,
+        "gitBlob": "1aa7e2eda2777fd5f908d81342d9be9135193543",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V17_AKTARIM.txt",
+        "bytes": 1012,
+        "gitBlob": "5904ce43c1b25a88bbd6e4828bef7d3ffa335b29",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V18_AKTARIM.txt",
+        "bytes": 674,
+        "gitBlob": "2e720b0ccc593b45d4f6b4244176359434944b1c",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V19_AKTARIM.txt",
+        "bytes": 968,
+        "gitBlob": "7b8a28c94d1c23a2a7a98713ea23576f7c6a893e",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "V20_AKTARIM.txt",
+        "bytes": 1248,
+        "gitBlob": "4cc8bf8111bc69d08b19a86eabaf92cb90460a56",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "amp-scene.js",
+        "bytes": 10374,
+        "gitBlob": "ad5634897d88b4791b987911a37d547d270f300c",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "bell-scene.js",
+        "bytes": 11123,
+        "gitBlob": "14828e60a0b475cf38d84d9efe4ad472eb8d3bfd",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "energy-scene.js",
+        "bytes": 9326,
+        "gitBlob": "273a40ba9be5831dc4f6de99d7860d33503bd87c",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "fault-lab.js",
+        "bytes": 9625,
+        "gitBlob": "3a7d293ca80b4fa55a56d148256ba0999576c28d",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "freq-intro.js",
+        "bytes": 3369,
+        "gitBlob": "5572d4be9db96386b74c2a31330ab5358c22187f",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "freq-scene.js",
+        "bytes": 9366,
+        "gitBlob": "91bbb8dcf555f649b78379f4a347a9f5c556934a",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "index.html",
+        "bytes": 16825,
+        "gitBlob": "b65551cff88a1e5a3a891855d3b6a9f344f7194e",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "install-scene.js",
+        "bytes": 8566,
+        "gitBlob": "f5f1e8d7036f62b7f65d8783b56e77676bc1d1aa",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "photo-assets.js",
+        "bytes": 1133897,
+        "gitBlob": "b9f2a2998c4946602a68a9711eaa0e790c581e11",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "power-photo.js",
+        "bytes": 3849,
+        "gitBlob": "ae3864313c29bf6cefb8b74d9d7b36df17617e97",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "power-scene.js",
+        "bytes": 9688,
+        "gitBlob": "c96ce135ae97be3f45b42fa14f8a3457d013d2e7",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "production.js",
+        "bytes": 12114,
+        "gitBlob": "c6a32c0588b5d2b366657527e779754ad1e53243",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "review-quiz.js",
+        "bytes": 1943,
+        "gitBlob": "2e20d612a585ee272378ec00442f74513371cc1e",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "review-scene.js",
+        "bytes": 475591,
+        "gitBlob": "52ab261d2fc5484d7c093a546f0ceb02b3a7a32c",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "runtime.js",
+        "bytes": 5554,
+        "gitBlob": "ca90f39b93d5e6e4ed4d064e1c6de90fa5c8fdf7",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "scene-legacy.js",
+        "bytes": 5171,
+        "gitBlob": "c7808a3caf85a13f5b01fdcc1737fce3369dd8f2",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "scene.js",
+        "bytes": 11723,
+        "gitBlob": "890137e540bd519dcb676aa20e23f20a2b8c0699",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "volt-scene.js",
+        "bytes": 7715,
+        "gitBlob": "2da680243997249e34849265a0f3d06a12b1b810",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      },
+      {
+        "path": "wire-scene.js",
+        "bytes": 10188,
+        "gitBlob": "e57e9e25cc52e6c3217389a0277cfe6c317de091",
+        "status": "ORIGINAL_BLOB_NOT_IN_AUDITED_MAIN_TREE"
+      }
+    ]
+  },
+  "totals": {
+    "exact": 154,
+    "pending": 33,
+    "lessons": 75,
+    "parts": 203,
+    "questions": 220,
+    "additionalIndexRows": 1411
+  },
+  "rights": "Repository was public at audit. Do not publish additional unlicensed third-party assets or embedded copies. Preserve existing archives; private visibility and rights decision remain with owner.",
+  "next": "Reconcile exact original files or retain verified full original archive in authorized durable repository storage before declaring archival completeness. Preserve existing main and LOCKED files. Do not discard local archive before remote confirmation."
+}
