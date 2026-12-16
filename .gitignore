@@ -7,3 +7,8 @@
 /audio/**/local-*.wav
 /audio/**/local-recording.js
 /audio/**/local-backup-*.js
+
+# V19 local-only source assets
+/app/v19-local/
+/app/v19-local-stage-*/
+/Elektrik_EDU_V19_Unite4_5_3.zip

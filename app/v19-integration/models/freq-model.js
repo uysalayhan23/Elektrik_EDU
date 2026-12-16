@@ -1,0 +1,2 @@
+'use strict';
+(function(g){const factors={Hz:1,kHz:1e3,MHz:1e6,GHz:1e9};function solve(s1,s2,f=50){if(!Number.isFinite(f)||f<20||f>400)throw new RangeError('20–400 Hz');return {s1:!!s1,s2:!!s2,f,lit:!!s1&&!!s2,reading:s1?f:null,T:1/f,U:230,loadU:s1&&s2?230:0}}function convert(n,from,to){return n*factors[from]/factors[to]}const api={solve,convert};if(typeof module!=='undefined')module.exports=api;else g.EDUFreq=api})(typeof window!=='undefined'?window:globalThis);

@@ -1,0 +1,2 @@
+'use strict';
+(function(g){function solve(mode,s,s1=true,s2=false){const ac=mode==='ac',basic=mode==='basic',U=ac?230:12,P=ac?100:10;const on1=!!s&&(basic||!!s1),on2=!!s&&!basic&&!!s2,I1=on1?P/U:0,I2=on2?P/U:0;return {ac,basic,U,P,s:!!s,s1:!!s1,s2:!!s2,on1,on2,I1,I2,I:I1+I2,R:U*U/P}}function convert(value,from,to){const f={kA:1000,A:1,mA:.001,'µA':.000001};return value*f[from]/f[to]}const api={solve,convert};if(typeof module!=='undefined')module.exports=api;else g.EDUAmp=api})(typeof window!=='undefined'?window:globalThis);

@@ -251,3 +251,11 @@ AGENTS.md, PROJECT_MANIFESTO.md V3.0 LOCKED, MIGRATION.json, docs/edu-recovery/C
 Yürürlük: bütün mevcut ve gelecek uygun dersler. Dört kalite standardı, §0.8 LOCKED, özgün sesler, kitap soruları, önceki kazanımlar, yetki ve yayın sınırları korunur. 4. ünite ileriye doğru, 1–3 en son. 4.5 giriş örneğinde yük anahtarından bağımsız paralel ölçüm; kitap Görsel 4.19 deneyinde ölçüm kolu S1 sonrasında, S2 sadece yükü keser. Açık kontak ile sönük lamba, kapalı kontak ile yanık lamba eşleşir.
 
 Aktif görev: 4.5 düzeltilmiş bağlantı ve durum eşliğini V13 bağımsız adayına al, 4.6 kitap temelli üretimi sürdür. Ana uygulama alımı ve kalite kabulü ayrıca doğrulanacaktır.
+
+
+## V19 ana depo aktarımı — açık kabul
+# V19 — kısmi ana depo bütünleşmesi
+9 özgün V19 elektriksel model dosyası Git blob kimliğiyle doğrulanarak burada saklanır. Bu dizin tam uygulama değildir. Önceki ana uygulama, 1–3. üniteler ve §0.8/§0.9 LOCKED korunur.
+Kamuya açık depoda kitap kaynak görsellerinin yeniden dağıtım izni doğrulanmamıştır; çalışma ortamından doğrudan ikili Git aktarımı da erişim hatası vermiştir. Tam 180 dosyalı V19 ZIP GitHub'a yayımlanmamıştır.
+Yerel V19 ZIP'i repo köküne koyup BASLAT_V19.bat çalıştırın. Arşiv SHA256 ve 180 dosya sayısı kontrol edilir, app/v19-local içine açılır, mevcut dosyalar ezilmez. Bu klasör Git dışında tutulur. Kurulum gerekmez. Windows başlatıcı kabulü henüz yapılmadı. PowerShell politikası engellerse arşivi elle app/v19-local içine açıp index.html çalıştırın; güvenlik politikası değiştirilmez.
+Ana BASLAT.bat ve dashboard korunur. Tam ana uygulama bütünleşmesi, doğal ses, fotogerçekçi CGI, Windows kabulü açıktır.

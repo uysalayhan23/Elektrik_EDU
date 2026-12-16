@@ -1,0 +1,24 @@
+{
+  "version": "V19",
+  "status": "partial-public-integration",
+  "sourceArchive": "Elektrik_EDU_V19_Unite4_5_3.zip",
+  "sha256": "17647e64318b95aa094e79d1bda788f2c97fff13dd242f659b8bf043e7810322",
+  "fileCount": 180,
+  "originalModelBlobs": {
+    "edu-net.js": "be1068b54e5e64480b884fbbaae5ef2545c4ed1a",
+    "install-model.js": "7ff75b951842b0e7ef80bd0a95b2a065147eebce",
+    "bell-model.js": "d6c553e647712cbe9e7d3ca183e31ee02d8e61c2",
+    "energy-model.js": "c22e72009b5a8ee4cdf4d3c94c6b41f6b94f3bf7",
+    "freq-model.js": "26f7440dcafc61cfaf8bc91fea6da692e7d5a95c",
+    "amp-model.js": "28cdee7d153e2bb07b3fcdc158dc1c8f57698c19",
+    "volt-model.js": "b8457c21059be1c6ad83f0f6de7c96df0340fafa",
+    "five-model.js": "0d769c8d43fc7e242f62f50cd91173b580ddea64",
+    "review-model.js": "89de6296607f5c6ad0c8d0ac4c48bbbedd6991c1"
+  },
+  "packagePublished": false,
+  "mainDashboardReplaced": false,
+  "locked": [
+    "0.8",
+    "0.9"
+  ]
+}

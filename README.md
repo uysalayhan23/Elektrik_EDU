@@ -67,3 +67,7 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## R27 — Pançlar ve Dairesel Kesme
 [3D panç atölyesi](app/r27/lesson.html) · [Kanıt](docs/edu-recovery/R27_EVIDENCE.json). Halka kesici ve kılavuz, beş kaynak aşaması, alan/hacim dengesi, ayrılan delikli parça, 15 anlatım, 18 soru. Gerçek görsel ve ses kabulü bekliyor.
+
+
+## V19 — kısmi bütünleşme
+[Durum ve yerel inceleme](app/v19-integration/README.md). Tam V19 arşivi bu kamuya açık depoda yoktur. Yerel doğrulanmış V19 ZIP dosyası ile BASLAT_V19.bat kullanılır; mevcut BASLAT.bat ve ana dashboard değişmemiştir.
