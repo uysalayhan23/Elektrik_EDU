@@ -91,3 +91,7 @@ Ana sayfaya tüm kazanımlar ve sayfa indeksleri bağlantısı eklendi. V20 arş
 
 ## V24 — Ölçüm ve 4. ünite değerlendirme kaynak kurtarması
 V20 arşivinden 4 özgün ders JS dosyası Git blob kimliğiyle birebir taşındı: 4.3–4.5 (8 ders) ve 4. ünite değerlendirmesi. Toplam 20/75 özgün ders geri alındı. Yeni teknik ölçüm çizimleri, birim hesapları, kayıt tabloları, pens tek/çift iletken ve frekans giriş/kitap deney ayrımı eklendi. 4. ünite ağacı ve 1024 durumlu on anahtar değerlendirmesi özgün hesap modeli ile bağlı; bağlantılar ortak düğüm adlarıyla gösterilir. Kaynak fotoğraf baytları ve doğal öğretmen kayıtları alınmadı (V20 arşivinde ses dosyası yok). 55 dersin özgün anlatımı ve 41 kitabın indeksi açık; CGI/Windows/gerçek ses kabulü açık. LOCKED ve önceki V23 kaynakları korunur. Bu teslim nihai kalite kabulü değildir.
+
+
+## V25 — Zil ve diyafon özgün kaynak kurtarması
+V20 bell-lessons.js Git blob dd299f74e9bc0e2d5e5354d5459eb156f49f3024 birebir alındı: 15 ders, 25 bölüm, 18 soru. Toplam 35/75 özgün ders. Özgün EDUBell modeli ile yeni canlı şema/işlev blokları, yalıtılmış trafo, bir/iki buton-zil, kapı otomatiği, iki/dört daire ve diyafon kontrolü bağlandı. Kitap resimleri ve kaynak sahne dosyaları birebir yüklenmedi; diyafon işlevsel blok modelidir, terminal/gerçek video ve ses simülasyonu değildir. 40 özgün ders, 41 kitap indeksi, fotoğraf/CGI, doğal öğretmen ses kaydı, Windows kabulü açıktır. Mevcut adaylar, Altın Referans ve LOCKED dosyaları korunur. Bu teslim nihai kalite kabulü değildir.
