@@ -71,3 +71,7 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## V19 — kısmi bütünleşme
 [Durum ve yerel inceleme](app/v19-integration/README.md). Tam V19 arşivi bu kamuya açık depoda yoktur. Yerel doğrulanmış V19 ZIP dosyası ile BASLAT_V19.bat kullanılır; mevcut BASLAT.bat ve ana dashboard değişmemiştir.
+
+
+## V19 yerel bütünleşme erişimi
+Ana dashboard alt bölümünde V19 yerel erişim bağlantısı eklendi. 180 dosyanın sıralı yol ve SHA256 listesi tek ağaç özetiyle doğrulanır. Başlatıcı mevcut yerel arşivi de kontrol eder; hiçbir kazanımı ezmez. Tam GitHub-only uygulama teslimi açık, Windows PowerShell ve native kabul henüz doğrulanmadı. Önceki kamuya açık kitap görseli yayın sınırı ve LOCKED hükümleri korunur.

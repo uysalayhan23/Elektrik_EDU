@@ -1,6 +1,6 @@
 {
   "version": "V19",
-  "status": "partial-public-integration",
+  "status": "partial-public-integration-local-portal",
   "sourceArchive": "Elektrik_EDU_V19_Unite4_5_3.zip",
   "sha256": "17647e64318b95aa094e79d1bda788f2c97fff13dd242f659b8bf043e7810322",
   "fileCount": 180,
@@ -20,5 +20,8 @@
   "locked": [
     "0.8",
     "0.9"
-  ]
+  ],
+  "treeSha256": "b6d5a2b1fe52fef39c722098ef3871f2247c9c6fb388da041d3681899ab8bd3d",
+  "treeHashFormat": "ASCII relative paths sorted ordinal; UTF-8 path + TAB + lower-case SHA256 + LF per file",
+  "dashboardLocalEntry": true
 }
