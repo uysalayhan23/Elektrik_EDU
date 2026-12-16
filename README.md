@@ -75,3 +75,7 @@ R9: sekiz KKD grup maketi, 8 eşleştirme, Uygulama 1.1 plan tablosu. Özgün QR
 
 ## V19 yerel bütünleşme erişimi
 Ana dashboard alt bölümünde V19 yerel erişim bağlantısı eklendi. 180 dosyanın sıralı yol ve SHA256 listesi tek ağaç özetiyle doğrulanır. Başlatıcı mevcut yerel arşivi de kontrol eder; hiçbir kazanımı ezmez. Tam GitHub-only uygulama teslimi açık, Windows PowerShell ve native kabul henüz doğrulanmadı. Önceki kamuya açık kitap görseli yayın sınırı ve LOCKED hükümleri korunur.
+
+
+## V21 — 5. ünite değerlendirme (s.194–195)
+Ana katalogdaki 5. ünite değerlendirme kaydı app/v21/lesson.html adresine bağlandı. Dallanmış ağaç (7 önerme/8 çıkış), 12 kutu/5 soru, 5 açık uçlu ve 5 çoktan seçmeli soru özgün anlatımla hazırlanmıştır. Kitap kutucuklarının genel hükümleri örtüştüğü için hedef kapsam belirtilir; resmi cevap anahtarı doğrulanmadı. V20'nin gerçek sayaç tesisatı model dosyası bu ekranda doğrudan kullanılır. Harici paket gerekmez. Önceki kaynak ve yerel V19 erişimi korunur. Fotogerçekçi CGI, doğal ses ve Windows native kabul açık; bütün V19/V20 görsel arşivlerinin GitHub yayını tamamlanmadı. Sonraki: 6.1 Breadboardun yapısı, s.198 itibarıyla kaynak doğrulaması.
