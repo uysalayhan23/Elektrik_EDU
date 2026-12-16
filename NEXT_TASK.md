@@ -296,3 +296,7 @@ V20 install-lessons.js c73b79037a3036c2f3e27ef74598e1c06bb52c69 birebir alındı
 
 ## V27 — V20 anlatım kaynaklarının eksiksiz kurtarması
 Kalan 19 dersin 3 özgün JS dosyası (lessons.js, production-lessons.js, wire-lessons.js) V20 Git blob kimlikleriyle birebir alındı. Toplam 75/75 ders, 203 bölüm ve 220 soru kaynakları ana uygulama adayında erişilebilir. Kitap sıralaması V20 indeksinden alınır; 4.1/4.2/5.1 için yeni teknik sahneler, beş lambalı özgün hesap modeli ve kablo deneyleri bağlandı. Özgün 131 görselin tamamının fiziksel aktarımı, doğal ses (V20 arşivinde kayıt yok), 41 kitabın indeksi, gerçek CGI ve Windows kabulü açık. Cihaz sesi doğal kayıt değildir. LOCKED ve Altın Referans korunur; eski adaylar silinmedi. 75/75 kaynak aktarımı nihai görsel veya yayın kabulü anlamına gelmez.
+
+
+## V27 — Ek dört kaynak sayfa indeksi
+Library’deki Analog-Dijital Elektronik Atölyesi-10 (PDF s.9–14), Kumanda ve Kontrol Atölyesi-10 (s.9–13), Kumanda Teknikleri Atölyesi-10 (s.9–13), Elektronik Atölyesi-10 (s.9–13) içindekilerinden 943 doğrulanabilir tek satırlı konu/temrin ve basılı sayfa kaydı ayrı indeks dosyasına alındı. Kumanda Teknikleri 4.1.1 için 228 sayfası komşu satırlarla çeliştiğinden dışarıda bırakıldı; tahminle düzeltilmedi. Çok satırlı ve eşleşmeyen başlıklar eksiktir. 5 mevcut kitap indeksi, 4 kısmi kaynak indeksi, 37 indekssiz kitap; 41 kitabın tam indeks eksiği sürüyor. Bu kaynak kayıtları ders hazır anlamına gelmez. Özgün PDF ve resim baytları yayımlanmadı. Önceki katalog, dashboard ve LOCKED kaynakları değişmedi.
