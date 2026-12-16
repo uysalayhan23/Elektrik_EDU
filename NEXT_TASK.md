@@ -263,3 +263,8 @@ Ana BASLAT.bat ve dashboard korunur. Tam ana uygulama bütünleşmesi, doğal se
 
 ## V19 yerel bütünleşme erişimi
 Ana dashboard alt bölümünde V19 yerel erişim bağlantısı eklendi. 180 dosyanın sıralı yol ve SHA256 listesi tek ağaç özetiyle doğrulanır. Başlatıcı mevcut yerel arşivi de kontrol eder; hiçbir kazanımı ezmez. Tam GitHub-only uygulama teslimi açık, Windows PowerShell ve native kabul henüz doğrulanmadı. Önceki kamuya açık kitap görseli yayın sınırı ve LOCKED hükümleri korunur.
+
+
+# V20 — 5.4 sayaçlı elektrik tesisat devreleri
+Kitap s.189–193; Uygulama 5.19. Özgün model dosyası, bağımsız V20 adayından Git blob kimliğiyle birebir alındı. 4096 sanal durum, KAKR sıfırlama ve enerji adımı kontrolleri yerel adayda başarılı. Model ideal eğitim örneğidir; gerçek koruma tasarımı değildir. Açık şema L1/L3/L4'ü gösterir; metindeki L2 ve e5 açık/kapalı şema anma değeri farkları açıklanır. LED örnek gücü 9 W, priz test yükü 60 W, ideal güç katsayısı 1 varsayılır.
+V19 ve V20 tam arayüz/görsel paketleri main'e aktarılmış değildir. V19 yerel portal değişmedi. Kamuya açık kaynak görselleri yayın sınırı, §0.8, §0.9 ve geçmiş kazanımlar korunur. Fotogerçekçi CGI, gerçek zamanlı 3D, doğal ses ve Windows yerel kabulü açıktır. Sonraki ders: 5. ünite ölçme ve değerlendirme s.194–196 (kesin son sayfa kaynakla doğrulanacak).
