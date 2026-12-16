@@ -6794,7 +6794,7 @@
           "pageStart": 194,
           "pageEnd": 195,
           "status": "IN_PROGRESS",
-          "candidatePath": "app/transition/lesson.html?lesson=review",
+          "candidatePath": "app/v21/lesson.html",
           "sourceReview": {
             "fileId": "file_00000000742c8210a55159b8fd1008b2",
             "printedPages": [
