@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "source": "V28 local image archive; user upload verified on 2026-12-16",
+  "uploadCommit": "7756e4d28274beda9a937b17a998bda68ff4c1f7",
+  "archiveSHA256": "d8e01ebbfa26bd4bad491b85373a818a0efb10b180342fdf64e46fb8345df671",
+  "manifestSHA256": "5ffca72d2d7ef3cf8e11642243e5e3ef9c0e93c1ae232482d86b58bed51ab4a3",
+  "manifestEncoding": "ASCII filename TAB git blob SHA1 TAB byte count LF, sorted filename ascending",
+  "count": 131,
+  "bytes": 17015940,
+  "files": [
+    {
+      "path": "app/learning-index/recovered/assets/amp-basic-on.jpg",
+      "gitBlob": "0496f948f36d32583f02c772e8e3e86014a76fe2",
+      "bytes": 141526
+    },
+    {
+      "path": "app/learning-index/recovered/assets/amp-meter-reference.png",
+      "gitBlob": "171acafdd9803a7003c7d798cfc61a2da0d3d5e4",
+      "bytes": 30555
+    },
+    {
+      "path": "app/learning-index/recovered/assets/amp-parallel-on.jpg",
+      "gitBlob": "2a2d95614feb43c9d875d006d753f0d2a93eb658",
+      "bytes": 148142
+    },
+    {
+      "path": "app/learning-index/recovered/assets/battery.jpg",
+      "gitBlob": "ca57198b45c67bc1b0b2b65f51cd0ed2f61388f7",
+      "bytes": 47951
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-1.jpg",
+      "gitBlob": "56a16b579c24c4da3494750381d4e59fb8315058",
+      "bytes": 30845
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-10.jpg",
+      "gitBlob": "3c1fa0d5d248ac721b6fd189700f5fe8aa2ce6e1",
+      "bytes": 180013
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-11.jpg",
+      "gitBlob": "d972c8c285f10feac2ff0c6de8c98d292b622c1c",
+      "bytes": 172478
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-12.jpg",
+      "gitBlob": "30886db115f1012bff816205b5830a44321b6d7c",
+      "bytes": 31138
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-13.jpg",
+      "gitBlob": "5a756144f91635999baf4c58fb5e4a79b54102f1",
+      "bytes": 33077
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-14.jpg",
+      "gitBlob": "90c6f5991fe0352a86e5bd7162ddd44a49ac135e",
+      "bytes": 233896
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-15.jpg",
+      "gitBlob": "15b51c2433a041a05ccac1c4e6a052d5f362a9fa",
+      "bytes": 141712
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-16.jpg",
+      "gitBlob": "847f4505e94b133cf4439d4e898e56895b1987fa",
+      "bytes": 159219
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-17.jpg",
+      "gitBlob": "ee257412ba05fd4aafe9846a3ece8c78c5beb477",
+      "bytes": 88718
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-18.jpg",
+      "gitBlob": "520c88e3b1d3bcd71eb90ca9cc15671af03e4e77",
+      "bytes": 74632
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-19.jpg",
+      "gitBlob": "a4a9290b292cea6fcd5cb416d110832b08a9f437",
+      "bytes": 56209
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-2.jpg",
+      "gitBlob": "61f5cea6bb1b451b662ddd3ad95f828005b2ae55",
+      "bytes": 99187
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-20.jpg",
+      "gitBlob": "75d3094b5867b298fd9332a6b4e71012faa59ee7",
+      "bytes": 53305
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-21.jpg",
+      "gitBlob": "ac8b91fe554641af5c2122997a42890f7b9c0526",
+      "bytes": 54150
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-22.jpg",
+      "gitBlob": "981a619f46de3c7339c2317c10f25f921f030e0c",
+      "bytes": 45038
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-23.jpg",
+      "gitBlob": "2c52d1db35b1ba16658dccbbaae49e489d902abe",
+      "bytes": 38134
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-24.jpg",
+      "gitBlob": "5d2326d7d4cb12c926dbff613e03a2e3a84a3308",
+      "bytes": 34137
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-25.jpg",
+      "gitBlob": "c7dc269826c67d66a19e616ee6bd7d6086d435a7",
+      "bytes": 45520
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-26.jpg",
+      "gitBlob": "a91bf9977252fa86e77981cda8da29ee8694d5e7",
+      "bytes": 13225
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-27.jpg",
+      "gitBlob": "17ea9b0bc55a9522efeeadb7a62f3286e1baf21a",
+      "bytes": 11998
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-28.jpg",
+      "gitBlob": "f5789db4312fa786914cb3fffe624d6e1e64c6fd",
+      "bytes": 30127
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-29.jpg",
+      "gitBlob": "74612e9c35620af10b17b66bc96075848dcdfc06",
+      "bytes": 64494
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-3.jpg",
+      "gitBlob": "4b619212c2374d5c7ced474d471a306fda5b13b5",
+      "bytes": 106573
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-30.jpg",
+      "gitBlob": "d930f27e2f1299be2f08f58aaff41af23b502cda",
+      "bytes": 110626
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-31.jpg",
+      "gitBlob": "db1418ffec4f7aa4ac2b4fa0845f330f9d52dca7",
+      "bytes": 84960
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-32.jpg",
+      "gitBlob": "de04c5818e38f579097e601f9f677b785f0052eb",
+      "bytes": 89591
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-33.jpg",
+      "gitBlob": "e86113bcf74eda837154cf6aa4713d81f0935da1",
+      "bytes": 224562
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-34.jpg",
+      "gitBlob": "5692ea16b4cccb071071c8fbfe60ff3bc819b3e5",
+      "bytes": 217463
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-35.jpg",
+      "gitBlob": "8320b228211c51d1ba06bff9acb008a4335d1f9b",
+      "bytes": 96986
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-36.jpg",
+      "gitBlob": "5f45c2919c2e8eaf88806598fc5958ef2017a3ee",
+      "bytes": 70860
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-37.jpg",
+      "gitBlob": "345122167885fdf9dfcce4a1d0e7cd1a0762cfee",
+      "bytes": 62813
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-38.jpg",
+      "gitBlob": "6dcc5f649645f641467c12142c0048e3b38042e5",
+      "bytes": 75317
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-39.jpg",
+      "gitBlob": "1af2f4b242e63f089c8666711b88da316ad14d79",
+      "bytes": 66992
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-4.jpg",
+      "gitBlob": "894ecd76c5eaca146387c889c3a240ea896576d1",
+      "bytes": 62672
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-40.jpg",
+      "gitBlob": "4fe474c366d7f51502abf8aa705bc0297dc771f3",
+      "bytes": 109826
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-41.jpg",
+      "gitBlob": "5452565464a4f24d5a825bd80b3ec4f9b816c521",
+      "bytes": 113459
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-42.jpg",
+      "gitBlob": "2f0c7e93d7afd39a01e89a975a3c3f2a3e1a8018",
+      "bytes": 194920
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-43.jpg",
+      "gitBlob": "8ad4b073180ac7e3fea2ddd5de3db7a31cdc905a",
+      "bytes": 160053
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-44.jpg",
+      "gitBlob": "20bdc64d50fd48d63c7ec8c54a38279b88efd38e",
+      "bytes": 163884
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-45.jpg",
+      "gitBlob": "16861e29404aff664427bb5a2a42301709c0705c",
+      "bytes": 149148
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-46.jpg",
+      "gitBlob": "48a50b20d5c62223afc9a096da888065af96bfb0",
+      "bytes": 239140
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-47.jpg",
+      "gitBlob": "23f2631c051a445832826c35a88a8a91705eeb7f",
+      "bytes": 170078
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-5.jpg",
+      "gitBlob": "69ee1b1f673317db80e4529f420886b6430585ca",
+      "bytes": 73966
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-6.jpg",
+      "gitBlob": "7ab54e12b8cb790069fa09bdd3776fe4c7374e62",
+      "bytes": 68365
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-7.jpg",
+      "gitBlob": "b25cf57fc8d251caea70c669f8d09608c055a574",
+      "bytes": 74636
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-8.jpg",
+      "gitBlob": "7c28ebe61c42377c9fbb35260ecd80a517aa8ed2",
+      "bytes": 73989
+    },
+    {
+      "path": "app/learning-index/recovered/assets/book-5-9.jpg",
+      "gitBlob": "4060bdcfdb191ca431f89ced5dd0527a57fd0c3d",
+      "bytes": 250368
+    },
+    {
+      "path": "app/learning-index/recovered/assets/bookmixed-broken.jpg",
+      "gitBlob": "72b4ab165852f458a220775083e758c5c52b138a",
+      "bytes": 173261
+    },
+    {
+      "path": "app/learning-index/recovered/assets/bookmixed-off.jpg",
+      "gitBlob": "fcfb777f3c0cd67270f7e7acf0f872fa2fce0876",
+      "bytes": 169349
+    },
+    {
+      "path": "app/learning-index/recovered/assets/bookmixed.jpg",
+      "gitBlob": "4fff173b4a3d937ffbda54bac33824b571641420",
+      "bytes": 180475
+    },
+    {
+      "path": "app/learning-index/recovered/assets/closed.jpg",
+      "gitBlob": "26405d48293594790368c37e79243ae1d4ba75b8",
+      "bytes": 110506
+    },
+    {
+      "path": "app/learning-index/recovered/assets/elements.jpg",
+      "gitBlob": "717cbd6162c4df5a6429d502bc38026b858d4b15",
+      "bytes": 104079
+    },
+    {
+      "path": "app/learning-index/recovered/assets/energy-heater-off.jpg",
+      "gitBlob": "d14b76d67eefc296027d5c18a53d6e847d75f46c",
+      "bytes": 132125
+    },
+    {
+      "path": "app/learning-index/recovered/assets/energy-heater-on.jpg",
+      "gitBlob": "f99838cca44893b09ca82779c1eb62e88e2ff641",
+      "bytes": 135727
+    },
+    {
+      "path": "app/learning-index/recovered/assets/energy-meter.jpg",
+      "gitBlob": "b3b16b0f51311687aea584473663a844dbfc55ef",
+      "bytes": 159233
+    },
+    {
+      "path": "app/learning-index/recovered/assets/fener.png",
+      "gitBlob": "2fcc693c8eb4593b8633f9fab6a9e6c5fc2f296f",
+      "bytes": 717393
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-approved-concept.png",
+      "gitBlob": "cd24e87ddb18b2183e351278b1fd4493ec31e179",
+      "bytes": 1604913
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-battery.png",
+      "gitBlob": "d4316a5595e23da453efa91460f2f0b0229dd689",
+      "bytes": 65240
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-fuse.png",
+      "gitBlob": "6a828a18ac50780bf7efa8a7627c4e11d8829de5",
+      "bytes": 18727
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-lamp-off.png",
+      "gitBlob": "0232e598487335bd595f306ce23ab8703d573a45",
+      "bytes": 55537
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-lamp-on.png",
+      "gitBlob": "95b8bc6f364265f9cfa64292f5291fcfd0dfd7e7",
+      "bytes": 67644
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-switch-off.png",
+      "gitBlob": "58201701043dd7613d3e9b3e50711126b79b27a1",
+      "bytes": 21870
+    },
+    {
+      "path": "app/learning-index/recovered/assets/five-switch-on.png",
+      "gitBlob": "b34ac1ca939de157f6c2f981ab0a002308d3c850",
+      "bytes": 31606
+    },
+    {
+      "path": "app/learning-index/recovered/assets/freq-approved-off.jpg",
+      "gitBlob": "6e11068df74b19fef56247e303cef857d7ce150d",
+      "bytes": 144970
+    },
+    {
+      "path": "app/learning-index/recovered/assets/freq-approved-on.jpg",
+      "gitBlob": "ab928e89c286effd8c3b369dca359474520a6203",
+      "bytes": 141296
+    },
+    {
+      "path": "app/learning-index/recovered/assets/freq-board-texture.jpg",
+      "gitBlob": "4762ddd2c0ebfacc49f124463f2c770c42c64cc8",
+      "bytes": 2722
+    },
+    {
+      "path": "app/learning-index/recovered/assets/freq-meter.jpg",
+      "gitBlob": "4cac1a049cc687e5857d8263333e8900b3bed087",
+      "bytes": 23218
+    },
+    {
+      "path": "app/learning-index/recovered/assets/freq-source.jpg",
+      "gitBlob": "4148ce406866b2b0cbcea0fb7d1124d055e46cbe",
+      "bytes": 16303
+    },
+    {
+      "path": "app/learning-index/recovered/assets/fuse-open.jpg",
+      "gitBlob": "56f8f9b5e75af6e6491861b68bb06a34f86a010e",
+      "bytes": 136133
+    },
+    {
+      "path": "app/learning-index/recovered/assets/fuse.jpg",
+      "gitBlob": "fcce5748445578f51bb62600ce113f8162c5b9d3",
+      "bytes": 19267
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-48.jpg",
+      "gitBlob": "1355a50267544c6d3ca518da9181dd9f2477d2df",
+      "bytes": 74398
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-49.jpg",
+      "gitBlob": "8b02a3813d0da43db50777bed5f3c36d7fbe2ba6",
+      "bytes": 45030
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-50.jpg",
+      "gitBlob": "014043ca2268661f80faf0ce93376187ed3ffcef",
+      "bytes": 24768
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-51.jpg",
+      "gitBlob": "c0c06a41acc275089822dc4b7e189f62bcb1a94f",
+      "bytes": 16606
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-52.jpg",
+      "gitBlob": "f53ba09b6e588874eae5869f5cf9561c635ed183",
+      "bytes": 55904
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-53.jpg",
+      "gitBlob": "3f16918a086f6561f232244f52a99652b58b4292",
+      "bytes": 57589
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-54.jpg",
+      "gitBlob": "9b2ab21f94ce824e392c9a786d006fa9abfb7c22",
+      "bytes": 29678
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-55.jpg",
+      "gitBlob": "25c449b1cbdaf4ad3bab3a5d3bb3a2085c759b42",
+      "bytes": 8001
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-56.jpg",
+      "gitBlob": "90b35eeda917ecdcf193bbef777f84f6de384f3d",
+      "bytes": 33378
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-57.jpg",
+      "gitBlob": "31c46f5dec16c2046b3e79eba97f2c87ec5cfb0b",
+      "bytes": 119292
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-58.jpg",
+      "gitBlob": "50ef84e960a9f4fb4aba690c0b054ebb67e3ca7e",
+      "bytes": 147415
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-59.jpg",
+      "gitBlob": "0cecf1d49427286cdde937b10566e6403d43e6cc",
+      "bytes": 204290
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-60.jpg",
+      "gitBlob": "dc2508ce57a815d9a41ad0ea831bec549c56641a",
+      "bytes": 186065
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-61.jpg",
+      "gitBlob": "cefcd3990d0ed3ce0ae5eaa987f0548503636dd5",
+      "bytes": 42473
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-62.jpg",
+      "gitBlob": "5a542f3c0854307ee8903f46672eef262b0e066d",
+      "bytes": 48990
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-63.jpg",
+      "gitBlob": "f84d6004638b343b138b2a990fa34faf5cb250d0",
+      "bytes": 52815
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-64.jpg",
+      "gitBlob": "a392de377a382e4ffb83a4a8ff924d46458aa629",
+      "bytes": 65156
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-65.jpg",
+      "gitBlob": "938208ddaba86782b4420e84b102d4b00b4022ed",
+      "bytes": 52214
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-66.jpg",
+      "gitBlob": "8d036cd6f00675cef5170ba5f6ff195df135b3a1",
+      "bytes": 61226
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-67.jpg",
+      "gitBlob": "702b39aef4416f92c7933c981d69241e8bb9255a",
+      "bytes": 50431
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-68.jpg",
+      "gitBlob": "caf76fcd2504419c1a13925fee71db28cbabef3a",
+      "bytes": 104434
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-69.jpg",
+      "gitBlob": "168a43c40afa295c48a3f1d026d003cf08809a0e",
+      "bytes": 99309
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-70.jpg",
+      "gitBlob": "003fca3c92e54c7daae0a1118c820cbf74621c08",
+      "bytes": 139666
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-71.jpg",
+      "gitBlob": "e05a351b9fd93521308fa6e5a0fd9d2b2f9c962f",
+      "bytes": 91028
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-72.jpg",
+      "gitBlob": "451d6a5eee19a0f843b56e27655ce30214d4f056",
+      "bytes": 145133
+    },
+    {
+      "path": "app/learning-index/recovered/assets/install-book-73.jpg",
+      "gitBlob": "96f98d1f0bf793d690dbe7f4b724d3d4ee5b27b7",
+      "bytes": 285898
+    },
+    {
+      "path": "app/learning-index/recovered/assets/lamp.jpg",
+      "gitBlob": "4876b58e39c6e56ec8e7a0608f4ed9ac7bcf5239",
+      "bytes": 25316
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-analog.jpg",
+      "gitBlob": "046346ae0f2b538f5bec170f6b7e272b0f706232",
+      "bytes": 112527
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-book-74.jpg",
+      "gitBlob": "8b45114cfc5fd559618625f87ef0ebdf048d8c03",
+      "bytes": 115925
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-book-75.jpg",
+      "gitBlob": "a68ddf5f26a730cfe62681797ced8f922e607f7f",
+      "bytes": 130776
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-book-76.jpg",
+      "gitBlob": "48396967a2b72357cda204323ef8059ec248f546",
+      "bytes": 120775
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-digital.jpg",
+      "gitBlob": "f534be8e7a10a3685d07a3373c1718895748f596",
+      "bytes": 111629
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-multi.jpg",
+      "gitBlob": "a927f49b1593af871666b56c3b6a4409abe5abc8",
+      "bytes": 115991
+    },
+    {
+      "path": "app/learning-index/recovered/assets/meter-single.jpg",
+      "gitBlob": "1a0675998ae4463c46d3f3b2abb18fbc4e279285",
+      "bytes": 99862
+    },
+    {
+      "path": "app/learning-index/recovered/assets/mixed-off.jpg",
+      "gitBlob": "04328743f44070cfdb5da1c69c05dfba95ae707d",
+      "bytes": 194434
+    },
+    {
+      "path": "app/learning-index/recovered/assets/mixed.jpg",
+      "gitBlob": "91ea64e3c66df3329cf6bf95998f6d3bf5e8fccc",
+      "bytes": 196877
+    },
+    {
+      "path": "app/learning-index/recovered/assets/onayli-orijinal.png",
+      "gitBlob": "ebcd5affe22f4f3034843b937a47f751adb03081",
+      "bytes": 1736468
+    },
+    {
+      "path": "app/learning-index/recovered/assets/open.jpg",
+      "gitBlob": "140b007c961b1847e4f09eebcbe34fb401ccb480",
+      "bytes": 115842
+    },
+    {
+      "path": "app/learning-index/recovered/assets/parallel-broken.jpg",
+      "gitBlob": "37851998b4256df76a93eacd44a92cf45f9fb05c",
+      "bytes": 151468
+    },
+    {
+      "path": "app/learning-index/recovered/assets/parallel-off.jpg",
+      "gitBlob": "4a3918c62ef57e71390dfe98e215217ad20eb206",
+      "bytes": 163057
+    },
+    {
+      "path": "app/learning-index/recovered/assets/parallel.jpg",
+      "gitBlob": "1a037a6569ccc346728e77be63caf463fd68c24e",
+      "bytes": 172676
+    },
+    {
+      "path": "app/learning-index/recovered/assets/power-clamp.jpg",
+      "gitBlob": "ef94c123eaad024a85de2d71c0c360ffc5b2b0fe",
+      "bytes": 44278
+    },
+    {
+      "path": "app/learning-index/recovered/assets/power-motor.jpg",
+      "gitBlob": "39db04654669da3d18b6440fd9b60ef9999ac819",
+      "bytes": 120181
+    },
+    {
+      "path": "app/learning-index/recovered/assets/power-pf.jpg",
+      "gitBlob": "bf2b3b563a8fd468a0814938257da1ff56ef2292",
+      "bytes": 69168
+    },
+    {
+      "path": "app/learning-index/recovered/assets/power-watt.jpg",
+      "gitBlob": "d9b8e5274ec68d56dc1f88e59975cb648701478e",
+      "bytes": 67427
+    },
+    {
+      "path": "app/learning-index/recovered/assets/review-tree-book.png",
+      "gitBlob": "03970e321197bac3a97fdc7b83ec399322c38319",
+      "bytes": 353029
+    },
+    {
+      "path": "app/learning-index/recovered/assets/series-broken.jpg",
+      "gitBlob": "8353f6d3dcabf1fbd46e477f82401b305ac1e44e",
+      "bytes": 146017
+    },
+    {
+      "path": "app/learning-index/recovered/assets/series-off.jpg",
+      "gitBlob": "37b16585caeddb7102430e15e7d1f0cbef3efa52",
+      "bytes": 146169
+    },
+    {
+      "path": "app/learning-index/recovered/assets/series.jpg",
+      "gitBlob": "053bfbd5dc60f40d6e3f5c957678837acde69041",
+      "bytes": 133023
+    },
+    {
+      "path": "app/learning-index/recovered/assets/short-protected.jpg",
+      "gitBlob": "119f3b90419619496d4ca57efd6a9e78711a9c9d",
+      "bytes": 138157
+    },
+    {
+      "path": "app/learning-index/recovered/assets/switch.jpg",
+      "gitBlob": "edb0b0e61d7477daeb7ca9b96e08d659a9901d0b",
+      "bytes": 18944
+    },
+    {
+      "path": "app/learning-index/recovered/assets/volt-approved.jpg",
+      "gitBlob": "fede2604f3b7264b8be89e137ab370ede432b1dd",
+      "bytes": 132179
+    },
+    {
+      "path": "app/learning-index/recovered/assets/volt-basic-off.jpg",
+      "gitBlob": "a74ccd04123dc2210c42166816d25fc7b6957e91",
+      "bytes": 134187
+    },
+    {
+      "path": "app/learning-index/recovered/assets/volt-panel-reference.jpg",
+      "gitBlob": "0dff18bc1bd4404b98b355b1f8fe0c96b6de9d03",
+      "bytes": 13161
+    },
+    {
+      "path": "app/learning-index/recovered/assets/volt-s2-off.jpg",
+      "gitBlob": "ded16958d81dc2b5dca37812795f225fe08099da",
+      "bytes": 138020
+    },
+    {
+      "path": "app/learning-index/recovered/assets/voltage.jpg",
+      "gitBlob": "cf0efdd711f9fb15611f7fd84fd8a77bbb00834b",
+      "bytes": 118624
+    },
+    {
+      "path": "app/learning-index/recovered/assets/wire.jpg",
+      "gitBlob": "93d95322975f7421f92b436933657a7a2c837d8a",
+      "bytes": 36299
+    }
+  ]
+}

@@ -115,3 +115,7 @@ Küçük Ev Aletleri Atölyesi-10 (PDF s.9–12, EET2025KEA1006.pdf) 91 ve Pano 
 
 ## V29 — Kaynak indeksleri, kayıt kimliği ve canlı malzeme görünümü
 Test Uygulamaları-11 ve Pano Projeleri Çizimi-11/12 içindekilerinden 190 ek tek satır başlık (toplam 1411) kısmi indekse eklendi; önceki 1221 kayıt korunur. 5 mevcut + 8 kısmi indeksli kitap; 33 indekssiz. V20 75 ders/203 bölüm/220 soru ve 406 anlatım adımı değişmedi. Yerel Erkek 4 (435) ses klasörü, yalnız aynı ders/adım/metin ve SHA256/byte kimliği eşleşirse oynatılır; eski kayıtlar hatalı içe alımda korunur. Kaynak metin dışa aktarılır; gerçek doğal kayıt üretilmedi ve akustik kabul yapılmadı. Zil devresinde aynı SVG geometri ve canlı hesap durumu üzerinde 2,5D malzeme görünümü eklendi; fotogerçekçi CAD/CGI değildir. Kamuya açık main.zip kaynak kitap görsellerini içermez. LOCKED korunur.
+
+
+## GitHub öncelikli kazanım güvencesi — 16.12.2026
+Kullanıcının 131 görsel yüklemesi birebir doğrulandı. Bundan sonra her tur gerçek kaynak dosyalarını GitHub'a al, uzak main'i yeniden okuyarak kimlikleri doğrula. Ayrıntılı zorunlu yöntem: `docs/edu-recovery/GITHUB_PERSISTENCE_POLICY_V1.0.md`. Görsel manifesti: `docs/edu-recovery/V28_VISUAL_ASSET_MANIFEST.json`. Mevcut LOCKED dosyaları değişmez. Kamuya açık depo ve üçüncü taraf yayın hakkı engeli ayrı takip edilir. Library tek kalıcı kaynak değildir.
