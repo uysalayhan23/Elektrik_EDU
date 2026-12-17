@@ -22,7 +22,7 @@ const svg=()=>{
 const {R,I,P}=value(),live=closed&&I>0,wire=live?'#168a79':'#718c91';
 const path=d=>'<path d="'+d+'" fill="none" stroke="'+wire+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>';
 const current=d=>live?'<path d="'+d+'" fill="none" stroke="#f4aa34" stroke-width="3" stroke-dasharray="9 12" class="flow"/>':'';
-const resistor=(x,y,label)=>'<rect x="'+(x-46)+'" y="'+(y-20)+'" width="92" height="40" rx="5" fill="url(#resistorBody)" stroke="#7d654a" stroke-width="3"/><path d="M'+(x-33)+' '+(y-17)+' V'+(y+17)+' M'+(x-24)+' '+(y-17)+' V'+(y+17)+'" stroke="#b46a45" stroke-width="5"/><text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" class="small">'+label+'</text>';
+const resistor=(x,y,label)=>'<rect x="'+(x-19)+'" y="'+(y-20)+'" width="38" height="40" rx="5" fill="url(#resistorBody)" stroke="#7d654a" stroke-width="3"/><path d="M'+(x-12)+' '+(y-17)+' V'+(y+17)+' M'+(x-4)+' '+(y-17)+' V'+(y+17)+' M'+(x+4)+' '+(y-17)+' V'+(y+17)+'" stroke="#b46a45" stroke-width="3"/><text x="'+(x+36)+'" y="'+(y+6)+'" text-anchor="start" class="small">'+label+'</text>';
 let load='';
 if(mode==='single'){load=path('M540 100 V153 M540 207 V280')+resistor(540,180,'R');}
 else if(mode==='series'){load=path('M540 100 V126 M540 166 V201 M540 241 V280')+resistor(540,146,'R₁')+resistor(540,221,'R₂');}
