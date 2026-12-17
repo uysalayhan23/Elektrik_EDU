@@ -207,11 +207,16 @@ function buildEnergyPractice(conv){
   }
   const cue=event.data.preset;
   if(!cue||cue.topic!==d.key||!Number.isInteger(cue.sentence)||cue.sentence<0||cue.sentence>100||!['prepare','open','load','observe'].includes(cue.stage))return;
-  state.enabled=false;
-  state.main=cue.stage!=='open';
-  state.load1=cue.stage==='load'||cue.stage==='observe';
-  if('load2'in inputs)state.load2=false;
-  for(const k of ['main','load1','load2'])if(k in inputs)inputs[k].checked=state[k];
+  // A sentence cue must not repeatedly cut student-approved virtual power.
+  // Only an explicit open/prepare transition changes the switch; other cues
+  // preserve the student's circuit and all accumulated meter readings.
+  if(cue.stage==='open'||cue.stage==='prepare'){
+   state.enabled=false;
+   state.main=false;
+   state.load1=cue.stage!=='open';
+   if('load2'in inputs)state.load2=false;
+   for(const k of ['main','load1','load2'])if(k in inputs)inputs[k].checked=state[k];
+  }
   update();
   const r=M.calc(state);
   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:cue.stage,sentence:cue.sentence,voltage:r.U,current:r.I,power:r.P,frequency:r.live&&r.ac?state.frequency:null,pf:r.pf,energy:state.energy,enabled:state.enabled},'*');

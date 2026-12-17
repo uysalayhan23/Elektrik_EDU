@@ -24,7 +24,7 @@ function picture(i){return '<svg role="img" viewBox="0 0 690 360" preserveAspect
 const voice=()=>{try{return speechSynthesis.getVoices().find(v=>/tolga/i.test(v.name)&&/^tr/i.test(v.lang))||null}catch{return null}};
 function voiceUI(){const v=voice();$('play').disabled=!v||inExercise;$('stop').disabled=!active&&!paused;$('play').textContent=active?(paused?'▶ Devam et':'Ⅱ Duraklat'):'▶ Dinle';$('voiceState').textContent=v?'Cihaz sesi · Tolga':'Tolga bulunamadı · metinden devam';}
 let captionScale=1;try{const saved=Number(localStorage.getItem('edu-r125-caption-scale'));if(Number.isFinite(saved)&&saved>=0.8&&saved<=1.8)captionScale=saved}catch{}function displayScale(){document.documentElement.style.setProperty('--edu-caption-size',captionScale+'em')}function adjustScale(delta){captionScale=Math.max(0.8,Math.min(1.8,Math.round((captionScale+delta)*10)/10));displayScale();try{localStorage.setItem('edu-r125-caption-scale',String(captionScale))}catch{}}$('textSmaller').onclick=()=>adjustScale(-0.1);$('textLarger').onclick=()=>adjustScale(0.1);$('textReset').onclick=()=>adjustScale(1-captionScale);displayScale();function speakingVisual(on){$('caption').dataset.speaking=String(on);$('visual').dataset.speaking=String(on)}
-function render(){speakingVisual(active&&!paused);const s=S[index],p=parts.findIndex(x=>x.id===s.partId),within=parts[p].sentences.findIndex(x=>x.id===s.id);$('chapter').value=String(p);$('title').textContent=parts[p].title;$('page').textContent='s. '+parts[p].page+' · Bölüm '+(p+1)+' / '+parts.length;$('visual').innerHTML=picture(p);$('caption').textContent=s.text;$('sentenceCount').textContent='Cümle '+(within+1)+' / '+parts[p].sentences.length;document.dispatchEvent(new CustomEvent('edu:r125:sentence',{detail:{part:p,within,text:s.text,page:parts[p].page}}));$('progress').value=index+1;$('count').textContent=(index+1)+' / '+S.length;$('prev').disabled=index===0||inExercise;$('next').disabled=inExercise;$('next').textContent=index===S.length-1?'Alıştırmalara geç →':'Sonraki →';voiceUI()}
+function render(){speakingVisual(active&&!paused);const s=S[index],p=parts.findIndex(x=>x.id===s.partId),within=parts[p].sentences.findIndex(x=>x.id===s.id);$('chapter').value=String(p);$('title').textContent=parts[p].title;$('page').textContent='s. '+parts[p].page+' · Bölüm '+(p+1)+' / '+parts.length;$('visual').innerHTML=picture(p);$('caption').textContent=s.text;$('sentenceCount').textContent='Cümle '+(within+1)+' / '+parts[p].sentences.length;window.EDU_R125_CURRENT_SENTENCE={part:p,within,text:s.text,page:parts[p].page};document.dispatchEvent(new CustomEvent('edu:r125:sentence',{detail:window.EDU_R125_CURRENT_SENTENCE}));$('progress').value=index+1;$('count').textContent=(index+1)+' / '+S.length;$('prev').disabled=index===0||inExercise;$('next').disabled=inExercise;$('next').textContent=index===S.length-1?'Alıştırmalara geç →':'Sonraki →';voiceUI()}
 function cancel(){speakingVisual(false);epoch++;active=false;paused=false;utter=null;try{window.speechSynthesis?.cancel()}catch{}voiceUI()}
 function say(){const v=voice();if(!v||inExercise){cancel();return}const token=++epoch;utter=new SpeechSynthesisUtterance(S[index].text);utter.voice=v;utter.lang='tr-TR';utter.rate=0.95;active=true;paused=false;speakingVisual(true);utter.onend=()=>{if(token!==epoch||!active)return;if(index<S.length-1){index++;render();say()}else{active=false;utter=null;voiceUI();exercise(true)}};utter.onerror=()=>{if(token===epoch){cancel();$('voiceState').textContent='Ses başlatılamadı · metinden devam'}};try{speechSynthesis.speak(utter);voiceUI()}catch{cancel()}}
 function go(i){cancel();index=Math.max(0,Math.min(S.length-1,i));render()}
@@ -103,7 +103,7 @@ window.addEventListener('message',event=>{
  status.textContent=(r.stage==='time'?(r.delta>0?'Sayaç ilerledi · ':'Sayaç değişmedi; güvenlik onayı, anahtar ve yük durumunu kontrol et · '):'Sanal model · ')+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
 });
 function show(){const lesson=topic.value;if(!allowed.has(lesson))return;const url='../measurement/lesson.html?lesson='+encodeURIComponent(lesson)+'&narration=rich-v1';if(loaded!==url){frame.src=url;loaded=url}}
-function expand(){if(!panel.hidden)return;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Canlı deneyi kapat';show()}
+function expand(){if(!panel.hidden)return;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Canlı deneyi kapat';show();sendCue()}
 function recommended(part,text){
 const t=String(text).toLocaleLowerCase('tr-TR');
 if(/frekans|hertz|periyot/.test(t))return 'freq';
@@ -123,5 +123,8 @@ lastCue={topic:topic.value,stage:stageFor(d.part,d.within,d.text),sentence:d.par
 if(!panel.hidden){show();sendCue()}
 });
 toggle.addEventListener('click',()=>{if(panel.hidden){expand()}else{panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Canlı deneyi aç'}});
-topic.addEventListener('change',()=>{manual=true;updateUnit();if(!panel.hidden){show();sendCue()}});
+topic.addEventListener('change',()=>{manual=true;updateUnit();if(lastCue)lastCue={...lastCue,topic:topic.value};if(!panel.hidden){show();sendCue()}});
+// The main lesson renders its first sentence before this listener is installed.
+const first=window.EDU_R125_CURRENT_SENTENCE;
+if(first)document.dispatchEvent(new CustomEvent('edu:r125:sentence',{detail:first}));
 })();
