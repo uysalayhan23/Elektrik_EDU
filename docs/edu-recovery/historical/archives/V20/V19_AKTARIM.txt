@@ -1,0 +1,9 @@
+Elektrik EDU V19 — bağımsız inceleme adayı
+V18 kaynakları temelinde yeniden bütünleştirilmiş 5.3, kitap s.159–188.
+73 ders, 194 bölüm, 214 soru. 21 yeni ders, 35 yeni bölüm, 21 yeni soru (7 kitap açık uçlu).
+26 yeni kaynak görseli, kitap Görsel 5.48–5.73.
+1174 ideal model assertion başarılı. Chromium içeriği doğrudan yüklenerek 194 bölüm açıldı, 0 JS hatası, yeni kaynak img eksik 0. Yerel dosya adresi ortam tarafından engellendi; Windows native kabul yapılmadı.
+V18 149/150 dosya byte düzeyinde aynı; sadece index.html değişti.
+Canlı şemalar ideal işlev modelleridir; tam fotogerçekçi CGI, gerçek zamanlı 3D ve üretici terminal/parite kabulü tamamlanmamıştır. 4.6/4.7 ve 5.2 açık kalite işleri korunur. Gerçek şebekede uygulama yapılmaz.
+§0.8, §0.9 LOCKED korunur; GitHub ana uygulamasına alım ve özgün sesler açık. 1–3. üniteler en sona.
+Sıradaki 5.4 sayaçlı elektrik tesisat devreleri.

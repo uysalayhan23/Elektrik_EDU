@@ -1,0 +1,7 @@
+V20 — 5.4 ve Uygulama 5.19 (kitap s.189–193)
+V19: 180 dosya; 179 birebir; index.html yeni ders betikleri ve kapsam metni ile güncellendi.
+75 ders / 203 bölüm / 220 soru. 4096 model durumu + KAKR reset kontrolü; 203 bölüm JS açılışı ve yerel görsel yol varlığı kontrol edildi. Chromium file:// politika engeli; test inline aynı kaynaklarla yapıldı. Gerçek Windows kabulü yapılmadı.
+Kitabın açık şemasında L1/L3/L4 ve e5=10 A; kapalı çizimde e5=16 A; adımlarda L2 geçer. Canlı örnek açık şemayı esas alır. 9 W LED ve 60 W priz test yükü, ideal güç katsayısı 1 varsayımı. 230 V yalnız sanal.
+Kitap s.193 soruları: düzenleme kaynağı Elektrik İç Tesisleri Yönetmeliği md.52(a.7)(ix,x,xiii), https://eelektrik.tr/wp-content/uploads/2024/10/Elektrik-Ic-Tesisleri-Yonetmeligi.pdf ; gerçek tesisat proje hesabı ve güncel mevzuat kontrolü gerektirir.
+GitHub main b1568225c761bff01ccb14bc82d784ea363b7e83: meter-install-model.js birebir; V20 tam arayüz/görseller ve V19 tam bütünleşme açık. §0.8/§0.9 LOCKED korunuyor.
+Fotogerçekçi CGI, gerçek zamanlı 3D, özgün ses, Windows ve ana uygulama kabulü tamamlanmadı. Sıradaki: 5. ünite ölçme ve değerlendirme (s.194 ve devamı).

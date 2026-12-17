@@ -1,0 +1,1 @@
+Kendi kullanımınız için önce main.zip dosyasını açın. Bu ZIP içindeki app klasörünü ana uygulamadaki app klasörüyle birleştirin. Mevcut kaynak dosyalarının üzerine yazılmaz. Kaynak görseller canlı devre durumunu temsil etmez. Telifli kitap görsellerini kamuya açık depoya yüklemeyin.

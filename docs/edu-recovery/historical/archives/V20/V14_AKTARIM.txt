@@ -1,0 +1,5 @@
+Elektrik EDU V14 — bağımsız inceleme adayı; nihai ürün değildir.
+GitHub §0.9 LOCKED: a78bff07e0a68939c0018604ca9d1177fb8f6cae. Dört dosyada aday içerik doğrulandı, main HEAD doğrulandı. Ana uygulama kodu yayımlanmadı.
+V13 tabanı. 4.5 giriş (kaynağa paralel) ve kitaptaki iki anahtarlı deney ayrı. Onaylı bağlantı fotoğrafı ve ayrı açık/kapalı sahne; açık durumda fotoğraf uyarlaması. 4.6, 4.6.1, 4.6.2, Uygulama 4.5 (s.104–108): 20 anlatım cümlesi, 15 soru, Tablo 4.9 sanal deney, faz grafiği, dört terminalli güç ölçümü. 230 V sanal. cos phi verim değildir. Kitap QR rubriği okunmadı.
+24 model kontrolü; 20 ders, 87 bölüm tarayıcıda açıldı, JS hata 0. Yerel file:// engeli nedeniyle aynı JS/HTML içerikleri ve gömülü fotoğraflarla tarayıcı kontrolü; Windows native kabul değildir. Tam fotogerçekçi sahne, gerçek zamanlı 3D, ortak net modelinden tüm çizimlerin otomatik üretimi, tüm eski görsel borçları, özgün ses ve ana uygulama entegrasyonu açık. 1–3 değişmedi.
+Sonraki: 4.6 görsel terminal eşliği ve gerçek fotoğraf bileşenlerinin tamamlanması, ardından 4.7 enerji sayacı. LOCKED korunur.

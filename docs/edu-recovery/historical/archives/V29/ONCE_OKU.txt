@@ -1,0 +1,10 @@
+﻿ELEKTRİK EDU V29 — kişisel tek arşivli bütünleşme yardımcısı
+
+1. ZIP'i yeni bir klasöre tamamen çıkar.
+2. BASLAT_V29.bat dosyasını çalıştır. İlk seferde internet gerekir: GitHub'daki sabit V29 commit arşivi indirilir, 21 kritik Git dosyası ile 131 görsel doğrulanır ve yeni bir alt klasöre birleştirilir. Mevcut farklı hedef dosyalar üzerine yazılmaz. Windows PowerShell 5.1 ve Edge üzerinde canlı kabul yapılmadı.
+3. Sonraki çalıştırmalarda mevcut doğrulanmış bütünleşme yerel olarak açılır. Ana sayfada Tüm kazanımlar ve sayfa indeksleri > V20 anlatımını aç > Sabit kaynak görseli.
+4. İnternet yoksa BASLAT_ORIJINAL.bat, arşivde bulunan önceki V20'nin 75 dersini ve özgün görsellerini doğrudan açar. Bu mod V29 ana katalog veya yeni kayıt işlevlerini içermez.
+
+Bu paket güncel main.zip dosyasının tamamını önceden içermez. İlk bağlantı gerektirmeyen nihai tek ZIP teslimi değildir. Kitap görselleri kişisel yerel kullanım içindir, kamuya açık GitHub deposuna konulmamıştır. Kayıtlı Erkek 4 sesi üretilmedi. V29 öğretmen alanı yerel kayıt klasörünü, eşleşen manifesti ve 406 adımın metnini kullanır. Kayıtlar yoksa cihaz sesi; akustik onay ayrı.
+
+Ses klasörü biçimi: v20-voice-manifest.json, schema:1 ve clips dizisi. Her kayıtta lessonId, part (0 tabanlı), step (1 veya 2), text (tam metin), file (wav/mp3/ogg dosya adı), sha256, bytes, profile:{voiceKey:"erkek_4",speakerId:435}. Uygulama içindeki 406 adım dışa aktarımı kaynak metni verir; manifest dosyası ve sesler gerçek üretimden sonra hazırlanmalıdır. Bu paket bir ses üreticisi değildir.
