@@ -16,3 +16,24 @@ body>main>section:nth-child(3) .controls{display:flex;gap:8px;flex-wrap:wrap}but
 button:hover{background:#e5f5ef}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #dbab37;outline-offset:3px}
 #quiz article{border-bottom:1px solid var(--line)}#sections article{border-bottom:1px solid var(--line)}
 @media(max-width:850px){body>main{display:flex;flex-direction:column}body>main>section{width:100%}body>main>#lab{position:static;max-height:none;overflow:visible}body>main>section:nth-child(3){max-height:none}#lab #scene{min-height:250px}}
+
+/* R125 lesson workspace: keep stage visible while teaching, measuring and answering. */
+@media(min-width:851px){
+ body>main{grid-template-rows:auto auto auto auto;align-items:start}
+ body>main>#lab{grid-row:1 / 4;align-self:start;z-index:2;box-shadow:0 4px 18px rgba(22,67,74,.08)}
+ body>main>section:nth-child(3){grid-row:1;grid-column:2;max-height:none;overflow:visible}
+ body>main>section:nth-child(4){grid-row:2;grid-column:2}
+ body>main>section:nth-child(1){grid-row:3;grid-column:2}
+ body>main>section:nth-child(5){grid-row:4;grid-column:1 / -1}
+ body>main>#eduMeasureCompare{grid-row:5;grid-column:1 / -1}
+}
+#lab{scrollbar-gutter:stable}
+#lab #scene{display:block;min-height:280px}
+#lab #renderStatus{font-size:13px}
+#cue{width:100%;max-width:100%;margin:6px 0}
+#sections article{padding:8px 10px;border-radius:9px}
+#sections article:focus-within{background:var(--soft)}
+#transcript{max-height:260px;overflow:auto}
+body>header nav a{padding:4px 8px;border-radius:7px;background:rgba(255,255,255,.12)}
+body>header nav a[aria-current=page]{background:#dff6ee;color:#16434a;font-weight:700}
+@media(max-width:850px){body>main>#lab{order:0}body>main>section:nth-child(3){order:1}body>main>section:nth-child(4){order:2}body>main>section:nth-child(1){order:3}body>main>section:nth-child(5){order:4}body>main>#eduMeasureCompare{order:5}}
