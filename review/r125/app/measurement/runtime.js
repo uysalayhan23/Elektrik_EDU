@@ -192,7 +192,19 @@ function buildEnergyPractice(conv){
  function update(){if(!guard())state.enabled=false;power.disabled=!guard();power.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';capture.disabled=!state.enabled||record.observations.length>=32;$('message').textContent=M.gate(state)||(!guard()?'Önce sanal hazırlık kontrollerini değerlendir.':state.enabled?'Sanal enerji açık.':'Sanal enerji kapalı.');const r=M.calc(state),p=$('measure');p.replaceChildren(el('h3','Sanal gösterge: '+fmtRead(r)),el('p',r.status),table([[fmt(r.U),fmt(r.I),fmt(r.branch),fmt(r.P),fmt(r.Q),fmt(r.S),r.pf===null?'—':fmt(r.pf)]],['U (V)','I (A)','Dal (A)','P (W)','Q (var)','S (VA)','P/S']));p.append(el('p',explainMeasurement(state,r)));if(d.key==='volt'){showVoltageStudy(p,state);showPolarity(p,state)}if(d.key==='amp'||d.key==='units')showCurrentStudy(p,state);if(d.key==='amp')showCurrentApplication(p,state);if(d.key==='clamp')showClampStudy(p,state);if(d.key==='energy')showEnergyStudy(p,state);if(d.key==='freq')showFrequencyStudy(p,state);if(d.key==='watt'||d.key==='cos')showPowerStudy(p,state);if(d.key==='clamp')p.append(el('p','İşaretli net akım: '+(state.clamp==='both'?'+I − I = 0':'tek iletken +I')+'; uyumsuz sensörde ölçüm geçersiz.'));schematic();wave(r);draw();energyReference?.draw()}
  // Embedded R125 sentence bridge. Safety gates and manual energization remain authoritative.
  if(window.parent!==window)window.addEventListener('message',event=>{
-  if(event.source!==window.parent||!event.data||event.data.type!=='edu:r125:measurement-preset'||event.data.version!==1)return;
+  if(event.source!==window.parent||!event.data||event.data.version!==1||!['edu:r125:measurement-preset','edu:r125:measurement-step'].includes(event.data.type))return;
+  if(event.data.type==='edu:r125:measurement-step'&&event.data.version===1&&d.key==='energy'){
+   const min=event.data.minutes;
+   if(![1,10].includes(min))return;
+   const before=state.energy;
+   if(guard()&&state.enabled&&state.main&&state.load1&&state.minutes+min<=10000000){
+    const next=M.step(state,min);
+    if(next.energy<=10000){Object.assign(state,next);update()}
+   }
+   const r=M.calc(state);
+   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:'time',sentence:event.data.sentence,voltage:r.U,current:r.I,power:r.P,energy:state.energy,minutes:state.minutes,delta:state.energy-before,enabled:state.enabled},'*');
+   return;
+  }
   const cue=event.data.preset;
   if(!cue||cue.topic!==d.key||!Number.isInteger(cue.sentence)||cue.sentence<0||cue.sentence>100||!['prepare','open','load','observe'].includes(cue.stage))return;
   state.enabled=false;

@@ -66,13 +66,21 @@ function sendCue(){
  if(panel.hidden||!frame.contentWindow||!lastCue||!loaded)return;
  try{frame.contentWindow.postMessage({type:'edu:r125:measurement-preset',version:1,preset:lastCue},'*')}catch{}
 }
+const minute1=document.getElementById('labMinute1'),minute10=document.getElementById('labMinute10');
+function minuteStep(minutes){
+ if(panel.hidden){status.textContent='Önce canlı deneyi aç, güvenlik onaylarını tamamla ve sanal enerjiyi ver.';return}
+ if(topic.value!=='energy'){status.textContent='Zaman ilerletme yalnız enerji sayacı deneyinde kullanılabilir.';return}
+ if(!frame.contentWindow||!loaded){status.textContent='Sanal sayaç henüz hazır değil.';return}
+ frame.contentWindow.postMessage({type:'edu:r125:measurement-step',version:1,minutes,sentence:lastCue?.sentence??0},'*');
+}
+minute1.addEventListener('click',()=>minuteStep(1));minute10.addEventListener('click',()=>minuteStep(10));
 frame.addEventListener('load',sendCue);
 window.addEventListener('message',event=>{
  if(event.source!==frame.contentWindow||!event.data||event.data.type!=='edu:r125:measurement-reading'||event.data.version!==1||!lastCue)return;
  const r=event.data;
  if(r.topic!==lastCue.topic||r.sentence!==lastCue.sentence)return;
  const number=v=>Number.isFinite(v)?v.toLocaleString('tr-TR',{maximumFractionDigits:4}):'—';
- status.textContent='Sanal model · '+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
+ status.textContent=(r.stage==='time'?(r.delta>0?'Sayaç ilerledi · ':'Sayaç değişmedi; güvenlik onayı, anahtar ve yük durumunu kontrol et · '):'Sanal model · ')+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
 });
 function show(){const lesson=topic.value;if(!allowed.has(lesson))return;const url='../measurement/lesson.html?lesson='+encodeURIComponent(lesson)+'&narration=rich-v1';if(loaded!==url){frame.src=url;loaded=url}}
 function expand(){if(!panel.hidden)return;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Canlı deneyi kapat';show()}
