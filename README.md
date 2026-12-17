@@ -1,4 +1,15 @@
 # Elektrik EDU
+
+## Tek ZIP ile Windows/Edge test adayı (17.12.2026)
+
+1. GitHub deposunda **Code → Download ZIP** ile bütün depoyu indirip bir klasöre çıkarın. Dosyaları tek tek taşımayın.
+2. Klasörün kökündeki **index.html** dosyasını Microsoft Edge ile açın. Kurulum veya sunucu gerektirmemesi hedeflenir.
+3. Ana ekrandaki **4. Ünite · Güncel uygulama test girişi** bölümünden **4.7 Enerji Ölçümleri** dersini açın.
+4. **Canlı deneyi aç** ile ölçüm laboratuvarına geçin. Sanal enerji ancak laboratuvardaki güvenlik onaylarından sonra elle verilir. **+1 dk / +10 dk** sayaç süresini ilerletir; tahmin alanıyla sonuçları karşılaştırabilirsiniz.
+5. Diğer ölçüm bağlantıları 4. ünitenin mevcut gerilim, akım ve frekans deneylerini açar. Bunlar tek tek tam pedagojik kabulden geçmiş sayılmaz.
+
+**Durum:** Bu bir **kullanıcı test adayıdır**, nihai Windows/Edge kabul edilmiş dağıtım değildir. Gerçek cihazda file://, WebGL, ses ve çevrimdışı bütünlük doğrulaması hâlâ gereklidir. GitHub kaynak arşivi bir özel derlenmiş Windows paketi değildir. Bölüm 3 ve LOCKED değiştirilmez.
+
 Bağımsız 9–12. sınıf mesleki eğitim uygulaması. [V3.0 LOCKED](PROJECT_MANIFESTO.md) · [Güncel devir](NEXT_TASK.md).
 
 ## Yerel açılış
