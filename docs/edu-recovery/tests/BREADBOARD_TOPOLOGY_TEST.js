@@ -1,0 +1,5 @@
+'use strict';
+function test(M,B){let n=0;const ck=(v,t)=>{if(!v)throw Error(t);n++};ck(B.steps.length===8&&B.questions.length===8,'content');for(const split of [false,true]){const s=M.initial('bread');s.split=split;const r=M.connectivity(s);for(const a of M.holes)for(const b of M.holes){const ar=a[0],br=b[0],an=+a.slice(1),bn=+b.slice(1),rail='PN'.includes(ar),expected=rail?ar===br&&(!split||(an<=6)===(bn<=6)):!('PN'.includes(br))&&an===bn&&('ABCDE'.includes(ar)==='ABCDE'.includes(br));ck((r.groups[a]===r.groups[b])===expected,a+'/'+b)}}
+for(let i=0;i<8;i++){const s=B.scenario(M,i),r=M.connectivity(s);ck(r.same===[true,false,false,true,false,false,true,true][i],'scenario '+i);ck(r.railShort===(i===7),'short '+i);ck(!s.power,'off')}
+const s=B.scenario(M,5);ck(B.toggle(M,s)&&M.connectivity(s).same,'bridge');ck(B.toggle(M,s)&&!M.connectivity(s).same,'remove');const x=B.scenario(M,7);ck(B.toggle(M,x)&&!M.connectivity(x).railShort,'repair');ck(B.grade(B.questions.map(q=>q[2])).every(Boolean),'grade');ck(B.grade([]).every(v=>!v),'unanswered');return n}
+if(typeof module!=='undefined')module.exports=test;
