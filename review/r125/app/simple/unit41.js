@@ -7,7 +7,7 @@ const lesson=key==='intro'?intro:D.find(x=>x.key===key&&['elements','types'].inc
 if(!lesson){$('caption').textContent='Ders içeriği bulunamadı.';return;}
 const chapters=lesson.sections.map(([title,text],i)=>({title,page:lesson.pages[0]+(lesson.key==='types'&&i>=2?1:0),sentences:text.split(/(?<=[.!?])\s+/).filter(Boolean)}));
 const sentences=chapters.flatMap((p,i)=>p.sentences.map((text,j)=>({text,part:i,within:j})));
-let index=0,quizIndex=0,correctCount=0,wrong=[],reviewQueue=[],reviewOnly=false,answered=false,voice=null,playing=false,voiceEpoch=0,voltage=12,resistance=24,closed=false,mode='single',minutes=0,scale=1;
+let index=0,quizIndex=0,correctCount=0,wrong=[],reviewQueue=[],reviewOnly=false,answered=false,voice=null,playing=false,voiceEpoch=0,voltage=12,resistance=24,closed=false,mode='single',minutes=0,energyWh=0,scale=1;
 $('title').textContent=lesson.title;document.querySelector('header h1').textContent=lesson.order+' · '+lesson.title;document.querySelector('header .pages').textContent='s. '+lesson.pages.join('–');document.title=lesson.order+' '+lesson.title+' · Elektrik EDU';
 $('summaryTitle').textContent=lesson.order+' · Alıştırmalar tamamlandı';$('summaryMessage').textContent='Yanıtlarını gözden geçir, ardından konu indeksine dön.';
 $('labTopic').innerHTML='<option value="volt">Gerilim (V)</option><option value="amp">Akım (A)</option><option value="watt">Güç (W)</option><option value="energy">Enerji (Wh)</option>';
@@ -17,7 +17,7 @@ $('labToggle').textContent='Canlı deneyi aç';$('labPanel').hidden=true;
 const toolbar=document.createElement('div');toolbar.className='unit41-controls';toolbar.innerHTML='<label>Anahtar <button id="circuitSwitch" type="button">0 · Açık</button></label><label>Bağlantı <select id="circuitMode"><option value="single">Tek yük</option><option value="series">İki direnç seri</option><option value="parallel">İki direnç paralel</option></select></label><label>Kaynak <select id="circuitVoltage"><option value="6">6 V</option><option value="12" selected>12 V</option><option value="24">24 V</option></select></label><label>Her direnç <select id="circuitResistance"><option value="12">12 Ω</option><option value="24" selected>24 Ω</option><option value="48">48 Ω</option></select></label><span id="circuitReadout" role="status"></span>';
 $('visual').before(toolbar);
 const fmt=x=>Number(x).toLocaleString('tr-TR',{maximumFractionDigits:4});
-const value=()=>{const R=mode==='series'?2*resistance:mode==='parallel'?resistance/2:resistance;const I=closed?voltage/R:0;return {R,I,P:voltage*I,Wh:voltage*I*minutes/60}};
+const value=()=>{const R=mode==='series'?2*resistance:mode==='parallel'?resistance/2:resistance;const I=closed?voltage/R:0;return {R,I,P:voltage*I,Wh:energyWh}};
 const svg=()=>{
 const {R,I,P}=value(),live=closed&&I>0,wire=live?'#168a79':'#718c91';
 const path=d=>'<path d="'+d+'" fill="none" stroke="'+wire+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -33,9 +33,9 @@ path('M140 100 H320 M390 100 H540 M540 280 H140 V220 M140 140 V100')+
 load+(live?'<path d="M180 100 H305" stroke="#f0a43b" stroke-width="4" stroke-dasharray="12 9" class="flow"/>':'')+
 '<text x="345" y="329" text-anchor="middle" class="big">Rₑş = '+fmt(R)+' Ω · I = '+fmt(I)+' A</text><text x="345" y="353" text-anchor="middle" class="small">P = '+fmt(P)+' W · ideal, düşük gerilimli eğitim devresi</text></svg>';
 };
-function renderCircuit(){const v=value();$('visual').innerHTML=svg();$('circuitSwitch').textContent=closed?'1 · Kapalı':'0 · Açık';$('circuitReadout').textContent='Rₑş = '+fmt(v.R)+' Ω · I = '+fmt(v.I)+' A · P = '+fmt(v.P)+' W · E = '+fmt(v.Wh)+' Wh';$('labStatus').textContent='Sanal düşük gerilim modeli; gerçek şebeke bağlantısı değildir.';}
+function renderCircuit(){const v=value();$('visual').innerHTML=svg();$('circuitSwitch').textContent=closed?'1 · Kapalı':'0 · Açık';$('circuitReadout').textContent='Rₑş = '+fmt(v.R)+' Ω · I = '+fmt(v.I)+' A · P = '+fmt(v.P)+' W · E = '+fmt(v.Wh)+' Wh';$('labStatus').textContent='Geçen sanal süre: '+minutes+' dk · Biriken enerji: '+fmt(energyWh)+' Wh. Yük veya anahtar değişirse önceki tüketim korunur. Gerçek şebeke bağlantısı değildir.';}
 $('circuitSwitch').onclick=()=>{closed=!closed;renderCircuit()};$('circuitMode').onchange=e=>{mode=e.target.value;renderCircuit()};$('circuitVoltage').onchange=e=>{voltage=Number(e.target.value);renderCircuit()};$('circuitResistance').onchange=e=>{resistance=Number(e.target.value);renderCircuit()};
-$('labMinute1').onclick=()=>{minutes++;renderCircuit()};$('labMinute10').onclick=()=>{minutes+=10;renderCircuit()};
+const advance=delta=>{energyWh+=value().P*delta/60;minutes+=delta;renderCircuit()};$('labMinute1').onclick=()=>advance(1);$('labMinute10').onclick=()=>advance(10);
 $('labToggle').onclick=()=>{const p=$('labPanel');p.hidden=!p.hidden;$('labToggle').setAttribute('aria-expanded',String(!p.hidden));$('labToggle').textContent=p.hidden?'Canlı deneyi aç':'Deney açıklamasını kapat';$('labFrame').hidden=true;renderCircuit()};
 $('labCompare').onclick=()=>{const n=Number($('labPrediction').value.replace(',','.'));if(!$('labPrediction').value.trim()||!Number.isFinite(n)){$('labCompareResult').textContent='Geçerli bir tahmin gir.';return}const v=value(),unit=$('labPredictionUnit').value,actual=unit==='V'?voltage:unit==='W'?v.P:unit==='Wh'?v.Wh:v.I;$('labCompareResult').textContent='Tahmin: '+fmt(n)+' '+unit+' · Hesaplanan: '+fmt(actual)+' '+unit+' · Fark: '+fmt(Math.abs(n-actual))+' '+unit};
 chapters.forEach((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=(i+1)+'. '+p.title;$('chapter').append(o)});
