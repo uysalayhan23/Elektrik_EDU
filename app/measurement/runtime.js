@@ -62,7 +62,8 @@ if(s.key==='clamp')return 'Yorum: '+(s.clamp==='both'?'İdeal gidiş ve dönüş
 if(s.key==='freq')return 'Hesap: T = 1 / '+v(r.reading)+' Hz = '+v(r.period*1000)+' ms. Yük açıldığında kaynak sinyali varsa frekans değişmez.';
 if(['watt','cos'].includes(s.key))return 'Hesap: S = U × I = '+v(r.S)+' VA; P = I²R = '+v(r.P)+' W; Q = I²X = '+v(r.Q)+' var. '+(r.pf===null?'Sıfır görünür güçte P/S tanımsız.':'P/S = '+v(r.pf)+'.')+' Bunlar ideal tek yük değerleridir.';
 return 'Hesap: ΔE = P × Δt / 60000 (P watt, Δt dakika). Son endeks − ilk endeks = '+v(s.energy)+' kWh. Güç sıfırsa tüketim artmaz.'}
- function update(){if(!guard())state.enabled=false;power.disabled=!guard();power.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';capture.disabled=!state.enabled||record.observations.length>=32;$('message').textContent=M.gate(state)||(!guard()?'Önce sanal hazırlık kontrollerini değerlendir.':state.enabled?'Sanal enerji açık.':'Sanal enerji kapalı.');const r=M.calc(state),p=$('measure');p.replaceChildren(el('h3','Sanal gösterge: '+fmtRead(r)),el('p',r.status),table([[fmt(r.U),fmt(r.I),fmt(r.branch),fmt(r.P),fmt(r.Q),fmt(r.S),r.pf===null?'—':fmt(r.pf)]],['U (V)','I (A)','Dal (A)','P (W)','Q (var)','S (VA)','P/S']));p.append(el('p',explainMeasurement(state,r)));if(d.key==='energy')p.append(el('p','İlk 100 kWh · Son '+(100+state.energy).toFixed(6)+' kWh · Fark '+state.energy.toFixed(6)+' kWh · '+state.minutes+' sanal dakika'));if(d.key==='freq')p.append(el('p',r.period===null?'Periyot belirlenemiyor.':'T = '+fmt(r.period*1000)+' ms'));if(d.key==='clamp')p.append(el('p','İşaretli net akım: '+(state.clamp==='both'?'+I − I = 0':'tek iletken +I')+'; uyumsuz sensörde ölçüm geçersiz.'));schematic();wave(r);draw()}
+ let embeddedSentence=-1;
+ function update(){if(!guard())state.enabled=false;power.disabled=!guard();power.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';capture.disabled=!state.enabled||record.observations.length>=32;$('message').textContent=M.gate(state)||(!guard()?'Önce sanal hazırlık kontrollerini değerlendir.':state.enabled?'Sanal enerji açık.':'Sanal enerji kapalı.');const r=M.calc(state),p=$('measure');p.replaceChildren(el('h3','Sanal gösterge: '+fmtRead(r)),el('p',r.status),table([[fmt(r.U),fmt(r.I),fmt(r.branch),fmt(r.P),fmt(r.Q),fmt(r.S),r.pf===null?'—':fmt(r.pf)]],['U (V)','I (A)','Dal (A)','P (W)','Q (var)','S (VA)','P/S']));p.append(el('p',explainMeasurement(state,r)));if(d.key==='energy')p.append(el('p','İlk 100 kWh · Son '+(100+state.energy).toFixed(6)+' kWh · Fark '+state.energy.toFixed(6)+' kWh · '+state.minutes+' sanal dakika'));if(d.key==='freq')p.append(el('p',r.period===null?'Periyot belirlenemiyor.':'T = '+fmt(r.period*1000)+' ms'));if(d.key==='clamp')p.append(el('p','İşaretli net akım: '+(state.clamp==='both'?'+I − I = 0':'tek iletken +I')+'; uyumsuz sensörde ölçüm geçersiz.'));schematic();wave(r);draw();if(window.parent!==window&&embeddedSentence>=0)window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:'live',sentence:embeddedSentence,voltage:r.U,current:r.I,power:r.P,frequency:r.live&&r.ac?state.frequency:null,pf:r.pf,energy:state.energy,enabled:state.enabled},'*')}
  // R125 embedded lesson bridge: one-way teaching presets; never bypass safety checks or energize automatically.
  const embedded=window.parent!==window;
  if(embedded){
@@ -70,16 +71,15 @@ return 'Hesap: ΔE = P × Δt / 60000 (P watt, Δt dakika). Son endeks − ilk e
    if(event.source!==window.parent||!event.data||event.data.type!=='edu:r125:measurement-preset'||event.data.version!==1)return;
    const requested=event.data.preset;
    if(!requested||!Number.isInteger(requested.sentence)||requested.sentence<0||requested.sentence>100||requested.topic!==d.key)return;
+   embeddedSentence=requested.sentence;
    const desired=requested.stage;
    if(!['prepare','open','load','observe'].includes(desired))return;
    // The circuit and readings are always computed by EDU_MEASURE_MODEL.
-   state.enabled=false;
-   state.main=desired!=='open';
-   state.load1=desired==='load'||desired==='observe';
-   if('load2'in inputs)state.load2=false;
-   if('main'in inputs)inputs.main.checked=state.main;
-   if('load1'in inputs)inputs.load1.checked=state.load1;
-   if('load2'in inputs)inputs.load2.checked=state.load2;
+   if(desired==='open'||desired==='prepare'){
+    state.enabled=false;state.main=false;state.load1=desired!=='open';
+    if('load2'in inputs)state.load2=false;
+    for(const k of ['main','load1','load2'])if(k in inputs)inputs[k].checked=state[k];
+   }
    // Explicit student approval remains mandatory before virtual power is applied.
    update();
    const result=M.calc(state);
