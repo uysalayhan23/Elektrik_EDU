@@ -3,3 +3,5 @@
 
 /* Photo-backed series lesson with independently accurate live circuit schematic. */
 .unit41-photo{margin:0 0 12px;position:relative;overflow:hidden;border-radius:12px;background:#193a38;box-shadow:0 8px 24px #173c3440}.unit41-photo img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}.unit41-photo figcaption{padding:8px 12px;font-size:13px;background:#e5f5ef;color:#1b5148}.unit41-live-schematic{border-radius:12px;overflow:hidden;background:#183438}.unit41-live-schematic svg{display:block;width:100%;height:auto}.unit41-schematic-title{margin:0;padding:8px 12px;color:#e5f7f3;background:#28564f;font-weight:700;font-size:14px}
+
+.unit41-cgi-stage{margin-bottom:12px;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px #244d4b33}.unit41-cgi{display:block;width:100%;height:auto}.unit41-cgi-stage .unit41-schematic-title{background:#275f54}
