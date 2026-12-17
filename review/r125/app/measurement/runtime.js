@@ -198,7 +198,7 @@ function buildEnergyPractice(conv){
    const min=event.data.minutes;
    if(![1,10].includes(min))return;
    const before=state.energy;
-   if(guard()&&state.enabled&&state.main&&state.load1&&state.minutes+min<=10000000){
+   if(guard()&&state.enabled&&state.minutes+min<=10000000){
     const next=M.step(state,min);
     if(next.energy<=10000){Object.assign(state,next);update()}
    }

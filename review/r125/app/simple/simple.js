@@ -100,7 +100,7 @@ window.addEventListener('message',event=>{
  if(r.topic!==lastCue.topic||r.sentence!==lastCue.sentence)return;
  lastReading=r;
  const number=v=>Number.isFinite(v)?v.toLocaleString('tr-TR',{maximumFractionDigits:4}):'—';
- status.textContent=(r.stage==='time'?(r.delta>0?'Sayaç ilerledi · ':'Sayaç değişmedi; güvenlik onayı, anahtar ve yük durumunu kontrol et · '):'Sanal model · ')+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
+ status.textContent=(r.stage==='time'?(r.delta>0?'Sayaç tüketimi arttı · ':r.enabled?'Zaman ilerledi, tüketim artmadı (yük veya anahtar açık olabilir) · ':'Sanal enerji kapalı; süre ilerlemedi · '):'Sanal model · ')+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
 });
 function show(){const lesson=topic.value;if(!allowed.has(lesson))return;const url='../measurement/lesson.html?lesson='+encodeURIComponent(lesson)+'&narration=rich-v1';if(loaded!==url){frame.src=url;loaded=url}}
 function expand(){if(!panel.hidden)return;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Canlı deneyi kapat';show();sendCue()}
@@ -119,7 +119,7 @@ if(d.part!==lastPart){manual=false;lastPart=d.part}
 if(!manual){const key=recommended(d.part,d.text);if(topic.value!==key){topic.value=key;updateUnit();if(!panel.hidden)show()}}
 status.textContent='s. '+d.page+' · Bölüm '+(d.part+1)+' · Cümle '+(d.within+1)+' · '+topic.options[topic.selectedIndex].text+' · Sanal model; gerçek şebeke bağlantısı değildir.';
 /* Keep the original diagram visible; defer heavy CGI until the practical chapters. */
-lastCue={topic:topic.value,stage:stageFor(d.part,d.within,d.text),sentence:d.part*10+d.within};
+lastCue={topic:topic.value,stage:stageFor(d.part,d.within,d.text),sentence:d.part*10+d.within};lastReading=null;compareResult.textContent='';
 if(!panel.hidden){show();sendCue()}
 });
 toggle.addEventListener('click',()=>{if(panel.hidden){expand()}else{panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Canlı deneyi aç'}});
