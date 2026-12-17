@@ -55,6 +55,25 @@ const toggle=document.getElementById('labToggle'),panel=document.getElementById(
 if(!toggle||!panel||!frame||!topic||!status)return;
 const allowed=new Set(['volt','amp','freq','watt','cos','energy']);
 let loaded='',manual=false,lastPart=-1,lastCue=null;
+let lastReading=null;
+const prediction=document.getElementById('labPrediction'),predictionUnit=document.getElementById('labPredictionUnit'),compare=document.getElementById('labCompare'),compareResult=document.getElementById('labCompareResult');
+const units={volt:'V',amp:'A',freq:'Hz',watt:'W',cos:'pf',energy:'kWh'};
+function updateUnit(){predictionUnit.value=units[topic.value]||'kWh';prediction.value='';compareResult.textContent='';lastReading=null}
+function compareReading(){
+ const raw=prediction.value.trim();
+ if(!/^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(raw)){compareResult.textContent='Tahminini yalnız sayı olarak yaz (örnek: 0,001).';return}
+ if(!lastReading||lastReading.topic!==topic.value){compareResult.textContent='Önce canlı ölçümü başlat ve sonuç al.';return}
+ const value=Number(raw.replace(',','.'));if(!Number.isFinite(value))return;
+ const actual=topic.value==='volt'?lastReading.voltage:topic.value==='amp'?lastReading.current:topic.value==='watt'?lastReading.power:topic.value==='energy'?lastReading.energy:topic.value==='freq'?lastReading.frequency:lastReading.pf;
+ if(!Number.isFinite(actual)){compareResult.textContent='Bu ölçüm için geçerli gösterge henüz yok.';return}
+ const diff=Math.abs(actual-value),tolerance=Math.max(Math.abs(actual)*0.05,topic.value==='energy'?0.000001:0.001);
+ const close=diff<=tolerance;
+ const fmt=v=>v.toLocaleString('tr-TR',{maximumFractionDigits:6});
+ compareResult.dataset.result=close?'close':'review';
+ compareResult.textContent='Tahmin: '+fmt(value)+' '+predictionUnit.value+' · Ölçüm: '+fmt(actual)+' '+predictionUnit.value+' · Fark: '+fmt(diff)+'. '+(close?'Tahminin ölçüme yakın.':'Devredeki anahtar, yük ve birimleri incele; sonra yeniden tahmin et.');
+}
+compare.addEventListener('click',compareReading);
+
 function stageFor(part,within,text){
  const t=String(text).toLocaleLowerCase('tr-TR');
  if(/akımını kes|güç sıfır|yükü kapat|anahtar açık|enerji artmaz/.test(t))return 'open';
@@ -79,6 +98,7 @@ window.addEventListener('message',event=>{
  if(event.source!==frame.contentWindow||!event.data||event.data.type!=='edu:r125:measurement-reading'||event.data.version!==1||!lastCue)return;
  const r=event.data;
  if(r.topic!==lastCue.topic||r.sentence!==lastCue.sentence)return;
+ lastReading=r;
  const number=v=>Number.isFinite(v)?v.toLocaleString('tr-TR',{maximumFractionDigits:4}):'—';
  status.textContent=(r.stage==='time'?(r.delta>0?'Sayaç ilerledi · ':'Sayaç değişmedi; güvenlik onayı, anahtar ve yük durumunu kontrol et · '):'Sanal model · ')+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
 });
@@ -96,12 +116,12 @@ return 'energy';
 document.addEventListener('edu:r125:sentence',event=>{
 const d=event.detail;if(!d||!Number.isInteger(d.part))return;
 if(d.part!==lastPart){manual=false;lastPart=d.part}
-if(!manual){const key=recommended(d.part,d.text);if(topic.value!==key){topic.value=key;if(!panel.hidden)show()}}
+if(!manual){const key=recommended(d.part,d.text);if(topic.value!==key){topic.value=key;updateUnit();if(!panel.hidden)show()}}
 status.textContent='s. '+d.page+' · Bölüm '+(d.part+1)+' · Cümle '+(d.within+1)+' · '+topic.options[topic.selectedIndex].text+' · Sanal model; gerçek şebeke bağlantısı değildir.';
 /* Keep the original diagram visible; defer heavy CGI until the practical chapters. */
 lastCue={topic:topic.value,stage:stageFor(d.part,d.within,d.text),sentence:d.part*10+d.within};
 if(!panel.hidden){show();sendCue()}
 });
 toggle.addEventListener('click',()=>{if(panel.hidden){expand()}else{panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Canlı deneyi aç'}});
-topic.addEventListener('change',()=>{manual=true;if(!panel.hidden){show();sendCue()}});
+topic.addEventListener('change',()=>{manual=true;updateUnit();if(!panel.hidden){show();sendCue()}});
 })();

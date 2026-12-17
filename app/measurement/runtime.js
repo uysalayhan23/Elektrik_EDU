@@ -83,7 +83,7 @@ return 'Hesap: ΔE = P × Δt / 60000 (P watt, Δt dakika). Son endeks − ilk e
    // Explicit student approval remains mandatory before virtual power is applied.
    update();
    const result=M.calc(state);
-   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:desired,sentence:requested.sentence,voltage:result.U,current:result.I,power:result.P,energy:state.energy,enabled:state.enabled},'*');
+   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:desired,sentence:requested.sentence,voltage:result.U,current:result.I,power:result.P,frequency:result.live&&result.ac?state.frequency:null,pf:result.pf,energy:state.energy,enabled:state.enabled},'*');
   });
  }
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});

@@ -202,7 +202,7 @@ function buildEnergyPractice(conv){
     if(next.energy<=10000){Object.assign(state,next);update()}
    }
    const r=M.calc(state);
-   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:'time',sentence:event.data.sentence,voltage:r.U,current:r.I,power:r.P,energy:state.energy,minutes:state.minutes,delta:state.energy-before,enabled:state.enabled},'*');
+   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:'time',sentence:event.data.sentence,voltage:r.U,current:r.I,power:r.P,frequency:r.live&&r.ac?state.frequency:null,pf:r.pf,energy:state.energy,minutes:state.minutes,delta:state.energy-before,enabled:state.enabled},'*');
    return;
   }
   const cue=event.data.preset;
@@ -214,7 +214,7 @@ function buildEnergyPractice(conv){
   for(const k of ['main','load1','load2'])if(k in inputs)inputs[k].checked=state[k];
   update();
   const r=M.calc(state);
-  window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:cue.stage,sentence:cue.sentence,voltage:r.U,current:r.I,power:r.P,energy:state.energy,enabled:state.enabled},'*');
+  window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:cue.stage,sentence:cue.sentence,voltage:r.U,current:r.I,power:r.P,frequency:r.live&&r.ac?state.frequency:null,pf:r.pf,energy:state.energy,enabled:state.enabled},'*');
  });
  $('view').onchange=$('zoom').oninput=()=>{mainCamera?.reset(false);draw()};window.addEventListener('resize',()=>{draw();energyReference?.draw()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted){mainCamera?.dispose();renderer?.dispose();energyReference?.dispose()}});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
  if(d.key==='energy')$('zoom').value='7.4';
