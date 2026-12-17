@@ -1,0 +1,11 @@
+Elektrik EDU — V4 görsel kullanıcı inceleme adayı
+ZIP'i çıkarın; BASLAT.bat veya index.html dosyasını açın. Kurulum gerekmez.
+4.1 ve 4.1.1: kitap s.84; 4.1.2: s.85–86.
+3 ders, 34 anlatım cümlesi, 36 soru; kitap s.84–86 etkinlikleri uyarlanmıştır. Ünite sonu s.113 ve ayrı uygulama s.87–88 bu bağımsız adayda yoktur.
+Güncellenen görseller: kapalı/açık devre ve ortak kırmızı I/O anahtar yakın planı. Onaylı el feneri ve diğer bileşen görselleri byte düzeyinde korunmuştur.
+Anahtarın gerçek sanal durumu, akım ve animasyon şemadan okunur; üretilmiş fotoğraflar statik temsildir. Mekanik rocker konumu fotoğrafta tek başına doğrulanmış değildir. Seri/paralel/karışık devreler işlevsel şemadır; etkileşimli fotogerçekçi 3D model değildir.
+Tolga varsa cihaz sesi; yeni doğal öğretmen kaydı yok. Mevcut repo sesleri ve LOCKED kaynakları değiştirilmedi. Gerçek Windows/Edge ve Q1–Q4 nihai kabulü açık.
+
+V4: O tarafı basılı, kabloları bağlı açık devre fotoğrafı; seri, paralel ve kitap karışık devresi için ayrı fotoğraf. Kapalı durum fotoğrafları açık durumda gösterilmez. Ek karışık topoloji ve kısa devre henüz yalnız şema/açıklama. Fotoğraflar statik; gerçek 3D/rocker mekanik animasyon, özgün ses ve tam kabul açık.
+
+V5: Kullanıcı onaylı siyah dönüş kablolu paralel ve karışık devre görselleri aktarıldı. Diğer tüm uygulama kaynakları ve görseller V4 ile aynı.

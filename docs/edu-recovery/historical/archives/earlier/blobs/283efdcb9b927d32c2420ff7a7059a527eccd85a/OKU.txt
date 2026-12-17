@@ -1,0 +1,20 @@
+Elektrik EDU — V4 görsel kullanıcı inceleme adayı
+ZIP'i çıkarın; BASLAT.bat veya index.html dosyasını açın. Kurulum gerekmez.
+4.1 ve 4.1.1: kitap s.84; 4.1.2: s.85–86.
+3 ders, 34 anlatım cümlesi, 36 soru; kitap s.84–86 etkinlikleri uyarlanmıştır. Ünite sonu s.113 ve ayrı uygulama s.87–88 bu bağımsız adayda yoktur.
+Güncellenen görseller: kapalı/açık devre ve ortak kırmızı I/O anahtar yakın planı. Onaylı el feneri ve diğer bileşen görselleri byte düzeyinde korunmuştur.
+Anahtarın gerçek sanal durumu, akım ve animasyon şemadan okunur; üretilmiş fotoğraflar statik temsildir. Mekanik rocker konumu fotoğrafta tek başına doğrulanmış değildir. Seri/paralel/karışık devreler işlevsel şemadır; etkileşimli fotogerçekçi 3D model değildir.
+Tolga varsa cihaz sesi; yeni doğal öğretmen kaydı yok. Mevcut repo sesleri ve LOCKED kaynakları değiştirilmedi. Gerçek Windows/Edge ve Q1–Q4 nihai kabulü açık.
+
+V4: O tarafı basılı, kabloları bağlı açık devre fotoğrafı; seri, paralel ve kitap karışık devresi için ayrı fotoğraf. Kapalı durum fotoğrafları açık durumda gösterilmez. Ek karışık topoloji ve kısa devre henüz yalnız şema/açıklama. Fotoğraflar statik; gerçek 3D/rocker mekanik animasyon, özgün ses ve tam kabul açık.
+
+V5: Kullanıcı onaylı siyah dönüş kablolu paralel ve karışık devre görselleri aktarıldı. Diğer tüm uygulama kaynakları ve görseller V4 ile aynı.
+
+
+V6: 4.1.2 kare 7–16 devre görüntüsü + çalışan şema + ayrı formül şeridi. Açık/kapalı durumlara göre fotoğraf tabanlı lamba görünümleri, akım animasyonu ve hesaplar birlikte güncellenir. Ek karışık bağlantı görseli onaylı parça fotoğraflarından oluşturulmuş kompozisyondur. Gerçek zamanlı 3D mesh veya fiziksel GPU kabulü değildir. Önceki onaylı görseller ve soru bankası değiştirilmemiştir.
+
+V7: Çalışan SVG şemalarında lamba uç gerilimleri U_Ln ve akım yönü/değerleri; seri gerilim toplamı ve paralel akım toplamı. Anahtar açıkken gerilim ve akım etiketleri sıfır, kaynak ve açık anahtar 12 V. Görseller ve soru bankası aynen.
+
+V8: V7 orijinal 19 görsel ve 36 soru korunur. 4 yeni bölüm, 8 cümle ve 6 ek soru; kısa devre koruma sonrası güvenli sanal durum, sigorta açma ve seri/paralel/karışık açık lamba arızaları. 42 cümle, 42 soru. Fotoğraflar ve durum kompozisyonları gerçek 3D model değildir; arıza filamenti ve sigorta elektriksel durumu çalışan şemada gösterilir. Gerçek kısa devre deneyi yapılmaz. Doğal ses ve Windows nihai kabulü açık.
+
+Doğrulama: izole Chromium 24 yeni durum + 30 eski durum PASS, JS hata 0; önceki 26 dosyadan 22 birebir, 19 görselin tamamı birebir. Windows yerel kabulü yapılmadı.
