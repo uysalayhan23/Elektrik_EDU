@@ -1,7 +1,9 @@
 'use strict';
 (()=>{
 const $=id=>document.getElementById(id),D=window.EDU_BATCH||[],key=new URLSearchParams(location.search).get('lesson')||'elements';
-const lesson=D.find(x=>x.key===key&&['elements','types'].includes(x.key))||D.find(x=>x.key==='elements');
+const base=D.find(x=>x.key==='elements');
+const intro=base&&{...base,key:'intro',order:'4.1',title:'Temel Elektrik Devresi · Giriş',pages:[82,83],goal:'Devrenin temel elemanlarını ve açık-kapalı yol ilişkisini tanımak.',sections:[['Elektrik devresi nedir?','Bir elektrik devresinde kaynak, iletken, kontrol elemanı ve yük birlikte çalışır. Kaynak uçları arasında gerilim bulunur. Yükten akım geçebilmesi için uygun kapalı yol gerekir.'],['Devreyi tanı','Kaynağı, anahtarı ve yükü sanal devre üzerinde bul. Anahtar açıkken ideal yük akımı sıfırdır. Anahtar kapandığında akım, gerilim ve eşdeğer dirence bağlıdır.'],['Ölçmeden önce tahmin et','Kaynak gerilimini ve direnci değiştirerek akımın nasıl değişeceğini tahmin et. Ardından sanal ölçümle karşılaştır. Bu model gerçek şebekede çalışma talimatı değildir.']],questions:base.questions};
+const lesson=key==='intro'?intro:D.find(x=>x.key===key&&['elements','types'].includes(x.key))||base;
 if(!lesson){$('caption').textContent='Ders içeriği bulunamadı.';return;}
 const chapters=lesson.sections.map(([title,text],i)=>({title,page:lesson.pages[0]+(lesson.key==='types'&&i>=2?1:0),sentences:text.split(/(?<=[.!?])\s+/).filter(Boolean)}));
 const sentences=chapters.flatMap((p,i)=>p.sentences.map((text,j)=>({text,part:i,within:j})));
@@ -23,7 +25,7 @@ $('labMinute1').onclick=()=>{minutes++;renderCircuit()};$('labMinute10').onclick
 $('labToggle').onclick=()=>{const p=$('labPanel');p.hidden=!p.hidden;$('labToggle').setAttribute('aria-expanded',String(!p.hidden));$('labToggle').textContent=p.hidden?'Canlı deneyi aç':'Deney açıklamasını kapat';$('labFrame').hidden=true;renderCircuit()};
 $('labCompare').onclick=()=>{const n=Number($('labPrediction').value.replace(',','.'));if(!$('labPrediction').value.trim()||!Number.isFinite(n)){$('labCompareResult').textContent='Geçerli bir tahmin gir.';return}const v=value(),unit=$('labPredictionUnit').value,actual=unit==='V'?voltage:unit==='W'?v.P:unit==='Wh'?v.Wh:v.I;$('labCompareResult').textContent='Tahmin: '+fmt(n)+' '+unit+' · Hesaplanan: '+fmt(actual)+' '+unit+' · Fark: '+fmt(Math.abs(n-actual))+' '+unit};
 chapters.forEach((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=(i+1)+'. '+p.title;$('chapter').append(o)});
-function stop(){playing=false;try{speechSynthesis.cancel()}catch{}$('play').textContent='▶ Dinle'}
+function stop(){playing=false;try{speechSynthesis.cancel()}catch{}$('play').textContent='▶ Dinle';$('voiceState').textContent='Anlatım durduruldu'}
 function render(){const s=sentences[index],p=chapters[s.part];$('chapter').value=String(s.part);$('title').textContent=p.title;$('page').textContent='s. '+p.page+' · Bölüm '+(s.part+1)+' / '+chapters.length;$('caption').textContent=s.text;$('sentenceCount').textContent='Cümle '+(s.within+1)+' / '+p.sentences.length;$('progress').max=sentences.length;$('progress').value=index+1;$('count').textContent=(index+1)+' / '+sentences.length;$('prev').disabled=index===0;$('next').textContent=index===sentences.length-1?'Alıştırmalara geç →':'Sonraki →';renderCircuit()}
 function showLesson(){stop();$('lesson').hidden=false;$('exercise').hidden=true;$('summary').hidden=true;render()}
 function showQuiz(){stop();$('lesson').hidden=true;$('exercise').hidden=false;$('summary').hidden=true;quizIndex=0;correctCount=0;question()}
@@ -33,8 +35,10 @@ $('nextQuestion').onclick=()=>{if(++quizIndex<lesson.questions.length){question(
 $('prev').onclick=()=>{stop();index=Math.max(0,index-1);render()};$('next').onclick=()=>{if(index===sentences.length-1)showQuiz();else{stop();index++;render()}};
 $('chapter').onchange=e=>{stop();index=sentences.findIndex(s=>s.part===Number(e.target.value));render()};
 $('practice').onclick=showQuiz;$('returnLesson').onclick=showLesson;$('reviewLesson').onclick=showLesson;$('retry').onclick=showQuiz;$('restart').onclick=showQuiz;
-$('play').onclick=()=>{if(playing){stop();return}if(!('speechSynthesis'in window)){$('voiceState').textContent='Tarayıcıda ses desteği yok.';return}playing=true;const speak=()=>{if(!playing)return;const u=new SpeechSynthesisUtterance(sentences[index].text);u.lang='tr-TR';u.rate=.95;u.onend=()=>{if(!playing)return;if(index<sentences.length-1){index++;render();speak()}else stop()};speechSynthesis.speak(u)};speak();$('play').textContent='■ Duraklat'};
+$('play').onclick=()=>{if(playing){stop();return}if(!('speechSynthesis'in window)){$('voiceState').textContent='Tarayıcıda ses desteği yok.';return}playing=true;const speak=()=>{if(!playing)return;const u=new SpeechSynthesisUtterance(sentences[index].text);const tr=speechSynthesis.getVoices().filter(v=>/^tr/i.test(v.lang));u.voice=tr.find(v=>/tolga/i.test(v.name))||tr[0]||null;u.lang='tr-TR';u.rate=.95;u.onend=()=>{if(!playing)return;if(index<sentences.length-1){index++;render();speak()}else stop()};u.onerror=()=>{stop();$('voiceState').textContent='Ses kullanılamıyor; metinden devam edebilirsin'};speechSynthesis.speak(u)};speak();$('voiceState').textContent='Türkçe anlatım';$('play').textContent='■ Durdur'};
 $('stop').onclick=stop;
 $('textSmaller').onclick=()=>{scale=Math.max(.8,scale-.1);$('caption').style.fontSize=scale+'em'};$('textLarger').onclick=()=>{scale=Math.min(1.8,scale+.1);$('caption').style.fontSize=scale+'em'};$('textReset').onclick=()=>{scale=1;$('caption').style.fontSize=''};
+$('labPredictionUnit').onchange=()=>{$('labPrediction').value='';$('labCompareResult').textContent=''};
+$('labTopic').onchange=()=>{const units={volt:'V',amp:'A',watt:'W',energy:'Wh'};$('labPredictionUnit').value=units[$('labTopic').value];$('labCompareResult').textContent=''};
 showLesson();
 })();
