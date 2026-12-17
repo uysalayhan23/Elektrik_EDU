@@ -54,7 +54,26 @@ window.speechSynthesis?.addEventListener?.('voiceschanged',voiceUI);document.add
 const toggle=document.getElementById('labToggle'),panel=document.getElementById('labPanel'),frame=document.getElementById('labFrame'),topic=document.getElementById('labTopic'),status=document.getElementById('labStatus');
 if(!toggle||!panel||!frame||!topic||!status)return;
 const allowed=new Set(['volt','amp','freq','watt','cos','energy']);
-let loaded='',manual=false,lastPart=-1;
+let loaded='',manual=false,lastPart=-1,lastCue=null;
+function stageFor(part,within,text){
+ const t=String(text).toLocaleLowerCase('tr-TR');
+ if(/akımını kes|güç sıfır|yükü kapat|anahtar açık|enerji artmaz/.test(t))return 'open';
+ if(/başlangıç|hazırlık|kontrol et|ilk endeks/.test(t))return 'prepare';
+ if(/yük|direnç|akım|güç|ölç/.test(t))return 'load';
+ return 'observe';
+}
+function sendCue(){
+ if(panel.hidden||!frame.contentWindow||!lastCue||!loaded)return;
+ try{frame.contentWindow.postMessage({type:'edu:r125:measurement-preset',version:1,preset:lastCue},'*')}catch{}
+}
+frame.addEventListener('load',sendCue);
+window.addEventListener('message',event=>{
+ if(event.source!==frame.contentWindow||!event.data||event.data.type!=='edu:r125:measurement-reading'||event.data.version!==1||!lastCue)return;
+ const r=event.data;
+ if(r.topic!==lastCue.topic||r.sentence!==lastCue.sentence)return;
+ const number=v=>Number.isFinite(v)?v.toLocaleString('tr-TR',{maximumFractionDigits:4}):'—';
+ status.textContent='Sanal model · '+(r.enabled?'Enerji açık':'Enerji kapalı')+' · U '+number(r.voltage)+' V · I '+number(r.current)+' A · P '+number(r.power)+' W · ΔE '+number(r.energy)+' kWh. Enerji verme işlemi öğrencinin onayını gerektirir.';
+});
 function show(){const lesson=topic.value;if(!allowed.has(lesson))return;const url='../measurement/lesson.html?lesson='+encodeURIComponent(lesson)+'&narration=rich-v1';if(loaded!==url){frame.src=url;loaded=url}}
 function expand(){if(!panel.hidden)return;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.textContent='Canlı deneyi kapat';show()}
 function recommended(part,text){
@@ -72,8 +91,9 @@ if(d.part!==lastPart){manual=false;lastPart=d.part}
 if(!manual){const key=recommended(d.part,d.text);if(topic.value!==key){topic.value=key;if(!panel.hidden)show()}}
 status.textContent='s. '+d.page+' · Bölüm '+(d.part+1)+' · Cümle '+(d.within+1)+' · '+topic.options[topic.selectedIndex].text+' · Sanal model; gerçek şebeke bağlantısı değildir.';
 /* Keep the original diagram visible; defer heavy CGI until the practical chapters. */
-if(d.part>=5&&!panel.hidden)show();
+lastCue={topic:topic.value,stage:stageFor(d.part,d.within,d.text),sentence:d.part*10+d.within};
+if(!panel.hidden){show();sendCue()}
 });
 toggle.addEventListener('click',()=>{if(panel.hidden){expand()}else{panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.textContent='Canlı deneyi aç'}});
-topic.addEventListener('change',()=>{manual=true;if(!panel.hidden)show()});
+topic.addEventListener('change',()=>{manual=true;if(!panel.hidden){show();sendCue()}});
 })();

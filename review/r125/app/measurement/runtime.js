@@ -190,6 +190,20 @@ function buildEnergyPractice(conv){
   energyReference={draw:drawRef,focus(name){if(disposed||!['top','macro','iso','right'].includes(name))return null;detail.open=true;view.value=name;refCamera?.reset(false);return drawRef()},visible:()=>detail.open,dispose(){disposed=true;refCamera?.dispose();release()}};
  }
  function update(){if(!guard())state.enabled=false;power.disabled=!guard();power.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';capture.disabled=!state.enabled||record.observations.length>=32;$('message').textContent=M.gate(state)||(!guard()?'Önce sanal hazırlık kontrollerini değerlendir.':state.enabled?'Sanal enerji açık.':'Sanal enerji kapalı.');const r=M.calc(state),p=$('measure');p.replaceChildren(el('h3','Sanal gösterge: '+fmtRead(r)),el('p',r.status),table([[fmt(r.U),fmt(r.I),fmt(r.branch),fmt(r.P),fmt(r.Q),fmt(r.S),r.pf===null?'—':fmt(r.pf)]],['U (V)','I (A)','Dal (A)','P (W)','Q (var)','S (VA)','P/S']));p.append(el('p',explainMeasurement(state,r)));if(d.key==='volt'){showVoltageStudy(p,state);showPolarity(p,state)}if(d.key==='amp'||d.key==='units')showCurrentStudy(p,state);if(d.key==='amp')showCurrentApplication(p,state);if(d.key==='clamp')showClampStudy(p,state);if(d.key==='energy')showEnergyStudy(p,state);if(d.key==='freq')showFrequencyStudy(p,state);if(d.key==='watt'||d.key==='cos')showPowerStudy(p,state);if(d.key==='clamp')p.append(el('p','İşaretli net akım: '+(state.clamp==='both'?'+I − I = 0':'tek iletken +I')+'; uyumsuz sensörde ölçüm geçersiz.'));schematic();wave(r);draw();energyReference?.draw()}
+ // Embedded R125 sentence bridge. Safety gates and manual energization remain authoritative.
+ if(window.parent!==window)window.addEventListener('message',event=>{
+  if(event.source!==window.parent||!event.data||event.data.type!=='edu:r125:measurement-preset'||event.data.version!==1)return;
+  const cue=event.data.preset;
+  if(!cue||cue.topic!==d.key||!Number.isInteger(cue.sentence)||cue.sentence<0||cue.sentence>100||!['prepare','open','load','observe'].includes(cue.stage))return;
+  state.enabled=false;
+  state.main=cue.stage!=='open';
+  state.load1=cue.stage==='load'||cue.stage==='observe';
+  if('load2'in inputs)state.load2=false;
+  for(const k of ['main','load1','load2'])if(k in inputs)inputs[k].checked=state[k];
+  update();
+  const r=M.calc(state);
+  window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:cue.stage,sentence:cue.sentence,voltage:r.U,current:r.I,power:r.P,energy:state.energy,enabled:state.enabled},'*');
+ });
  $('view').onchange=$('zoom').oninput=()=>{mainCamera?.reset(false);draw()};window.addEventListener('resize',()=>{draw();energyReference?.draw()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted){mainCamera?.dispose();renderer?.dispose();energyReference?.dispose()}});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
  if(d.key==='energy')$('zoom').value='7.4';
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,cueGeometry(M.geometry,'main'),()=>({target:.45,panelFit:d.key==='energy'}));}catch{$('renderStatus').textContent='3D erişilemiyor; şema ve ölçümler kullanılabilir.'}if(d.key==='energy'&&window.EDU_DIRECT_CAMERA){mainCamera=window.EDU_DIRECT_CAMERA.attach($('scene'),{base:mainBase,redraw:draw,min:3,max:24});const dock=$('view').closest('details');if(dock)dock.hidden=true;ctl.before($('scene'));const tip=el('small','Sürükle: döndür · Tekerlek: yakınlaş/uzaklaş · Çift tık: ders görünümü');$('scene').after(tip)}mountEnergyReference();showObservations();update();

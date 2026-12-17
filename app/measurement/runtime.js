@@ -63,6 +63,29 @@ if(s.key==='freq')return 'Hesap: T = 1 / '+v(r.reading)+' Hz = '+v(r.period*1000
 if(['watt','cos'].includes(s.key))return 'Hesap: S = U × I = '+v(r.S)+' VA; P = I²R = '+v(r.P)+' W; Q = I²X = '+v(r.Q)+' var. '+(r.pf===null?'Sıfır görünür güçte P/S tanımsız.':'P/S = '+v(r.pf)+'.')+' Bunlar ideal tek yük değerleridir.';
 return 'Hesap: ΔE = P × Δt / 60000 (P watt, Δt dakika). Son endeks − ilk endeks = '+v(s.energy)+' kWh. Güç sıfırsa tüketim artmaz.'}
  function update(){if(!guard())state.enabled=false;power.disabled=!guard();power.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';capture.disabled=!state.enabled||record.observations.length>=32;$('message').textContent=M.gate(state)||(!guard()?'Önce sanal hazırlık kontrollerini değerlendir.':state.enabled?'Sanal enerji açık.':'Sanal enerji kapalı.');const r=M.calc(state),p=$('measure');p.replaceChildren(el('h3','Sanal gösterge: '+fmtRead(r)),el('p',r.status),table([[fmt(r.U),fmt(r.I),fmt(r.branch),fmt(r.P),fmt(r.Q),fmt(r.S),r.pf===null?'—':fmt(r.pf)]],['U (V)','I (A)','Dal (A)','P (W)','Q (var)','S (VA)','P/S']));p.append(el('p',explainMeasurement(state,r)));if(d.key==='energy')p.append(el('p','İlk 100 kWh · Son '+(100+state.energy).toFixed(6)+' kWh · Fark '+state.energy.toFixed(6)+' kWh · '+state.minutes+' sanal dakika'));if(d.key==='freq')p.append(el('p',r.period===null?'Periyot belirlenemiyor.':'T = '+fmt(r.period*1000)+' ms'));if(d.key==='clamp')p.append(el('p','İşaretli net akım: '+(state.clamp==='both'?'+I − I = 0':'tek iletken +I')+'; uyumsuz sensörde ölçüm geçersiz.'));schematic();wave(r);draw()}
+ // R125 embedded lesson bridge: one-way teaching presets; never bypass safety checks or energize automatically.
+ const embedded=window.parent!==window;
+ if(embedded){
+  window.addEventListener('message',event=>{
+   if(event.source!==window.parent||!event.data||event.data.type!=='edu:r125:measurement-preset'||event.data.version!==1)return;
+   const requested=event.data.preset;
+   if(!requested||!Number.isInteger(requested.sentence)||requested.sentence<0||requested.sentence>100||requested.topic!==d.key)return;
+   const desired=requested.stage;
+   if(!['prepare','open','load','observe'].includes(desired))return;
+   // The circuit and readings are always computed by EDU_MEASURE_MODEL.
+   state.enabled=false;
+   state.main=desired!=='open';
+   state.load1=desired==='load'||desired==='observe';
+   if('load2'in inputs)state.load2=false;
+   if('main'in inputs)inputs.main.checked=state.main;
+   if('load1'in inputs)inputs.load1.checked=state.load1;
+   if('load2'in inputs)inputs.load2.checked=state.load2;
+   // Explicit student approval remains mandatory before virtual power is applied.
+   update();
+   const result=M.calc(state);
+   window.parent.postMessage({type:'edu:r125:measurement-reading',version:1,topic:d.key,stage:desired,sentence:requested.sentence,voltage:result.U,current:result.I,power:result.P,energy:state.energy,enabled:state.enabled},'*');
+  });
+ }
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.45}));}catch{$('renderStatus').textContent='3D erişilemiyor; şema ve ölçümler kullanılabilir.'}showObservations();update();
 window.EDU_GUIDED_AUDIO.attach({show(i){$('cue').value=String(i);$('cue').onchange()},current:()=>Number($('cue').value)||0,cancel(){stopVoice()},voiceIds:{"repeat":"speak","pause":"pauseVoice","resume":"resumeVoice","stop":"stopVoice"}});$('voiceEnabled').onchange=stopVoice;for(const id of ['rate','volume'])$(id).onchange=stopVoice;
