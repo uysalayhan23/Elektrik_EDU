@@ -37,3 +37,6 @@ button:hover{background:#e5f5ef}button:focus-visible,a:focus-visible,input:focus
 body>header nav a{padding:4px 8px;border-radius:7px;background:rgba(255,255,255,.12)}
 body>header nav a[aria-current=page]{background:#dff6ee;color:#16434a;font-weight:700}
 @media(max-width:850px){body>main>#lab{order:0}body>main>section:nth-child(3){order:1}body>main>section:nth-child(4){order:2}body>main>section:nth-child(1){order:3}body>main>section:nth-child(5){order:4}body>main>#eduMeasureCompare{order:5}}
+
+/* Guided lesson steps: keep the CGI on screen while progressing through the actual lesson text. */
+.edu-lesson-steps{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 12px}.edu-lesson-steps #eduStepStatus{font-size:13px;font-weight:700;color:var(--green);text-align:center}.edu-lesson-steps button{padding:7px 10px}.edu-lesson-steps button:disabled{opacity:.45;cursor:default}#sections article[hidden]{display:none!important}#sections article[aria-current=step]{background:var(--soft);padding:12px;border-left:4px solid #22978a}#sections article[aria-current=step] p{font-size:clamp(17px,1.5vw,22px);line-height:1.55}
