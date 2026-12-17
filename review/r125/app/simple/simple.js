@@ -48,3 +48,6 @@ $('retry').onclick=()=>retry(true);$('restart').onclick=()=>retry(false);$('revi
 
 window.speechSynthesis?.addEventListener?.('voiceschanged',voiceUI);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});window.addEventListener('pagehide',cancel);render();
 })();
+
+/* The live model is the existing measurement lab, not a duplicate physics engine. */
+(function(){const toggle=document.getElementById('labToggle'),panel=document.getElementById('labPanel'),frame=document.getElementById('labFrame'),topic=document.getElementById('labTopic');if(!toggle||!panel||!frame||!topic)return;let loaded='';function show(){const lesson=topic.value;if(!/^(volt|amp|freq|watt|cos|energy)$/.test(lesson))return;const url='../measurement/lesson.html?lesson='+encodeURIComponent(lesson)+'&narration=rich-v1';if(loaded!==url){frame.src=url;loaded=url}}toggle.addEventListener('click',()=>{const opening=panel.hidden;panel.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));toggle.textContent=opening?'Canlı deneyi kapat':'Canlı deneyi aç';if(opening)show()});topic.addEventListener('change',()=>{if(!panel.hidden)show()});})();
