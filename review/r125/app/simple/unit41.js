@@ -19,7 +19,7 @@ $('visual').before(toolbar);
 const fmt=x=>Number(x).toLocaleString('tr-TR',{maximumFractionDigits:4});
 const value=()=>{const R=mode==='series'?2*resistance:mode==='parallel'?resistance/2:resistance;const I=closed?voltage/R:0;return {R,I,P:voltage*I,Wh:energyWh}};
 const svg=()=>{
-const {R,I,P}=value(),live=closed&&I>0;
+const {R,I,P}=value(),live=closed&&I>0,measuredV=closed?voltage:0;
 const path=(d,color='#b8d1d5',width=6,extra='')=>'<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round" '+extra+'/>';
 const flow=d=>live?path(d,'#ffbb42',3,'stroke-dasharray="10 12" class="flow"'):'';
 const resistor=(x,y,label)=>'<rect x="'+(x-19)+'" y="'+(y-22)+'" width="38" height="44" rx="7" fill="url(#load)" stroke="#82684e" stroke-width="3"/><path d="M'+(x-11)+' '+(y-18)+' V'+(y+18)+' M'+(x-3)+' '+(y-18)+' V'+(y+18)+' M'+(x+5)+' '+(y-18)+' V'+(y+18)+'" stroke="#a55c35" stroke-width="3"/><text x="'+(x+27)+'" y="'+(y+5)+'" class="small">'+label+'</text>';
@@ -33,11 +33,11 @@ path('M165 95 H260','#e53d35',7)+path('M335 95 H410','#e53d35',7)+path('M475 95 
 '<circle cx="260" cy="95" r="7" fill="#f6c0a0"/><circle cx="335" cy="95" r="7" fill="#f6c0a0"/>'+path(closed?'M260 95 H335':'M260 95 L323 54','#e7a261',8)+'<text x="285" y="35" class="small">S1 '+(closed?'1':'0')+'</text>'+
 '<circle cx="442" cy="95" r="31" fill="#c1d7d6" stroke="#587e80" stroke-width="5"/><circle cx="442" cy="95" r="24" fill="#183b37"/><text x="442" y="102" text-anchor="middle" class="big">A</text><text x="435" y="47" class="small">'+fmt(I)+' A</text>'+
 load+path('M550 95 H580 V55 H585','#e53d35',4)+path('M635 55 H660 V270 H550','#202629',4)+
-'<circle cx="610" cy="55" r="25" fill="#c1d7d6" stroke="#587e80" stroke-width="4"/><circle cx="610" cy="55" r="19" fill="#183b37"/><text x="610" y="62" text-anchor="middle" class="big">V</text>'+
+'<text x="610" y="18" text-anchor="middle" class="small">'+fmt(measuredV)+' V</text><circle cx="610" cy="55" r="25" fill="#c1d7d6" stroke="#587e80" stroke-width="4"/><circle cx="610" cy="55" r="19" fill="#183b37"/><text x="610" y="62" text-anchor="middle" class="big">V</text>'+
 flow('M168 95 H255')+flow('M338 95 H406')+flow('M479 95 H546')+loadFlow+flow('M545 270 H170 V220')+
 '<text x="350" y="312" text-anchor="middle" class="big">Rₑş = '+fmt(R)+' Ω · I = '+fmt(I)+' A · P = '+fmt(P)+' W</text><text x="350" y="334" text-anchor="middle" class="small">E = '+fmt(energyWh)+' Wh · ideal DC eğitim modeli</text></svg>';
 };
-function renderCircuit(){const v=value();$('visual').innerHTML=svg();$('circuitSwitch').textContent=closed?'1 · Kapalı':'0 · Açık';$('circuitReadout').textContent='Rₑş = '+fmt(v.R)+' Ω · I = '+fmt(v.I)+' A · P = '+fmt(v.P)+' W · E = '+fmt(v.Wh)+' Wh';$('labStatus').textContent='Geçen sanal süre: '+minutes+' dk · Biriken enerji: '+fmt(energyWh)+' Wh. Yük veya anahtar değişirse önceki tüketim korunur. Gerçek şebeke bağlantısı değildir.';}
+function renderCircuit(){const v=value();$('visual').innerHTML=svg();$('visual').setAttribute('aria-label','S1 '+(closed?'kapalı':'açık')+'; '+mode+' yük; ampermetre '+fmt(v.I)+' A; voltmetre '+fmt(closed?voltage:0)+' V; siyah negatif dönüş hattı');$('circuitSwitch').textContent=closed?'1 · Kapalı':'0 · Açık';$('circuitReadout').textContent='Rₑş = '+fmt(v.R)+' Ω · A = '+fmt(v.I)+' A · V = '+fmt(closed?voltage:0)+' V · P = '+fmt(v.P)+' W · E = '+fmt(v.Wh)+' Wh';$('labStatus').textContent='Geçen sanal süre: '+minutes+' dk · Biriken enerji: '+fmt(energyWh)+' Wh. Yük veya anahtar değişirse önceki tüketim korunur. Gerçek şebeke bağlantısı değildir.';}
 $('circuitSwitch').onclick=()=>{closed=!closed;renderCircuit()};$('circuitMode').onchange=e=>{mode=e.target.value;renderCircuit()};$('circuitVoltage').onchange=e=>{voltage=Number(e.target.value);renderCircuit()};$('circuitResistance').onchange=e=>{resistance=Number(e.target.value);renderCircuit()};
 const advance=delta=>{energyWh+=value().P*delta/60;minutes+=delta;renderCircuit()};$('labMinute1').onclick=()=>advance(1);$('labMinute10').onclick=()=>advance(10);
 $('labToggle').onclick=()=>{const p=$('labPanel');p.hidden=!p.hidden;$('labToggle').setAttribute('aria-expanded',String(!p.hidden));$('labToggle').textContent=p.hidden?'Canlı deneyi aç':'Deney açıklamasını kapat';$('labFrame').hidden=true;renderCircuit()};
