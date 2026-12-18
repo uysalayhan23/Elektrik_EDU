@@ -78,6 +78,12 @@ if(document.querySelector('main > #lab') && document.querySelector('main > secti
  body.edu-approved-unit4 #caption{padding:12px;background:var(--soft,#e5f5ef);border-left:4px solid var(--green,#126c63);border-radius:8px;font-size:clamp(17px,1.6vw,22px);line-height:1.55}
  body.edu-approved-unit4 button,body.edu-approved-unit4 select{border-radius:8px}
  body.edu-approved-unit4 details.edu-camera-dock{margin:6px 0}
+ /* Keep actual lesson step buttons and status visible above the existing voice dock. */
+ body.edu-approved-unit4:has(#eduPrevStep):has(#eduNextStep):has(#speak){padding-bottom:126px}
+ body.edu-approved-unit4 > main > section:nth-child(3) .edu-lesson-steps:has(#eduPrevStep):has(#eduNextStep){position:fixed;bottom:55px;left:0;right:0;z-index:31;display:flex;align-items:center;justify-content:center;gap:12px;margin:0;padding:7px 12px;background:var(--edu-ui-bg,#f3f7f7);border-top:1px solid var(--line,#d4e3e4)}
+ body.edu-approved-unit4 > main > section:nth-child(3) .edu-lesson-steps #eduStepStatus{min-width:120px;text-align:center;font-size:13px;font-weight:700}
+ body.edu-approved-unit4 > main > section:nth-child(3) .edu-lesson-steps button{min-height:34px;padding:4px 12px}
+ @media(max-width:600px){body.edu-approved-unit4:has(#eduPrevStep):has(#eduNextStep):has(#speak){padding-bottom:166px}body.edu-approved-unit4 > main > section:nth-child(3) .edu-lesson-steps:has(#eduPrevStep):has(#eduNextStep){bottom:92px;padding:6px;gap:5px}body.edu-approved-unit4 > main > section:nth-child(3) .edu-lesson-steps button{font-size:13px;padding:4px 7px}}
  /* Reuse the real speech controls; do not create duplicate buttons or change audio state. */
  body.edu-approved-unit4:has(#speak) {padding-bottom:76px}
  body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak){position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:0;padding:9px 16px max(9px,env(safe-area-inset-bottom));background:var(--edu-ui-accent,#16434a);box-shadow:0 -3px 14px rgba(0,0,0,.15);border-top:1px solid rgba(255,255,255,.2)}
