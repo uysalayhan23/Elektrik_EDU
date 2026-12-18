@@ -52,6 +52,18 @@ frame.addEventListener('load',()=>{
   for(const node of [doc.body?.querySelector(':scope > header'),doc.getElementById('edu-integrated-navigation')]){
    if(node)node.style.setProperty('display','none','important');
   }
+  // Reuse the live voice buttons (including their listeners) in one top toolbar.
+  // No cloned controls, no audio-engine changes, no lesson state reset.
+  const voiceIds=['speak','pauseVoice','resumeVoice','stopVoice'];
+  const voiceButtons=voiceIds.map(id=>doc.getElementById(id));
+  const main=doc.body?.querySelector(':scope > main');
+  if(main&&voiceButtons.every(node=>node&&node.tagName==='BUTTON')&&!doc.getElementById('edu-shell-voice-toolbar')){
+   const toolbar=doc.createElement('div');toolbar.id='edu-shell-voice-toolbar';
+   toolbar.setAttribute('role','group');toolbar.setAttribute('aria-label','Ders seslendirme kontrolleri');
+   const title=doc.createElement('strong');title.textContent='Sesli anlatım';toolbar.append(title);
+   for(const button of voiceButtons)toolbar.append(button);
+   doc.body.insertBefore(toolbar,main);
+  }
   if(!doc.getElementById('edu-shell-embedded-layout')){
    const style=doc.createElement('link');
    style.id='edu-shell-embedded-layout';
