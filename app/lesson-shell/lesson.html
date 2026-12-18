@@ -45,6 +45,8 @@ frame.addEventListener('load',()=>{
   if(frame._eduSizeObserver){frame._eduSizeObserver.disconnect();frame._eduSizeObserver=null;}
   const approved=active&&active.path.includes('/review/r125/app/simple/');
   if(approved){
+   const duplicateHeader=doc.body?.querySelector(':scope > header');
+   if(duplicateHeader)duplicateHeader.style.setProperty('display','none','important');
    frame.dataset.presentation='approved-pilot-preserved';
    return;
   }
