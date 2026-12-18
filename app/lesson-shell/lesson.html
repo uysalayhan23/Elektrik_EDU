@@ -47,6 +47,11 @@ frame.addEventListener('load',()=>{
    frame.dataset.presentation='approved-pilot-preserved';
    return;
   }
+  // Remove only duplicate legacy navigation from the visible layout.
+  // Keep DOM nodes and event handlers intact for the lesson engine.
+  for(const node of [doc.body?.querySelector(':scope > header'),doc.getElementById('edu-integrated-navigation')]){
+   if(node)node.style.setProperty('display','none','important');
+  }
   if(!doc.getElementById('edu-shell-embedded-layout')){
    const style=doc.createElement('link');
    style.id='edu-shell-embedded-layout';
