@@ -43,7 +43,7 @@ frame.addEventListener('load',()=>{
   // legacy layout adapter to it until its presentation is fully extracted.
   const active=catalog.find(x=>x.id===frame.dataset.lessonId);
   if(frame._eduSizeObserver){frame._eduSizeObserver.disconnect();frame._eduSizeObserver=null;}
-  const approved=active&&active.id.startsWith('edu9-tee-4-');
+  const approved=active&&active.path.includes('/review/r125/app/simple/');
   if(approved){
    frame.dataset.presentation='approved-pilot-preserved';
    return;
