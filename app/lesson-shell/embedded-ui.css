@@ -42,3 +42,26 @@ body > main > section:nth-child(3) button{white-space:nowrap}
 #edu-shell-voice-toolbar button{min-height:36px;padding:5px 12px;background:#fff;color:#153e68;border:1px solid #9ebbd8;border-radius:7px}
 #edu-shell-voice-toolbar button:disabled{opacity:.5}
 @media(max-width:600px){#edu-shell-voice-toolbar{position:static;justify-content:flex-start}}
+
+/* Phase 1 usability: keep the teaching pair visible, move secondary sections
+   below the fold, and eliminate nested scrollbars on the 3D laboratory. */
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)){
+  grid-template-areas:'lab teacher' 'goal goal' 'quiz quiz' 'source source' 'compare compare'!important;
+  grid-template-columns:minmax(0,1.65fr) minmax(360px,1fr)!important;
+  align-items:start!important;
+ }
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{
+  position:sticky!important;top:74px!important;
+  max-height:none!important;overflow:visible!important;
+ }
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){
+  position:relative;max-height:none!important;overflow:visible!important;
+ }
+}
+body > main #scene{min-height:360px;aspect-ratio:16/10;object-fit:contain}
+body > main #lab{scrollbar-width:none}
+body > main .edu-lesson-steps{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0}
+body > main .edu-lesson-steps button{min-height:40px;padding:8px 14px}
+body > main #eduStepStatus{font-weight:700}
+@media(max-width:1049px){body > main #scene{min-height:260px;aspect-ratio:4/3}}
