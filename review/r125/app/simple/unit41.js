@@ -128,20 +128,6 @@ try{storedTheme=localStorage.getItem(themeStorageKey)||'original'}catch(_){}
 setTheme(Object.hasOwn(themeChoices,storedTheme)?storedTheme:'original');
 themeSelect.addEventListener('change',()=>{setTheme(themeSelect.value);try{localStorage.setItem(themeStorageKey,themeSelect.value)}catch(_){}});
 
-// Compact top controls: expose existing experiment tools on demand, without
-// moving/removing any CGI, schematic, narration, or measurement elements.
-const toolsToggle=document.createElement('button');
-toolsToggle.id='eduLessonToolsToggle';toolsToggle.type='button';
-toolsToggle.setAttribute('aria-controls','labPrediction labTopic');
-toolsToggle.setAttribute('aria-expanded','false');
-toolsToggle.textContent='Deney ve ölçüm ayarları ▾';
-document.querySelector('.lesson-top').appendChild(toolsToggle);
-document.body.classList.add('edu-lesson-tools-collapsed');
-toolsToggle.addEventListener('click',()=>{
- const expanded=document.body.classList.toggle('edu-lesson-tools-collapsed')===false;
- toolsToggle.setAttribute('aria-expanded',String(expanded));
- toolsToggle.textContent=expanded?'Deney ve ölçüm ayarlarını gizle ▴':'Deney ve ölçüm ayarları ▾';
-});
 
 showLesson();
 })();
