@@ -78,6 +78,13 @@ if(document.querySelector('main > #lab') && document.querySelector('main > secti
  body.edu-approved-unit4 #caption{padding:12px;background:var(--soft,#e5f5ef);border-left:4px solid var(--green,#126c63);border-radius:8px;font-size:clamp(17px,1.6vw,22px);line-height:1.55}
  body.edu-approved-unit4 button,body.edu-approved-unit4 select{border-radius:8px}
  body.edu-approved-unit4 details.edu-camera-dock{margin:6px 0}
+ /* Reuse the real speech controls; do not create duplicate buttons or change audio state. */
+ body.edu-approved-unit4:has(#speak) {padding-bottom:76px}
+ body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak){position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:0;padding:9px 16px max(9px,env(safe-area-inset-bottom));background:var(--edu-ui-accent,#16434a);box-shadow:0 -3px 14px rgba(0,0,0,.15);border-top:1px solid rgba(255,255,255,.2)}
+ body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak) button{min-height:36px;padding:5px 14px;background:#fff;color:#19343e;border:1px solid #b9d1cd}
+ body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak) button:focus-visible{outline:3px solid #f2c45e;outline-offset:2px}
+ @media(max-width:600px){body.edu-approved-unit4:has(#speak){padding-bottom:112px}body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak){gap:4px;padding:7px 5px max(7px,env(safe-area-inset-bottom))}body.edu-approved-unit4 > main > section:nth-child(3) .controls:has(> #speak) button{padding:5px 7px;font-size:13px}}
+
  @media(max-width:850px){body.edu-approved-unit4 > main{display:flex;flex-direction:column;padding:10px}body.edu-approved-unit4 > main > section{width:100%}body.edu-approved-unit4 > main > #lab{position:static;max-height:none;overflow:visible}body.edu-approved-unit4 #scene{max-height:none}}
  `;
  document.head.append(approved);
