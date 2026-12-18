@@ -25,3 +25,15 @@ body[data-edu-theme] .hero{background:var(--dark)}
 body[data-edu-theme] .primary,body[data-edu-theme] a.primary{background:var(--primary);border-color:var(--primary)}
 body[data-edu-theme] a{color:var(--link-color,#096578)}
 body[data-edu-theme] .brand{color:#fff}
+
+/* Theme completion: all decorative accents follow the chosen palette. */
+:root{--theme-border:#14766b;--theme-text:#17675e;--theme-tint:#e0f2eb;--theme-tint-text:#155e51;--theme-panel:#f0f8f7;--theme-outline:#9fbfc4;--theme-link:#096578}
+body[data-edu-theme] .grade-card:not(.planned){border-top-color:var(--primary)}
+body[data-edu-theme] .grade-no:not(.planned .grade-no),body[data-edu-theme] .crumb button,body[data-edu-theme] .section-label{color:var(--theme-text)}
+body[data-edu-theme] .badge:not(.wait):not(.guide),body[data-edu-theme] .book .course-tag{background:var(--theme-tint);color:var(--theme-tint-text)}
+body[data-edu-theme] .resume{background:var(--theme-tint);border-color:var(--theme-outline)}
+body[data-edu-theme] .toggle button[aria-pressed=true]{background:var(--theme-tint);border-color:var(--primary);color:var(--theme-tint-text)}
+body[data-edu-theme] .edu-simple-pilot{background:var(--theme-tint);border-color:var(--theme-outline);color:var(--theme-tint-text)}
+body[data-edu-theme] .edu-home-extras .edu-test-entry{background:var(--theme-panel);border-color:var(--theme-outline);color:var(--ink)}
+body[data-edu-theme] .edu-home-extras .edu-test-link,body[data-edu-theme] .edu-home-extras .edu-gains-link{background:var(--primary);color:#fff}
+body[data-edu-theme] .edu-home-extras a:not(.edu-test-link):not(.edu-gains-link){color:var(--theme-link)}
