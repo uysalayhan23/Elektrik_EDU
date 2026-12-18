@@ -17,12 +17,13 @@ const br=b=>units(b).flatMap(u=>rows(b,u)),available=b=>br(b).filter(valid),pg=r
 function button(t,f,c){let n=el('button',t,c);n.type='button';n.onclick=f;return n}
 function guided(r){return r.candidatePath?.startsWith('app/r4/lesson.html?lesson=')||unit4Entry(r)&&r.candidatePath==='app/measurement/lesson.html?lesson=energy'}
 function unit4Entry(r){return /^edu9-tee-(?:4(?:-\d+)+|u4-app[1-6]|u4-assessment)$/.test(r.id||'')}
+const shellTopics={"batch":["elements","types","quantities","meters","terms","hook","clamp","stand","review","five"],"measurement":["volt","amp","units","clamp","freq","watt","cos","energy"],"installation":["structure","types","tools","joints","review"],"bell":["weak","trafo","fuse","button","bell","lock","intercom","mount","drawing","basic","building"],"lighting":["distribution","breaker","rcd","switches","plug","socket","holder","fixture","led","impulse","video"],"light-lab":["earth","drawing","symbols","single","dual"],"power-supply":["chain","rect","filter","reg","series","ic"]};
 function destination(r){if(!valid(r))return null;const p=r.candidatePath;
 // Phase 1: route registered 9th-grade Unit 4+ topics through the canonical shell.
 // Retain historical special pilots until their content adapters are migrated.
 if(/^edu9-tee-(?:[4-9](?:-|$)|u[4-9]-)/.test(r.id||'')){
  const match=/^app\/([^/?]+)\/lesson\.html\?lesson=([^&]+)/.exec(p);
- if(match&&['batch','measurement','installation','bell','lighting','light-lab','power-supply'].includes(match[1])){
+ if(match&&Object.prototype.hasOwnProperty.call(shellTopics,match[1])&&shellTopics[match[1]].includes(decodeURIComponent(match[2]))){
   return 'app/lesson-shell/lesson.html?lessonId='+encodeURIComponent(match[1]+':'+decodeURIComponent(match[2]));
  }
 }
