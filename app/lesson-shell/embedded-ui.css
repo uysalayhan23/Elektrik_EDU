@@ -65,3 +65,9 @@ body > main .edu-lesson-steps{display:flex;align-items:center;justify-content:sp
 body > main .edu-lesson-steps button{min-height:40px;padding:8px 14px}
 body > main #eduStepStatus{font-weight:700}
 @media(max-width:1049px){body > main #scene{min-height:260px;aspect-ratio:4/3}}
+
+/* Optional sections are collapsed without removing nodes or runtime listeners. */
+body > main > section.edu-shell-collapsed{display:none!important}
+#edu-shell-more-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:1540px;margin:0 auto 8px;padding:0 10px}
+#edu-shell-more-controls button{border:1px solid #b7cfdf;border-radius:8px;background:#fff;color:#174c79;padding:8px 12px;min-height:38px;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}
+#edu-shell-more-controls button[aria-expanded=true]{background:#e8f1ff;border-color:#2973b9}
