@@ -46,3 +46,13 @@ body:has(#lesson) footer button{min-height:34px;padding:5px 10px;font-size:14px}
 body:has(#lesson) .r125-lab-panel[hidden]{display:none!important}
 @media(min-width:850px){body:has(#lesson) .r125-visual-grid{max-height:calc(100dvh - 205px)}}
 @media(max-width:700px){body:has(#lesson) main{padding:4px}body:has(#lesson) .lesson{padding:6px}body:has(#lesson) .visual svg{max-height:48dvh}}
+
+/* Theme-correct the highlighted narration accent, without recoloring CGI. */
+body[data-ui-theme] .caption,
+body[data-ui-theme] .caption[data-speaking],
+body[data-ui-theme] .caption[data-speaking=true]{
+ border-left-color:var(--green)!important;
+ box-shadow:inset 4px 0 var(--green)!important;
+ background:var(--soft)!important;
+}
+body[data-ui-theme] .caption::before{background:var(--green)!important}
