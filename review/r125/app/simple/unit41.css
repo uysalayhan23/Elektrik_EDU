@@ -25,3 +25,24 @@ body[data-ui-theme] .visual{background:var(--bg)}
 #eduLessonToolsToggle{min-height:34px;padding:5px 12px;white-space:nowrap}
 body.edu-lesson-tools-collapsed .r125-lab-toolbar,body.edu-lesson-tools-collapsed .r125-prediction{display:none!important}
 @media(max-width:700px){.lesson-top{flex-wrap:wrap}.lesson-top select{max-width:none}}
+
+/* Golden 4.1.1 focus layout: one visible lesson, no secondary menus.
+   All hidden controls remain mounted for the original lesson/measurement engines. */
+body:has(#lesson) .lesson-top{display:none!important}
+body:has(#lesson) .r125-lab-toolbar,body:has(#lesson) .r125-prediction{display:none!important}
+body:has(#lesson) main{padding:5px 12px;gap:4px;max-width:1540px}
+body:has(#lesson) .lesson{padding:8px 12px;gap:5px;border-radius:10px}
+body:has(#lesson) .slidehead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+body:has(#lesson) .slidehead h2{font-size:clamp(18px,1.7vw,25px)}
+body:has(#lesson) .slidehead p{margin:0;font-size:12px}
+body:has(#lesson) .r125-visual-grid{min-height:0;flex:1 1 auto}
+body:has(#lesson) .visual{min-height:0;background:var(--bg)}
+body:has(#lesson) .visual svg{max-height:calc(100dvh - 230px);width:100%;height:100%;object-fit:contain}
+body:has(#lesson) .caption{min-height:0;padding:5px 10px}
+body:has(#lesson) .caption p{font-size:clamp(15px,1.35vw,20px);line-height:1.25;margin:2px 0}
+body:has(#lesson) .caption span{font-size:11px}
+body:has(#lesson) footer{padding:5px 12px;gap:5px}
+body:has(#lesson) footer button{min-height:34px;padding:5px 10px;font-size:14px}
+body:has(#lesson) .r125-lab-panel[hidden]{display:none!important}
+@media(min-width:850px){body:has(#lesson) .r125-visual-grid{max-height:calc(100dvh - 205px)}}
+@media(max-width:700px){body:has(#lesson) main{padding:4px}body:has(#lesson) .lesson{padding:6px}body:has(#lesson) .visual svg{max-height:48dvh}}
