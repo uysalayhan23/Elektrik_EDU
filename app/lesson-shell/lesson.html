@@ -28,10 +28,13 @@ frame.addEventListener('load',()=>{
  try{
   const doc=frame.contentDocument;
   if(!doc||!doc.head)return;
-  const style=doc.createElement('style');
-  style.id='edu-shell-embedded-layout';
-  style.textContent='body > header{display:none!important}#edu-integrated-navigation{display:none!important}body > main{margin-top:0!important}';
-  doc.head.append(style);
+  if(!doc.getElementById('edu-shell-embedded-layout')){
+   const style=doc.createElement('link');
+   style.id='edu-shell-embedded-layout';
+   style.rel='stylesheet';
+   style.href=new URL('embedded-ui.css',location.href).href;
+   doc.head.append(style);
+  }
  }catch(_){status.textContent+=' · Yerleşim uyarlaması kullanılamıyor'}
 });
 open(new URLSearchParams(location.search).get('lessonId')||catalog[0].id,false);
