@@ -40,3 +40,17 @@ body>header nav a[aria-current=page]{background:#dff6ee;color:#16434a;font-weigh
 
 /* Guided lesson steps: keep the CGI on screen while progressing through the actual lesson text. */
 .edu-lesson-steps{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 12px}.edu-lesson-steps #eduStepStatus{font-size:13px;font-weight:700;color:var(--green);text-align:center}.edu-lesson-steps button{padding:7px 10px}.edu-lesson-steps button:disabled{opacity:.45;cursor:default}#sections article[hidden]{display:none!important}#sections article[aria-current=step]{background:var(--soft);padding:12px;border-left:4px solid #22978a}#sections article[aria-current=step] p{font-size:clamp(17px,1.5vw,22px);line-height:1.55}
+
+/* Unit 4 onward — approved 4.1.1 visual rhythm, without altering the lesson engine. */
+body>header{padding:9px 18px;min-height:48px}
+body>header h1{font-size:clamp(17px,1.55vw,23px)}
+body>main{gap:10px;padding:12px 18px}
+body>main>section{padding:12px 16px}
+body>main>section:nth-child(3){min-width:0}
+body>main>section:nth-child(3) #caption{line-height:1.55;overflow-wrap:anywhere}
+body>main>#lab{top:8px}
+#lab #scene{width:100%;max-height:52vh;object-fit:contain}
+#lab .edu-camera-dock{margin-top:6px}
+body>main>section:nth-child(4) #quiz{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:850px){body>main{padding:10px}body>main>#lab{max-height:none}#lab #scene{max-height:none;min-height:220px}}
+@media(prefers-reduced-motion:reduce){body>main>section{scroll-behavior:auto}}
