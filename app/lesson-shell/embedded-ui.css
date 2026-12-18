@@ -59,7 +59,8 @@ body > main > section:nth-child(3) button{white-space:nowrap}
   position:relative;max-height:none!important;overflow:visible!important;
  }
 }
-body > main #scene{min-height:360px;aspect-ratio:16/10;object-fit:contain}
+/* Renderer owns the canvas drawing buffer and its aspect ratio. */
+body > main #scene{min-height:300px;max-width:100%!important;object-fit:contain}
 body > main #lab{scrollbar-width:none}
 body > main .edu-lesson-steps{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0}
 body > main .edu-lesson-steps button{min-height:40px;padding:8px 14px}
@@ -71,3 +72,11 @@ body > main > section.edu-shell-collapsed{display:none!important}
 #edu-shell-more-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:1540px;margin:0 auto 8px;padding:0 10px}
 #edu-shell-more-controls button{border:1px solid #b7cfdf;border-radius:8px;background:#fff;color:#174c79;padding:8px 12px;min-height:38px;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}
 #edu-shell-more-controls button[aria-expanded=true]{background:#e8f1ff;border-color:#2973b9}
+
+/* Keep all lab children in their original DOM order: the engine queries them by ID.
+   No nested scrollbars or artificial canvas dimensions. */
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{overflow:visible!important;max-height:none!important;scrollbar-width:auto!important}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){overflow:visible!important}
+}
+body > main #scene{height:auto;aspect-ratio:auto!important}
