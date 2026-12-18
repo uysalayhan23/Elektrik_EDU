@@ -80,7 +80,7 @@ frame.addEventListener('load',()=>{
      button.textContent=label+(expanded?' gizle':' göster');
     });extras.append(button);
    }
-   if(extras.childElementCount)main.insertBefore(extras,main.firstChild);
+   if(extras.childElementCount)main.append(extras);
   }
   if(!doc.getElementById('edu-shell-embedded-layout')){
    const style=doc.createElement('link');
