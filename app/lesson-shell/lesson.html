@@ -67,6 +67,18 @@ frame.addEventListener('load',()=>{
   document.body.classList.toggle('edu-golden-focus',Boolean(approved));
   if(approved){
    syncShellTheme();
+   // The embedded golden lesson may select its own theme after the shell
+   // initializes. Mirror its actual computed palette, not stale outer storage.
+   const embeddedRoot=doc.documentElement;
+   const embeddedTheme=doc.body?.dataset.uiTheme;
+   if(embeddedTheme&&shellThemes[embeddedTheme]){
+    const colors=getComputedStyle(embeddedRoot);
+    const read=(name,fallback)=>colors.getPropertyValue(name).trim()||fallback;
+    const palette=shellThemes[embeddedTheme];
+    document.documentElement.style.setProperty('--edu-shell-bar',read('--theme-bar',palette.bar));
+    document.documentElement.style.setProperty('--edu-shell-link',read('--theme-link',palette.link));
+    document.documentElement.style.setProperty('--edu-shell-page',read('--bg',palette.page));
+   }
    const duplicateHeader=doc.body?.querySelector(':scope > header');
    if(duplicateHeader)duplicateHeader.style.setProperty('display','none','important');
    frame.dataset.presentation='approved-pilot-preserved';
