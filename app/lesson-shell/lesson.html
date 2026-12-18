@@ -17,10 +17,21 @@ function open(id,updateHistory){
  const lesson=catalog.find(x=>x.id===id);
  if(!lesson){status.textContent='Ders bulunamadı. Kitaplıktan bir ders seçin.';frame.removeAttribute('src');return}
  select.value=id;status.textContent=lesson.title+' · Konuya özel uygulama yükleniyor';
- frame.src=lesson.path;
- if(updateHistory)history.replaceState(null,'','?lessonId='+encodeURIComponent(id));
+ document.title=lesson.title+' · Elektrik EDU';
+ // Keep the runtime intact when the user selects the already loaded lesson:
+ // replacing an iframe would otherwise discard its unsaved simulation state.
+ if(frame.dataset.lessonId!==id){
+  frame.dataset.lessonId=id;
+  frame.src=lesson.path;
+ }
+ if(updateHistory){
+  const url=new URL(location.href);
+  url.searchParams.set('lessonId',id);
+  history.pushState({lessonId:id},'',url);
+ }
 }
 select.addEventListener('change',()=>open(select.value,true));
+window.addEventListener('popstate',()=>open(new URLSearchParams(location.search).get('lessonId')||catalog[0].id,false));
 // Keep the legacy lesson engine running, but prevent its duplicate top-level UI
 // from appearing inside the canonical shell. Never remove lesson controls or content.
 frame.addEventListener('load',()=>{
