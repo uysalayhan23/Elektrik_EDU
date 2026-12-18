@@ -49,6 +49,32 @@ Aşağıdaki önceki manifesto ve kullanıcı ses standardı tarihsel ifadeleriy
 
 **Sapma yasağı ve değişiklik usulü:** Üretim başlamadan ALTIN REFERANS ve ilgili LOCKED kurallar esas alınır; mevcut onaylı kazanımlar değiştirilmez. Bu 20 kararın herhangi birinden sapmak, kendi yorumuyla yeni standart oluşturmak veya kabul edilmemiş ürünü tamamlanmış göstermek yasaktır. Kullanıcının açık yeni talimatı dışında kapsam genişletilmez. Önceki manifesto hükümleri bu bölümle kaldırılmaz; çelişki halinde kullanıcıya sorulur.
 
+## 0.11. NİHAİ ENTEGRASYON VE GÜNCEL MAIN/ZIP YOL HARİTASI — 2026-12-18 (LOCKED)
+
+**Kullanıcının açık ve bağlayıcı kararı:** §0.10'daki 20 karar, §0.2 ALTIN REFERANS, dokuz aşamalı öğretim, dört kalite standardı, elektriksel/CGI doğruluk, görsel standart, kitap sadakati ve tüm mevcut LOCKED hükümleri bundan sonraki her isteğin ve her teslimin temelidir. Kullanıcı yeni bir özellik istediğinde yalnız açıkça istediği kapsamda çalışılır; önceki onaylı tasarım, içerik, davranış, kazanımlar ve koruma kuralları bozulmaz. Çelişki veya teknik engel kullanıcıya bildirilir; kendiliğinden alternatif yol veya yeni standart icat edilmez.
+
+### Zorunlu üretim ve entegrasyon sırası
+
+1. **TESPİT ET:** `Elektrik_EDU/main` canlı HEAD, gerçek çalışan uygulama girişleri, ALTIN REFERANS kaynak kimlikleri, mevcut kazanımlar ve etkilenen dosyalar belirlenir. Eski ZIP veya GPT Library, `main` yerine doğrulanmış güncel kaynak kabul edilmez.
+2. **ÜRET:** İstenen değişiklik, ilgili gerçek uygulama kaynaklarına uygulanır. Yalnız `review/`, deneysel aday veya izole demo dosyası değiştirmek **ana uygulama entegrasyonu sayılmaz**.
+3. **GELİŞTİR / ENTEGRE ET:** Özellik, kullanıcının ZIP ile açacağı bağımsız uygulamanın gerçek ders/ekran akışında erişilebilir ve çalışır hale getirilir. Paylaşılan özellikler (ör. kullanıcı seçebilir tema renkleri) ilgili onaylı ekranlarda ortak davranışla sunulur; onaylı ALTIN REFERANS görsel/işlevsel düzeni korunur. Tema seçimi: Orijinal, Mavi, Mor, Kehribar, Koyu ve **Pastel Gül**; seçilen tercih mümkün olduğunda yerel tarayıcıda saklanır. Tema yalnız UI renklerini değiştirir; kablo/terminal/elektriksel durum/CGI işaret renklerini değiştirmez.
+4. **DOĞRULA:** Asgari gerekli teknik ve görsel kabul, uygulama içi erişim, bağlantıların bütünlüğü, şema–CGI–ölçüm eşliği, önceki kazanımlar ve çevrimdışı/Windows/Edge/ZIP kapıları ilgili teslim kapsamına göre gerçek kanıtla kontrol edilir. Kanıt yoksa PASS/nihai kabul iddia edilmez.
+5. **REPOYA TESLİM ET:** Her anlamlı geliştirme **aynı turda**, önceki kazanımları koruyarak, yalnız izinli `main` dalına güvenli commit ile kaydedilir; commit ve uzak dosya readback ile doğrulanır. Yeni dal, PR, force-push, Work/Codex, izinsiz Actions/otomasyon değişikliği veya silme yoktur. Bir engel nedeniyle entegrasyon ya da push tamamlanamadıysa durum açıkça **ENTEGRE EDİLMEDİ / MAIN'E YÜKLENMEDİ** olarak belirtilir; teslim edilmiş gibi gösterilmez.
+
+### ZIP tesliminin tek kaynak ilkesi
+
+- Kullanıcı herhangi bir anda ZIP istediğinde hedef, **güncel `Elektrik_EDU/main` HEAD'inin tüm çalışan uygulama, kitap indeksleri, dersler, CGI/görseller, sesler, stiller, kullanıcı tema seçimi ve onaylı bütünleşik kazanımları içeren** tek bağımsız Windows/Edge/çevrimdışı paketidir.
+- ZIP, yalnızca tek bir dersin veya izole inceleme klasörünün arşivi olarak **nihai uygulama ZIP'i** diye sunulamaz. Dosya envanteri, ZIP CRC/SHA256, uygulama giriş noktası ve ilgili gerçek kabul doğrulanır; eksik varlık veya kapalı kabul varsa açıkça bildirilir.
+- Kullanıcıdan yerel kurulum istenmez. Ayrı ZIP adayları, geçici çıktılar ve geçmiş artefaktlar `main` üzerinde entegre edilmiş gibi sunulmaz. Eski veya eksik paket güncel tam uygulama olarak etiketlenmez.
+- Üretim yalnızca belge güncellemekle tamamlanmış sayılmaz: **gerçek uygulama entegrasyonu + main commit + uzak doğrulama**, her özellik için zorunlu teslim ölçütüdür.
+
+### Mevcut durumun dürüst kaydı
+
+4.1 tema seçenekleri ve Pastel Gül, `review/r125/app/simple/unit41.js` içine daha önce kaydedilmiştir. Bu inceleme yolunun ana uygulama girişlerine bağlandığı ve tüm derslerde çalıştığı **ayrıca doğrulanmadıkça** genel uygulamaya entegre edilmiş kabul edilmez. Önceki boyutlandırma ZIP adayının `main` üzerinde bulunduğu da ayrıca doğrulanmalıdır. Bu açık durumlar çözülmeden tam uygulama kabulü ilan edilmez.
+
+**Değişmezlik:** §0–§0.10, `AGENTS.md`, `docs/edu-recovery/EDU_CGI_SCHEMATIC_STANDARD_V1.0.md`, `docs/edu-recovery/EDU_FOUR_PILLARS_STANDARD_V1.0.md`, `docs/VISUAL_STANDARD_V1.0.md` ve `docs/edu-recovery/GITHUB_PERSISTENCE_POLICY_V1.0.md` korunur. Bu bölüm yalnız kullanıcının açık entegrasyon, güncel main ve bütünleşik ZIP kararını bağlayıcı hale getirir; eski kabul kapılarını kaldırmaz.
+
+
 ## 0.1. Rehberli eğitim önceliği — 2026-12-15 kullanıcı onayı (LOCKED)
 Kullanıcı kararı: ONAYLIYORUM. Yeni geliştirme sırasını LOCKED olarak kaydet. R125 kazanımlarını koru. Merkezi dokuz aşamalı rehberli eğitim motorunun gerçek geliştirmesine hemen başla. İlk üç rehberli dersi referans al. R125 pilot ders olsun. Bölüm 3 dondurulmuş kalsın. Motor ve geçmiş ilgili derslerin dönüşümü tamamlanmadan R126'ya geçme.
 Bağlayıcı yeni sıra: (1) R125 mevcut 289 dosyalı TEST ONLY ve 11/11 ses/kabul kanıtlarını koru, açık kapıları geçilmiş sayma; (2) ilk üç R4 dersinin gerçek kaynaklarına dayanan merkezi dokuz aşamalı eğitim motoru; (3) R125 pilot gerçek bütünleşmesi; (4) geçmiş ilgili derslerin kayıpsız dönüşümü, Bölüm 3 hariç; (5) bütünleşik kalite/kabul ve aktif yayın, Q1–Q4 ve doğal dinleme/çıktı hakkı/fiziksel GPU/ANA kapıları gerçek kanıtla; (6) ancak bundan sonra R126 s.113. Dokuz aşama: hedef, doğal öğretmen anlatımı, eş zamanlı CGI gözlem, adım adım rehberlik, tahmin, kontrollü deney, neden-sonuç, ölçme-değerlendirme, yeni durumda kazanım doğrulama. Bu değişiklik yalnız geliştirme sırasını değiştirir; kabul standardını, yayın kilidini, §0/§23 ve diğer LOCKED hükümleri gevşetmez. Aktif kaynaklar ve Bölüm 3 değişmeden pasif adaylar üretilebilir. R126 ve toplu dönüşüm, motor/pilot gerçek kabulüne kadar kapalı.
