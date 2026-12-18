@@ -37,3 +37,7 @@ body[data-edu-theme] .edu-simple-pilot{background:var(--theme-tint);border-color
 body[data-edu-theme] .edu-home-extras .edu-test-entry{background:var(--theme-panel);border-color:var(--theme-outline);color:var(--ink)}
 body[data-edu-theme] .edu-home-extras .edu-test-link,body[data-edu-theme] .edu-home-extras .edu-gains-link{background:var(--primary);color:#fff}
 body[data-edu-theme] .edu-home-extras a:not(.edu-test-link):not(.edu-gains-link){color:var(--theme-link)}
+
+/* Action links must retain readable contrast after theme selection. */
+body[data-edu-theme] a.action.primary,body[data-edu-theme] a.primary,body[data-edu-theme] .row a.action.primary{color:#fff!important;background:var(--primary);border-color:var(--primary)}
+body[data-edu-theme] a.action.primary:hover,body[data-edu-theme] a.action.primary:focus-visible{color:#fff!important}
