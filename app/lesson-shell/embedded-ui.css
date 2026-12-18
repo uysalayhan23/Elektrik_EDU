@@ -36,3 +36,9 @@ body > main > section:nth-child(3) button{white-space:nowrap}
  body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){align-self:start;min-width:0}
 }
 @media(max-width:1049px){body > main #lab{position:static!important;max-height:none!important;overflow:visible!important}}
+
+/* Live narration buttons are moved, not duplicated, by the shell adapter. */
+#edu-shell-voice-toolbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:8px 12px;background:#e8f1ff;border:1px solid #a9c9e8;border-radius:10px;margin:0 auto 8px;max-width:1540px;color:#153e68}
+#edu-shell-voice-toolbar button{min-height:36px;padding:5px 12px;background:#fff;color:#153e68;border:1px solid #9ebbd8;border-radius:7px}
+#edu-shell-voice-toolbar button:disabled{opacity:.5}
+@media(max-width:600px){#edu-shell-voice-toolbar{position:static;justify-content:flex-start}}
