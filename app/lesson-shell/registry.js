@@ -8,8 +8,8 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {id:'edu9-tee-4-7',title:'4.7 · Enerji ölçümleri',path:'../../review/r125/app/simple/index.html'},
   {
     "id": "batch:elements",
-    "title": "batch · elements",
-    "path": "../batch/lesson.html?lesson=elements"
+    "title": "4.1.1 · Elektrik devre elemanları (onaylı altın UI)",
+    "path": "../../review/r125/app/simple/unit41.html?lesson=elements"
   },
   {
     "id": "batch:types",
