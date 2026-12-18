@@ -1,0 +1,22 @@
+/* Canonical Unit 4+ lesson presentation adapter.
+   The legacy documents remain runtime hosts; the shared shell owns visible chrome.
+   Do not hide the lab, narration, schematic, voice, measurements, or assessments. */
+:root{color-scheme:light}
+body{background:#f3f7f7!important;color:#19343e!important;font:16px/1.5 system-ui,Segoe UI,sans-serif!important}
+body > header,#edu-integrated-navigation{display:none!important}
+body > main{max-width:1540px!important;margin:0 auto!important;padding:10px!important}
+body > main > section{background:#fff!important;border:1px solid #d2e0e1!important;border-radius:12px!important;margin:8px 0!important;padding:14px!important;min-width:0}
+body > main > #lab{min-width:0}
+body > main > section:nth-child(3){min-width:0}
+body > main #scene,body > main #schematic{max-width:100%;min-width:0}
+body > main .controls{flex-wrap:wrap}
+body > main button,body > main select{font-family:inherit}
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)){display:grid!important;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr)!important;grid-template-areas:'goal goal' 'lab teacher' 'lab quiz' 'source source' 'compare compare'!important;gap:10px!important;align-items:start}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(1){grid-area:goal}
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{grid-area:lab;position:relative!important;top:auto!important;max-height:none!important;overflow:visible!important}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){grid-area:teacher}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(4){grid-area:quiz}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(5){grid-area:source}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(6){grid-area:compare}
+}
