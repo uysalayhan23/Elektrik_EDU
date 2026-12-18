@@ -62,3 +62,23 @@ body:has(#lesson) .unit41-controls{gap:5px 8px;padding:6px 9px;align-content:cen
 body:has(#lesson) .unit41-controls label{font-size:12px;gap:4px}
 body:has(#lesson) .unit41-controls select,body:has(#lesson) .unit41-controls button{min-height:30px;padding:3px 7px}
 body:has(#lesson) .unit41-controls #circuitReadout{margin:0;line-height:1.3;font-size:12px}
+
+/* Root cause: unit41-controls is injected as the FIRST GRID CHILD of
+   .r125-visual-grid. Auto rows were stretching it to half the scene height.
+   Give controls an intrinsic row; reserve remaining height for the CGI. */
+body:has(#lesson) .r125-visual-grid:has(> .unit41-controls){
+ grid-template-rows:max-content minmax(0,1fr)!important;
+ align-content:stretch;
+}
+body:has(#lesson) .r125-visual-grid > .unit41-controls{
+ grid-row:1;align-self:start;min-height:0!important;
+ padding:5px 8px;gap:4px 8px;
+}
+body:has(#lesson) .r125-visual-grid > #visual{
+ grid-row:2;min-height:0;
+}
+/* When the live lab is open, preserve its own responsive placement. */
+body:has(#lesson) .r125-visual-grid:has(> .r125-lab-panel:not([hidden])){
+ grid-template-rows:max-content minmax(0,1fr)!important;
+}
+@media(max-width:850px){body:has(#lesson) .r125-visual-grid:has(> .r125-lab-panel:not([hidden])){grid-template-rows:max-content minmax(180px,1fr) minmax(230px,1fr)!important}}
