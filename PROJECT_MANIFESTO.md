@@ -9,6 +9,46 @@ Work/Codex/Actions/PR/yeni dal/force-push/izinsiz silme/ücretli hizmet/otomasyo
 Aşağıdaki önceki manifesto ve kullanıcı ses standardı tarihsel ifadeleriyle korunur. §0 yalnız repo konumu/bağımsızlık çelişkilerinde önceliklidir.
 
 
+
+
+## 0.10. NİHAİ ÜRETİM MANİFESTOSU — kullanıcının kesin kapsam ve sapmama kararı (LOCKED)
+
+**Üstün uygulama ilkesi:** Aşağıdaki kararlar, bu manifestonun önceki bağlayıcı hükümleri ve atıf yapılan LOCKED belgelerle birlikte, Elektrik_EDU'nun mevcut ve gelecekteki tüm üretimlerinin değiştirilemez sınırıdır. Bunların dışında alternatif arayüz, öğretim yöntemi, görsel dil, özellik, laboratuvar, kapsam veya geliştirme rotası üretilmez. Onaylı ALTIN REFERANS yeniden tasarlanmaz. Belirsizlik/çelişki/teknik engel varsa kendi kendine yeni karar verilmez; kullanıcıya açıkça bildirilir. Kullanıcı açıkça değiştirmedikçe bu kural geçerlidir.
+
+### Bağlayıcı 20 karar ve kanonik kaynakları
+
+1. **Tek bağımsız repo:** `uysalayhan23/Elektrik_EDU`, yalnız `main`; DTS tarihsel kaynak, bağımsız uygulama. Kaynak: bu dosya §0.
+2. **14 yaş pedagojisi:** Sade, kademeli, güçlü görsel destekli ve yanlış anlamayı önleyen anlatım. Kaynak: bu dosya §6 ve §22.
+3. **ALTIN REFERANS:** İlk üç rehberli dersin onaylı arayüzü, pedagojik akışı, öğretmen anlatımı ve CGI etkileşimi korunur; diğer dersler bununla uyumlu geliştirilir. Kaynak: bu dosya §0.2; orada belirtilen özgün commit/blob kimlikleri.
+4. **Dokuz aşamalı rehberli öğretim:** Hedef → anlatım → CGI gözlem → rehberlik → tahmin → deney → neden-sonuç → değerlendirme → kazanım. Kaynak: bu dosya §0.1.
+5. **Dört zorunlu kalite:** Anlatım, ses, CGI, ekran yönetimi birlikte sağlanır. Kaynak: `docs/edu-recovery/EDU_FOUR_PILLARS_STANDARD_V1.0.md`.
+6. **Fotogerçekçi mühendislik CGI:** Doğru fiziksel oran, CAD geometrisi ve PBR malzeme. Kaynak: `docs/VISUAL_STANDARD_V1.0.md`.
+7. **Elektriksel doğruluk:** Devre şemaları konuya ve ilgili standartlara uygun olur. Kaynak: `docs/edu-recovery/EDU_CGI_SCHEMATIC_STANDARD_V1.0.md`.
+8. **Şema–CGI birebirliği:** Terminal, kablo, bağlantı topolojisi ve elektriksel durum eşleşir. Kaynak: aynı CGI/şema standardı.
+9. **Tek durumdan eşzamanlılık:** S1 0/1, kontaklar, lambalar, ölçümler, formüller, anlatım ve animasyon uyumludur. Kaynak: aynı CGI/şema standardı.
+10. **Onaylı UI korunur:** Kapsam dışındaki bileşen ve pikseller değiştirilmez; yalnız istenen bölge düzeltilir. Kaynak: aynı CGI/şema standardı madde 8.
+11. **Doğal Türkçe öğretmen:** Türkiye Türkçesiyle akıcı ses ve okunan cümle takibi. Kaynak: bu dosya §18, §20, §0.3.
+12. **Kesintisiz 3D görünürlüğü:** Formül/panel açılması CGI sahnesini gizlemez; panel ayarı ve taşmasız ekran. Kaynak: dört kalite standardı madde 4.
+13. **Kitap sadakati:** Özgün başlıklar, sayfa indeksleri, konu sırası ve ilgili sorular korunur. Kaynak: bu dosya §4, §22.
+14. **Ünite sırası:** Bölüm 3 dondurulmuş; 4. ünite öncelikli; 1–3 en sona. Kaynak: bu dosya §0.8 ve §0.1.
+15. **R125 pilot ve gerçek kabul:** Kabul edilmemiş çalışma bitmiş sayılmaz; §0.1 sırası ve kapılar korunur. Kaynak: bu dosya §0.1, §0.3.
+16. **GitHub kalıcılığı:** Her anlamlı gerçek kazanım aynı turda repoya kaydedilir; GPT Library tek kaynak/arşiv değildir. Kaynak: `docs/edu-recovery/GITHUB_PERSISTENCE_POLICY_V1.0.md`.
+17. **Kazanım ve yetki koruması:** Önceki kazanımlar korunur; izinsiz silme, force-push, yeni dal, Work/Codex/Actions/PR ve otomasyon değişikliği yoktur. Kaynak: `AGENTS.md` ve bu dosya §0.
+18. **Ayrı kabul:** Windows/Edge, çevrimdışı açılış ve ZIP kabulü ayrı ayrı kanıtlanır. Kaynak: bu dosya §19 ve `README.md`.
+19. **Ürün önceliği:** %90 gerçek üretim, %10 zorunlu doğrulama; gereksiz tekrar yok, gerekli kabul kapıları atlanmaz. Kaynak: CGI/şema standardı madde 10.
+20. **Değişmez çalışma sırası:** TESPİT ET → ÜRET → GELİŞTİR → DOĞRULA → REPOYA TESLİM ET. Kaynak: `AGENTS.md`.
+
+### 4.1 onaylı arayüzün uygulama kaynakları
+
+- `review/r125/app/simple/unit41.js`: S1 kırmızı O/I rocker, açık/kapalı durum, akım-gerilim-güç hesapları ve CGI/şema durum eşliği.
+- `review/r125/app/simple/unit41.html`: 4.1 sayfa iskeleti ve kontroller.
+- `review/r125/app/simple/unit41.css`: animasyon ekranı, panel yerleşimi ve boyutlandırma.
+- `review/r125/app/simple/simple.css`: genel uygulama arayüzü.
+
+**Kayıt ve kabul ayrımı:** LOCKED metin ne yapılacağını; kaynak kod gerçekte ne yapıldığını; kabul kanıtı sonucun doğrulandığını gösterir. Son onaylı ekran görüntüsü/boyutlandırma ZIP adayının `main` üzerinde bulunduğu ayrıca doğrulanmadıkça kalıcı kabul iddia edilmez. Dosya yolu listesi tek başına piksel eşitliği kanıtı değildir.
+
+**Sapma yasağı ve değişiklik usulü:** Üretim başlamadan ALTIN REFERANS ve ilgili LOCKED kurallar esas alınır; mevcut onaylı kazanımlar değiştirilmez. Bu 20 kararın herhangi birinden sapmak, kendi yorumuyla yeni standart oluşturmak veya kabul edilmemiş ürünü tamamlanmış göstermek yasaktır. Kullanıcının açık yeni talimatı dışında kapsam genişletilmez. Önceki manifesto hükümleri bu bölümle kaldırılmaz; çelişki halinde kullanıcıya sorulur.
+
 ## 0.1. Rehberli eğitim önceliği — 2026-12-15 kullanıcı onayı (LOCKED)
 Kullanıcı kararı: ONAYLIYORUM. Yeni geliştirme sırasını LOCKED olarak kaydet. R125 kazanımlarını koru. Merkezi dokuz aşamalı rehberli eğitim motorunun gerçek geliştirmesine hemen başla. İlk üç rehberli dersi referans al. R125 pilot ders olsun. Bölüm 3 dondurulmuş kalsın. Motor ve geçmiş ilgili derslerin dönüşümü tamamlanmadan R126'ya geçme.
 Bağlayıcı yeni sıra: (1) R125 mevcut 289 dosyalı TEST ONLY ve 11/11 ses/kabul kanıtlarını koru, açık kapıları geçilmiş sayma; (2) ilk üç R4 dersinin gerçek kaynaklarına dayanan merkezi dokuz aşamalı eğitim motoru; (3) R125 pilot gerçek bütünleşmesi; (4) geçmiş ilgili derslerin kayıpsız dönüşümü, Bölüm 3 hariç; (5) bütünleşik kalite/kabul ve aktif yayın, Q1–Q4 ve doğal dinleme/çıktı hakkı/fiziksel GPU/ANA kapıları gerçek kanıtla; (6) ancak bundan sonra R126 s.113. Dokuz aşama: hedef, doğal öğretmen anlatımı, eş zamanlı CGI gözlem, adım adım rehberlik, tahmin, kontrollü deney, neden-sonuç, ölçme-değerlendirme, yeni durumda kazanım doğrulama. Bu değişiklik yalnız geliştirme sırasını değiştirir; kabul standardını, yayın kilidini, §0/§23 ve diğer LOCKED hükümleri gevşetmez. Aktif kaynaklar ve Bölüm 3 değişmeden pasif adaylar üretilebilir. R126 ve toplu dönüşüm, motor/pilot gerçek kabulüne kadar kapalı.
