@@ -54,3 +54,18 @@ body>main>#lab{top:8px}
 body>main>section:nth-child(4) #quiz{max-width:100%;overflow-wrap:anywhere}
 @media(max-width:850px){body>main{padding:10px}body>main>#lab{max-height:none}#lab #scene{max-height:none;min-height:220px}}
 @media(prefers-reduced-motion:reduce){body>main>section{scroll-behavior:auto}}
+
+/* Canonical shell correction: override the old sticky, scrollable laboratory
+   and explicit grid-row positions in this original stylesheet. */
+@media(min-width:851px){
+ body>main{grid-template-rows:auto!important;grid-template-areas:"lab teacher" "goal goal" "quiz quiz" "source source" "compare compare"!important;align-items:start!important}
+ body>main>#lab{grid-area:lab!important;grid-row:auto!important;grid-column:auto!important;position:relative!important;top:auto!important;max-height:none!important;overflow:visible!important;scrollbar-gutter:auto!important}
+ body>main>section:nth-child(3){grid-area:teacher!important;grid-row:auto!important;grid-column:auto!important;max-height:none!important;overflow:visible!important}
+ body>main>section:nth-child(4){grid-area:quiz!important;grid-row:auto!important;grid-column:1/-1!important}
+ body>main>section:nth-child(1){grid-area:goal!important;grid-row:auto!important;grid-column:1/-1!important}
+ body>main>section:nth-child(5){grid-area:source!important;grid-row:auto!important;grid-column:1/-1!important}
+ body>main>#eduMeasureCompare{grid-area:compare!important;grid-row:auto!important;grid-column:1/-1!important}
+}
+#edu-shell-voice-toolbar{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:8px auto;padding:10px 16px;max-width:1550px;background:#e8f1ff;border:1px solid #b4cce4;border-radius:10px}
+#edu-shell-voice-toolbar .controls{display:flex;gap:8px;flex-wrap:wrap}
+#edu-shell-voice-toolbar button{min-width:88px}
