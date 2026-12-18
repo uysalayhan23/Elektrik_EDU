@@ -42,6 +42,7 @@ frame.addEventListener('load',()=>{
   // The approved 4.1.1 pilot is a golden UI: do not apply the generic
   // legacy layout adapter to it until its presentation is fully extracted.
   const active=catalog.find(x=>x.id===frame.dataset.lessonId);
+  if(frame._eduSizeObserver){frame._eduSizeObserver.disconnect();frame._eduSizeObserver=null;}
   const approved=active&&active.id.startsWith('edu9-tee-4-');
   if(approved){
    frame.dataset.presentation='approved-pilot-preserved';
@@ -84,7 +85,6 @@ frame.addEventListener('load',()=>{
   }
   // One page scrollbar: grow the same-origin runtime frame with its content.
   // Observers belong to the loaded document and are disconnected on next load.
-  if(frame._eduSizeObserver){frame._eduSizeObserver.disconnect();frame._eduSizeObserver=null;}
   const syncFrameHeight=()=>{
    if(frame.contentDocument!==doc)return;
    const height=Math.ceil(Math.max(doc.documentElement.scrollHeight,doc.body?.scrollHeight||0));
