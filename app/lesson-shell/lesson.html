@@ -64,6 +64,24 @@ frame.addEventListener('load',()=>{
    for(const button of voiceButtons)toolbar.append(button);
    doc.body.insertBefore(toolbar,main);
   }
+  // Progressive disclosure: secondary lesson sections stay mounted, retaining
+  // their IDs, form values and engine listeners. Toggle only presentation.
+  if(main&&main.querySelector(':scope > #lab')&&!doc.getElementById('edu-shell-more-controls')){
+   const extras=doc.createElement('div');extras.id='edu-shell-more-controls';
+   const options=[['Kazanımlar',main.querySelector(':scope > section:first-child')],['Değerlendirme',main.querySelector(':scope > section:nth-child(4)')]];
+   for(const [label,target] of options){
+    if(!target)continue;
+    const button=doc.createElement('button');button.type='button';button.textContent=label+' göster';
+    button.setAttribute('aria-expanded','false');target.classList.add('edu-shell-collapsed');
+    button.addEventListener('click',()=>{
+     const expanded=button.getAttribute('aria-expanded')!=='true';
+     button.setAttribute('aria-expanded',String(expanded));
+     target.classList.toggle('edu-shell-collapsed',!expanded);
+     button.textContent=label+(expanded?' gizle':' göster');
+    });extras.append(button);
+   }
+   if(extras.childElementCount)main.insertBefore(extras,main.firstChild);
+  }
   if(!doc.getElementById('edu-shell-embedded-layout')){
    const style=doc.createElement('link');
    style.id='edu-shell-embedded-layout';
