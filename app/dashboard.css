@@ -15,3 +15,13 @@
 .edu-home-extras{margin:32px 0 40px;padding-top:16px;border-top:1px solid #c9dcdf}
 .edu-home-extras[hidden]{display:none!important}
 .edu-home-extras>section{margin-top:0!important}
+
+/* Shared theme palette: presentation only, never recolor schematic/CGI canvases. */
+.theme-picker{display:inline-flex;align-items:center;gap:7px;color:#f1f9ff;font-size:14px;font-weight:600;white-space:nowrap}
+.theme-picker select{border:1px solid #a4c5d5;border-radius:8px;padding:6px 8px;min-height:36px;color:#123c43;background:#fff;font:inherit}
+body[data-edu-theme]{background:var(--bg);color:var(--ink)}
+body[data-edu-theme] .top{background:var(--dark)}
+body[data-edu-theme] .hero{background:var(--dark)}
+body[data-edu-theme] .primary,body[data-edu-theme] a.primary{background:var(--primary);border-color:var(--primary)}
+body[data-edu-theme] a{color:var(--link-color,#096578)}
+body[data-edu-theme] .brand{color:#fff}
