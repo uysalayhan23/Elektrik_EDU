@@ -67,7 +67,14 @@ if(document.querySelector('main > #lab') && document.querySelector('main > secti
  body.edu-approved-unit4 > main > #eduMeasureCompare{grid-area:compare}
  body.edu-approved-unit4 > main h2{font-size:clamp(19px,1.8vw,26px);margin:0 0 10px}
  body.edu-approved-unit4 #scene{display:block;width:100%;height:auto;min-height:230px;max-height:48vh;object-fit:contain}
+ /* Approved lesson visual pair: preserve live canvas and SVG IDs, data and event handlers. */
+ body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start}
+ body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic)>*{grid-column:1/-1;min-width:0}
+ body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic)>#scene{grid-column:1;grid-row:auto;max-height:none;min-height:230px;aspect-ratio:4/3}
+ body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic)>#schematic{grid-column:2;grid-row:auto;max-width:100%;height:auto;min-height:230px;align-self:stretch;background:#f8fbfa;border:1px solid var(--line,#d4e3e4);border-radius:10px}
  body.edu-approved-unit4 #schematic{max-width:100%;height:auto}
+ @media(max-width:680px){body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic){grid-template-columns:minmax(0,1fr)}body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic)>#scene,body.edu-approved-unit4 #lab:has(> #scene):has(> #schematic)>#schematic{grid-column:1;min-height:180px}}
+
  body.edu-approved-unit4 #caption{padding:12px;background:var(--soft,#e5f5ef);border-left:4px solid var(--green,#126c63);border-radius:8px;font-size:clamp(17px,1.6vw,22px);line-height:1.55}
  body.edu-approved-unit4 button,body.edu-approved-unit4 select{border-radius:8px}
  body.edu-approved-unit4 details.edu-camera-dock{margin:6px 0}
