@@ -46,6 +46,34 @@ let theme='original';try{theme=localStorage.getItem(themeKey)||'original'}catch{
 themeSelect.addEventListener('change',()=>{applyTheme(themeSelect.value);try{localStorage.setItem(themeKey,themeSelect.value)}catch{}});
 
 nav.append(control);
+// Stage 1 shared layout for the actual Unit 4+ lesson entry points.
+// Keep lesson content, schematics, model state and existing controls intact.
+if(document.querySelector('main > #lab') && document.querySelector('main > section:nth-child(3)')){
+ const approved=document.createElement('style');approved.id='edu-approved-unit4-layout';
+ approved.textContent=`
+ body:has(#edu-approved-unit4-layout) {font:17px/1.45 system-ui,Segoe UI,sans-serif}
+ body:has(#edu-approved-unit4-layout) > header{max-width:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 18px;background:#16434a;color:white}
+ body:has(#edu-approved-unit4-layout) > header h1{font-size:clamp(17px,1.7vw,24px);margin:0;flex:1}
+ body:has(#edu-approved-unit4-layout) > header a{color:#e4f5f2}
+ body:has(#edu-approved-unit4-layout) > header .notice{display:none}
+ body:has(#edu-approved-unit4-layout) > main{max-width:1550px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);grid-template-areas:'lab teacher' 'lab quiz' 'goal quiz' 'source source' 'compare compare';gap:10px;padding:12px 18px;align-items:start}
+ body:has(#edu-approved-unit4-layout) > main > section{min-width:0;margin:0;padding:13px 16px;border:1px solid var(--line,#d4e3e4);border-radius:12px;background:#fff}
+ body:has(#edu-approved-unit4-layout) > main > section:nth-child(1){grid-area:goal}
+ body:has(#edu-approved-unit4-layout) > main > #lab{grid-area:lab;position:sticky;top:8px;max-height:calc(100vh - 16px);overflow:auto}
+ body:has(#edu-approved-unit4-layout) > main > section:nth-child(3){grid-area:teacher;min-width:0;overflow-wrap:anywhere}
+ body:has(#edu-approved-unit4-layout) > main > section:nth-child(4){grid-area:quiz}
+ body:has(#edu-approved-unit4-layout) > main > section:nth-child(5){grid-area:source}
+ body:has(#edu-approved-unit4-layout) > main > #eduMeasureCompare{grid-area:compare}
+ body:has(#edu-approved-unit4-layout) > main h2{font-size:clamp(19px,1.8vw,26px);margin:0 0 10px}
+ body:has(#edu-approved-unit4-layout) #scene{display:block;width:100%;height:auto;min-height:230px;max-height:48vh;object-fit:contain}
+ body:has(#edu-approved-unit4-layout) #schematic{max-width:100%;height:auto}
+ body:has(#edu-approved-unit4-layout) #caption{padding:12px;background:var(--soft,#e5f5ef);border-left:4px solid var(--green,#126c63);border-radius:8px;font-size:clamp(17px,1.6vw,22px);line-height:1.55}
+ body:has(#edu-approved-unit4-layout) button,body:has(#edu-approved-unit4-layout) select{border-radius:8px}
+ body:has(#edu-approved-unit4-layout) details.edu-camera-dock{margin:6px 0}
+ @media(max-width:850px){body:has(#edu-approved-unit4-layout) > main{display:flex;flex-direction:column;padding:10px}body:has(#edu-approved-unit4-layout) > main > section{width:100%}body:has(#edu-approved-unit4-layout) > main > #lab{position:static;max-height:none;overflow:visible}body:has(#edu-approved-unit4-layout) #scene{max-height:none}}
+ `;
+ document.head.append(approved);
+}
 const target=document.querySelector('main')||document.body;target.parentNode.insertBefore(nav,target);
 apply();
 })();
