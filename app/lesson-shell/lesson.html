@@ -21,7 +21,19 @@ function open(id,updateHistory){
  if(updateHistory)history.replaceState(null,'','?lessonId='+encodeURIComponent(id));
 }
 select.addEventListener('change',()=>open(select.value,true));
-frame.addEventListener('load',()=>{status.textContent=select.selectedOptions[0]?.textContent||'Ders'});
+// Keep the legacy lesson engine running, but prevent its duplicate top-level UI
+// from appearing inside the canonical shell. Never remove lesson controls or content.
+frame.addEventListener('load',()=>{
+ status.textContent=select.selectedOptions[0]?.textContent||'Ders';
+ try{
+  const doc=frame.contentDocument;
+  if(!doc||!doc.head)return;
+  const style=doc.createElement('style');
+  style.id='edu-shell-embedded-layout';
+  style.textContent='body > header{display:none!important}#edu-integrated-navigation{display:none!important}body > main{margin-top:0!important}';
+  doc.head.append(style);
+ }catch(_){status.textContent+=' · Yerleşim uyarlaması kullanılamıyor'}
+});
 open(new URLSearchParams(location.search).get('lessonId')||catalog[0].id,false);
 })();
 </script></body></html>
