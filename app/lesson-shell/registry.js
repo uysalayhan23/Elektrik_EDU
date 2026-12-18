@@ -1,6 +1,11 @@
 'use strict';
 // Transitional topic adapters: original lesson engines, audio, CGI and save paths remain unchanged.
 window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
+  // Approved 4.1.1 UI and pilot retain their original content/runtime.
+  {id:'edu9-tee-4-1',title:'4.1 · Elektrik devreleri',path:'../../review/r125/app/simple/unit41.html?lesson=intro'},
+  {id:'edu9-tee-4-1-1',title:'4.1.1 · Elektrik devre elemanları',path:'../../review/r125/app/simple/unit41.html?lesson=elements'},
+  {id:'edu9-tee-4-1-2',title:'4.1.2 · Elektrik devre çeşitleri',path:'../../review/r125/app/simple/unit41.html?lesson=types'},
+  {id:'edu9-tee-4-7',title:'4.7 · Enerji ölçümleri',path:'../../review/r125/app/simple/index.html'},
   {
     "id": "batch:elements",
     "title": "batch · elements",
