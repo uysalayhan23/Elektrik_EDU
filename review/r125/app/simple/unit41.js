@@ -75,5 +75,57 @@ $('stop').onclick=stop;
 $('textSmaller').onclick=()=>{scale=Math.max(.8,scale-.1);$('caption').style.fontSize=scale+'em'};$('textLarger').onclick=()=>{scale=Math.min(1.8,scale+.1);$('caption').style.fontSize=scale+'em'};$('textReset').onclick=()=>{scale=1;$('caption').style.fontSize=''};
 $('labPredictionUnit').onchange=()=>{$('labPrediction').value='';$('labCompareResult').textContent=''};
 $('labTopic').onchange=()=>{const units={volt:'V',amp:'A',watt:'W',energy:'Wh'};$('labPredictionUnit').value=units[$('labTopic').value];$('labCompareResult').textContent=''};
+// User-selectable UI palette; electrical symbols, CGI, wire colors and measurements remain untouched.
+const themeChoices={
+  original:{label:'Orijinal (yeşil)',ink:'#19343e',green:'#126c63',soft:'#e5f5ef',line:'#d4e3e4',bg:'#f3f7f7',bar:'#16434a',link:'#e4f5f2'},
+  blue:{label:'Mavi',ink:'#18344f',green:'#175eae',soft:'#e8f1ff',line:'#cbdcf1',bg:'#f3f7fd',bar:'#153d70',link:'#eef5ff'},
+  purple:{label:'Mor',ink:'#382b50',green:'#7047a6',soft:'#f0eafd',line:'#ddd0ef',bg:'#f8f5fd',bar:'#48316b',link:'#f8f0ff'},
+  amber:{label:'Kehribar',ink:'#443523',green:'#96600f',soft:'#fff1d6',line:'#e8d7b9',bg:'#fcf8f0',bar:'#63441c',link:'#fff3db'},
+  dark:{label:'Koyu',ink:'#e8f0f3',green:'#80d8c6',soft:'#273e45',line:'#40545d',bg:'#15262d',bar:'#0e1d25',link:'#d9f7ef'}
+};
+const themeStyle=document.createElement('style');
+themeStyle.id='edu-user-theme-style';
+themeStyle.textContent=`body[data-ui-theme] {background:var(--bg);color:var(--ink)}
+body[data-ui-theme] header,body[data-ui-theme] footer{background:var(--theme-bar)}
+body[data-ui-theme] header a{color:var(--theme-link)}
+body[data-ui-theme] .lesson,body[data-ui-theme] .exercise{background:var(--theme-surface);color:var(--ink);border-color:var(--line)}
+body[data-ui-theme] button:not(.primary),body[data-ui-theme] select{background:var(--theme-surface);color:var(--ink);border-color:var(--line)}
+body[data-ui-theme] .primary{background:var(--theme-primary);color:var(--theme-primary-text);border-color:var(--theme-primary)}
+body[data-ui-theme] .lesson-top .edu-theme-picker{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px}
+body[data-ui-theme] .lesson-top .edu-theme-picker select{min-height:36px;max-width:150px;padding:4px 8px}
+body[data-ui-theme] .slidehead p{color:var(--theme-primary)}
+@media(max-width:700px){body[data-ui-theme] .lesson-top{flex-wrap:wrap}body[data-ui-theme] .edu-theme-picker{margin-left:auto}}`;
+document.head.appendChild(themeStyle);
+const themePicker=document.createElement('label');
+themePicker.className='edu-theme-picker';
+themePicker.textContent='Tema rengi ';
+const themeSelect=document.createElement('select');
+themeSelect.id='eduThemeChoice';
+themeSelect.setAttribute('aria-label','Arayüz tema rengini seç');
+Object.entries(themeChoices).forEach(([value,choice])=>{const option=document.createElement('option');option.value=value;option.textContent=choice.label;themeSelect.appendChild(option)});
+themePicker.appendChild(themeSelect);
+document.querySelector('.lesson-top').appendChild(themePicker);
+const themeStorageKey='elektrik-edu-ui-theme-v1';
+const setTheme=name=>{
+  const choice=themeChoices[name]||themeChoices.original;
+  const root=document.documentElement;
+  root.style.setProperty('--ink',choice.ink);
+  root.style.setProperty('--green',choice.green);
+  root.style.setProperty('--soft',choice.soft);
+  root.style.setProperty('--line',choice.line);
+  root.style.setProperty('--bg',choice.bg);
+  root.style.setProperty('--theme-bar',choice.bar);
+  root.style.setProperty('--theme-link',choice.link);
+  root.style.setProperty('--theme-surface',name==='dark'?'#21343d':'#ffffff');
+  root.style.setProperty('--theme-primary',name==='dark'?'#29685f':choice.green);
+  root.style.setProperty('--theme-primary-text','#ffffff');
+  document.body.dataset.uiTheme=name;
+  themeSelect.value=name;
+};
+let storedTheme='original';
+try{storedTheme=localStorage.getItem(themeStorageKey)||'original'}catch(_){}
+setTheme(Object.hasOwn(themeChoices,storedTheme)?storedTheme:'original');
+themeSelect.addEventListener('change',()=>{setTheme(themeSelect.value);try{localStorage.setItem(themeStorageKey,themeSelect.value)}catch(_){}});
+
 showLesson();
 })();
