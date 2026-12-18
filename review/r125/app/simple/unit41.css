@@ -5,3 +5,23 @@
 .unit41-photo{margin:0 0 12px;position:relative;overflow:hidden;border-radius:12px;background:#193a38;box-shadow:0 8px 24px #173c3440}.unit41-photo img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}.unit41-photo figcaption{padding:8px 12px;font-size:13px;background:#e5f5ef;color:#1b5148}.unit41-live-schematic{border-radius:12px;overflow:hidden;background:#183438}.unit41-live-schematic svg{display:block;width:100%;height:auto}.unit41-schematic-title{margin:0;padding:8px 12px;color:#e5f7f3;background:#28564f;font-weight:700;font-size:14px}
 
 .unit41-cgi-stage{margin-bottom:12px;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px #244d4b33}.unit41-cgi{display:block;width:100%;height:auto}.unit41-cgi-stage .unit41-schematic-title{background:#275f54}
+
+/* Shared theme palette: only interface chrome; never recolor electrical CGI wires. */
+body[data-ui-theme] .unit41-controls{background:var(--soft)}
+body[data-ui-theme] .unit41-controls #circuitReadout{color:var(--green)}
+body[data-ui-theme] .unit41-photo figcaption{background:var(--soft);color:var(--ink)}
+body[data-ui-theme] .unit41-schematic-title,body[data-ui-theme] .unit41-cgi-stage .unit41-schematic-title{background:var(--theme-bar);color:var(--theme-link)}
+body[data-ui-theme] #labMinute1,body[data-ui-theme] #labMinute10{background:var(--soft);color:var(--ink);border-color:var(--green)}
+body[data-ui-theme] .r125-prediction{background:var(--soft);border-color:var(--line)}
+body[data-ui-theme] .r125-prediction #labCompareResult[data-result=close]{color:var(--green)}
+body[data-ui-theme] .caption[data-speaking=true]{background:var(--soft);box-shadow:inset 4px 0 var(--green)}
+body[data-ui-theme] .visual[data-speaking=true]{outline-color:var(--green)}
+body[data-ui-theme] .visual{background:var(--bg)}
+/* Compact lesson controls: retain the same DOM, events, and lesson state. */
+.lesson-top{gap:8px;padding:2px 0}.lesson-top select{max-width:380px}.lesson-top button{min-height:34px;padding:5px 9px}
+.lesson .slidehead h2{font-size:clamp(20px,2vw,29px)}
+.lesson .slidehead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lesson .slidehead p{white-space:nowrap}
+#eduLessonToolsToggle{min-height:34px;padding:5px 12px;white-space:nowrap}
+body.edu-lesson-tools-collapsed .r125-lab-toolbar,body.edu-lesson-tools-collapsed .r125-prediction{display:none!important}
+@media(max-width:700px){.lesson-top{flex-wrap:wrap}.lesson-top select{max-width:none}}
