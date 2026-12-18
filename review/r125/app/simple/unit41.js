@@ -80,6 +80,7 @@ const themeChoices={
   original:{label:'Orijinal (yeşil)',ink:'#19343e',green:'#126c63',soft:'#e5f5ef',line:'#d4e3e4',bg:'#f3f7f7',bar:'#16434a',link:'#e4f5f2'},
   blue:{label:'Mavi',ink:'#18344f',green:'#175eae',soft:'#e8f1ff',line:'#cbdcf1',bg:'#f3f7fd',bar:'#153d70',link:'#eef5ff'},
   purple:{label:'Mor',ink:'#382b50',green:'#7047a6',soft:'#f0eafd',line:'#ddd0ef',bg:'#f8f5fd',bar:'#48316b',link:'#f8f0ff'},
+  pastelRose:{label:'Pastel gül',ink:'#503841',green:'#a95776',soft:'#f9e9ef',line:'#e8ced9',bg:'#fdf6f8',bar:'#79445a',link:'#fff0f5'},
   amber:{label:'Kehribar',ink:'#443523',green:'#96600f',soft:'#fff1d6',line:'#e8d7b9',bg:'#fcf8f0',bar:'#63441c',link:'#fff3db'},
   dark:{label:'Koyu',ink:'#e8f0f3',green:'#80d8c6',soft:'#273e45',line:'#40545d',bg:'#15262d',bar:'#0e1d25',link:'#d9f7ef'}
 };
