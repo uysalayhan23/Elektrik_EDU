@@ -56,3 +56,9 @@ body[data-ui-theme] .caption[data-speaking=true]{
  background:var(--soft)!important;
 }
 body[data-ui-theme] .caption::before{background:var(--green)!important}
+
+/* Reduce unused vertical space in the highlighted circuit settings strip. */
+body:has(#lesson) .unit41-controls{gap:5px 8px;padding:6px 9px;align-content:center;min-height:0!important}
+body:has(#lesson) .unit41-controls label{font-size:12px;gap:4px}
+body:has(#lesson) .unit41-controls select,body:has(#lesson) .unit41-controls button{min-height:30px;padding:3px 7px}
+body:has(#lesson) .unit41-controls #circuitReadout{margin:0;line-height:1.3;font-size:12px}
