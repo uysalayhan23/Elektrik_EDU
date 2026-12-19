@@ -1,5 +1,5 @@
 /* Exact R125 screen structure and stylesheet retained; only lesson-specific controls added. */
-.unit41-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;background:#e5f5ef;border-radius:10px}.unit41-controls label{display:flex;align-items:center;gap:5px;font-size:14px}.unit41-controls select,.unit41-controls button{min-height:36px;padding:5px 8px}.unit41-controls #circuitReadout{width:auto;font-weight:700;color:#126c63;font-size:14px}.r125-visual-grid{min-height:260px}.visual{min-height:270px}@media(max-width:700px){.unit41-controls label{flex:1 1 42%}}
+.unit41-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;background:#e5f5ef;border-radius:10px}.unit41-controls label{display:flex;align-items:center;gap:5px;font-size:14px}.unit41-controls select,.unit41-controls button{min-height:36px;padding:5px 8px}.unit41-controls #circuitReadout{width:auto;font-weight:700;color:#126c63;font-size:14px}.r125-visual-grid{min-height:260px}.unit41-cgi-stage,.unit41-live-schematic{min-width:0;min-height:0;overflow:hidden}.unit41-cgi-stage{background:#eef4f8}.unit41-live-schematic{background:#183438;border:1px solid #cbdcf1}.unit41-cgi-stage .unit41-cgi{width:100%;height:100%;max-height:100%;object-fit:contain}.unit41-live-schematic svg{width:100%;height:100%;max-height:100%;object-fit:contain}.visual{min-height:270px}@media(max-width:700px){.unit41-controls label{flex:1 1 42%}}
 
 /* Photo-backed series lesson with independently accurate live circuit schematic. */
 .unit41-photo{margin:0 0 12px;position:relative;overflow:hidden;border-radius:12px;background:#193a38;box-shadow:0 8px 24px #173c3440}.unit41-photo img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}.unit41-photo figcaption{padding:8px 12px;font-size:13px;background:#e5f5ef;color:#1b5148}.unit41-live-schematic{border-radius:12px;overflow:hidden;background:#183438}.unit41-live-schematic svg{display:block;width:100%;height:auto}.unit41-schematic-title{margin:0;padding:8px 12px;color:#e5f7f3;background:#28564f;font-weight:700;font-size:14px}
@@ -37,14 +37,14 @@ body:has(#lesson) .slidehead h2{font-size:clamp(18px,1.7vw,25px)}
 body:has(#lesson) .slidehead p{margin:0;font-size:12px}
 body:has(#lesson) .r125-visual-grid{min-height:0;flex:1 1 auto}
 body:has(#lesson) .visual{min-height:0;background:var(--bg)}
-body:has(#lesson) .visual svg{max-height:calc(100dvh - 230px);width:100%;height:100%;object-fit:contain}
+body:has(#lesson) .visual{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.92fr);align-items:stretch;justify-items:stretch;gap:clamp(10px,1.5vw,22px);padding:clamp(10px,1.5vw,22px);overflow:hidden;background:var(--bg)}body:has(#lesson) .unit41-cgi-stage,body:has(#lesson) .unit41-live-schematic{width:100%;height:100%;min-width:0;min-height:0;margin:0;display:flex;flex-direction:column;align-self:stretch;justify-self:stretch}body:has(#lesson) .visual .unit41-schematic-title{flex:none;padding:clamp(7px,.8vw,12px);font-size:clamp(12px,1vw,15px)}body:has(#lesson) .unit41-cgi-stage .unit41-cgi,body:has(#lesson) .unit41-live-schematic svg{flex:1 1 0;width:100%;height:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain}
 body:has(#lesson) .caption{min-height:0;padding:5px 10px}
 body:has(#lesson) .caption p{font-size:clamp(15px,1.35vw,20px);line-height:1.25;margin:2px 0}
 body:has(#lesson) .caption span{font-size:11px}
 body:has(#lesson) footer{padding:5px 12px;gap:5px}
 body:has(#lesson) footer button{min-height:34px;padding:5px 10px;font-size:14px}
 body:has(#lesson) .r125-lab-panel[hidden]{display:none!important}
-@media(min-width:850px){body:has(#lesson) .r125-visual-grid{max-height:calc(100dvh - 205px)}}
+@media(min-width:850px){body:has(#lesson) .r125-visual-grid{max-height:calc(100dvh - 205px)}body:has(#lesson) .visual{min-height:240px}}
 @media(max-width:700px){body:has(#lesson) main{padding:4px}body:has(#lesson) .lesson{padding:6px}body:has(#lesson) .visual svg{max-height:48dvh}}
 
 /* Theme-correct the highlighted narration accent, without recoloring CGI. */
@@ -84,4 +84,4 @@ body:has(#lesson) .r125-visual-grid > #visual{
 body:has(#lesson) .r125-visual-grid:has(> .r125-lab-panel:not([hidden])){
  grid-template-rows:max-content minmax(0,1fr)!important;
 }
-@media(max-width:850px){body:has(#lesson) .r125-visual-grid:has(> .r125-lab-panel:not([hidden])){grid-template-rows:max-content minmax(180px,1fr) minmax(230px,1fr)!important}}
+@media(max-width:850px){body:has(#lesson) .visual{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);overflow:auto}body:has(#lesson) .r125-visual-grid:has(> .r125-lab-panel:not([hidden])){grid-template-rows:max-content minmax(180px,1fr) minmax(230px,1fr)!important}}
