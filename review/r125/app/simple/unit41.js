@@ -122,6 +122,7 @@ const setTheme=name=>{
   root.style.setProperty('--theme-primary-text','#ffffff');
   document.body.dataset.uiTheme=name;
   themeSelect.value=name;
+  if(window.parent!==window)window.parent.postMessage({type:'edu:lesson-theme',name},'*');
 };
 let storedTheme='original';
 try{storedTheme=localStorage.getItem(themeStorageKey)||'original'}catch(_){}
