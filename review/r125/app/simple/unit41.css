@@ -1,5 +1,5 @@
 /* Exact R125 screen structure and stylesheet retained; only lesson-specific controls added. */
-.unit41-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;background:#e5f5ef;border-radius:10px}.unit41-controls label{display:flex;align-items:center;gap:5px;font-size:14px}.unit41-controls select,.unit41-controls button{min-height:36px;padding:5px 8px}.unit41-controls #circuitReadout{width:100%;font-weight:700;color:#126c63;font-size:14px}.r125-visual-grid{min-height:260px}.visual{min-height:270px}@media(max-width:700px){.unit41-controls label{flex:1 1 42%}}
+.unit41-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;background:#e5f5ef;border-radius:10px}.unit41-controls label{display:flex;align-items:center;gap:5px;font-size:14px}.unit41-controls select,.unit41-controls button{min-height:36px;padding:5px 8px}.unit41-controls #circuitReadout{width:auto;font-weight:700;color:#126c63;font-size:14px}.r125-visual-grid{min-height:260px}.visual{min-height:270px}@media(max-width:700px){.unit41-controls label{flex:1 1 42%}}
 
 /* Photo-backed series lesson with independently accurate live circuit schematic. */
 .unit41-photo{margin:0 0 12px;position:relative;overflow:hidden;border-radius:12px;background:#193a38;box-shadow:0 8px 24px #173c3440}.unit41-photo img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}.unit41-photo figcaption{padding:8px 12px;font-size:13px;background:#e5f5ef;color:#1b5148}.unit41-live-schematic{border-radius:12px;overflow:hidden;background:#183438}.unit41-live-schematic svg{display:block;width:100%;height:auto}.unit41-schematic-title{margin:0;padding:8px 12px;color:#e5f7f3;background:#28564f;font-weight:700;font-size:14px}
@@ -62,6 +62,9 @@ body:has(#lesson) .unit41-controls{gap:5px 8px;padding:6px 9px;align-content:cen
 body:has(#lesson) .unit41-controls label{font-size:12px;gap:4px}
 body:has(#lesson) .unit41-controls select,body:has(#lesson) .unit41-controls button{min-height:30px;padding:3px 7px}
 body:has(#lesson) .unit41-controls #circuitReadout{margin:0;line-height:1.3;font-size:12px}
+@media(min-width:1100px){
+ body:has(#lesson) .unit41-controls #circuitReadout{margin-inline-start:clamp(16px,3vw,60px)}
+}
 
 /* Root cause: unit41-controls is injected as the FIRST GRID CHILD of
    .r125-visual-grid. Auto rows were stretching it to half the scene height.
