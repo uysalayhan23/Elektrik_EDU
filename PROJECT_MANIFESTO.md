@@ -730,3 +730,18 @@ Dört kalite direği, özgün ses/ALTIN REFERANS, önceki kazanımlar, bağıms�
 9. Elektriksel doğruluk, şema–CGI eşliği, anlatım ve fotogerçekçi kalite birlikte doğrulanmadan ders nihai sayılmaz. Eksik kabul açık bildirilir. 230 V deneyleri sanal; fiziksel uygulama yalnız uygun koruma ve öğretmen gözetiminde.
 10. %90 üretim/%10 zorunlu doğrulama hedefi; gereksiz tekrar yok, gerekli kabul azaltılmaz.
 Yürürlük: bütün mevcut ve gelecek uygun dersler. Dört kalite standardı, §0.8 LOCKED, özgün sesler, kitap soruları, önceki kazanımlar, yetki ve yayın sınırları korunur. 4. ünite ileriye doğru, 1–3 en son. 4.5 giriş örneğinde yük anahtarından bağımsız paralel ölçüm; kitap Görsel 4.19 deneyinde ölçüm kolu S1 sonrasında, S2 sadece yükü keser. Açık kontak ile sönük lamba, kapalı kontak ile yanık lamba eşleşir.
+
+
+## 0.15. ALTIN ORTAK DERS ARAYÜZÜ VE TÜM UYGULAMAYA YAYILMA YOLU — KESİN KARAR (LOCKED)
+
+**2026-12-20 kullanıcı onayı:** Kullanıcı mevcut uygulamanın genel tema kullanımını ve 4.1.1 ders anlatım ekranını “mükemmel” buldu. Bu onaylı görünüm tüm uygulamadaki dersler için ALTIN ORTAK ARAYÜZ referansıdır. Mevcut uygulama kapsamındaki tüm dersler, kendi konu içeriklerini tek kanonik ders arayüzü içinden çağırarak açılır. Ortak görünümde gelecekte yapılacak bir değişiklik her bağlı derste aynı merkezi kaynaktan görünür.
+
+**Ortak görünüm:** Onaylı tema ve üst başlık, kitap/bölüm indeksi, başlık, konu anlatımı ve gerçekten okunan cümlenin altyazısı, erişilebilir ses kontrolleri, sabit ilerleme/önceki/sonraki, açıklamalı değerlendirme ve sade tek ekran hiyerarşisi korunur. Konuya ait fotogerçekçi, etkileşimli 3D CGI ve mühendislikçe doğru canlı şema açıkça ayrışmış, verimli ve aynı fiziksel duruma bağlı panellerde gösterilir. Görsel paneller birbirini örtmez veya karıştırmaz. Gereksiz kontroller ve dağınık alt menüler eklenmez. Dar ekranda paneller okunabilir biçimde alt alta yerleşir.
+
+**Ders içeriği ve öğretim:** Her derste kitabın doğrulanmış ana konusu, adı, özgün sırası, sayfa indeksi, bütün ilgili alt başlıkları ve kazanımları korunur. Konu anlatımı 14 yaş öğrencisine doğal, samimi ve doğru bir dille hazırlanır. Günlük/mesleki örnek, açıklayıcı metafor ve ek kaynak araştırması yalnız konuyu doğru ve daha anlaşılır kıldığı ölçüde, kaynağı ayırt edilerek kullanılır. Konuşma metni ekranda altyazı olarak görünür. Kitap soruları anlatım sonunda açıklamalı ölçme ve gerektiğinde tekrar çözme akışına bağlanır. Kalabalık veya yanıltıcı görseller kullanılmaz.
+
+**3D/şema doğruluğu:** docs/VISUAL_STANDARD_V1.0.md V1.0, Q1–Q4 ve mevcut elektriksel doğruluk kilitleri bütün derslerde geçerlidir. Sembol, terminal, bağlantı, fizik, ölçüm, metin, ses, CGI, şema ve animasyon aynı doğrulanmış konu durumunu göstermelidir. Altın UI onayı teknik kabulün yerine geçmez; yapılmayan kabul PASS yazılmaz.
+
+**Uygulama sırası:** Bölüm 3 ve 1–3. ünitelerin mevcut kazanımları korunur, dönüşüm sırası 4. üniteden başlar ve kitap sırasıyla ilerler. İlk pilot 4.1 grubu ve 4.7 onaylı ses/ölçüm kazanımlarıdır; sonra 4.2–4.6 ve değerlendirme, ardından 5. ünite ve kalan kitap kapsamı. Eski motorlar içerik bağdaştırıcısı olarak korunur; her dersin gerçek anlatımı, kayıt, CGI, deney, ölçüm ve soruları taşınmış oldukları doğrulanmadan tamamlandı sayılmaz. Tüm üretim tek ortak kabukta gerçek içerik ve işlev eşleşmesiyle tamamlanana kadar proje/ortak sistem tamamlandı veya donduruldu diye ilan edilmez.
+
+Her doğrulanmış kazanım yalnız Elektrik_EDU main üzerinde expected-HEAD, force:false, [skip ci] ve uzak readback ile kalıcılaştırılır. Windows/Edge kullanıcı kabulü olmadan aşama tamamlandı denmez. Bu karar, önceki §0.1–0.14, §23, üretim/kabul kapıları, yetki/teslim kuralları ve DTS V3 ANA koordinasyon protokolünü değiştirmez veya gevşetmez.
