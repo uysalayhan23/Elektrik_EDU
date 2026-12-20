@@ -56,6 +56,15 @@
       "originalPracticeSeparated": ["350 mV conversion", "open-switch voltage explanation", "low-voltage-only virtual replacement for the book's AC mains setup"],
       "adaptedBookQuestionsAdded": 6,
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
+    },
+    {
+      "order": "4.4–4.4.2",
+      "printedPages": [96, 100],
+      "bookTopics": ["ammeter symbol and series connection on AC/DC", "current behavior and parallel branch sum", "kA/A/mA/µA units", "four current conversion examples", "series ammeter versus non-invasive clamp", "single conductor in clamp jaws", "two parallel load branches in DC/AC practical and current comparison"],
+      "originalPracticeSeparated": ["12 V/24 Ω ideal-resistor calculations", "low-voltage virtual replacement for the book's AC mains practical", "Hall-effect versus current-transformer sensor applicability"],
+      "adaptedBookQuestionsAdded": 5,
+      "sourceDiagramReviewed": "Printed p.98: main-line ammeter and two individually switched parallel load branches.",
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
   "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],

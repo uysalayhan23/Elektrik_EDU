@@ -1,3 +1,9 @@
+# 2026-12-20 — 4.4 Ampermetre, birim dönüşümleri ve pens ampermetre
+
+Kitabın basılı s.96–100’ü doğrulandı. `app/measurement/content.js` içindeki 4.4 ana konu, 4.4.1 ve 4.4.2 başlıkları kapsamla karşılaştırıldı. Ampermetrenin sembol/seri bağlantısı, akım davranışları ve iki paralel dal deneyinin kitap kapsamı; ideal 12 V/24 Ω hesapları ve düşük gerilimli sanal modelin sınırları özgün pekiştirme diye ayrıldı. Birim dönüşümünde kitap örnekleri (3,5 kA ve 320 µA dahil) ve pens ampermetreyle tek iletken/normal ampermetre karşılaştırması açıklamalı sorularla tamamlandı. Basılı s.98 devresinde ana ampermetrenin iki ayrı paralel yük kolundan önce seri hatta olduğu doğrulandı.
+
+4.3, 4.4, 4.4.1 ve 4.4.2 içerik kaynakları değişti; CGI/model, şema, ölçüm, deney, kayıt ve ses runtime dosyaları değişmedi. JavaScript syntax, data shape, cevap anahtarı/açıklama ve Git whitespace kontrolleri PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN; aşama tamamlandı değil. Sıradaki kitap konusu 4.5 Frekansmetre; §0.14 ve kabul kapıları açık.
+
 # 2026-12-20 — 4.3 Voltmetre kitap kapsamı ve alıştırmaları
 
 Kullanıcının sağladığı Temel Elektrik-Elektronik 9 kitabının basılı s.92–95’i doğrulandı. `app/measurement/content.js` içinde voltmetrenin görev/sembol/paralel AC-DC bağlantısı, gerilim birimleri ve kitap örnekleri, Sıra Sizde dönüşümleri, S1/S2 uygulama gözlemi açık ayrıldı. Kitaptaki üç örnek ve üç Sıra Sizde sayısal soru uyarlanmış açıklamalı sorular olarak eklendi; 350 mV gibi özgün pekiştirme ayrı etiketlendi. Kitap uygulamasındaki 230 V AC gerçek bağlantıya dönüştürülmedi; mevcut düşük gerilimli sanal model sınırı görünür anlatıldı.

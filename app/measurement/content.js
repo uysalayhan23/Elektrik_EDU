@@ -144,24 +144,24 @@ window.EDU_MEASURE=[
       96,
       96
     ],
-    "goal": "Ampermetre akım yoluna seri bağlanır. İdeal iç direnci sıfırdır. Gerçek akım girişini kaynağa doğrudan paralel bağlamak tehlikeli kısa devre oluşturabilir; sanal deney bunu engeller.",
+    "goal": "Ampermetrenin görevini, sembolünü ve AC/DC devresinde seri bağlantısını açıkla; paralel kollardaki toplam akımı karşılaştır.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "Ampermetre akım yoluna seri bağlanır. İdeal iç direnci sıfırdır. Gerçek akım girişini kaynağa doğrudan paralel bağlamak tehlikeli kısa devre oluşturabilir; sanal deney bunu engeller."
+        "Kitap kapsamı · Ampermetrenin görevi ve bağlantısı",
+        "Ampermetre akımı ölçer; şemada daire içindeki A ile gösterilir. Hem DC hem AC devresinde, ölçülecek akımın geçtiği kola seri bağlanır. İdeal ampermetrenin iç direnci sıfır kabul edilir; gerçek cihazın doğru girişi ve kademesi kullanım kılavuzuna göre seçilir."
       ],
       [
-        "Bağlantı ve davranış",
-        "Geleneksel akım yönü dış devrede pozitiften negatife kabul edilir. Metalde elektron hareketi ters yönlüdür. Akım ısıl ve manyetik etkiler oluşturur."
+        "Kitap kapsamı · Akımın temel davranışları",
+        "Geleneksel akım yönü dış devrede pozitiften negatife kabul edilir; metallerde elektron hareketi ters yöndedir. Akım için kapalı devre yolu gerekir. Değeri gerilim ve dirence bağlıdır; paralel kollara bölünür. Akım iletkende ısı, çevresinde manyetik alan oluşturabilir; uygun elemanlarda ışık ve kimyasal etkiler de görülebilir."
       ],
       [
-        "Hesap ve yorum",
-        "12 V ideal kaynakta 24 Ω yük 0,5 A çeker. İkinci eşit paralel yük eklenirse ana akım 1 A olur. Her dalın gerilimi aynı kalır."
+        "Kitap kapsamı · İki paralel yüklü uygulama",
+        "Kitaptaki DC ve AC deneylerinde S1 ilk lamba dalını, S2 ikinci dalı kontrol eder; ampermetre ana hatta seri bağlıdır. İkinci paralel dal devreye alındığında ana hatta ölçülen akım artar. Her dalın akımı kendi yüküne bağlıdır."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "DC ve sinüzoidal AC etkin akım modeli omik yükle çalışır; gerçek LED sürücüsü değildir. Ölçüm modu, giriş ve bağlantı enerjisizken değerlendirilir."
+        "Özgün pekiştirme ve model sınırı",
+        "12 V ideal kaynak ve 24 Ω direnç modelinde tek dal 0,5 A, iki eşit paralel dal toplam 1 A çeker. Bu hesap kitaptaki 10 W LED’lerin gerçek sürücü davranışı değildir; yalnızca dal eklenince toplam akımın neden arttığını gösterir. Kitabın 230 V AC devresi burada gerçek gerilimle modellenmez; sanal AC deneyi düşük gerilim sınırında kalır."
       ]
     ],
     "cues": [
@@ -171,7 +171,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "Ampermetre bağlantısı?",
+        "Kitap kapsamı uyarlaması · Ampermetre nasıl bağlanır?",
         [
           "Paralel",
           "Seri"
@@ -180,7 +180,7 @@ window.EDU_MEASURE=[
         "Akım cihazdan geçer."
       ],
       [
-        "12 V/24 Ω?",
+        "Özgün pekiştirme · 12 V/24 Ω?",
         [
           "0,5 A",
           "2 A"
@@ -189,7 +189,7 @@ window.EDU_MEASURE=[
         "I=U/R."
       ],
       [
-        "İkinci eşit paralel yük?",
+        "Kitap uygulaması uyarlaması · İkinci eşit paralel dal eklenirse ana akım?",
         [
           "Toplam akım yarısı",
           "Toplam akım iki katı"
@@ -198,16 +198,29 @@ window.EDU_MEASURE=[
         "Dalların akımları toplanır."
       ],
       [
-        "Akım girişi doğrudan kaynağa?",
+        "Özgün güvenlik pekiştirmesi · Akım girişi doğrudan kaynağa?",
         [
           "Bağlanmaz",
           "Bağlanır"
         ],
         0,
         "Kısa devre riski."
+      ],
+      [
+        "Kitaptaki akım özelliklerine göre paralel devrede toplam akım nasıl oluşur?",
+        ["Kol akımlarının toplamıdır", "Her zaman tek kol akımına eşittir", "Kollar açılsa da değişmez"],
+        0,
+        "Akım paralel kollara bölünür; ana hatta ölçülen toplam, çalışan kol akımlarının toplamıdır."
+      ],
+      [
+        "Kitap uygulamasındaki iki eşit ideal 24 Ω sanal dal, 12 V kaynağa paralel bağlanırsa ampermetre ana hatta yaklaşık ne okur?",
+        ["1 A", "0,5 A", "24 A"],
+        0,
+        "Her dal 12/24 = 0,5 A çeker; ana hat toplamı 0,5 + 0,5 = 1 A olur. Bu, kitap uygulamasının ideal dirençli sanal uyarlamasıdır."
       ]
     ],
     "note": "Bir ve iki paralel yükün ana akımını karşılaştır.",
+    "assessmentLabel": "Kitap uygulamasının uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": {
       "order": 3,
@@ -236,19 +249,19 @@ window.EDU_MEASURE=[
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "1 kA=1000 A, 1 A=1000 mA, 1 mA=1000 µA. Fiziksel değer aynı kalırken sayı değişir."
+        "Kitap kapsamı · Akım birimleri",
+        "1 kA=1000 A, 1 A=1000 mA, 1 mA=1000 µA ve 1 µA=0,000001 A. Fiziksel akım aynı kalırken seçilen birime göre sayı değişir."
       ],
       [
-        "Bağlantı ve davranış",
-        "Önce amper cinsinden yaz, sonra hedef birime geç. 420 µA=0,000420 A=0,42 mA."
+        "Kitap örneği + özgün açıklama · Dönüşüm",
+        "Kitaptaki örnekten: 320 µA = 0,32 mA. Amper cinsinden 0,000320 A eder; µA’dan mA’ya geçerken 1000’e böleriz."
       ],
       [
-        "Hesap ve yorum",
+        "Özgün pekiştirme · Eşdeğer gösterim",
         "0,5 A ve 500 mA aynı akımdır. Birim dönüşümü cihazın gerçek doğruluğunu artırmaz."
       ],
       [
-        "Sanal deney ve güvenlik",
+        "Özgün pekiştirme · Birim ve kademe seçimi",
         "Sanal devrede hesaplanan akımı dönüştürücüye aktar. Cihaz kademesi seçiminde birim dışında giriş, sınır ve kullanım koşulları da önemlidir."
       ]
     ],
@@ -259,7 +272,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "750 mA?",
+        "Kitap örneği uyarlaması · 750 mA?",
         [
           "0,75 A",
           "750 A"
@@ -268,7 +281,7 @@ window.EDU_MEASURE=[
         "1000'e böl."
       ],
       [
-        "2,4 A?",
+        "Kitap örneği uyarlaması · 2,4 A?",
         [
           "2,4 mA",
           "2400 mA"
@@ -277,7 +290,7 @@ window.EDU_MEASURE=[
         "1000 ile çarp."
       ],
       [
-        "420 µA?",
+        "Özgün pekiştirme · 420 µA?",
         [
           "0,42 mA",
           "420 mA"
@@ -286,16 +299,29 @@ window.EDU_MEASURE=[
         "1000'e böl."
       ],
       [
-        "1,8 kA?",
+        "Özgün pekiştirme · 1,8 kA?",
         [
           "1,8 A",
           "1800 A"
         ],
         1,
         "1000 ile çarp."
+      ],
+      [
+        "Kitap örneği uyarlaması · 3,5 kA kaç A eder?",
+        ["3500 A", "350 A", "0,0035 A"],
+        0,
+        "1 kA = 1000 A; 3,5 × 1000 = 3500 A."
+      ],
+      [
+        "Kitap örneği uyarlaması · 320 µA kaç mA eder?",
+        ["0,32 mA", "3,2 mA", "320 mA"],
+        0,
+        "1 mA = 1000 µA; 320 ÷ 1000 = 0,32 mA."
       ]
     ],
     "note": "Bir akım değerini üç farklı birimle yaz.",
+    "assessmentLabel": "Kitap örneklerinin uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": null
   },
@@ -313,23 +339,27 @@ window.EDU_MEASURE=[
       97,
       97
     ],
-    "goal": "Pens akımın oluşturduğu manyetik alanı algılar. Akım trafolu pens AC ölçer; uygun Hall etkili cihaz DC de ölçebilir. Her pens AC/DC uyumlu değildir.",
+    "goal": "Seri ampermetre ile devreyi açmadan ölçen pens ampermetreyi karşılaştır; pensin içine tek iletken alma kuralını açıkla.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
+        "Kitap kapsamı · Pens ampermetrenin görevi",
         "Pens akımın oluşturduğu manyetik alanı algılar. Akım trafolu pens AC ölçer; uygun Hall etkili cihaz DC de ölçebilir. Her pens AC/DC uyumlu değildir."
       ],
       [
-        "Bağlantı ve davranış",
+        "Kitap kapsamı · Tek iletken",
         "Tek gidiş iletkenini çevreleyen ideal pens +I akımını algılar."
       ],
       [
-        "Hesap ve yorum",
+        "Kitap kapsamı · İki yöntemin farkı",
+        "Normal ampermetreyi ölçülecek kola seri bağlamak için devre yolu açılır. Pens ampermetre, uygun tek iletkeni çenesinden geçirerek devreyi kesmeden ölçüm yapar. Faz ve nötr birlikte çeneye alınırsa zıt alanlar birbirini götürebilir."
+      ],
+      [
+        "Kitap kapsamı · Gidiş ve dönüş iletkeni uyarısı",
         "Eşit zıt yönlü gidiş ve dönüş aynı çenede ise işaretli toplam sıfırdır. Kaçak akım ölçümü ayrı hassas cihaz ve yöntem gerektirir."
       ],
       [
-        "Sanal deney ve güvenlik",
+        "Özgün pekiştirme · Sensör türü ve güvenlik",
         "Tek ve çift iletken durumunu, Hall ve AC trafolu sensörü karşılaştır. Uyumsuz DC ölçümü geçersizdir; sıfır gösterge gerilimsizlik kanıtı değildir."
       ]
     ],
@@ -340,7 +370,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "Normal yük akımı için?",
+        "Kitap kapsamı uyarlaması · Normal yük akımı pensle nasıl ölçülür?",
         [
           "Gidiş ve dönüş birlikte",
           "Tek iletken"
@@ -349,7 +379,7 @@ window.EDU_MEASURE=[
         "Zıt akımlar iptal olabilir."
       ],
       [
-        "+I−I?",
+        "Kitap uyarısı uyarlaması · +I−I?",
         [
           "0",
           "2I"
@@ -358,7 +388,7 @@ window.EDU_MEASURE=[
         "İşaretli toplam."
       ],
       [
-        "Her pens DC ölçer mi?",
+        "Özgün teknik pekiştirme · Her pens DC ölçer mi?",
         [
           "Evet",
           "Hayır"
@@ -374,9 +404,16 @@ window.EDU_MEASURE=[
         ],
         0,
         "Gerilim farklı büyüklüktür."
+      ],
+      [
+        "Kitaptaki karşılaştırmaya göre pens ampermetrenin önemli farkı nedir?",
+        ["Akım ölçmek için devreyi açmadan tek iletkeni çeneye alabilir", "Ampermetreden farklı olarak hiçbir iletken çevrelemez", "Her tür akımı her koşulda ölçer"],
+        0,
+        "Pens iletken çevresindeki manyetik alanı algılar; normal ampermetre gibi devreye seri sokulması gerekmez. Uygun ölçüm için tek iletken alınır."
       ]
     ],
     "note": "Tek ve çift iletken ölçümü farkını açıkla.",
+    "assessmentLabel": "Kitap karşılaştırma ve uyarısının uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": null
   },
