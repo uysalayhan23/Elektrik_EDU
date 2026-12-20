@@ -75,6 +75,14 @@
       "adaptedBookQuestionsAdded": 2,
       "sourceDiagramReviewed": "Printed p.102: S1 precedes the frequency measurement node; S2 controls the load branch; frequency meter is connected across source nodes.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
+    },
+    {
+      "order": "4.6–4.6.2",
+      "printedPages": [104, 108],
+      "bookTopics": ["power P in W", "DC and AC active power equations", "power-factor meaning and cosφ symbol/range", "wattmeter and current/voltage coil paths", "cosφ meter hookup", "four power-unit Sıra Sizde conversions", "12 V lamp and 230 V motor worked examples", "AC motor measurement and measured/computed power comparison"],
+      "originalPracticeSeparated": ["R+jX/reactive-power example", "power triangle and sinusoidal P/S relation", "low-voltage virtual substitute for the book's 230 V motor experiment"],
+      "adaptedBookQuestionsAdded": 8,
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
   "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],
