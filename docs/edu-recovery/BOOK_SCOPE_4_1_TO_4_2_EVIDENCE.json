@@ -92,6 +92,14 @@
       "adaptedBookQuestionsAdded": 10,
       "safetyBoundary": "Book mains/heater work retained as source scope; implementation described as low-voltage virtual model only.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
+    },
+    {
+      "order": "5.1.1–5.1.4",
+      "printedPages": [116, 120],
+      "bookTopics": ["conductors and insulators", "solid and stranded conductors", "core, insulation and outer sheath", "cable families and applications: NYA, NYAF, NYFAZ, NYM/NYMHY, bell, coaxial, intercom, phone and CAT5e/CAT6", "cutting, gripping, stripping and crimping tools", "straight/double straight/T/knotted T/double T joints", "terminal lugs, ferrules, terminal blocks, connectors and heat-shrink"],
+      "originalPracticeSeparated": ["circular metal cross-section arithmetic", "copper resistance example", "thermal cable selection limits", "contact-loss calculation", "virtual preparation and safety boundaries"],
+      "sourcePractical": {"printedPages": [121, 122], "bookTopics": ["cutting NYA/NYAF", "stripping insulation", "placing and heating suitable heat-shrink", "teacher-supervised safety steps"]},
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
   "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],
