@@ -1,0 +1,118 @@
+/* Canonical Unit 4+ lesson presentation adapter.
+   The legacy documents remain runtime hosts; the shared shell owns visible chrome.
+   Do not hide the lab, narration, schematic, voice, measurements, or assessments. */
+:root{color-scheme:light}
+body{background:#f3f7f7!important;color:#19343e!important;font:16px/1.5 system-ui,Segoe UI,sans-serif!important}
+body > header,#edu-integrated-navigation{display:none!important}
+body > main{max-width:1540px!important;margin:0 auto!important;padding:10px!important}
+body > main > section{background:#fff!important;border:1px solid #d2e0e1!important;border-radius:12px!important;margin:8px 0!important;padding:14px!important;min-width:0}
+body > main > #lab{min-width:0}
+body > main > section:nth-child(3){min-width:0}
+body > main #scene,body > main #schematic{max-width:100%;min-width:0}
+body > main .controls{flex-wrap:wrap}
+body > main button,body > main select{font-family:inherit}
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)){display:grid!important;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr)!important;grid-template-areas:'goal goal' 'lab teacher' 'lab quiz' 'source source' 'compare compare'!important;gap:10px!important;align-items:start}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(1){grid-area:goal}
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{grid-area:lab;position:relative!important;top:auto!important;max-height:none!important;overflow:visible!important}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){grid-area:teacher}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(4){grid-area:quiz}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(5){grid-area:source}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(6){grid-area:compare}
+}
+
+/* Golden-layout transition: one navigation owner, persistent scene and teacher panel.
+   Hide chrome only; retain runtime elements and all script bindings. */
+body > header,body > #edu-integrated-navigation,body > nav#edu-integrated-navigation{display:none!important}
+body > main{padding-top:0!important}
+body > main > section:first-child{margin-top:0!important}
+body > main #scene{display:block!important;width:100%!important;max-width:100%!important}
+body > main #lab{align-self:start}
+body > main #lab .edu-camera-dock{max-width:100%}
+body > main > section:nth-child(3) .controls{display:flex;flex-wrap:wrap;gap:8px}
+body > main > section:nth-child(3) button{white-space:nowrap}
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{position:sticky!important;top:8px!important;max-height:calc(100dvh - 24px)!important;overflow:auto!important;overscroll-behavior:contain}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){align-self:start;min-width:0}
+}
+@media(max-width:1049px){body > main #lab{position:static!important;max-height:none!important;overflow:visible!important}}
+
+/* Live narration buttons are moved, not duplicated, by the shell adapter. */
+#edu-shell-voice-toolbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:8px 12px;background:#e8f1ff;border:1px solid #a9c9e8;border-radius:10px;margin:0 auto 8px;max-width:1540px;color:#153e68}
+#edu-shell-voice-toolbar button{min-height:36px;padding:5px 12px;background:#fff;color:#153e68;border:1px solid #9ebbd8;border-radius:7px}
+#edu-shell-voice-toolbar button:disabled{opacity:.5}
+@media(max-width:600px){#edu-shell-voice-toolbar{position:static;justify-content:flex-start}}
+
+/* Phase 1 usability: keep the teaching pair visible, move secondary sections
+   below the fold, and eliminate nested scrollbars on the 3D laboratory. */
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)){
+  grid-template-areas:'lab teacher' 'goal goal' 'quiz quiz' 'source source' 'compare compare'!important;
+  grid-template-columns:minmax(0,1.65fr) minmax(360px,1fr)!important;
+  align-items:start!important;
+ }
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{
+  position:sticky!important;top:74px!important;
+  max-height:none!important;overflow:visible!important;
+ }
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){
+  position:relative;max-height:none!important;overflow:visible!important;
+ }
+}
+/* Renderer owns the canvas drawing buffer and its aspect ratio. */
+body > main #scene{min-height:300px;max-width:100%!important;object-fit:contain}
+body > main #lab{scrollbar-width:none}
+body > main .edu-lesson-steps{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0}
+body > main .edu-lesson-steps button{min-height:40px;padding:8px 14px}
+body > main #eduStepStatus{font-weight:700}
+@media(max-width:1049px){body > main #scene{min-height:260px;aspect-ratio:4/3}}
+
+/* Optional sections are collapsed without removing nodes or runtime listeners. */
+body > main > section.edu-shell-collapsed{display:none!important}
+#edu-shell-more-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:1540px;margin:0 auto 8px;padding:0 10px}
+#edu-shell-more-controls button{border:1px solid #b7cfdf;border-radius:8px;background:#fff;color:#174c79;padding:8px 12px;min-height:38px;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}
+#edu-shell-more-controls button[aria-expanded=true]{background:#e8f1ff;border-color:#2973b9}
+
+/* Keep all lab children in their original DOM order: the engine queries them by ID.
+   No nested scrollbars or artificial canvas dimensions. */
+@media(min-width:1050px){
+ body > main:has(> #lab):has(> section:nth-child(3)) > #lab{overflow:visible!important;max-height:none!important;scrollbar-width:auto!important}
+ body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){overflow:visible!important}
+}
+body > main #scene{height:auto;aspect-ratio:auto!important}
+
+/* Shared lesson workspace: prioritize the live model and teacher panel.
+   Keep assessment in the reading flow; remove repeated objective/source/compare cards. */
+@media(min-width:851px){
+ body>main:has(> #lab):has(> section:nth-child(3)){
+  grid-template-areas:"lab teacher" "quiz quiz"!important;
+  grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr)!important;
+  grid-template-rows:auto auto!important;
+ }
+ body>main:has(> #lab):has(> section:nth-child(3))>section:first-child,
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(5),
+ body>main:has(> #lab):has(> section:nth-child(3))>#eduMeasureCompare{display:none!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>#lab{grid-area:lab!important;grid-row:1!important;grid-column:1!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(3){grid-area:teacher!important;grid-row:1!important;grid-column:2!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(4){grid-area:quiz!important;grid-row:2!important;grid-column:1/-1!important}
+}
+@media(max-width:850px){
+ body>main:has(> #lab):has(> section:nth-child(3))>section:first-child,
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(5),
+ body>main:has(> #lab):has(> section:nth-child(3))>#eduMeasureCompare{display:none!important}
+}
+
+/* Versioned offline stylesheet override: shared lesson workspace, direct selectors. */
+body>main>section:first-child{display:none!important}
+body>main>section:nth-child(5){display:none!important}
+body>main>#eduMeasureCompare{display:none!important}
+@media(min-width:851px){
+ body>main:has(> #lab){
+  grid-template-areas:"lab teacher" "quiz quiz"!important;
+  grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr)!important;
+  grid-template-rows:auto auto!important;
+ }
+ body>main:has(> #lab)>#lab{grid-area:lab!important;grid-row:1!important;grid-column:1!important}
+ body>main:has(> #lab)>section:nth-child(3){grid-area:teacher!important;grid-row:1!important;grid-column:2!important}
+ body>main:has(> #lab)>section:nth-child(4){grid-area:quiz!important;grid-row:2!important;grid-column:1/-1!important}
+}
