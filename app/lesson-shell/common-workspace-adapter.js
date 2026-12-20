@@ -1,0 +1,35 @@
+'use strict';
+/* Runs inside each lesson document so local file:// launches need no parent DOM access. */
+(()=>{
+ const script=document.currentScript;
+ const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css',script.src).href;document.head.append(css);
+ const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
+ const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
+ function render(){
+  const main=document.body?.querySelector(':scope > main');if(!main)return false;
+  const lab=main.querySelector(':scope > #lab');
+  const teacher=Array.from(main.children).find(n=>n!==lab&&n.querySelector?.('#sections')&&n.querySelector?.('#cue'));
+  if(lab&&teacher&&!main.querySelector(':scope > .edu-common-workspace')){
+   const workspace=document.createElement('div');workspace.className='edu-common-workspace';workspace.setAttribute('aria-label','Ortak ders çalışma alanı');
+   lab.classList.add('edu-common-scene');teacher.classList.add('edu-common-teacher');
+   const lh=lab.querySelector(':scope > h2'),th=teacher.querySelector(':scope > h2');if(lh)lh.textContent='Canlı 3D deney';if(th)th.textContent='Konu anlatımı';
+   main.insertBefore(workspace,lab);workspace.append(lab,teacher);
+  }
+  return true;
+ }
+ function state(){
+  const p=document.querySelector('progress');
+  const label=find(['eduStepStatus','count','sentenceCount','voiceState']);
+  const data={type:'edu:shared-controls-state',progress:p?Number(p.value)||0:0,max:p?Number(p.max)||1:1,text:label?.textContent?.trim()||'',disabled:{}};
+  for(const a of ['prev','next'])data.disabled[a]=Boolean(find(ids[a])?.disabled);
+  parent.postMessage(data,'*');
+ }
+ window.addEventListener('message',e=>{
+  if(e.source!==parent||e.data?.type!=='edu:shared-control')return;
+  const target=find(ids[e.data.action]||[]);target?.click();state();
+ });
+ const start=()=>{if(!render())return;const old=document.getElementById('edu-shell-voice-toolbar');if(old)old.style.setProperty('display','none','important');state();};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+ const observer=new MutationObserver(state);observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['disabled','value','max']});
+ setInterval(state,700);
+})();
