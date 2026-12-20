@@ -70,6 +70,15 @@ frame.addEventListener('load',()=>{
  try{
   const doc=frame.contentDocument;
   if(!doc||!doc.head)return;
+  // Lessons run inside this shell. Keep every lesson/index navigation at the top level,
+  // even when an older runtime creates links without a target attribute.
+  if(!doc.documentElement.dataset.eduTopNavigationGuard){
+   doc.documentElement.dataset.eduTopNavigationGuard='true';
+   doc.addEventListener('click',event=>{
+    const anchor=event.target?.closest?.('a[href]');
+    if(anchor&&anchor.target!=='_blank')anchor.target='_top';
+   },true);
+  }
   // The approved 4.1.1 pilot is a golden UI: do not apply the generic
   // legacy layout adapter to it until its presentation is fully extracted.
   const active=catalog.find(x=>x.id===frame.dataset.lessonId);
