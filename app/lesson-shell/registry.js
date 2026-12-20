@@ -4,8 +4,8 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   // Approved 4.1.1 UI and pilot retain their original content/runtime.
   {id:'edu9-tee-4-1',title:'Ünite 4 · Elektriksel Ölçme Uygulamaları · Giriş (s. 82–83)',path:'../../review/r125/app/simple/unit41.html?lesson=intro'},
   {id:'edu9-tee-4-1-1',title:'4.1.1 · Elektrik devre elemanları',path:'../../review/r125/app/simple/unit41.html?lesson=elements'},
-  {id:'edu9-tee-4-1-2',title:'4.1.2 · Elektrik devre çeşitleri',path:'../../review/r125/app/simple/unit41.html?lesson=types'},
-  {id:'edu9-tee-4-7',title:'4.7 · Enerji ölçümleri',path:'../../review/r125/app/simple/index.html'},
+  {id:'edu9-tee-4-1-2',title:'4.1.2 · Elektrik devre çeşitleri',path:'lesson.html?lessonId=batch:types'},
+  {id:'edu9-tee-4-7',title:'4.7 · Enerji ölçümleri',path:'lesson.html?lessonId=measurement:energy'},
   {
     "id": "batch:elements",
     "title": "4.1.1 · Elektrik devre elemanları (onaylı altın UI)",
