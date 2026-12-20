@@ -838,3 +838,8 @@ A second video showed the prior common-body override had not appeared. Added `ap
 Kaynak commit: `e1254b6c7974023faebdc868ae5fb2607cf21c57`; kaynak blob `app/lesson-shell/lesson.html` = `2c7b7ff6d724d013db2035947f1a78a72204511f`; yeni ortak stil `app/lesson-shell/common-workspace-v1.css` = `e68bd7fc6fbe51ed41b3dd955c3fc12031ecc2da`. Uyg. 4.1 kaydı `batch:five → ../batch/lesson.html?lesson=five` olarak doğrulandı. Ortak kabuk artık uyumlu eski runtime’larda #lab ile öğretmen bölümünü DOM düğümlerini yeniden oluşturmadan tek `.edu-common-workspace` yapısına alıyor; ortak 3D deney/anlatım başlıkları ve merkezi responsive stil uygulanıyor. Mevcut düğüm kimlikleri, event listener’lar ve motor sahipliği korunur. Bu, eski gövdeyi yalnız iframe içinde bırakma yaklaşımının ötesinde yapısal sunum değişikliğidir. Kaynak dosyaları GitHub’dan main üzerinden yeniden okundu.
 
 Açık kabul: Windows/Edge’de henüz çalıştırılmadı; kullanıcı görsel kabulü alınmadı. 4.1.1 onaylı pilot kendi altın görünümünde korunuyor. Bu kaynak değişikliği §0.14/§0.15 kapsamında tüm derslerin aynı göründüğünün kanıtı değildir ve aşama tamamlandı sayılmaz. DTS deposuna alım/yazım yapılmadı.
+
+
+## 2026-12-20 — Ortak yerleşim tema değişkeni düzeltmesi
+
+`common-workspace-v1.css` güncellendi: uygulama yüzeyi ve kartlar artık sabit renk yerine mevcut `--bg`, `--ink`, `--theme-surface`, `--line` ve `--theme-primary` değerlerini kullanır. Kaynak commit `3f314372142af882c0922ab559c68835ffd61617`; yeni stil blob `7c40c7bf36a31cfc713ac49f05d818056e0e99f6`. Böylece adaptör kullanıcı tema seçimini sabitlemez. Kaynak readback yapıldı; Windows/Edge tema ve yerleşim kabulü NOT_RUN.
