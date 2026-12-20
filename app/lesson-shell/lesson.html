@@ -84,7 +84,8 @@ frame.addEventListener('load',()=>{
   const active=catalog.find(x=>x.id===frame.dataset.lessonId);
   if(frame._eduSizeObserver){frame._eduSizeObserver.disconnect();frame._eduSizeObserver=null;}
   const approved=active&&active.path.includes('/review/r125/app/simple/');
-  document.body.classList.toggle('edu-golden-focus',Boolean(approved));
+  // Every registered lesson uses the same outer shell; only the 4.1 pilot skips the legacy adapter.
+  document.body.classList.toggle('edu-golden-focus',Boolean(active));
   if(approved){
    syncShellTheme();
    // The embedded golden lesson may select its own theme after the shell
