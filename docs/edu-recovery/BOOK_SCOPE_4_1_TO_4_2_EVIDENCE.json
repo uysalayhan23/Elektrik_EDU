@@ -83,6 +83,15 @@
       "originalPracticeSeparated": ["R+jX/reactive-power example", "power triangle and sinusoidal P/S relation", "low-voltage virtual substitute for the book's 230 V motor experiment"],
       "adaptedBookQuestionsAdded": 8,
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
+    },
+    {
+      "order": "4.7–4.7.3",
+      "printedPages": [109, 112],
+      "bookTopics": ["electric energy and kWh", "GWh/MWh/kWh/Wh conversion table", "digital and smart meter types", "voltage/current based energy measurement and meter input/output terminals", "W=P×t and the 2 kW heater worked example", "four Sıra Sizde energy calculations", "initial/final meter index and consumed-energy difference", "single-phase 230 V/1000 W practical"],
+      "originalPracticeSeparated": ["accelerated low-voltage virtual meter", "simulated 100 kWh starting index", "statement that simulation is not calibration or billing verification"],
+      "adaptedBookQuestionsAdded": 10,
+      "safetyBoundary": "Book mains/heater work retained as source scope; implementation described as low-voltage virtual model only.",
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
   "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],
@@ -92,7 +101,7 @@
     "gitDiffWhitespace": "PASS",
     "lessonDataReadable": "PASS",
     "windowsEdge": "NOT_RUN",
-    "userVisualAcceptance": "NOT_RUN",
+      "userVisualAcceptance": "NOT_RUN",
     "newActions": 0
   },
   "acceptance": "Do not mark the stage complete before Windows/Edge user acceptance under PROJECT_MANIFESTO.md §0.14."
