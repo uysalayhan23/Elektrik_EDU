@@ -19,6 +19,8 @@ body>main>.edu-common-workspace button,body>main>.edu-common-workspace select{fo
 body>main>section.edu-shell-collapsed{display:none!important}
 #edu-shell-more-controls{display:flex;justify-content:flex-end;max-width:1580px;margin:0 auto 6px;padding:0 14px}
 #edu-shell-more-controls button{min-height:38px;padding:7px 12px;border:1px solid #b8ced5;border-radius:8px;background:#fff;color:#174c68;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}
+#edu-shell-voice-toolbar{display:none!important}
+body>main>.edu-common-workspace .edu-lesson-steps{display:none!important}
 #edu-shell-voice-toolbar{position:sticky;top:0;z-index:40;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:0 auto 8px;padding:7px 12px;max-width:1580px;background:#e8f1ff;border:1px solid #b4cce4;border-radius:10px;color:#153e68}
 #edu-shell-voice-toolbar strong{font-size:14px}
 #edu-shell-voice-toolbar button{min-height:36px;padding:5px 12px;background:#fff;color:#153e68;border:1px solid #9ebbd8;border-radius:7px}
