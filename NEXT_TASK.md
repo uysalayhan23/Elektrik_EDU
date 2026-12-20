@@ -1,3 +1,9 @@
+# 2026-12-20 — Eski ders motorlarındaki iframe içi bağlantılar için ortak koruma
+
+Kullanıcı, önceki link hedefi değişikliklerine rağmen aynı ekranın kaldığını bildirdi. Önceki değişiklikler yalnızca `app/edu-shared-navigation.js` ve indeksin kendi link oluşturucusunu kapsıyordu; eski lesson runtime’larının oluşturduğu diğer anchor’lar iframe içinde gezinmeye devam edebilirdi. `app/lesson-shell/lesson.html` artık yüklenen her aynı-kökenli ders dokümanına capture-phase delegasyonlu tıklama koruması ekler; `_blank` dışındaki her linki `_top` hedefine geçirir. Bu, statik ve sonradan üretilmiş indeks/ders bağlantılarını üst seviyeye çıkarır. Güncel product commit `974d698160114355f7be7b5dbfc3195c14c8babf`; GitHub readback gerekir.
+
+Bu değişiklik yalnız gezinme katmanını düzeltir; kullanıcıya görsel değişikliği gösterdiği henüz Windows/Edge’de doğrulanmadı. Yerel UI kabulü açık, aşama tamamlanmış değil. Sonraki adım: güncel `main` ile Windows/Edge’de listelenen ders linklerinin adres çubuğu ve sayfa içeriğini doğrula; iframe içinde indeks kalırsa exact child URL ile çöz.
+
 # 2026-12-20 — Ders içinden indeksin iframe’de kalması düzeltildi
 
 Kullanıcı yeni videoda `app/lesson-shell/lesson.html?lessonId=batch:five` açıkken iç çerçevede kitap indeksini gösterdi. Kaynak incelemesinde `app/edu-shared-navigation.js` içindeki “Ders indeksi” ve “Kitaplık” bağlantılarının iframe içinde gezinmeye izin verdiği görüldü. Kullanıcı indeks satırlarını buradan açınca ortak kabuk ders iframe’inin içine ikinci kez yüklenebiliyordu; dış kabuk `batch:five` olarak kalıyordu. Bunu yerel GitHub Desktop eşitleme hatası diye varsaymak yanlıştı.
