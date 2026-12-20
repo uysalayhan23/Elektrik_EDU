@@ -140,11 +140,29 @@ frame.addEventListener('load',()=>{
    for(const button of voiceButtons)toolbar.append(button);
    doc.body.insertBefore(toolbar,main);
   }
+  // Normalize legacy runtime nodes into one shared workspace without rebuilding them.
+  // This preserves engine listeners, CGI state, audio state, and record ownership.
+  if(main&&!main.querySelector(':scope > .edu-common-workspace')){
+   const lab=main.querySelector(':scope > #lab');
+   const teacher=Array.from(main.children).find(node=>node!==lab&&node.querySelector?.('#sections')&&node.querySelector?.('#cue'));
+   if(lab&&teacher){
+    const workspace=doc.createElement('div');workspace.className='edu-common-workspace';
+    workspace.setAttribute('aria-label','Ortak ders çalışma alanı');
+    lab.classList.add('edu-common-scene');teacher.classList.add('edu-common-teacher');
+    const labHeading=lab.querySelector(':scope > h2');
+    const teacherHeading=teacher.querySelector(':scope > h2');
+    if(labHeading)labHeading.textContent='Canlı 3D deney';
+    if(teacherHeading)teacherHeading.textContent='Konu anlatımı';
+    main.insertBefore(workspace,lab);workspace.append(lab,teacher);
+   }
+  }
   // Progressive disclosure: secondary lesson sections stay mounted, retaining
   // their IDs, form values and engine listeners. Toggle only presentation.
-  if(main&&main.querySelector(':scope > #lab')&&!doc.getElementById('edu-shell-more-controls')){
+  if(main&&main.querySelector('.edu-common-workspace > #lab')&&!doc.getElementById('edu-shell-more-controls')){
    const extras=doc.createElement('div');extras.id='edu-shell-more-controls';
-   const options=[['Kazanımlar',main.querySelector(':scope > section:first-child')],['Değerlendirme',main.querySelector(':scope > section:nth-child(4)')]];
+   const goal=main.querySelector(':scope > section #goal')?.closest('section');
+   const assessment=main.querySelector('#quiz')?.closest('section');
+   const options=[['Kazanımlar',goal],['Değerlendirme',assessment]];
    for(const [label,target] of options){
     if(!target)continue;
     const button=doc.createElement('button');button.type='button';button.textContent=label+' göster';
@@ -176,7 +194,7 @@ frame.addEventListener('load',()=>{
    const style=doc.createElement('link');
    style.id='edu-shell-embedded-layout';
    style.rel='stylesheet';
-   style.href=new URL('embedded-ui-v2.css',location.href).href;
+   style.href=new URL('common-workspace-v1.css',location.href).href;
    doc.head.append(style);
   }
  }catch(_){status.textContent+=' · Yerleşim uyarlaması kullanılamıyor'}
