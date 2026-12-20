@@ -5,7 +5,7 @@ const nav=document.createElement('nav');
 nav.id='edu-integrated-navigation';nav.setAttribute('aria-label','Elektrik EDU ortak ders gezinmesi');
 nav.style.cssText='display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 18px;margin:12px auto;max-width:1180px;border:1px solid #b9caca;border-radius:10px;background:#f5faf9;color:#19343e;font:600 15px/1.5 system-ui,sans-serif';
 // Keep primary navigation uncluttered; secondary destinations remain available on demand.
-const makeLink=(label,path)=>{const a=document.createElement('a');a.textContent=label;a.href=path;a.style.cssText='color:#075c74;text-decoration:underline;text-underline-offset:3px';return a};
+const makeLink=(label,path)=>{const a=document.createElement('a');a.textContent=label;a.href=path;a.target='_top';a.style.cssText='color:#075c74;text-decoration:underline;text-underline-offset:3px';return a};
 nav.append(makeLink('Kitaplık','../../index.html'),makeLink('Ders indeksi','../learning-index/index.html'));
 const more=document.createElement('details');more.style.cssText='font-size:14px';
 const summary=document.createElement('summary');summary.textContent='Diğer';summary.style.cursor='pointer';more.append(summary);
