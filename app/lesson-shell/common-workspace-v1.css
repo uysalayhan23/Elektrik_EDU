@@ -1,14 +1,14 @@
 /* Shared lesson workspace: one presentation for registered legacy engines.
    Existing lesson nodes and listeners stay mounted; only their presentation is normalized. */
 :root{color-scheme:light}
-body{margin:0!important;background:#f3f7f7!important;color:#19343e!important;font:16px/1.5 system-ui,Segoe UI,sans-serif!important}
+body{margin:0!important;background:var(--bg,#f3f7f7)!important;color:var(--ink,#19343e)!important;font:16px/1.5 system-ui,Segoe UI,sans-serif!important}
 body>header{display:none!important}
 body>main{max-width:1580px!important;margin:0 auto!important;padding:8px 14px 18px!important;display:block!important}
 body>main>.edu-common-workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);gap:12px;align-items:start}
-body>main>.edu-common-workspace>#lab,body>main>.edu-common-workspace>.edu-common-teacher{min-width:0;margin:0!important;max-height:none!important;overflow:visible!important;position:relative!important;top:auto!important;background:#fff!important;border:1px solid #d4e3e4!important;border-radius:12px!important;padding:14px!important}
+body>main>.edu-common-workspace>#lab,body>main>.edu-common-workspace>.edu-common-teacher{min-width:0;margin:0!important;max-height:none!important;overflow:visible!important;position:relative!important;top:auto!important;background:var(--theme-surface,#fff)!important;border:1px solid var(--line,#d4e3e4)!important;border-radius:12px!important;padding:14px!important}
 body>main>.edu-common-workspace>#lab{grid-column:1;grid-row:1}
 body>main>.edu-common-workspace>.edu-common-teacher{grid-column:2;grid-row:1}
-body>main>.edu-common-workspace h2{margin:0 0 10px!important;color:#16434a!important;font-size:clamp(19px,1.6vw,25px)!important}
+body>main>.edu-common-workspace h2{margin:0 0 10px!important;color:var(--theme-primary,#16434a)!important;font-size:clamp(19px,1.6vw,25px)!important}
 body>main>.edu-common-workspace #scene{display:block;width:100%!important;max-width:100%!important;height:auto!important;max-height:56vh;min-height:280px;object-fit:contain;background:#e8f0f3;border:1px solid #cfdbdf;border-radius:10px}
 body>main>.edu-common-workspace #controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 body>main>.edu-common-workspace #caption{font-size:clamp(17px,1.45vw,21px);line-height:1.6;overflow-wrap:anywhere}
