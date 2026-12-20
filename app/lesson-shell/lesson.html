@@ -6,7 +6,7 @@
 *{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--edu-shell-bar,#16434a);color:var(--edu-shell-link,white);padding:10px 18px}header a{color:inherit}header strong{flex:1}label{font-size:14px}select{font:inherit;border-radius:7px;padding:5px}main{max-width:1600px;margin:auto;padding:10px}iframe{display:block;width:100%;height:calc(100dvh - 112px);min-height:540px;border:1px solid #d4e3e4;border-radius:12px;background:white}#status{margin:4px 0;font-size:13px}@media(max-width:650px){iframe{height:calc(100dvh - 160px);min-height:440px}header{gap:7px}}
 body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-focus header{padding:5px 12px;gap:8px;min-height:38px}body.edu-golden-focus header strong{font-size:13px}body.edu-golden-focus header label{font-size:12px}body.edu-golden-focus header select{font-size:12px;max-width:390px;padding:3px 6px}body.edu-golden-focus main{max-width:1600px;padding:2px 5px}body.edu-golden-focus #status{display:none}body.edu-golden-focus iframe{border:0;border-radius:0;min-height:calc(100dvh - 48px);height:calc(100dvh - 48px)}
 </style></head><body>
-<header><a href="../../index.html">← Kitaplık</a><strong>Ortak ders ekranı</strong><label for="lesson">Ders</label><select id="lesson" aria-label="Ders seçimi"></select></header>
+<header><a href="../../index.html">← Kitaplık</a><strong id="currentLessonTitle">Ortak ders ekranı</strong><label for="lesson">Ders</label><select id="lesson" aria-label="Ders seçimi"></select></header>
 <main><p id="status" role="status">Ders hazırlanıyor…</p><iframe id="runtime" title="Ders içeriği ve etkileşimli uygulama" loading="eager"></iframe></main>
 <script src="registry.js"></script><script>
 (function(){
@@ -39,12 +39,13 @@ window.addEventListener('message',e=>{
  if(typeof e.data.name==='string' && Object.hasOwn(shellThemes,e.data.name))applyShellTheme(e.data.name);
 });
 window.addEventListener('storage',e=>{if(e.key==='elektrik-edu-ui-theme-v1')syncShellTheme()});
+window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='edu:lesson-resize')return;const height=Number(e.data.height);if(Number.isFinite(height)&&height>=300&&height<=100000)frame.style.height=Math.ceil(height)+'px'});
 
 for(const lesson of catalog){const o=document.createElement('option');o.value=lesson.id;o.textContent=lesson.title;select.append(o)}
 function open(id,updateHistory){
  const lesson=catalog.find(x=>x.id===id);
  if(!lesson){status.textContent='Ders bulunamadı. Kitaplıktan bir ders seçin.';frame.removeAttribute('src');return}
- select.value=id;status.textContent=lesson.title+' · Konuya özel uygulama yükleniyor';
+ select.value=id;document.getElementById('currentLessonTitle').textContent=lesson.title;status.textContent=lesson.title+' · Konuya özel uygulama yükleniyor';
  document.title=lesson.title+' · Elektrik EDU';
  // Keep the runtime intact when the user selects the already loaded lesson:
  // replacing an iframe would otherwise discard its unsaved simulation state.
