@@ -1,6 +1,6 @@
 # 2026-12-20 — 4.1.1 ders açılış hatası ve ortak rota düzeltmesi
 
-Kullanıcı 4.1.1’den itibaren ekranda “Ders hazırlanıyor…” durumunun kapanmadığını bildirdi. `app/lesson-shell/registry.js` sözdiziminde eksik virgül, ayrıca 87 ortak rota için hatalı `../lesson.html` adresi bulundu. Sözdizimi düzeltildi; adresler aynı dizindeki `lesson.html` ortak kabuğuna çevrildi. 4.1.1, 4.1.2 ve 4.7 için yinelenen kimlikli eski rota satırları kaldırıldı, kitap onaylı 4.1.1/4.1.2 rotaları korundu.
+Kullanıcı 4.1.1’den itibaren ekranda “Ders hazırlanıyor…” durumunun kapanmadığını bildirdi. `app/lesson-shell/registry.js` sözdiziminde eksik virgül, ayrıca 87 ortak rota için hatalı `../lesson.html` adresi bulundu. Sözdizimi düzeltildi; adresler aynı dizindeki `lesson.html` ortak kabuğuna çevrildi. 4.1.1’in onaylı özel görünümü korundu; 4.1.2 ve 4.7 ilk eşleşme kayıtları ortak kabuğa alındı. 4.2 ve devamı için ortak kabuk rota takma adları tekil bırakıldı.
 
 Kaynak kontrolleri: `node --check` PASS, kayıt sayısı 147, yinelenen kimlik 0, dosyası bulunmayan rota 0; GitHub `main` blob readback exact. Windows/Edge gerçek ekran kabulü NOT_RUN; kullanıcıdan açma teyidi bekleniyor, aşama tamamlandı değil. Sonraki ders sırası 5.2 Zil ve Diyafon; bu düzeltme 4.1.1–4.1.2 erişimini de açmalıdır.
 
