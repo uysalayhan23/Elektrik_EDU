@@ -1,3 +1,9 @@
+# 2026-12-20 — 4.1.2 ortak sunum rotası onarımı
+
+Kullanıcının Windows videosu `C:/Users/uysal/OneDrive/Documents/GitHub/Elektrik_EDU/index.html` yerel kopyasını gösteriyor. Video 4.1.1’in `lessonId=batch:elements` ile açıldığını gösterdi; bu registry alias’ı onaylı ortak `unit41.html?lesson=elements` sunumuna gidiyordu. 4.1.2 indeksi `lessonId=batch:types` üretiyordu ama alias eski `app/batch/lesson.html?lesson=types` runtime’ına gidiyordu. Önceki eksik düzeltme yalnızca dış kabuğu yönlendirmiş, ortak sunumu sağlamamıştı.
+
+`app/lesson-shell/registry.js` içindeki hem `edu9-tee-4-1-2` hem `batch:types` şimdi `review/r125/app/simple/unit41.html?lesson=types` hedefine gider. Bu görünüm mevcut 4.1.2 anlatım/soru verisini ve CGI, canlı şema, ses kontrollerini kullanır. GitHub main readback’te iki alias ve hedef içerik doğrulandı. Kullanıcının Windows yerel klasöründe bu son commit henüz doğrulanmadı; GitHub main’e commit olmak Windows’ta açık olan `file://` klasörünü kendiliğinden güncellemez. Güncel main’i yerel klasöre alıp Edge/Chrome’da yeniden açarak kullanıcı kabulü yapılmalı; kabul olmadan aşama tamamlandı değil.
+
 # 2026-12-20 — Kök ekrandaki pilot bağlantıları kaldırıldı
 
 Kullanıcının “değişmedi, eski pilot açılıyor” geri bildirimi üzerine gerçek giriş noktaları yeniden izlendi. Önceki düzeltmeler Ders ve sayfa indeksini hedeflemişti; kök `index.html` içindeki 4.3/4.4/frekans bağlantıları ve 4.7 R125 test düğmesi eski pilotları doğrudan açıyordu. `index.html` ölçüm kısayolları ortak `app/lesson-shell/lesson.html` rotalarına alındı. `app/dashboard.js` içindeki 4.7 arşiv kısayolu da ortak kabuğa çevrildi ve ünite listesine sonradan eklenen R125 ayrıntılı laboratuvar düğmesi kaldırıldı. Öğrenme indeksi V20 bağlantıları da ortak kabukta; iç runtime yolları registry’de mevcut ders motorlarını koruyor.
