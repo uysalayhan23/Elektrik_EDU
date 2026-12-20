@@ -103,6 +103,9 @@ window.addEventListener('popstate',()=>open(new URLSearchParams(location.search)
 // Keep the legacy lesson engine running, but prevent its duplicate top-level UI
 // from appearing inside the canonical shell. Never remove lesson controls or content.
 frame.addEventListener('load',()=>{
+ if(frame._eduSharedUpdateTimer){clearInterval(frame._eduSharedUpdateTimer);frame._eduSharedUpdateTimer=null;}
+ document.body.classList.remove('edu-shared-controls-active');
+ document.getElementById('edu-shared-controls').hidden=true;
  let name='original';try{name=localStorage.getItem('elektrik-edu-ui-theme-v1')||'original'}catch(_){}
  frame.contentWindow?.postMessage({type:'edu:theme-update',name},'*');
  status.textContent=select.selectedOptions[0]?.textContent||'Ders';
