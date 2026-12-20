@@ -4,10 +4,14 @@
 <style>
 :root{font:16px/1.5 system-ui,Segoe UI,sans-serif;color:#19343e;background:#f3f7f7}
 *{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--edu-shell-bar,#16434a);color:var(--edu-shell-link,white);padding:10px 18px}header a{color:inherit}header strong{flex:1}label{font-size:14px}select{font:inherit;border-radius:7px;padding:5px}main{max-width:1600px;margin:auto;padding:10px}iframe{display:block;width:100%;height:calc(100dvh - 112px);min-height:540px;border:1px solid #d4e3e4;border-radius:12px;background:white}#status{margin:4px 0;font-size:13px}@media(max-width:650px){iframe{height:calc(100dvh - 160px);min-height:440px}header{gap:7px}}
+#edu-shared-controls{position:fixed;left:0;right:0;bottom:0;z-index:100;display:grid;grid-template-columns:minmax(160px,auto) minmax(160px,1fr) minmax(180px,auto);align-items:center;gap:14px;padding:8px 16px;background:rgba(255,255,255,.97);border-top:1px solid #cddde1;box-shadow:0 -4px 18px rgba(25,52,62,.12);color:#19343e}
+#edu-shared-controls[hidden]{display:none!important}#edu-shared-controls .shared-audio,#edu-shared-controls .shared-nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}#edu-shared-controls .shared-progress{display:grid;grid-template-columns:minmax(100px,1fr) auto;align-items:center;gap:8px;min-width:0}#edu-shared-controls progress{width:100%;height:10px;accent-color:#176b62}#edu-shared-controls button{min-height:38px;padding:6px 12px;border:1px solid #a9c1c7;border-radius:8px;background:#fff;color:#19343e;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}#edu-shared-controls button:disabled{opacity:.45;cursor:default}body.edu-shared-controls-active{padding-bottom:62px}
+@media(max-width:700px){#edu-shared-controls{grid-template-columns:1fr auto;gap:6px;padding:7px 9px}#edu-shared-controls .shared-progress{grid-column:1/-1;grid-row:1}#edu-shared-controls .shared-audio{grid-column:1}#edu-shared-controls .shared-nav{grid-column:2}#edu-shared-controls button{min-height:36px;padding:5px 8px;font-size:13px}}
 body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-focus header{padding:5px 12px;gap:8px;min-height:38px}body.edu-golden-focus header strong{font-size:13px}body.edu-golden-focus header label{font-size:12px}body.edu-golden-focus header select{font-size:12px;max-width:390px;padding:3px 6px}body.edu-golden-focus main{max-width:1600px;padding:2px 5px}body.edu-golden-focus #status{display:none}body.edu-golden-focus iframe{border:0;border-radius:0;min-height:calc(100dvh - 48px);height:calc(100dvh - 48px)}
 </style></head><body>
 <header><a href="../../index.html">← Kitaplık</a><strong id="currentLessonTitle">Ortak ders ekranı</strong><label for="lesson">Ders</label><select id="lesson" aria-label="Ders seçimi"></select></header>
 <main><p id="status" role="status">Ders hazırlanıyor…</p><iframe id="runtime" title="Ders içeriği ve etkileşimli uygulama" loading="eager"></iframe></main>
+<footer id="edu-shared-controls" aria-label="Ders ses ve ilerleme kontrolleri" hidden><div class="shared-audio"><button type="button" id="sharedPlay">▶ Dinle</button><button type="button" id="sharedStop">■ Durdur</button></div><div class="shared-progress"><progress id="sharedProgress" value="0" max="1"></progress><span id="sharedProgressText" aria-live="polite"></span></div><div class="shared-nav"><button type="button" id="sharedPrev">← Önceki</button><button type="button" id="sharedNext">Sonraki →</button></div></footer>
 <script src="registry.js"></script><script>
 (function(){
 'use strict';
@@ -59,6 +63,25 @@ function open(id,updateHistory){
   url.searchParams.set('lessonId',id);
   history.pushState({lessonId:id},'',url);
  }
+}
+function wireSharedControls(doc){
+ const bar=document.getElementById('edu-shared-controls');
+ const controls={play:document.getElementById('sharedPlay'),stop:document.getElementById('sharedStop'),prev:document.getElementById('sharedPrev'),next:document.getElementById('sharedNext'),progress:document.getElementById('sharedProgress'),text:document.getElementById('sharedProgressText')};
+ const find=ids=>ids.map(id=>doc.getElementById(id)).find(Boolean)||null;
+ const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
+ for(const key of ['play','stop','prev','next']){const target=find(ids[key]);const proxy=controls[key];if(!proxy||!target)continue;proxy.onclick=()=>target.click();proxy.disabled=Boolean(target.disabled);}
+ const update=()=>{
+  const source=doc.querySelector('progress');
+  const label=doc.getElementById('eduStepStatus')||doc.getElementById('count')||doc.getElementById('sentenceCount')||doc.getElementById('voiceState');
+  if(source){controls.progress.max=Number(source.max)||1;controls.progress.value=Number(source.value)||0;}
+  else{controls.progress.max=1;controls.progress.value=0;}
+  controls.text.textContent=label?.textContent?.trim()||'';
+  for(const key of ['prev','next']){const target=find(ids[key]);if(target)controls[key].disabled=Boolean(target.disabled);}
+ };
+ update();
+ if(frame._eduSharedUpdateTimer)clearInterval(frame._eduSharedUpdateTimer);
+ frame._eduSharedUpdateTimer=setInterval(()=>{if(frame.contentDocument!==doc){clearInterval(frame._eduSharedUpdateTimer);frame._eduSharedUpdateTimer=null;return}update()},500);
+ bar.hidden=false;document.body.classList.add('edu-shared-controls-active');
 }
 function lessonForHref(href,base){
  try{
@@ -123,6 +146,7 @@ frame.addEventListener('load',()=>{
    frame.dataset.presentation='approved-pilot-preserved';
    return;
   }
+  wireSharedControls(doc);
   // Remove only duplicate legacy navigation from the visible layout.
   // Keep DOM nodes and event handlers intact for the lesson engine.
   for(const node of [doc.body?.querySelector(':scope > header'),doc.getElementById('edu-integrated-navigation')]){
