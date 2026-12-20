@@ -59,6 +59,21 @@ function open(id,updateHistory){
   history.pushState({lessonId:id},'',url);
  }
 }
+function lessonForHref(href,base){
+ try{
+  const url=new URL(href,base),lessonId=url.searchParams.get('lessonId');
+  if(url.pathname.endsWith('/app/lesson-shell/lesson.html')&&lessonId)return catalog.find(x=>x.id===lessonId)||null;
+  const key=url.searchParams.get('lesson');
+  return catalog.find(item=>{
+   const expected=new URL(item.path,location.href);
+   if(url.pathname===expected.pathname&&key===expected.searchParams.get('lesson'))return true;
+   const colon=item.id.indexOf(':');
+   if(colon<1||key!==item.id.slice(colon+1))return false;
+   const module=item.id.slice(0,colon);
+   return url.pathname.endsWith('/app/'+module+'/lesson.html');
+  })||null;
+ }catch(_){return null}
+}
 select.addEventListener('change',()=>open(select.value,true));
 window.addEventListener('popstate',()=>open(new URLSearchParams(location.search).get('lessonId')||catalog[0].id,false));
 // Keep the legacy lesson engine running, but prevent its duplicate top-level UI
@@ -70,13 +85,15 @@ frame.addEventListener('load',()=>{
  try{
   const doc=frame.contentDocument;
   if(!doc||!doc.head)return;
-  // Lessons run inside this shell. Keep every lesson/index navigation at the top level,
-  // even when an older runtime creates links without a target attribute.
+  // Route lesson-to-lesson links through this shell; only index and external navigation leave it.
   if(!doc.documentElement.dataset.eduTopNavigationGuard){
    doc.documentElement.dataset.eduTopNavigationGuard='true';
    doc.addEventListener('click',event=>{
     const anchor=event.target?.closest?.('a[href]');
-    if(anchor&&anchor.target!=='_blank')anchor.target='_top';
+    if(!anchor||anchor.target==='_blank')return;
+    const next=lessonForHref(anchor.href,doc.baseURI);
+    if(next){event.preventDefault();open(next.id,true);return}
+    anchor.target='_top';
    },true);
   }
   // The approved 4.1.1 pilot is a golden UI: do not apply the generic
