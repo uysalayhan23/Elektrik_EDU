@@ -826,3 +826,8 @@ Kullanıcı videosunda Uyg. 4.1’in shell rotasına gittiği ama “batch · fi
 ## Video readback update — common lesson body correction (2026-12-20)
 
 The new user recording confirms title and routing changes alone left Uyg. 4.1 in the legacy body layout with a nested scrollbar. `app/lesson-shell/embedded-ui.css` was then updated to put the interactive model and teacher pane in the shared lesson grid, retain the assessment after the lesson, and hide repeated objective/source/comparison cards. It is statically loaded by the lesson source documents, including `app/batch/lesson.html`. New commit: `71f968f749d7ea8d2f9e9774a57af2849bd18ba7`; documentation commit: `3fe209e02384304445595c292705b1ad8fa46251`. Windows/Edge readback of this newest CSS is NOT_RUN; native acceptance stays open. Earlier engine preservation and no-DTS-write boundary remain in force.
+
+
+## Offline CSS cache-busting follow-up (2026-12-20)
+
+A second video showed the prior common-body override had not appeared. Added `app/lesson-shell/embedded-ui-v2.css` and changed the shared shell fallback plus seven lesson documents to the new asset URL, with direct objective/source/comparison selectors. This removes reuse of the old stylesheet URL as a potential offline cache path; whether caching caused the stale view is not yet established. Windows/Edge readback and user acceptance remain open; no claim of completion.
