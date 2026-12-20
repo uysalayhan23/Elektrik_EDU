@@ -430,34 +430,42 @@ window.EDU_MEASURE=[
       101,
       103
     ],
-    "goal": "f=1/T; periyot saniye, frekans Hz. 50 Hz için T=20 ms; 60 Hz için yaklaşık 16,667 ms. Sabit DC'nin tekrarlayan AC bileşeni yoktur.",
+    "goal": "Frekans ve periyodu birimleriyle ilişkilendir; AC frekansını paralel bağlı frekansmetreyle yorumla ve sabit DC’de frekans olmadığını açıkla.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "f=1/T; periyot saniye, frekans Hz. 50 Hz için T=20 ms; 60 Hz için yaklaşık 16,667 ms. Sabit DC'nin tekrarlayan AC bileşeni yoktur."
+        "Kitap kapsamı · Frekans ve periyot",
+        "AC dalgasının bir tam çevrimi bir periyottur; T ile ve saniye cinsinden gösterilir. Bir saniyedeki çevrim sayısı frekanstır; f ile ve hertz (Hz) ile gösterilir. Türkiye’deki 50 Hz şebeke için T = 1/50 s = 0,02 s = 20 ms olur."
       ],
       [
-        "Bağlantı ve davranış",
-        "Frekansmetre uygun sinyale paralel bağlanır. Kitapta S1 ölçme düğümünü, S2 yükü besler; S2 açıldığında S1 kapalıysa ideal kaynak frekansı kalır."
+        "Kitap kapsamı · AC/DC ve frekansmetre",
+        "Kitapta sabit DC akımının yönü ve değeri değişmediği için frekansı olmadığı açıklanır. AC frekansı frekansmetreyle ölçülür; cihaz devreye paralel bağlanır. Gerçek cihazın ölçüm aralığı ve sinyal türü uygun olmalıdır."
       ],
       [
-        "Hesap ve yorum",
-        "SI dönüşümleri: 1 kHz=1000 Hz, 1 MHz=1000 kHz, 1 GHz=1000 MHz. Kitap s101'deki iki hesap hatasının doğru karşılığı 20 MHz=20.000.000 Hz ve 0,025 GHz=25.000 kHz'dir."
+        "Kitap örnekleri · Frekans birim dönüşümleri",
+        "k, M ve G önekleri sırasıyla 10³, 10⁶ ve 10⁹ katı belirtir. Kitap örneklerini doğru çarpanla hesapla: 20 MHz = 20 000 000 Hz; 86 Hz = 0,086 kHz; 4500 kHz = 4,5 MHz; 0,025 GHz = 25 000 kHz. Kitapta iki örneğin sonuç satırındaki üs/sonuç uyuşmazlığı düzeltilmiştir."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "Sanal 20–400 Hz sinüs ve iki periyot grafiği üzerinden çalış. Sinyal yoksa ölçüm yok gösterilir; gerçek 230 V deney bağlantısı yapılmaz."
+        "Kitap uygulaması · Yük anahtarı ve frekans",
+        "Kitabın şemasında S1 frekansmetre ölçüm düğümünü, S2 lambayı kontrol eder. S1 ve S2 kapalıyken lamba yanar. S2 açılınca lamba söner; S1 kapalı ve AC kaynak mevcutsa ideal frekansmetre kaynak frekansını okumayı sürdürür. Yükün açılması kaynak frekansını değiştirmez."
+      ],
+      [
+        "Özgün pekiştirme · Farklı frekansta periyot",
+        "Şebeke dışındaki sinüzoidal bir 60 Hz kaynakta T = 1/60 s ≈ 16,67 ms olur. Bu ek örnek Türkiye’deki kitap uygulamasının 50 Hz değerinden farklıdır."
+      ],
+      [
+        "Sanal model sınırı · AC deney",
+        "Kitapta 230 V AC kaynaklı uygulama yer alır. Bu uygulamadaki grafik ve ölçüm yalnızca sanal düşük gerilimli AC modelidir; gerçek şebeke kaynağı, bağlantı veya çalışma izni değildir."
       ]
     ],
     "cues": [
-      "f=1/T; periyot saniye, frekans Hz. 50 Hz için T=20 ms; 60 Hz için yaklaşık 16,667 ms. Sabit DC'nin tekrarlayan AC bileşeni yoktur.",
-      "Frekansmetre uygun sinyale paralel bağlanır. Kitapta S1 ölçme düğümünü, S2 yükü besler; S2 açıldığında S1 kapalıysa ideal kaynak frekansı kalır.",
-      "SI dönüşümleri: 1 kHz=1000 Hz, 1 MHz=1000 kHz, 1 GHz=1000 MHz. Kitap s101'deki iki hesap hatasının doğru karşılığı 20 MHz=20.000.000 Hz ve 0,025 GHz=25.000 kHz'dir."
+      "Özgün pekiştirme · f=1/T. 50 Hz için T=20 ms; 60 Hz için yaklaşık 16,67 ms. Sabit DC'nin tekrarlayan AC bileşeni yoktur.",
+      "Kitap kapsamı · Frekansmetre uygun AC sinyaline paralel bağlanır. S1 ölçüm düğümünü, S2 yükü kontrol eder; S2 açıldığında S1 kapalıysa ideal kaynak frekansı kalır.",
+      "Kitap örnekleri · 1 kHz=1000 Hz, 1 MHz=1000 kHz, 1 GHz=1000 MHz. Basılı örneklerdeki iki sonuç/üs uyumsuzluğu düzeltilmiştir: 20 MHz=20.000.000 Hz ve 0,025 GHz=25.000 kHz."
     ],
     "questions": [
       [
-        "50 Hz periyodu?",
+        "Kitap kapsamı uyarlaması · 50 Hz periyodu?",
         [
           "20 ms",
           "50 ms"
@@ -466,7 +474,7 @@ window.EDU_MEASURE=[
         "T=1/f."
       ],
       [
-        "20 MHz kaç Hz?",
+        "Kitap örneği uyarlaması · 20 MHz kaç Hz?",
         [
           "20000",
           "20000000"
@@ -475,7 +483,7 @@ window.EDU_MEASURE=[
         "MHz×10^6."
       ],
       [
-        "0,025 GHz kaç kHz?",
+        "Kitap örneği uyarlaması · 0,025 GHz kaç kHz?",
         [
           "25000",
           "2500"
@@ -484,16 +492,29 @@ window.EDU_MEASURE=[
         "GHz→kHz ×10^6."
       ],
       [
-        "S2 açılınca ideal frekans?",
+        "Kitap uygulaması uyarlaması · S2 açılınca frekans?",
         [
           "Sıfır olur",
           "Değişmez"
         ],
         1,
         "Ölçüm düğümü besleniyor."
+      ],
+      [
+        "Kitap örneği uyarlaması · 86 Hz kaç kHz eder?",
+        ["0,086 kHz", "0,86 kHz", "86 kHz"],
+        0,
+        "1 kHz = 1000 Hz; 86 Hz ÷ 1000 = 0,086 kHz."
+      ],
+      [
+        "Kitap örneği uyarlaması · 4500 kHz kaç MHz eder?",
+        ["4,5 MHz", "45 MHz", "0,45 MHz"],
+        0,
+        "1 MHz = 1000 kHz; 4500 kHz ÷ 1000 = 4,5 MHz."
       ]
     ],
     "note": "Yük açık ve kapalı durumlarında frekansı karşılaştır.",
+    "assessmentLabel": "Kitap dönüşüm örnekleri ve uygulamanın uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": {
       "order": 4,

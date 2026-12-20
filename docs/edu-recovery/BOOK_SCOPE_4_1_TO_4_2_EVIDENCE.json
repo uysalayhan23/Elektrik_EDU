@@ -65,6 +65,16 @@
       "adaptedBookQuestionsAdded": 5,
       "sourceDiagramReviewed": "Printed p.98: main-line ammeter and two individually switched parallel load branches.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
+    },
+    {
+      "order": "4.5",
+      "printedPages": [101, 103],
+      "bookTopics": ["AC cycle, period T and frequency f", "DC has no repeating AC frequency", "frequency meter in parallel", "GHz/MHz/kHz/Hz unit scale", "four worked conversions", "S1/S2 frequency practical and load-open comparison"],
+      "sourceCorrections": ["20 MHz = 20,000,000 Hz; printed worked answer uses an incorrect exponent/result", "0.025 GHz = 25,000 kHz; printed worked result is low by a factor of ten"],
+      "originalPracticeSeparated": ["60 Hz period example", "low-voltage virtual replacement for the book's 230 V AC practical"],
+      "adaptedBookQuestionsAdded": 2,
+      "sourceDiagramReviewed": "Printed p.102: S1 precedes the frequency measurement node; S2 controls the load branch; frequency meter is connected across source nodes.",
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
   "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],

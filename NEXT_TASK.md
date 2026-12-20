@@ -1,3 +1,9 @@
+# 2026-12-20 — 4.5 Frekansmetre, periyot ve frekans dönüşümleri
+
+Kitabın basılı s.101–103 ve Görsel 4.19 (PDF s.102) incelendi. `app/measurement/content.js` 4.5’te AC çevrimi/periyot/frekans, DC’de frekans olmaması, paralel frekansmetre bağlantısı, birim dönüşümleri ve yük anahtarı açık/kapalı uygulaması kitap kapsamına göre ayrıldı. Kitapta verilen dört dönüşümün tamamı soru/öğretimde yer aldı; 20 MHz ve 0,025 GHz örneklerindeki basılı sonuç/üs hataları doğru hesapla düzeltildi. 60 Hz örneği özgün pekiştirme, 230 V AC laboratuvarı düşük gerilimli sanal model sınırı olarak işaretlendi.
+
+Mevcut CGI/model, canlı şema, deney, kayıt ve ses runtime dosyaları değişmedi. Kitap kapsam kanıtı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json` genişletildi. Syntax, data shape, soru cevap/açıklama ve whitespace PASS; Windows/Edge NOT_RUN, aşama tamamlandı değil. Sonraki kitap sırası 4.6 wattmetre/kosinüsfimetre ve 4.7 enerji ölçümü.
+
 # 2026-12-20 — 4.4 Ampermetre, birim dönüşümleri ve pens ampermetre
 
 Kitabın basılı s.96–100’ü doğrulandı. `app/measurement/content.js` içindeki 4.4 ana konu, 4.4.1 ve 4.4.2 başlıkları kapsamla karşılaştırıldı. Ampermetrenin sembol/seri bağlantısı, akım davranışları ve iki paralel dal deneyinin kitap kapsamı; ideal 12 V/24 Ω hesapları ve düşük gerilimli sanal modelin sınırları özgün pekiştirme diye ayrıldı. Birim dönüşümünde kitap örnekleri (3,5 kA ve 320 µA dahil) ve pens ampermetreyle tek iletken/normal ampermetre karşılaştırması açıklamalı sorularla tamamlandı. Basılı s.98 devresinde ana ampermetrenin iki ayrı paralel yük kolundan önce seri hatta olduğu doğrulandı.
