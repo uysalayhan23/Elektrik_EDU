@@ -765,30 +765,34 @@ window.EDU_MEASURE=[
       109,
       112
     ],
-    "goal": "4.7.1 Enerji birimleri: 1 Wh=3600 J; 1 kWh=1000 Wh; 1 MWh=1000 kWh; 1 GWh=1000 MWh. Watt güç, watt-saat enerjidir.",
+    "goal": "Elektrik sayacının enerji kaydını açıkla; güç ve süreyle enerji tüketimini hesapla, sayaç endeks farkını yorumla.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "4.7.1 Enerji birimleri: 1 Wh=3600 J; 1 kWh=1000 Wh; 1 MWh=1000 kWh; 1 GWh=1000 MWh. Watt güç, watt-saat enerjidir."
+        "Kitap kapsamı · Elektrik enerjisi ve birimler",
+        "Elektrik enerjisi alıcılarda ısı, ışık veya harekete dönüşebilir. Temel enerji birimi joule (J), sayaçlarda yaygın gösterim kilowatt-saat (kWh) olur. 1 kWh=1000 Wh, 1 MWh=1000 kWh, 1 GWh=1000 MWh. Güç (W veya kW) ile enerji (Wh veya kWh) farklı büyüklüklerdir."
       ],
       [
-        "Bağlantı ve davranış",
-        "4.7.2 Sayaç türleri: elektronik sayaç gerilim ve akım örneklerinden aktif enerjiyi toplar. Akıllı sayaç ek kayıt ve iletişim içerebilir. Gerçek uç numaraları üreticiye özeldir."
+        "Kitap kapsamı · Sayacın görevi ve türleri",
+        "Elektrik sayacı tüketilen enerjiyi ölçüp kWh cinsinden gösterir. Dijital ve akıllı türleri vardır. İç ölçüm birimi devre gerilimi ve akımından harcanan enerjiyi hesaplar; bağlantı sayaç üzerindeki giriş ve çıkış uçlarından yapılır. Uç numaraları modele göre değiştiğinden gerçek bağlantı üretici şemasına göre yapılır."
       ],
       [
-        "Hesap ve yorum",
-        "4.7.3 E=P×t. P kW, t saat olduğunda E kWh olur. 1000 W yük 10 dakikada 1/6 kWh≈0,166667 kWh tüketir. İlk ve son endeksin farkı tüketimdir."
+        "Kitap kapsamı · Güç ve çalışma süresinden enerji",
+        "Kitap formülü W=P×t olarak yazılır. P watt, t saat ise sonuç Wh olur; P kW ve t saat ise sonuç kWh olur. Örneğin 2 kW ısıtıcı 120 dakika=2 saat çalışırsa 2×2=4 kWh enerji kullanır."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "İlk endeksi 100 kWh olan sanal sayaçta farklı güçlerle 1 veya 10 sanal dakika ekle. Enerji kesilince tüketim artmaz. Süre hızlandırılmış sayısal adımdır. Gerçek sayaç bağlantısı veya mühürlü sayaç müdahalesi yapılmaz."
+        "Kitap uygulaması · Sayaç endeksi ve tüketim",
+        "Uygulamada önce ilk endeks, çalışma sonrası son endeks kaydedilir. Fark endeks F.E.=S.E.−İ.E. eşitliğidir ve tüketilen enerjiyi verir. Kitapta 230 V kaynakla 1000 W ısıtıcının öğretmen gözetimli deneyi anlatılır; buradaki uygulama yalnız düşük gerilimli sanal modeldir, şebeke bağlantısı veya mühürlü sayaca müdahale değildir."
+      ],
+      [
+        "Özgün pekiştirme · Sanal sayaç sınırı",
+        "İlk endeksi 100 kWh olan sanal sayaçta farklı güçlerle 1 veya 10 sanal dakika ekle. Enerji kesilince tüketim artmaz. Süre hızlandırılmış sayısal adımdır; gösterim gerçek sayaç kalibrasyonu veya fatura doğrulaması değildir."
       ]
     ],
     "cues": [
-      "4.7.1 Enerji birimleri: 1 Wh=3600 J; 1 kWh=1000 Wh; 1 MWh=1000 kWh; 1 GWh=1000 MWh. Watt güç, watt-saat enerjidir.",
-      "4.7.2 Sayaç türleri: elektronik sayaç gerilim ve akım örneklerinden aktif enerjiyi toplar. Akıllı sayaç ek kayıt ve iletişim içerebilir. Gerçek uç numaraları üreticiye özeldir.",
-      "4.7.3 E=P×t. P kW, t saat olduğunda E kWh olur. 1000 W yük 10 dakikada 1/6 kWh≈0,166667 kWh tüketir. İlk ve son endeksin farkı tüketimdir."
+      "Kitap kapsamı · Enerji birimleri: 1 kWh=1000 Wh; 1 MWh=1000 kWh; 1 GWh=1000 MWh. Güç watt, enerji watt-saat cinsinden yazılır.",
+      "Kitap kapsamı · Dijital ve akıllı sayaç türleri, gerilim/akım ölçümü, giriş-çıkış uçları ve modele özel bağlantı şeması.",
+      "Kitap kapsamı · W=P×t; güç ve süre birimleri sonucu belirler. F.E.=S.E.−İ.E. tüketilen enerjidir. Gerçek uygulamadaki şebeke ve ısıtıcı burada sanal düşük gerilim sınırındadır."
     ],
     "questions": [
       [
@@ -826,9 +830,70 @@ window.EDU_MEASURE=[
         ],
         0,
         "2×0,5."
+      ],
+      [
+        "Kitap örneği uyarlaması · 4500 Wh kaç kWh eder?",
+        ["4,5 kWh", "45 kWh", "0,0045 kWh"],
+        0,
+        "Wh’den kWh’ye geçerken 1000’e böl: 4500÷1000=4,5 kWh."
+      ],
+      [
+        "Kitap örneği uyarlaması · 3,2 kWh kaç Wh eder?",
+        ["3200 Wh", "320 Wh", "32 000 Wh"],
+        0,
+        "kWh’den Wh’ye geçerken 1000 ile çarp: 3,2×1000=3200 Wh."
+      ],
+      [
+        "Kitap örneği uyarlaması · 5 MWh kaç kWh eder?",
+        ["5000 kWh", "500 kWh", "5 000 000 kWh"],
+        0,
+        "1 MWh=1000 kWh; 5×1000=5000 kWh."
+      ],
+      [
+        "Kitap örneği uyarlaması · 2,5 GWh kaç MWh eder?",
+        ["2500 MWh", "250 MWh", "25 000 MWh"],
+        0,
+        "1 GWh=1000 MWh; 2,5×1000=2500 MWh."
+      ],
+      [
+        "Kitap örneği uyarlaması · 2 kW ısıtıcı 120 dakika çalışırsa tüketim?",
+        ["4 kWh", "2 kWh", "240 kWh"],
+        0,
+        "120 dakika=2 saat; W=P×t=2×2=4 kWh."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 1500 W ısıtıcı 2 saatte kaç kWh tüketir?",
+        ["3 kWh", "0,75 kWh", "3000 kWh"],
+        0,
+        "1500 W=1,5 kW; 1,5×2=3 kWh."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 2000 W ısıtıcı 60 dakikada kaç kWh tüketir?",
+        ["2 kWh", "0,2 kWh", "120 kWh"],
+        0,
+        "2000 W=2 kW ve 60 dakika=1 saat; 2×1=2 kWh."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 1200 W ısıtıcı 3 saatte kaç kWh tüketir?",
+        ["3,6 kWh", "0,36 kWh", "3600 kWh"],
+        0,
+        "1200 W=1,2 kW; 1,2×3=3,6 kWh."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 2 saatte 3,6 kWh tüketen ısıtıcı 5 saatte kaç kWh tüketir?",
+        ["9 kWh", "7,2 kWh", "18 kWh"],
+        0,
+        "Aynı güçte tüketim süreyle orantılıdır: 3,6×(5÷2)=9 kWh."
+      ],
+      [
+        "Kitap uygulaması uyarlaması · İlk endeks 125,40 kWh, son endeks 126,05 kWh ise tüketim?",
+        ["0,65 kWh", "251,45 kWh", "1,65 kWh"],
+        0,
+        "F.E.=S.E.−İ.E.=126,05−125,40=0,65 kWh."
       ]
     ],
-    "note": "İki farklı güç ve süre adımının toplam enerjisini açıkla.",
+    "note": "Güç, süre ve ilk-son sayaç endeksi arasındaki ilişkiyi yorumla.",
+    "assessmentLabel": "Kitap örnekleri, Sıra Sizde problemleri ve sayaç uygulamasının uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": {
       "order": 6,
