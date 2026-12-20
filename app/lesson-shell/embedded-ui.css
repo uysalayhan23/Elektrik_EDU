@@ -80,3 +80,24 @@ body > main > section.edu-shell-collapsed{display:none!important}
  body > main:has(> #lab):has(> section:nth-child(3)) > section:nth-child(3){overflow:visible!important}
 }
 body > main #scene{height:auto;aspect-ratio:auto!important}
+
+/* Shared lesson workspace: prioritize the live model and teacher panel.
+   Keep assessment in the reading flow; remove repeated objective/source/compare cards. */
+@media(min-width:851px){
+ body>main:has(> #lab):has(> section:nth-child(3)){
+  grid-template-areas:"lab teacher" "quiz quiz"!important;
+  grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr)!important;
+  grid-template-rows:auto auto!important;
+ }
+ body>main:has(> #lab):has(> section:nth-child(3))>section:first-child,
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(5),
+ body>main:has(> #lab):has(> section:nth-child(3))>#eduMeasureCompare{display:none!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>#lab{grid-area:lab!important;grid-row:1!important;grid-column:1!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(3){grid-area:teacher!important;grid-row:1!important;grid-column:2!important}
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(4){grid-area:quiz!important;grid-row:2!important;grid-column:1/-1!important}
+}
+@media(max-width:850px){
+ body>main:has(> #lab):has(> section:nth-child(3))>section:first-child,
+ body>main:has(> #lab):has(> section:nth-child(3))>section:nth-child(5),
+ body>main:has(> #lab):has(> section:nth-child(3))>#eduMeasureCompare{display:none!important}
+}
