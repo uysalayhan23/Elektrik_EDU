@@ -145,23 +145,23 @@ window.EDU_INSTALL=[
     "bridge": "Ölçüm devrelerindeki bağlantılar, uygun iletken ve yalıtım olmadan güvenli çalışamaz.",
     "sections": [
       [
-        "İletken ve yalıtkan",
+        "Kitap kapsamı · İletken ve yalıtkan",
         "Bakır ve alüminyum elektrik akımını iletebilir. Plastik ve kauçuk gibi yalıtkanlar uygun koşullarda akım yolunu sınırlar. Yalıtım dayanımı sıcaklık, gerilim ve çevre koşullarına bağlıdır."
       ],
       [
-        "Tek tel ve çok tel",
+        "Kitap kapsamı · Tek tel ve çok tel",
         "Aynı nominal metal kesitinde tek katı tel ile çok ince telli iletken farklı mekanik davranır. Çok telli yapı genellikle daha esnektir; uygun uç bağlantısı gerekir."
       ],
       [
-        "Damar ve kablo",
+        "Kitap kapsamı · Damar ve kablo",
         "Bir iletken ve kendi yalıtımı bir damar oluşturur. Bir veya birkaç damar ek dış kılıfla kablo haline getirilebilir. Dış kılıf çapı metal kesiti değildir."
       ],
       [
-        "Kesit hesabı",
+        "Özgün pekiştirme · Kesit hesabı",
         "Yuvarlak tek telde A=πd²/4. 1,5 mm² metal alanında eşdeğer çap yaklaşık 1,382 mm. Çok telli modelde metal alanı tel alanlarının toplamıdır; aradaki boşluklar bakır değildir."
       ],
       [
-        "Direnç ve ısı",
+        "Özgün pekiştirme · Direnç ve ısı",
         "İdeal 20 °C bakır örneğinde ρ=0,01724 Ω·mm²/m, R=ρL/A. Gidiş ve dönüş uzunluğu ayrı sayılır. Bu hesap kablo akım taşıma kapasitesi ya da tesisat uygunluğu belirlemez."
       ]
     ],
@@ -237,23 +237,23 @@ window.EDU_INSTALL=[
     "bridge": "Damar yapısını öğrendik. Şimdi farklı kullanım alanlarının neden farklı kablo yapıları gerektirdiğini inceleyelim.",
     "sections": [
       [
-        "Sabit ve esnek tesisat",
+        "Kitap kapsamı · Sabit ve esnek tesisat",
         "NYA tek damarlı katı telli örnek, NYAF ince çok telli esnek örnek, NYFAZ kordon tipidir. Gerçek ürünün gerilim sınıfı ve döşeme koşulu üzerindeki işaret ve katalogla belirlenir."
       ],
       [
-        "Çok damarlı güç kabloları",
+        "Kitap kapsamı · Çok damarlı güç kabloları",
         "NYM dış kılıflı sabit tesisat kablosu, NYMHY/TTR esnek çok damarlı örnektir. Kullanım ortamı, mekanik koruma ve üretici bilgisi seçimi belirler; nemli ortamda her kablo otomatik uygun değildir."
       ],
       [
-        "Zayıf akım",
+        "Kitap kapsamı · Zayıf akım",
         "Zil teli, DT8/DT12 ve telefon kabloları sinyal veya zayıf akım amaçlıdır. Aynı görünümde olmak güç tesisatı için uygunluk anlamına gelmez."
       ],
       [
-        "Koaksiyel ve veri",
+        "Kitap kapsamı · Koaksiyel ve veri",
         "Koaksiyelde merkez iletken, dielektrik, ekran ve dış kılıf farklı görev yapar. CAT5e/CAT6 ağ kabloları bükümlü çiftlerden oluşur; kategori sadece görüntüyle belirlenemez."
       ],
       [
-        "Seçim",
+        "Özgün pekiştirme · Kablo seçimi sınırı",
         "Sanal kesitte yapıları karşılaştır. Gerçek kesit, dış çap, damar sayısı, sıcaklık, gerilim ve akım sınırları ürün datasına göre doğrulanır. Model örnek yapıdır."
       ]
     ],
@@ -329,23 +329,23 @@ window.EDU_INSTALL=[
     "bridge": "Uygun kabloyu seçmek ilk adım. İletkeni zedelemeden bağlantıya hazırlamak da önemlidir.",
     "sections": [
       [
-        "Tutma, kesme, soyma",
+        "Kitap kapsamı · Tutma, kesme, soyma",
         "Pense tutma ve bükme; yan keski tel kesme; kargaburnu dar alanda tutma; kablo makası uygun kalın kabloyu kesme görevindedir. Uygun kablo soyucu yalıtımı metalden ayırır."
       ],
       [
-        "Uç hazırlama",
+        "Kitap kapsamı · Uç hazırlama",
         "Krimp pensesi uygun pabuç veya yüksüğü üreticinin belirlediği kalıpla sıkıştırır. Her kalıp her terminale uygun değildir. Hatalı sıkma gevşekliğe veya tel hasarına yol açabilir."
       ],
       [
-        "Bağlantı araçları",
+        "Kitap kapsamı · Bağlantı araçları",
         "Düz/yıldız/klemens tornavidaları ve alyan uygun vida başına seçilir. Kurbağacık uygun somunda kullanılır. Çekiç darbe aracıdır; bağlantı sıkma aracı değildir."
       ],
       [
-        "Güvenlik sınırı",
+        "Özgün pekiştirme · Güvenlik sınırı",
         "Kontrol kalemi tek başına gerilimsizlik doğrulaması değildir. Maket bıçağıyla çalışmak yaralanma ve iletken hasarı riski taşır; uygun soyucu tercih edilir. Uygun yalıtım bandı her hasarlı kabloyu onaylı hale getirmez."
       ],
       [
-        "Sanal hazırlama",
+        "Özgün pekiştirme · Sanal hazırlama",
         "Ham, soyulmuş, hasarlı ve temsili makaronlu kesiti seç. Bu model kesme veya ısıtma işlemini gerçek alette yaptırmaz. Gerçek hazırlama yalnız enerjisiz, gözetimli ve uygun ekipmanla yapılır."
       ]
     ],
@@ -429,23 +429,23 @@ window.EDU_INSTALL=[
     "bridge": "İletkenin ucu hazır. Elektriksel sürekliliği güvenli ve sağlam biçimde sağlamak gerekiyor.",
     "sections": [
       [
-        "Ek türleri",
+        "Kitap kapsamı · Ek türleri",
         "Kitap düz ek, çift düz ek, T ek, düğümlü T ve çift T yapılarını tanıtır. Bunlar bağlantı topolojilerini öğretir; çıplak sarma eklerinin modern sabit tesisatta onaylı yöntem olduğu anlamına gelmez."
       ],
       [
-        "Temas ve ısınma",
+        "Özgün pekiştirme · Temas ve ısınma",
         "Gevşek veya uygunsuz bağlantı temas direncini artırabilir. P=I²R üzerinden aynı akımdaki temas kaybını karşılaştır. Ark, temas basıncı, sıcaklık ve yangın sınırı bu ideal modelde çözülmez."
       ],
       [
-        "Klemens ve terminal",
+        "Kitap kapsamı · Klemens ve terminal",
         "Vidalı, yaylı ve DIN rayına takılan klemensler uygun iletkeni üretici şartlarında bağlar. Pabuç ve yüksük, uygun krimp sistemiyle hazırlanır. Kesit, tel sınıfı ve sıkma yöntemi uyumlu olmalıdır."
       ],
       [
-        "Konnektör",
+        "Kitap kapsamı · Konnektör",
         "F koaksiyel, RJ11 telefon, RJ45 tipi ağ konnektörü örnekleridir. Fiziksel uyum tek başına doğru pin dizilimi veya kategori uygunluğu kanıtı değildir."
       ],
       [
-        "Yalıtım ve kontrol",
+        "Kitap kapsamı ve özgün güvenlik pekiştirmesi · Yalıtım ve kontrol",
         "Makaron uygun ölçü ve malzeme şartlarında açık bölgeyi korur; tek başına kötü elektriksel bağlantıyı onarmaz. Sanal düz ve T bağlantı modelleri topolojiyi gösterir, gerçek ek sarım talimatı veya tesisat onayı değildir."
       ]
     ],
