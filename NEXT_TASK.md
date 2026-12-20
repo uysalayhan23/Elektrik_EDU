@@ -1,3 +1,11 @@
+# 2026-12-20 — Görünür ortak alt kontrol şeridi: Windows/Edge kabulü bekliyor
+
+Uyg. 4.1 legacy motoru ortak shell içinde eski gövde görünümü bırakıyordu; önceki iki-sütun CSS düzeni bunu görünür biçimde değiştirmedi. Ortak sabit alt şerit artık özgün motorun Dinle/Durdur/Önceki/Sonraki düğmelerini çağırıyor ve motorun ilerleme değerini gösteriyor. Kaynaklar: app/lesson-shell/lesson.html ve app/lesson-shell/common-workspace-v1.css; kod commits 412b7302f7b199163258d43175f830ba3839ce0b, 9471f5c2e1e8ba9e45bea5795b09f53ace168d13, ce977631b5b907ebf88eb5454c648333ca35312e. Kaynak readback yapıldı. Windows/Edge ve görsel kabul NOT_RUN; kabul iddiası yok.
+
+Devam: Uyg. 4.1’i Windows/Edge’de aç; alt kontrollerin ve ortak iki-panel alanının görünür/çalışır olduğunu kontrol et, sonra 4.1.2 ve 4.2 rotalarına geç. Eski CGI, şema, deney, ses ve kayıt motorlarının çalışmasını doğrula. Herhangi bir eski görünüm kalırsa ekran görüntüsündeki exact route ve DOM sahipliğini saptayıp kaynakta düzelt. §0.14–§0.15 ve tüm LOCKED şartlar geçerli; kullanıcı kabulü olmadan aşama tamamlandı deme.
+
+---
+
 # 2026-12-20 — Ortak ders gövdesi için yapısal sunum bağıdaştırıcısı
 
 Uyg. 4.1 videosunda ortak kabuk başlığı görünse de eski batch ders gövdesi kalmıştı. Kaynak nedeni, kabuğun eski runtime’ı iframe içinde sunması ve önceki düzeltmelerin CSS/başlık seviyesinde kalmasıydı. `app/lesson-shell/lesson.html` artık uyumlu runtime’ın mevcut `#lab` ve anlatım DOM düğümlerini/listener’larını koruyarak `edu-common-workspace` yapısında ortak yerleşime alıyor; ortak başlıklar ve `common-workspace-v1.css` uygulanıyor. Kaynak commit: `e1254b6c7974023faebdc868ae5fb2607cf21c57`; dokümantasyon commit: `669d22c9f68487635d17e9639ee5b2c14a575503`. Dosyalar main’den readback edildi.
