@@ -2,7 +2,7 @@
 
 Kullanıcı yeni videoda `app/lesson-shell/lesson.html?lessonId=batch:five` açıkken iç çerçevede kitap indeksini gösterdi. Kaynak incelemesinde `app/edu-shared-navigation.js` içindeki “Ders indeksi” ve “Kitaplık” bağlantılarının iframe içinde gezinmeye izin verdiği görüldü. Kullanıcı indeks satırlarını buradan açınca ortak kabuk ders iframe’inin içine ikinci kez yüklenebiliyordu; dış kabuk `batch:five` olarak kalıyordu. Bunu yerel GitHub Desktop eşitleme hatası diye varsaymak yanlıştı.
 
-`makeLink` artık `target='_top'` kullanıyor; ders içi gezinme en üst pencereye çıkar. Uzak main readback: `app/edu-shared-navigation.js` blob `b6a75c4d73dc0200cc5687ac716b124f290a4c77`, top-level hedef doğrulandı. Önceki commit `bc58f59` 4.1.2’yi ortak 4.1.1 sunumuna bağlar. Bu iki davranış için Windows/Edge kullanıcı kabulü henüz yok. Kullanıcının son video/yerel kopya doğrulaması bekleniyor; kabul olmadan tamamlandı sayılmaz.
+`makeLink` ve `app/learning-index/index.js` satır bağlantıları artık `target='_top'` kullanıyor; ders içi gezinme ile satırdan ders açma en üst pencereye çıkar, iframe içinde ikinci kabuk oluşturmaz. Uzak main readback: `app/edu-shared-navigation.js` blob `b6a75c4d73dc0200cc5687ac716b124f290a4c77`, top-level hedef doğrulandı. Önceki commit `bc58f59` 4.1.2’yi ortak 4.1.1 sunumuna bağlar. Bu iki davranış için Windows/Edge kullanıcı kabulü henüz yok. Kullanıcının son video/yerel kopya doğrulaması bekleniyor; kabul olmadan tamamlandı sayılmaz.
 
 # 2026-12-20 — 4.1.2 ortak sunum rotası onarımı
 
