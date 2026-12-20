@@ -6,117 +6,316 @@
     "publisher": "MEB",
     "isbn": "978-975-11-9107-6",
     "providedCopySha256": "cdcff93a7971e3a428131fcad1997f6ea5370b305395a61828f7fe43708c59f7",
-    "reviewedPrintedPages": [84, 91],
+    "reviewedPrintedPages": [
+      84,
+      91
+    ],
     "pdfStoredInPublicRepository": false,
     "sourceTextOrImagesRepublished": false
   },
   "scope": [
     {
       "order": "4.1.1",
-      "printedPages": [84, 84],
-      "bookTopics": ["source", "fuse/protection", "switch/control", "receiver/load", "conductor/cable", "element-function activity"],
-      "originalPracticeSeparated": ["ammeter/voltmeter connection explanation", "ideal-load calculation"],
+      "printedPages": [
+        84,
+        84
+      ],
+      "bookTopics": [
+        "source",
+        "fuse/protection",
+        "switch/control",
+        "receiver/load",
+        "conductor/cable",
+        "element-function activity"
+      ],
+      "originalPracticeSeparated": [
+        "ammeter/voltmeter connection explanation",
+        "ideal-load calculation"
+      ],
       "adaptedBookActivityQuestions": 5
     },
     {
       "order": "4.1.2",
-      "printedPages": [85, 86],
-      "bookTopics": ["open, closed and short circuits", "series, parallel and mixed connections", "series/parallel fault comparison"],
-      "originalPracticeSeparated": ["equal-resistor series calculation", "equal-resistor parallel calculation", "open-switch source-voltage clarification", "low-impedance technical short-circuit explanation"],
+      "printedPages": [
+        85,
+        86
+      ],
+      "bookTopics": [
+        "open, closed and short circuits",
+        "series, parallel and mixed connections",
+        "series/parallel fault comparison"
+      ],
+      "originalPracticeSeparated": [
+        "equal-resistor series calculation",
+        "equal-resistor parallel calculation",
+        "open-switch source-voltage clarification",
+        "low-impedance technical short-circuit explanation"
+      ],
       "adaptedBookActivityQuestions": 4
     },
     {
       "order": "Application 4.1",
-      "printedPages": [87, 88],
-      "bookTopics": ["five-load mixed-circuit practical activity", "six switch-setting observations", "S1/S5 interpretation questions"],
+      "printedPages": [
+        87,
+        88
+      ],
+      "bookTopics": [
+        "five-load mixed-circuit practical activity",
+        "six switch-setting observations",
+        "S1/S5 interpretation questions"
+      ],
       "sourceReview": "Read for sequence/context; existing application source was not changed in this delta."
     },
     {
       "order": "4.2.1",
-      "printedPages": [89, 89],
-      "bookTopics": ["current, voltage, resistance, frequency, power, energy", "DC/AC", "reasons for measurement"],
-      "originalPracticeSeparated": ["Ohm calculation", "power/energy formulas and numerical example", "frequency-period calculation", "current-magnitude clarification"]
+      "printedPages": [
+        89,
+        89
+      ],
+      "bookTopics": [
+        "current, voltage, resistance, frequency, power, energy",
+        "DC/AC",
+        "reasons for measurement"
+      ],
+      "originalPracticeSeparated": [
+        "Ohm calculation",
+        "power/energy formulas and numerical example",
+        "frequency-period calculation",
+        "current-magnitude clarification"
+      ]
     },
     {
       "order": "4.2.2",
-      "printedPages": [90, 90],
-      "bookTopics": ["single/multifunction instruments", "recording/indicating/analyzing instruments", "analog/digital display"],
-      "originalPracticeSeparated": ["measurement connection and safety reminders"]
+      "printedPages": [
+        90,
+        90
+      ],
+      "bookTopics": [
+        "single/multifunction instruments",
+        "recording/indicating/analyzing instruments",
+        "analog/digital display"
+      ],
+      "originalPracticeSeparated": [
+        "measurement connection and safety reminders"
+      ]
     },
     {
       "order": "4.2.3",
-      "printedPages": [91, 91],
-      "bookTopics": ["measurement range", "measurement limit", "accuracy class and selection"],
-      "originalPracticeSeparated": ["display resolution", "detailed digital accuracy example", "safety-category clarification"]
+      "printedPages": [
+        91,
+        91
+      ],
+      "bookTopics": [
+        "measurement range",
+        "measurement limit",
+        "accuracy class and selection"
+      ],
+      "originalPracticeSeparated": [
+        "display resolution",
+        "detailed digital accuracy example",
+        "safety-category clarification"
+      ]
     },
     {
       "order": "4.3",
-      "printedPages": [92, 95],
-      "bookTopics": ["voltmeter function and symbol", "parallel connection on AC and DC", "kV/V/mV units", "three solved conversions", "three Sıra Sizde conversions", "AC/DC voltmeter practical with S1/S2 and an open load switch"],
-      "originalPracticeSeparated": ["350 mV conversion", "open-switch voltage explanation", "low-voltage-only virtual replacement for the book's AC mains setup"],
+      "printedPages": [
+        92,
+        95
+      ],
+      "bookTopics": [
+        "voltmeter function and symbol",
+        "parallel connection on AC and DC",
+        "kV/V/mV units",
+        "three solved conversions",
+        "three Sıra Sizde conversions",
+        "AC/DC voltmeter practical with S1/S2 and an open load switch"
+      ],
+      "originalPracticeSeparated": [
+        "350 mV conversion",
+        "open-switch voltage explanation",
+        "low-voltage-only virtual replacement for the book's AC mains setup"
+      ],
       "adaptedBookQuestionsAdded": 6,
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     },
     {
       "order": "4.4–4.4.2",
-      "printedPages": [96, 100],
-      "bookTopics": ["ammeter symbol and series connection on AC/DC", "current behavior and parallel branch sum", "kA/A/mA/µA units", "four current conversion examples", "series ammeter versus non-invasive clamp", "single conductor in clamp jaws", "two parallel load branches in DC/AC practical and current comparison"],
-      "originalPracticeSeparated": ["12 V/24 Ω ideal-resistor calculations", "low-voltage virtual replacement for the book's AC mains practical", "Hall-effect versus current-transformer sensor applicability"],
+      "printedPages": [
+        96,
+        100
+      ],
+      "bookTopics": [
+        "ammeter symbol and series connection on AC/DC",
+        "current behavior and parallel branch sum",
+        "kA/A/mA/µA units",
+        "four current conversion examples",
+        "series ammeter versus non-invasive clamp",
+        "single conductor in clamp jaws",
+        "two parallel load branches in DC/AC practical and current comparison"
+      ],
+      "originalPracticeSeparated": [
+        "12 V/24 Ω ideal-resistor calculations",
+        "low-voltage virtual replacement for the book's AC mains practical",
+        "Hall-effect versus current-transformer sensor applicability"
+      ],
       "adaptedBookQuestionsAdded": 5,
       "sourceDiagramReviewed": "Printed p.98: main-line ammeter and two individually switched parallel load branches.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     },
     {
       "order": "4.5",
-      "printedPages": [101, 103],
-      "bookTopics": ["AC cycle, period T and frequency f", "DC has no repeating AC frequency", "frequency meter in parallel", "GHz/MHz/kHz/Hz unit scale", "four worked conversions", "S1/S2 frequency practical and load-open comparison"],
-      "sourceCorrections": ["20 MHz = 20,000,000 Hz; printed worked answer uses an incorrect exponent/result", "0.025 GHz = 25,000 kHz; printed worked result is low by a factor of ten"],
-      "originalPracticeSeparated": ["60 Hz period example", "low-voltage virtual replacement for the book's 230 V AC practical"],
+      "printedPages": [
+        101,
+        103
+      ],
+      "bookTopics": [
+        "AC cycle, period T and frequency f",
+        "DC has no repeating AC frequency",
+        "frequency meter in parallel",
+        "GHz/MHz/kHz/Hz unit scale",
+        "four worked conversions",
+        "S1/S2 frequency practical and load-open comparison"
+      ],
+      "sourceCorrections": [
+        "20 MHz = 20,000,000 Hz; printed worked answer uses an incorrect exponent/result",
+        "0.025 GHz = 25,000 kHz; printed worked result is low by a factor of ten"
+      ],
+      "originalPracticeSeparated": [
+        "60 Hz period example",
+        "low-voltage virtual replacement for the book's 230 V AC practical"
+      ],
       "adaptedBookQuestionsAdded": 2,
       "sourceDiagramReviewed": "Printed p.102: S1 precedes the frequency measurement node; S2 controls the load branch; frequency meter is connected across source nodes.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     },
     {
       "order": "4.6–4.6.2",
-      "printedPages": [104, 108],
-      "bookTopics": ["power P in W", "DC and AC active power equations", "power-factor meaning and cosφ symbol/range", "wattmeter and current/voltage coil paths", "cosφ meter hookup", "four power-unit Sıra Sizde conversions", "12 V lamp and 230 V motor worked examples", "AC motor measurement and measured/computed power comparison"],
-      "originalPracticeSeparated": ["R+jX/reactive-power example", "power triangle and sinusoidal P/S relation", "low-voltage virtual substitute for the book's 230 V motor experiment"],
+      "printedPages": [
+        104,
+        108
+      ],
+      "bookTopics": [
+        "power P in W",
+        "DC and AC active power equations",
+        "power-factor meaning and cosφ symbol/range",
+        "wattmeter and current/voltage coil paths",
+        "cosφ meter hookup",
+        "four power-unit Sıra Sizde conversions",
+        "12 V lamp and 230 V motor worked examples",
+        "AC motor measurement and measured/computed power comparison"
+      ],
+      "originalPracticeSeparated": [
+        "R+jX/reactive-power example",
+        "power triangle and sinusoidal P/S relation",
+        "low-voltage virtual substitute for the book's 230 V motor experiment"
+      ],
       "adaptedBookQuestionsAdded": 8,
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     },
     {
       "order": "4.7–4.7.3",
-      "printedPages": [109, 112],
-      "bookTopics": ["electric energy and kWh", "GWh/MWh/kWh/Wh conversion table", "digital and smart meter types", "voltage/current based energy measurement and meter input/output terminals", "W=P×t and the 2 kW heater worked example", "four Sıra Sizde energy calculations", "initial/final meter index and consumed-energy difference", "single-phase 230 V/1000 W practical"],
-      "originalPracticeSeparated": ["accelerated low-voltage virtual meter", "simulated 100 kWh starting index", "statement that simulation is not calibration or billing verification"],
+      "printedPages": [
+        109,
+        112
+      ],
+      "bookTopics": [
+        "electric energy and kWh",
+        "GWh/MWh/kWh/Wh conversion table",
+        "digital and smart meter types",
+        "voltage/current based energy measurement and meter input/output terminals",
+        "W=P×t and the 2 kW heater worked example",
+        "four Sıra Sizde energy calculations",
+        "initial/final meter index and consumed-energy difference",
+        "single-phase 230 V/1000 W practical"
+      ],
+      "originalPracticeSeparated": [
+        "accelerated low-voltage virtual meter",
+        "simulated 100 kWh starting index",
+        "statement that simulation is not calibration or billing verification"
+      ],
       "adaptedBookQuestionsAdded": 10,
       "safetyBoundary": "Book mains/heater work retained as source scope; implementation described as low-voltage virtual model only.",
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     },
     {
       "order": "5.1.1–5.1.4",
-      "printedPages": [116, 120],
-      "bookTopics": ["conductors and insulators", "solid and stranded conductors", "core, insulation and outer sheath", "cable families and applications: NYA, NYAF, NYFAZ, NYM/NYMHY, bell, coaxial, intercom, phone and CAT5e/CAT6", "cutting, gripping, stripping and crimping tools", "straight/double straight/T/knotted T/double T joints", "terminal lugs, ferrules, terminal blocks, connectors and heat-shrink"],
-      "originalPracticeSeparated": ["circular metal cross-section arithmetic", "copper resistance example", "thermal cable selection limits", "contact-loss calculation", "virtual preparation and safety boundaries"],
-      "sourcePractical": {"printedPages": [121, 122], "bookTopics": ["cutting NYA/NYAF", "stripping insulation", "placing and heating suitable heat-shrink", "teacher-supervised safety steps"]},
+      "printedPages": [
+        116,
+        120
+      ],
+      "bookTopics": [
+        "conductors and insulators",
+        "solid and stranded conductors",
+        "core, insulation and outer sheath",
+        "cable families and applications: NYA, NYAF, NYFAZ, NYM/NYMHY, bell, coaxial, intercom, phone and CAT5e/CAT6",
+        "cutting, gripping, stripping and crimping tools",
+        "straight/double straight/T/knotted T/double T joints",
+        "terminal lugs, ferrules, terminal blocks, connectors and heat-shrink"
+      ],
+      "originalPracticeSeparated": [
+        "circular metal cross-section arithmetic",
+        "copper resistance example",
+        "thermal cable selection limits",
+        "contact-loss calculation",
+        "virtual preparation and safety boundaries"
+      ],
+      "sourcePractical": {
+        "printedPages": [
+          121,
+          122
+        ],
+        "bookTopics": [
+          "cutting NYA/NYAF",
+          "stripping insulation",
+          "placing and heating suitable heat-shrink",
+          "teacher-supervised safety steps"
+        ]
+      },
       "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
-  "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],
-  "preserved": ["CGI runtime and models", "schematic runtime", "experiment and measurement runtime", "recording/storage runtime", "existing audio assets and voice runtime"],
+  "changedFiles": [
+    "app/batch/content.js",
+    "app/measurement/content.js",
+    "NEXT_TASK.md"
+  ],
+  "preserved": [
+    "CGI runtime and models",
+    "schematic runtime",
+    "experiment and measurement runtime",
+    "recording/storage runtime",
+    "existing audio assets and voice runtime"
+  ],
   "checks": {
     "javascriptSyntax": "PASS",
     "gitDiffWhitespace": "PASS",
     "lessonDataReadable": "PASS",
     "windowsEdge": "NOT_RUN",
-      "userVisualAcceptance": "NOT_RUN",
+    "userVisualAcceptance": "NOT_RUN",
     "newActions": 0
   },
   "lessonLaunchDiagnosis": {
-    "affectedLessons": ["edu9-tee-4-1-1", "edu9-tee-4-1-2", "shared-shell-routes"],
-    "cause": "The catalog index bypassed dashboard routing and linked directly to old candidate/recovered pages; the registry also had a missing comma, recursive shell aliases and old first-match pilots.",
-    "repair": "Restored registry syntax, removed duplicate IDs, retained the approved 4.1.1 route, and pointed each other shared-shell alias to its real module runtime (batch/measurement/installation/bell/etc.) to prevent recursive shell loading.",
-    "sourceChecks": {"javascriptSyntax": "PASS", "registryEntryCount": 147, "duplicateIds": 0, "missingRouteFiles": 0, "recursiveShellRoutes": 0, "4.1.2RuntimeTarget": "PASS", "4.2AndLaterRuntimeTargets": "PASS", "learningIndexUnit4PlusSharedRouting": "PASS", "oldRecoveredLinkSuppressedForSharedLessons": "PASS"},
+    "affectedLessons": [
+      "edu9-tee-4-1-1",
+      "edu9-tee-4-1-2",
+      "shared-shell-routes"
+    ],
+    "cause": "The catalog index bypassed dashboard routing and linked directly to old candidate/recovered pages; the registry also had a missing comma, recursive shell aliases and old first-match pilots. The root dashboard also exposed direct 4.3/4.4/frequency links and an R125 4.7 shortcut, bypassing the shared shell.",
+    "repair": "Restored registry syntax, removed duplicate IDs, retained the approved 4.1.1 route, and pointed each other shared-shell alias to its real module runtime (batch/measurement/installation/bell/etc.) to prevent recursive shell loading. Replaced root dashboard 4.3/4.4/4.5/4.7 shortcuts with lesson-shell routes and removed the remaining R125 detail shortcut.",
+    "sourceChecks": {
+      "javascriptSyntax": "PASS",
+      "registryEntryCount": 147,
+      "duplicateIds": 0,
+      "missingRouteFiles": 0,
+      "recursiveShellRoutes": 0,
+      "4.1.2RuntimeTarget": "PASS",
+      "4.2AndLaterRuntimeTargets": "PASS",
+      "learningIndexUnit4PlusSharedRouting": "PASS",
+      "oldRecoveredLinkSuppressedForSharedLessons": "PASS",
+      "rootMeasurementShortcutsUseSharedShell": "PASS",
+      "rootDashboardR125PilotShortcutRemoved": "PASS",
+      "unitListR125EnergyShortcutRemoved": "PASS"
+    },
     "windowsEdge": "NOT_RUN"
   },
   "acceptance": "Do not mark the stage complete before Windows/Edge user acceptance under PROJECT_MANIFESTO.md §0.14."
