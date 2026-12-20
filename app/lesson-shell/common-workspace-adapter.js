@@ -2,10 +2,11 @@
 /* Runs inside each lesson document so local file:// launches need no parent DOM access. */
 (()=>{
  const script=document.currentScript;
- const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css',script.src).href;document.head.append(css);
+ const isGolden=Boolean(document.getElementById('lesson'));if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css',script.src).href;document.head.append(css);}
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
+  if(isGolden){const old=document.getElementById('edu-shell-voice-toolbar');if(old)old.style.setProperty('display','none','important');return true;}
   const main=document.body?.querySelector(':scope > main');if(!main)return false;
   const lab=main.querySelector(':scope > #lab');
   const teacher=Array.from(main.children).find(n=>n!==lab&&n.querySelector?.('#sections')&&n.querySelector?.('#cue'));
