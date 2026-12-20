@@ -53,7 +53,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   },
   {
     "id": "batch:five",
-    "title": "batch · five",
+    "title": "Uyg. 4.1 · Beş lambalı karışık devre deneyi",
     "path": "../batch/lesson.html?lesson=five"
   },
   {
