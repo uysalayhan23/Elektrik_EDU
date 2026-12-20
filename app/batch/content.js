@@ -540,73 +540,84 @@ window.EDU_BATCH=[
       84,
       84
     ],
-    "goal": "Kaynak, koruma, anahtar, yük ve iletkenin bir devredeki görevini açıklamak.",
-    "bridge": "Mekanik işlemlerle panoyu ve bağlantıyı hazırladık. Şimdi elektrik enerjisinin bu bağlantılardan nasıl aktarıldığına bakacağız.",
+    "goal": "Elektrik devresinde kaynağın, iletkenin, anahtarın, koruma elemanının ve yükün görevlerini açıklamak; temel ölçü aletlerini doğru yere bağlamak.",
+    "bridge": "Bir devreyi anlamak için önce parçalarını tanıyalım. Bir el fenerindeki pil, anahtar, kablolar ve lamba bize iyi bir başlangıç örneği verir.",
     "sections": [
       [
         "Kaynak ve kapalı yol",
-        "Bir kaynak uçları arasında potansiyel fark oluşturur. Kapalı iletken yol ve uygun yük varsa akım geçebilir. Pil kimyasal enerjiyi elektrik enerjisine dönüştürür."
+        "El fenerindeki pil, devrenin enerji kaynağıdır. Pilin iki ucu arasında bir gerilim bulunur; devre uygun bir yük üzerinden kapalı bir yol oluşturduğunda akım geçebilir. Anahtar açıkken bu yol kesilir ve ideal modelde yük akımı sıfır olur. Yani kaynak devrede olsa bile açık yol lambayı çalıştırmaz."
       ],
       [
         "Koruma ve anahtar",
-        "Sigorta aşırı akımda uygun koşullarda devreyi ayıran koruma elemanıdır; anahtar normal kontrol içindir. Sigorta bütün tehlikeleri önleyen evrensel bir araç değildir."
+        "Anahtar, devreyi normal kullanımda açıp kapatmamızı sağlar. Sigorta ise belirlenmiş akım koşulları aşıldığında devreyi ayırmaya yardımcı olan bir koruma elemanıdır; anahtarın yaptığı işle aynı değildir. Sigorta her elektrik tehlikesini tek başına ortadan kaldırmaz ve doğru seçilmesi gerekir. Bu sanal modelde sigorta çizilmemiştir; sahnede anahtarın, yüklerin ve bağlantı yolunun davranışını inceleyeceğiz."
       ],
       [
         "Yük",
-        "Dirençli yük elektrik enerjisini ısıya; lamba ışık ve ısıya dönüştürür. Motor hareket üretir. Yükün karakteristiği devre davranışını belirler."
+        "Yük, devreden aldığı elektrik enerjisini başka bir enerji türüne dönüştüren elemandır. Lamba ışık ve ısı, motor hareket üretir; dirençli bir ısıtıcıda ise ısı öne çıkar. Her yük aynı biçimde davranmaz: bu sahnedeki lambalar hesaplamayı anlaşılır kılmak için ideal direnç modeliyle temsil edilir. Gerçek lambaların iç yapısı bu basit modelden farklı olabilir."
       ],
       [
         "İletken ve ölçme",
-        "Kablolar bağlantı yoludur; gerilim iki nokta arasında, akım bir daldan geçen yük akışı olarak değerlendirilir. Devre enerjisizken bağlantı düzenlenir."
+        "İletkenler devre elemanlarını birbirine bağlayarak akım yolunu oluşturur. Gerilim iki nokta arasındaki farktır; ampermetre akımı ölçmek için devre koluna seri, voltmetre ise iki nokta arasına paralel bağlanır. Buradaki sanal ölçümler düşük gerilimli eğitim modeline aittir. Gerçek şebeke devresinde bağlantı denemesi yapma."
       ]
     ],
     "cues": [
-      "Kaynak gerilimi oluşturur; kapalı yol olmadan yük akımı geçmez.",
-      "Anahtar kontrol eder, sigorta uygun aşırı akım koşullarında korur. Görevleri aynı değildir.",
-      "Sanal devrede düşük gerilimli ideal direnç yükünü kullanacağız; gerçek şebeke üzerinde işlem yapmayacağız."
+      "Pil kaynaktır; açık anahtar akım yolunu keser. Kaynak gerilimi ile akımın aynı şey olmadığını hatırla.",
+      "Anahtar normal kontrol içindir, sigorta aşırı akım korumasına yardımcı olur. Görevleri birbirine karıştırma.",
+      "Bu sahnede görülen lambalar ideal dirençlerle modellenmiştir; gerçek ürünlerin davranışı farklı olabilir.",
+      "Ampermetre seri, voltmetre paralel bağlanır. Bu dersteki sanal ölçüm gerçek şebeke uygulaması değildir."
     ],
     "questions": [
       [
-        "Anahtarın görevi?",
+        "El fenerindeki pil devrede hangi görevi üstlenir?",
         [
-          "Kontrol",
-          "Enerji depolama",
-          "Direnci ölçme"
+          "Enerji kaynağıdır",
+          "Yolu açıp kapatır",
+          "Akımı ölçer"
         ],
         0,
-        "Anahtar yolu açıp kapatır."
+        "Pil, devreye enerji sağlayan kaynaktır."
       ],
       [
-        "Pil hangi görevi üstlenir?",
+        "Anahtar açık ve devre yolu kesikse ideal seri akım ne olur?",
         [
-          "Kaynak",
-          "Sigorta",
-          "İletken"
+          "0 A olur",
+          "Her zaman 1 A olur",
+          "Sonsuz olur"
         ],
         0,
-        "Pil elektrik enerjisi sağlar."
+        "Açık yol tamamlanmadığı için ideal modelde akım geçmez."
       ],
       [
-        "Açık anahtar durumunda ideal seri akım?",
+        "Anahtar ile sigortanın görevleri aynı mıdır?",
         [
-          "0 A",
-          "Sonsuz",
-          "Her zaman 1 A"
+          "Hayır; anahtar kontrol eder, sigorta belirli aşırı akım koşullarında korumaya yardımcı olur",
+          "Evet; ikisi de yalnız gerilim ölçer"
         ],
         0,
-        "Kapalı yol yoktur."
+        "Anahtarın normal kontrol görevi ile sigortanın koruma görevi farklıdır."
       ],
       [
-        "Sigorta her tehlikeyi önler mi?",
+        "Bir devre kolundaki akımı ölçen ampermetre nasıl bağlanır?",
         [
-          "Hayır",
-          "Evet"
+          "Ölçülecek kola seri",
+          "Kaynağın uçlarına paralel"
         ],
         0,
-        "Koruma belirli koşullara ve doğru seçime bağlıdır."
+        "Akım ölçülecek koldan geçmesi için ampermetre seri bağlanır."
+      ],
+      [
+        "İdeal dirençli bir yükte gerilim 12 V, direnç 6 Ω ise akım kaç A olur?",
+        [
+          "2 A",
+          "6 A",
+          "72 A"
+        ],
+        0,
+        "Ohm yasasına göre I = V/R = 12/6 = 2 A."
       ]
     ],
-    "note": "Kaynak, anahtar ve yükün görevini kendi sözcüklerinle anlat."
+    "note": "Kaynağın, anahtarın, yükün ve ölçü aletlerinin görevlerini kendi sözcüklerinle anlat. Bu sorular ders içi pekiştirme içindir; kitap sonu sorularının yerine geçmez.",
+    "assessmentLabel": "Özgün pekiştirme soruları"
   },
   {
     "key": "types",
@@ -618,72 +629,83 @@ window.EDU_BATCH=[
       85,
       86
     ],
-    "goal": "Açık, kapalı, kısa devre ile seri, paralel ve karışık bağlantıları ayırt etmek.",
-    "bridge": "Devre elemanlarını tanıdık; aynı elemanlar farklı bağlantı biçimlerinde farklı davranır.",
+    "goal": "Açık ve kapalı devreyi, kısa devreyi ve seri, paralel, karışık bağlantıları devre yolu ve ölçüm sonuçlarıyla ayırt etmek.",
+    "bridge": "Devre elemanlarını tanıdık. Şimdi aynı elemanların bağlantı biçimi değişince akım yolunun ve ölçümlerin nasıl değiştiğine bakalım.",
     "sections": [
       [
         "Açık ve kapalı devre",
-        "Kapalı yol ideal yükten akım geçmesine izin verir. Açık anahtar, kopuk iletken veya açık arızalı eleman akım yolunu kesebilir. Açık devrede gerilim hâlâ bulunabilir."
+        "Kapalı devrede kaynak, iletken yol ve yük uygun biçimde birleşir; ideal koşullarda akım geçer. Anahtarın açılması veya bir iletkenin kopması yolu kesebilir. Akımın sıfır olması, kaynağın uçları arasındaki gerilimin de sıfır olduğu anlamına gelmez."
       ],
       [
         "Kısa devre",
-        "İstenmeyen düşük empedanslı bağlantı akımı yükseltebilir veya yükü by-pass edebilir. Akım her zaman yalnız tek bir 'en kısa' yoldan akmaz; mevcut yollar empedanslarına göre paylaşır. Kaynağın doğrudan kısa devresi yalnız sayısal uyarı olarak gösterilir, gerçek bağlantı yapılmaz."
+        "Kısa devre, yükü devre dışı bırakabilecek kadar düşük empedanslı istenmeyen bir bağlantıdır. Kaynağın uçlarını doğrudan birleştirmek akımı tehlikeli biçimde yükseltebilir; bunu gerçek devrede denemeyiz. Bu derste kısa devrenin sonucu yalnızca açıklanır, sanal sahne de böyle bir bağlantı kurmaz."
       ],
       [
         "Seri bağlantı",
-        "Aynı akım tüm seri dirençlerden geçer. Eşdeğer direnç R1+R2; gerilim dirençlere göre paylaşılır."
+        "Seri devrede elemanlar tek bir akım yolu üzerinde art arda bağlanır. Aynı akım her seri elemandan geçer ve dirençler toplanır: iki adet 12 Ω direnç için toplam 24 Ω olur. Kaynak 12 V ise ideal devrede akım 12/24 = 0,5 A'dır; gerilim elemanlar arasında paylaşılır."
       ],
       [
-        "Paralel ve karışık",
-        "Paralel yükler aynı iki düğüme bağlanır; uç gerilimleri aynıdır. Bir dal açılırsa diğer uygun yollar çalışabilir. Karışık bağlantı seri ve paralel bölgeleri birlikte içerir."
+        "Paralel ve karışık bağlantı",
+        "Paralel kollarda elemanlar aynı iki düğüm arasına bağlanır; bu nedenle her kolun uç gerilimi aynıdır. İki eşit 12 Ω direnç paralel bağlanırsa eşdeğer direnç 6 Ω olur. Bir kol açılırsa diğer kolun yolu sürebilir; karışık devrede ise seri ve paralel bölümler birlikte bulunur."
       ]
     ],
     "cues": [
-      "Açık devrede akım yok diye her noktanın gerilimsiz olduğunu düşünme.",
-      "Seride akım ortak, paralelde gerilim ortaktır. Sayısal deneyde eşit dirençleri karşılaştır.",
-      "Kısa devre bir arızadır. Kaynağı kısa devre etmeyi denemeyiz; eğitim modeli yalnız sonucu ve tehlikeyi açıklar."
+      "Açık devrede kaynak gerilimi bulunabilir; akımın kesilmesiyle gerilimi karıştırma.",
+      "Kısa devre arıza durumudur. Kaynak uçlarını doğrudan bağlamıyoruz; yalnızca güvenli açıklamayı inceliyoruz.",
+      "Seride akım ortaktır ve dirençler toplanır. 12 Ω + 12 Ω = 24 Ω.",
+      "Paralelde gerilim ortaktır. İki eşit 12 Ω dirençte eşdeğer direnç 6 Ω olur."
     ],
     "questions": [
       [
-        "İki 12 Ω seri direncin eşdeğeri?",
+        "İdeal bir devrede iki 12 Ω direnç seri bağlanırsa eşdeğer direnç kaç olur?",
         [
           "24 Ω",
           "6 Ω",
           "12 Ω"
         ],
         0,
-        "Seri dirençler toplanır."
+        "Seri dirençler toplanır: 12 Ω + 12 Ω = 24 Ω."
       ],
       [
-        "İki 12 Ω paralel eşdeğer?",
+        "İdeal bir devrede iki 12 Ω direnç paralel bağlanırsa eşdeğer direnç kaç olur?",
         [
-          "24 Ω",
           "6 Ω",
-          "0 Ω"
-        ],
-        1,
-        "1/R=1/12+1/12."
-      ],
-      [
-        "Açık devrede kaynak uçlarında gerilim olabilir mi?",
-        [
-          "Evet",
-          "Hayır"
+          "24 Ω",
+          "12 Ω"
         ],
         0,
-        "Akımın sıfır olması gerilimi sıfır yapmaz."
+        "Eşit iki direnç paralel bağlandığında eşdeğer direnç tek direncin yarısıdır."
       ],
       [
-        "Kısa devre güvenli normal durum mudur?",
+        "Anahtar açıkken kaynak uçları arasında gerilim bulunabilir mi?",
         [
-          "Hayır",
-          "Evet"
+          "Evet; akım sıfır olsa da kaynak gerilimi bulunabilir",
+          "Hayır; akım yoksa her gerilim kesinlikle sıfırdır"
         ],
         0,
-        "Düşük empedanslı arıza yolu tehlikelidir."
+        "Açık yol akımı keser; bu, kaynağın uç gerilimini kendiliğinden yok etmez."
+      ],
+      [
+        "Kaynağın iki ucunu doğrudan birleştirmek güvenli bir normal bağlantı mıdır?",
+        [
+          "Hayır; tehlikeli kısa devre oluşturabilir",
+          "Evet; her devrede yapılması gerekir"
+        ],
+        0,
+        "Kısa devre akımı tehlikeli biçimde artırabilir; gerçek devrede denenmez."
+      ],
+      [
+        "Paralel kollarda ortak olan büyüklük hangisidir?",
+        [
+          "Kolların uçları arasındaki gerilim",
+          "Her koldan geçen akımın mutlaka aynı olması"
+        ],
+        0,
+        "Paralel elemanlar aynı iki düğüme bağlandığı için uç gerilimleri aynıdır."
       ]
     ],
-    "note": "Seri ve paralel bağlantıda bir yük açık arızalandığında diğer yükü karşılaştır."
+    "note": "Seri ve paralel devrede akım yolu, gerilim ve eşdeğer direncin farkını açıkla. Bu sorular ders içi pekiştirme içindir; kitap sonu sorularının yerine geçmez.",
+    "assessmentLabel": "Özgün pekiştirme soruları"
   },
   {
     "key": "five",
