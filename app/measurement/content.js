@@ -539,24 +539,28 @@ window.EDU_MEASURE=[
       104,
       105
     ],
-    "goal": "Sabit DC'de P=UI. Sinüzoidal tek fazlı AC'de P=Urms Irms cosφ. Genel durumda aktif güç anlık u(t)i(t) ortalamasıdır.",
+    "goal": "Güç ile güç katsayısını ve wattmetrenin iki ölçüm yolunu açıkla; DC/AC güç bağıntılarını doğru koşullarda kullan.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "Sabit DC'de P=UI. Sinüzoidal tek fazlı AC'de P=Urms Irms cosφ. Genel durumda aktif güç anlık u(t)i(t) ortalamasıdır."
+        "Kitap kapsamı · Güç, birimi ve bağıntısı",
+        "Güç birim zamanda yapılan iştir; P harfiyle ve watt (W) birimiyle gösterilir. Sabit DC’de P = U × I; sinüzoidal AC’de aktif güç P = Uₑₜₖ × Iₑₜₖ × cosφ bağıntısıyla bulunur. AC devresinde görünür güç ile aktif gücü karıştırma."
       ],
       [
-        "Bağlantı ve davranış",
-        "Wattmetrenin akım kanalı seri, gerilim kanalı paralel ölçer. Gerçek cihaz uçları üreticiye göre doğrulanır; sanal model işlevsel kanallardır."
+        "Kitap kapsamı · Wattmetre ve bağlantı",
+        "Wattmetre şemada daire içindeki W ile gösterilir. Analog cihazda akım bobini devreye seri, gerilim bobini ölçülecek noktalara paralel bağlanır. Dijital cihaz bu değerleri elektronik ölçüm yollarıyla işler; gerçek uç düzeni üretici kılavuzundan doğrulanır."
       ],
       [
-        "Hesap ve yorum",
-        "12 V etkin gerilim, 12 Ω direnç ve +9 Ω reaktans için |Z|=15 Ω, I=0,8 A; P=7,68 W, Q=5,76 var, S=9,6 VA. 1 kW=1000 W."
+        "Kitap kapsamı · Güç katsayısı",
+        "Güç katsayısı cosφ ile gösterilir, birimsizdir ve AC devresinde kullanılır. Sinüzoidal durumda aktif gücün görünür güce oranı cosφ’yi verir. Bu oran motorun mekanik verimiyle aynı kavram değildir."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "Güç katsayısı P/S'dir; mekanik verim çıkış/giriş gücüdür. İdeal R+jX modeli motor kayıplarını veya gerçek ölçer hatasını modellemez."
+        "Özgün pekiştirme · İdeal R+jX hesabı",
+        "12 V etkin gerilim, 12 Ω direnç ve +9 Ω reaktans için |Z|=15 Ω, I=0,8 A; P=7,68 W, Q=5,76 var, S=9,6 VA olur. Bu ideal R+jX modeli gerçek motor iç yapısı veya ölçer hatası değildir."
+      ],
+      [
+        "Sanal model sınırı · AC ölçüm",
+        "Kitaptaki uygulamada 230 V AC motor kullanılır. Buradaki motor davranışı düşük gerilimli, ideal sanal yük modeliyle gösterilir; gerçek şebeke bağlantısı veya ölçüm izni vermez."
       ]
     ],
     "cues": [
@@ -566,7 +570,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "12 V DC, 0,5 A?",
+        "Özgün pekiştirme · 12 V DC, 0,5 A?",
         [
           "24 W",
           "6 W"
@@ -575,7 +579,7 @@ window.EDU_MEASURE=[
         "P=UI."
       ],
       [
-        "12 V AC, 0,8 A, PF 0,8?",
+        "Özgün pekiştirme · 12 V AC, 0,8 A, PF 0,8?",
         [
           "7,68 W",
           "9,6 W"
@@ -584,7 +588,7 @@ window.EDU_MEASURE=[
         "UI×PF."
       ],
       [
-        "Akım kanalı?",
+        "Kitap kapsamı · Wattmetrenin akım kanalı?",
         [
           "Paralel",
           "Seri"
@@ -593,16 +597,53 @@ window.EDU_MEASURE=[
         "Yük akımı geçer."
       ],
       [
-        "1500 W kaç kW?",
+        "Özgün pekiştirme · 1500 W kaç kW?",
         [
           "1,5",
           "1500"
         ],
         0,
         "1000'e böl."
+      ],
+      [
+        "Kitap örneği uyarlaması · 12 V ve 1,75 A çeken oto ampulünün gücü?",
+        ["21 W", "6,86 W", "0,15 W"],
+        0,
+        "DC için P=U×I; 12×1,75 = 21 W."
+      ],
+      [
+        "Kitap örneği uyarlaması · 230 V, 3 A ve cosφ=0,8 olan AC motorun aktif gücü?",
+        ["552 W", "690 W", "7,5 W"],
+        0,
+        "Sinüzoidal AC için P=U×I×cosφ; 230×3×0,8 = 552 W. Bu yalnız sayısal öğretim örneğidir."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 3,5 kW kaç W eder?",
+        ["3500 W", "350 W", "0,0035 W"],
+        0,
+        "1 kW=1000 W; 3,5×1000=3500 W."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 750 W kaç kW eder?",
+        ["0,75 kW", "7,5 kW", "750 000 kW"],
+        0,
+        "750÷1000=0,75 kW."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 2,4 MW kaç kW eder?",
+        ["2400 kW", "24 kW", "0,0024 kW"],
+        0,
+        "1 MW=1000 kW; 2,4×1000=2400 kW."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 500 mW kaç W eder?",
+        ["0,5 W", "5 W", "500 000 W"],
+        0,
+        "500 mW÷1000=0,5 W."
       ]
     ],
     "note": "Omik ve reaktif yükte P, Q ve S ilişkisini karşılaştır.",
+    "assessmentLabel": "Kitap örnekleri ve Sıra Sizde uyarlamaları + özgün pekiştirme",
     "kind": "measurement",
     "app": null
   },
@@ -620,24 +661,28 @@ window.EDU_MEASURE=[
       105,
       108
     ],
-    "goal": "Sinüzoidal AC'de cosφ=P/S. Endüktif yükte akım geride, kapasitif yükte ileridedir. S=0 durumunda oran tanımsızdır.",
+    "goal": "AC’de güç katsayısının anlamını, sembolünü, aralığını ve ölçüm yöntemini açıkla; ölçülen ve hesaplanan gücü karşılaştır.",
     "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
     "sections": [
       [
-        "Temel prensip",
-        "Sinüzoidal AC'de cosφ=P/S. Endüktif yükte akım geride, kapasitif yükte ileridedir. S=0 durumunda oran tanımsızdır."
+        "Kitap kapsamı · Güç katsayısı ve ölçer",
+        "Güç katsayısı cosφ ile gösterilir, birimi yoktur ve değeri 0 ile 1 arasındadır. AC devresinde wattmetre gibi akım ve gerilim bilgilerini birlikte kullanır. Yükün aldığı gücün nasıl kullanıldığı hakkında bilgi verir; 1’e yaklaşması tek başına motor verimliliğini göstermez."
       ],
       [
-        "Bağlantı ve davranış",
-        "Kosinüsfimetre gerilim ve akım sinyallerini birlikte kullanır. İşlevsel akım kanalı seri, gerilim kanalı paraleldir."
+        "Kitap kapsamı · Kosinüsfimetrenin sembolü ve bağlantısı",
+        "Kosinüsfimetre AC güç katsayısını ölçer; şemada daire içinde cosφ ile gösterilir. Yapısı ve bağlantı mantığı wattmetreye benzer. Kompanzasyon panoları ve enerji izleme uygulamalarında kullanılabilir."
       ],
       [
-        "Hesap ve yorum",
-        "Z=R+jX; |Z|=√(R²+X²), φ=atan2(X,R), I=U/|Z|; P=I²R, Q=I²X. P²+Q²=S². X'in işareti değişince Q ve faz işareti değişir."
+        "Kitap uygulaması · Ölçülen ve hesaplanan güç",
+        "Kitap uygulaması AC motorun gerilimini ve güç katsayısını ölçer; akım pens ampermetreyle alınır. Sonra P=U×I×cosφ ile güç hesaplanıp wattmetre sonucuyla karşılaştırılır. Gerçek deneyde fark varsa cihaz sınıfı, ölçüm koşulu ve motorun değişimi gibi nedenler incelenir."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "Kitaptaki motor deneyinin sanal karşılığı R+jX yüküdür. Ölçülen ve hesaplanan değerler aynı ideal modelden gelir; bağımsız kalibrasyon değildir. Harmonikli dalgalarda genel PF yalnız cosφ olmayabilir."
+        "Özgün pekiştirme · Faz ve güç üçgeni",
+        "Sinüzoidal doğrusal yükte cosφ=P/S; endüktif yükte akım geride, kapasitif yükte ileridedir. P²+Q²=S² bağıntısı güç üçgenini açıklar. Dalga şekli bozulduğunda toplam güç katsayısı yalnızca cosφ olmayabilir."
+      ],
+      [
+        "Sanal model sınırı · AC motor",
+        "Bu sanal motor R+jX modeliyle temsil edilir. Ölçülen ve hesaplanan sonuçlar aynı ideal modelden türediği için gerçek cihazlar arasında bağımsız doğrulama sayılmaz. Gerçek 230 V motor deneyi yalnız uygun atölyede, öğretmen gözetiminde yapılır."
       ]
     ],
     "cues": [
@@ -647,7 +692,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "P=7,68 W S=9,6 VA?",
+        "Özgün pekiştirme · P=7,68 W S=9,6 VA?",
         [
           "0,8",
           "1,25"
@@ -656,7 +701,7 @@ window.EDU_MEASURE=[
         "P/S."
       ],
       [
-        "X pozitif?",
+        "Özgün pekiştirme · X pozitif?",
         [
           "Kapasitif",
           "Endüktif"
@@ -665,7 +710,7 @@ window.EDU_MEASURE=[
         "Akım geride."
       ],
       [
-        "S=0?",
+        "Özgün pekiştirme · S=0?",
         [
           "PF tanımsız",
           "PF kesin 0"
@@ -674,16 +719,29 @@ window.EDU_MEASURE=[
         "Sıfıra bölünmez."
       ],
       [
-        "PF motor verimi mi?",
+        "Kitap kapsamı · PF motor verimi mi?",
         [
           "Evet",
           "Hayır"
         ],
         1,
         "Farklı büyüklükler."
+      ],
+      [
+        "Kitaptaki ölçüm mantığında güç katsayısı neden AC devresinde ele alınır?",
+        ["Gerilim-akım faz ilişkisini ve aktif/görünür güç oranını anlatır", "DC’de akım hiçbir zaman ölçülemez", "Yalnız lambanın rengini belirler"],
+        0,
+        "Bu dersteki cosφ, sinüzoidal AC gerilim ve akım arasındaki faz ilişkisini ifade eder."
+      ],
+      [
+        "Wattmetre gücü ile P=U×I×cosφ hesabı farklı çıkarsa ilk doğru yaklaşım hangisidir?",
+        ["Ölçüm koşullarını ve cihaz doğruluğunu incelemek", "Farkı saklayıp sonuçları eşitlemek", "Güç katsayısını her durumda 1 yapmak"],
+        0,
+        "Ölçülen ve hesaplanan değerler karşılaştırılır; cihaz, koşul ve model varsayımları farkı açıklayabilir."
       ]
     ],
     "note": "Endüktif ve kapasitif yüklerin fazını ve Q işaretini yorumla.",
+    "assessmentLabel": "Kitap uygulama sorularının uyarlanmış değerlendirmesi + özgün pekiştirme",
     "kind": "measurement",
     "app": {
       "order": 5,
