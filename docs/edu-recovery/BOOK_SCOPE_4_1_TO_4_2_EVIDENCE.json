@@ -115,8 +115,8 @@
   "lessonLaunchDiagnosis": {
     "affectedLessons": ["edu9-tee-4-1-1", "edu9-tee-4-1-2", "shared-shell-routes"],
     "cause": "The lesson shell registry had a missing comma before a Unit 4 route block and 87 shared lesson routes pointed to app/lesson.html instead of app/lesson-shell/lesson.html.",
-    "repair": "Restored registry syntax, removed duplicate IDs for 4.1.1/4.1.2/4.7, and corrected all 87 shared-shell route prefixes.",
-    "sourceChecks": {"javascriptSyntax": "PASS", "registryEntryCount": 147, "duplicateIds": 0, "missingRouteFiles": 0},
+    "repair": "Restored registry syntax, corrected all 87 shared-shell route prefixes, removed shadow duplicate IDs, and moved 4.1.2/4.7 first-match entries into the common shell while retaining approved 4.1.1 UI.",
+    "sourceChecks": {"javascriptSyntax": "PASS", "registryEntryCount": 147, "duplicateIds": 0, "missingRouteFiles": 0, "4.1.2SharedShell": "PASS", "4.2AndLaterSharedAliases": "PASS"},
     "windowsEdge": "NOT_RUN"
   },
   "acceptance": "Do not mark the stage complete before Windows/Edge user acceptance under PROJECT_MANIFESTO.md §0.14."
