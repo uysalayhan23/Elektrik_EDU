@@ -1,0 +1,64 @@
+{
+  "status": "CONTENT_SOURCE_COMPARED_WINDOWS_EDGE_OPEN",
+  "source": {
+    "title": "Temel Elektrik-Elektronik 9",
+    "department": "Elektrik Elektronik Teknolojisi",
+    "publisher": "MEB",
+    "isbn": "978-975-11-9107-6",
+    "providedCopySha256": "cdcff93a7971e3a428131fcad1997f6ea5370b305395a61828f7fe43708c59f7",
+    "reviewedPrintedPages": [84, 91],
+    "pdfStoredInPublicRepository": false,
+    "sourceTextOrImagesRepublished": false
+  },
+  "scope": [
+    {
+      "order": "4.1.1",
+      "printedPages": [84, 84],
+      "bookTopics": ["source", "fuse/protection", "switch/control", "receiver/load", "conductor/cable", "element-function activity"],
+      "originalPracticeSeparated": ["ammeter/voltmeter connection explanation", "ideal-load calculation"],
+      "adaptedBookActivityQuestions": 5
+    },
+    {
+      "order": "4.1.2",
+      "printedPages": [85, 86],
+      "bookTopics": ["open, closed and short circuits", "series, parallel and mixed connections", "series/parallel fault comparison"],
+      "originalPracticeSeparated": ["equal-resistor series calculation", "equal-resistor parallel calculation", "open-switch source-voltage clarification", "low-impedance technical short-circuit explanation"],
+      "adaptedBookActivityQuestions": 4
+    },
+    {
+      "order": "Application 4.1",
+      "printedPages": [87, 88],
+      "bookTopics": ["five-load mixed-circuit practical activity", "six switch-setting observations", "S1/S5 interpretation questions"],
+      "sourceReview": "Read for sequence/context; existing application source was not changed in this delta."
+    },
+    {
+      "order": "4.2.1",
+      "printedPages": [89, 89],
+      "bookTopics": ["current, voltage, resistance, frequency, power, energy", "DC/AC", "reasons for measurement"],
+      "originalPracticeSeparated": ["Ohm calculation", "power/energy formulas and numerical example", "frequency-period calculation", "current-magnitude clarification"]
+    },
+    {
+      "order": "4.2.2",
+      "printedPages": [90, 90],
+      "bookTopics": ["single/multifunction instruments", "recording/indicating/analyzing instruments", "analog/digital display"],
+      "originalPracticeSeparated": ["measurement connection and safety reminders"]
+    },
+    {
+      "order": "4.2.3",
+      "printedPages": [91, 91],
+      "bookTopics": ["measurement range", "measurement limit", "accuracy class and selection"],
+      "originalPracticeSeparated": ["display resolution", "detailed digital accuracy example", "safety-category clarification"]
+    }
+  ],
+  "changedFiles": ["app/batch/content.js", "NEXT_TASK.md"],
+  "preserved": ["CGI runtime and models", "schematic runtime", "experiment and measurement runtime", "recording/storage runtime", "existing audio assets and voice runtime"],
+  "checks": {
+    "javascriptSyntax": "PASS",
+    "gitDiffWhitespace": "PASS",
+    "lessonDataReadable": "PASS",
+    "windowsEdge": "NOT_RUN",
+    "userVisualAcceptance": "NOT_RUN",
+    "newActions": 0
+  },
+  "acceptance": "Do not mark the stage complete before Windows/Edge user acceptance under PROJECT_MANIFESTO.md §0.14."
+}

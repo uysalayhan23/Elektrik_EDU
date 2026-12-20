@@ -1,3 +1,13 @@
+# 2026-12-20 — Kullanıcı sağladığı kitapla 4.1.1–4.2.3 kapsam karşılaştırması
+
+Kaynak kitap: **Temel Elektrik-Elektronik 9**, Elektrik Elektronik Teknolojisi, MEB, ISBN 978-975-11-9107-6. Kullanıcının sağladığı PDF, 4.1.1–4.2.3 için basılı s.84–91 aralığında okundu. Dosyanın kendisi ve sayfa görüntüleri public repoya alınmadı; repo kitap metni/görselleri yayımlamıyor. Kaynak özeti `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
+
+`app/batch/content.js`: 4.1.1’de kitaptaki beş devre elemanı işlevi ayrı işaretlendi; ölçme bağlantısı özgün pekiştirme olarak ayrıldı; altı elemanlı kitap etkinliği uyarlanmış açıklamalı sorulara eklendi. 4.1.2’de açık/kapalı/kısa devre, seri/paralel/karışık bağlantı ve seri-paralel arıza karşılaştırması kitap kapsamı olarak ayrıldı; ideal dirençli sayısal örnekler özgün pekiştirme diye işaretlendi. Kısa devre anlatımında fiziksel deneme yok; empedans ve koruma sınırları açıklandı. Mevcut CGI, şema, deney, kayıt ve ses uygulama kaynakları değiştirilmedi.
+
+Kitap sırasındaki mevcut 4.2.1–4.2.3 kapsamı kitapla karşılaştırıldı; kitapta olmayan Ohm/güç-enerji hesapları, çözünürlük ve güvenlik açıklamaları özgün pekiştirme olarak işaretlendi. AC/DC anlatımı kitap kapsamını koruyup doğru akım büyüklüğünün değişebileceğini ek teknik açıklama olarak ayırdı. 4.2.2 çok fonksiyonlu cihazların görevleri netleştirildi. 4.3 ve sonrası sıradaki üretim/karşılaştırma hedefidir.
+
+Kontrol: JavaScript sözdizimi ve Git boşluk denetimi PASS; 4.1.1 5 bölüm/10 soru, 4.1.2 6 bölüm/9 soru, 4.2.1 6 bölüm/4 soru, 4.2.2 4 bölüm/4 soru, 4.2.3 4 bölüm/4 soru yapısal okunabilirlik PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN; aşama tamamlandı sayılmaz. Yeni Actions kullanılmadı. Kullanıcı Windows/Edge kabulü alınmadan kapı kapatılmaz. §0.14 ve görsel, elektriksel, pedagojik, yayın kilitleri korunur.
+
 # Aktif öncelik — 2026-12-16 kullanıcı konsept onayı
 
 ## 0.8. Onaylı sade fotogerçekçi üretim konsepti ve ünite sırası — 2026-12-16 (LOCKED)

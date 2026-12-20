@@ -544,26 +544,31 @@ window.EDU_BATCH=[
     "bridge": "Bir devreyi anlamak için önce parçalarını tanıyalım. Bir el fenerindeki pil, anahtar, kablolar ve lamba bize iyi bir başlangıç örneği verir.",
     "sections": [
       [
-        "Kaynak ve kapalı yol",
-        "El fenerindeki pil, devrenin enerji kaynağıdır. Pilin iki ucu arasında bir gerilim bulunur; devre uygun bir yük üzerinden kapalı bir yol oluşturduğunda akım geçebilir. Anahtar açıkken bu yol kesilir ve ideal modelde yük akımı sıfır olur. Yani kaynak devrede olsa bile açık yol lambayı çalıştırmaz."
+        "Kitap kapsamı + özgün açıklama · Kaynak ve kapalı yol",
+        "El fenerindeki pil, devrenin enerji kaynağıdır; kimyasal enerjiyi elektrik enerjisine dönüştürür. Başka kaynaklar da farklı enerji biçimlerinden elektrik enerjisi sağlayabilir. Pilin iki ucu arasında bir gerilim bulunur; devre uygun bir yük üzerinden kapalı bir yol oluşturduğunda akım geçebilir. Anahtar açıkken bu yol kesilir ve ideal modelde yük akımı sıfır olur. Yani kaynak devrede olsa bile açık yol lambayı çalıştırmaz."
       ],
       [
-        "Koruma ve anahtar",
+        "Kitap kapsamı + özgün güvenlik açıklaması · Koruma ve anahtar",
         "Anahtar, devreyi normal kullanımda açıp kapatmamızı sağlar. Sigorta ise belirlenmiş akım koşulları aşıldığında devreyi ayırmaya yardımcı olan bir koruma elemanıdır; anahtarın yaptığı işle aynı değildir. Sigorta her elektrik tehlikesini tek başına ortadan kaldırmaz ve doğru seçilmesi gerekir. Bu sanal modelde sigorta çizilmemiştir; sahnede anahtarın, yüklerin ve bağlantı yolunun davranışını inceleyeceğiz."
       ],
       [
-        "Yük",
+        "Kitap kapsamı + özgün model açıklaması · Alıcı (yük)",
         "Yük, devreden aldığı elektrik enerjisini başka bir enerji türüne dönüştüren elemandır. Lamba ışık ve ısı, motor hareket üretir; dirençli bir ısıtıcıda ise ısı öne çıkar. Her yük aynı biçimde davranmaz: bu sahnedeki lambalar hesaplamayı anlaşılır kılmak için ideal direnç modeliyle temsil edilir. Gerçek lambaların iç yapısı bu basit modelden farklı olabilir."
       ],
       [
-        "İletken ve ölçme",
-        "İletkenler devre elemanlarını birbirine bağlayarak akım yolunu oluşturur. Gerilim iki nokta arasındaki farktır; ampermetre akımı ölçmek için devre koluna seri, voltmetre ise iki nokta arasına paralel bağlanır. Buradaki sanal ölçümler düşük gerilimli eğitim modeline aittir. Gerçek şebeke devresinde bağlantı denemesi yapma."
+        "Kitap kapsamı · İletken (kablo)",
+        "İletken, devre elemanlarını birbirine bağlar ve devre yolunu oluşturur. Kitapta bu başlık altında kablonun devredeki görevi tanıtılır."
+      ],
+      [
+        "Özgün pekiştirme · Ölçme bağlantıları",
+        "Ölçme aletlerini de devre üzerinde tanıyalım: ampermetre akımı ölçülecek kola seri, voltmetre ise gerilimi ölçülecek iki nokta arasına paralel bağlanır. Buradaki sanal ölçümler düşük gerilimli eğitim modeline aittir; gerçek şebeke devresinde bağlantı denemesi yapma."
       ]
     ],
     "cues": [
       "Pil kaynaktır; açık anahtar akım yolunu keser. Kaynak gerilimi ile akımın aynı şey olmadığını hatırla.",
       "Anahtar normal kontrol içindir, sigorta aşırı akım korumasına yardımcı olur. Görevleri birbirine karıştırma.",
       "Bu sahnede görülen lambalar ideal dirençlerle modellenmiştir; gerçek ürünlerin davranışı farklı olabilir.",
+      "Kablo elemanları bağlayarak akım yolunu oluşturur.",
       "Ampermetre seri, voltmetre paralel bağlanır. Bu dersteki sanal ölçüm gerçek şebeke uygulaması değildir."
     ],
     "questions": [
@@ -614,10 +619,40 @@ window.EDU_BATCH=[
         ],
         0,
         "Ohm yasasına göre I = V/R = 12/6 = 2 A."
+      ],
+      [
+        "Kitaptaki Sıra Sizde için eşleştir: pil, devrede hangi görevi üstlenir?",
+        ["Kaynak", "Alıcı", "Kontrol elemanı"],
+        0,
+        "Pil devreye elektrik enerjisi sağlayan kaynaktır. Bu, kitaptaki eleman-görev etkinliğinin uyarlanmış sorusudur."
+      ],
+      [
+        "LED lamba ve elektrik motoru, elektrik enerjisini hangi biçimlere dönüştüren alıcılardır?",
+        ["Lamba ışık ve ısıya, motor harekete", "İkisi de yalnız elektrik enerjisi depolar", "Motor ışığa, lamba harekete"],
+        0,
+        "Lamba ışık ve ısı, motor hareket üretir. Soru kitaptaki eleman-görev etkinliğini uyarlayarak sorar."
+      ],
+      [
+        "Zil teli devrede hangi elemanın görevine örnektir?",
+        ["İletken", "Kaynak", "Alıcı"],
+        0,
+        "Zil teli elemanlar arasında iletken yol oluşturur."
+      ],
+      [
+        "Zil butonu hangi temel eleman türüne örnektir?",
+        ["Kontrol elemanı (anahtar)", "Yük", "Kaynak"],
+        0,
+        "Buton, devreyi kontrol etmek için kullanılan bir anahtar türüdür."
+      ],
+      [
+        "Televizyon devrede hangi temel görevi üstlenir?",
+        ["Alıcı (yük)", "Sigorta", "İletken"],
+        0,
+        "Televizyon elektrik enerjisini görüntü ve ses gibi başka enerji biçimlerine dönüştüren bir alıcıdır."
       ]
     ],
     "note": "Kaynağın, anahtarın, yükün ve ölçü aletlerinin görevlerini kendi sözcüklerinle anlat. Bu sorular ders içi pekiştirme içindir; kitap sonu sorularının yerine geçmez.",
-    "assessmentLabel": "Özgün pekiştirme soruları"
+    "assessmentLabel": "Kitap etkinliklerinin uyarlanmış soruları + özgün pekiştirme"
   },
   {
     "key": "types",
@@ -633,27 +668,37 @@ window.EDU_BATCH=[
     "bridge": "Devre elemanlarını tanıdık. Şimdi aynı elemanların bağlantı biçimi değişince akım yolunun ve ölçümlerin nasıl değiştiğine bakalım.",
     "sections": [
       [
-        "Açık ve kapalı devre",
-        "Kapalı devrede kaynak, iletken yol ve yük uygun biçimde birleşir; ideal koşullarda akım geçer. Anahtarın açılması veya bir iletkenin kopması yolu kesebilir. Akımın sıfır olması, kaynağın uçları arasındaki gerilimin de sıfır olduğu anlamına gelmez."
+        "Kitap kapsamı + özgün açıklama · Açık ve kapalı devre",
+        "Kapalı devrede anahtar kapalıdır; kaynak, iletken yol ve yük uygun biçimde birleştiğinde ideal koşullarda akım geçer ve alıcı çalışır. Açık anahtar, kopuk iletken, atmış sigorta veya açık arızalı alıcı yolu kesebilir. Akımın sıfır olması, kaynağın uçları arasındaki gerilimin de sıfır olduğu anlamına gelmez."
       ],
       [
-        "Kısa devre",
-        "Kısa devre, yükü devre dışı bırakabilecek kadar düşük empedanslı istenmeyen bir bağlantıdır. Kaynağın uçlarını doğrudan birleştirmek akımı tehlikeli biçimde yükseltebilir; bunu gerçek devrede denemeyiz. Bu derste kısa devrenin sonucu yalnızca açıklanır, sanal sahne de böyle bir bağlantı kurmaz."
+        "Kitap kapsamı + özgün teknik açıklama · Kısa devre",
+        "Kitap kısa devreyi akımın alıcıyı by-pass eden istenmeyen yoluyla açıklar. Teknik olarak önemli olan, akımın düşük empedanslı arıza yoluna yönelmesidir; akım yollar arasında empedanslarına göre paylaşılabilir. Koruma elemanının devreyi ayırması beklenir, ancak sigorta her tehlikeyi önleme garantisi değildir. Kaynağın uçlarını doğrudan birleştirmeyiz; bu derste durum yalnızca açıklanır."
       ],
       [
-        "Seri bağlantı",
-        "Seri devrede elemanlar tek bir akım yolu üzerinde art arda bağlanır. Aynı akım her seri elemandan geçer ve dirençler toplanır: iki adet 12 Ω direnç için toplam 24 Ω olur. Kaynak 12 V ise ideal devrede akım 12/24 = 0,5 A'dır; gerilim elemanlar arasında paylaşılır."
+        "Kitap kapsamı · Seri bağlantı",
+        "Seri devrede alıcılar art arda bağlanır: bir alıcının çıkışı sonraki alıcının girişine gider. Böylece alıcılar için tek bir ortak akım yolu oluşur."
       ],
       [
-        "Paralel ve karışık bağlantı",
-        "Paralel kollarda elemanlar aynı iki düğüm arasına bağlanır; bu nedenle her kolun uç gerilimi aynıdır. İki eşit 12 Ω direnç paralel bağlanırsa eşdeğer direnç 6 Ω olur. Bir kol açılırsa diğer kolun yolu sürebilir; karışık devrede ise seri ve paralel bölümler birlikte bulunur."
+        "Kitap kapsamı · Paralel ve karışık bağlantı",
+        "Paralel devrede alıcıların girişleri bir ortak noktada, çıkışları başka bir ortak noktada birleşir. Karışık devrede seri ve paralel bağlantı bölgeleri birlikte bulunur. Kitabın arıza karşılaştırmasında seri devrede bir alıcı devre dışı kalınca yol kesilir; paralel devrede sağlam kol çalışmayı sürdürebilir."
+      ],
+      [
+        "Özgün pekiştirme · Seri devre hesabı",
+        "İki adet 12 Ω ideal direnç seri bağlanırsa eşdeğer direnç 24 Ω olur. Kaynak 12 V ise akım 12/24 = 0,5 A'dır. Bu sayısal örnek, kitapta bu alt başlıkta verilen tanıma ek açıklamadır."
+      ],
+      [
+        "Özgün pekiştirme · Paralel devre hesabı",
+        "İki eşit 12 Ω ideal direnç paralel bağlanırsa eşdeğer direnç 6 Ω olur. Her kolun uç gerilimi aynıdır; koldaki akımlar dirençlere bağlı olarak paylaşılır. Bu sayısal örnek, kitapta bu alt başlıkta verilen tanıma ek açıklamadır."
       ]
     ],
     "cues": [
       "Açık devrede kaynak gerilimi bulunabilir; akımın kesilmesiyle gerilimi karıştırma.",
       "Kısa devre arıza durumudur. Kaynak uçlarını doğrudan bağlamıyoruz; yalnızca güvenli açıklamayı inceliyoruz.",
-      "Seride akım ortaktır ve dirençler toplanır. 12 Ω + 12 Ω = 24 Ω.",
-      "Paralelde gerilim ortaktır. İki eşit 12 Ω dirençte eşdeğer direnç 6 Ω olur."
+      "Seri bağlantıda alıcılar art arda tek bir ortak yol oluşturur.",
+      "Paralel devrede girişler ve çıkışlar ayrı ortak noktalarda birleşir.",
+      "Seride dirençler toplanır: 12 Ω + 12 Ω = 24 Ω. Bu özgün sayısal pekiştirmedir.",
+      "Paralelde iki eşit 12 Ω direncin eşdeğeri 6 Ω olur. Bu özgün sayısal pekiştirmedir."
     ],
     "questions": [
       [
@@ -702,10 +747,34 @@ window.EDU_BATCH=[
         ],
         0,
         "Paralel elemanlar aynı iki düğüme bağlandığı için uç gerilimleri aynıdır."
+      ],
+      [
+        "Kitaptaki devre türleri etkinliğinde anahtar açık ve alıcı akım almıyorsa bu hangi devredir?",
+        ["Açık devre", "Kapalı devre", "Paralel devre"],
+        0,
+        "Açık devrede yol kesilir ve alıcıdan akım geçmez. Bu, kitap etkinliğinin uyarlanmış sorusudur."
+      ],
+      [
+        "Anahtar kapalı ve alıcıdan akım geçiyorsa devre nasıl adlandırılır?",
+        ["Kapalı devre", "Açık devre", "Kopuk devre"],
+        0,
+        "Kapalı devrede akım yolu tamamlanmıştır; uygun koşullarda alıcı çalışır."
+      ],
+      [
+        "Kitaptaki Görsel 4.3 türü sınıflandırmada, akım yükü by-pass eden istenmeyen düşük empedanslı yola yönelmişse hangi arıza türü düşünülür?",
+        ["Kısa devre", "Kapalı devre", "Seri bağlantı"],
+        0,
+        "Bu kısa devre durumudur. Gerçek devrede oluşturulmaz; yalnızca devre türünü tanımak için incelenir."
+      ],
+      [
+        "Kitaptaki arıza karşılaştırmasına göre seri devrede bir alıcı devre dışı kalırsa sağlam alıcı neden çalışmayı bırakabilir?",
+        ["Ortak akım yolu kesilir", "Diğer alıcı otomatik paralel kola dönüşür", "Kaynak gerilimi her durumda sıfırlanır"],
+        0,
+        "Seri bağlantıda alıcılar aynı akım yolundadır; yoldaki açıklık diğer alıcıya da akım geçmesini engeller. Bu, kitap etkinliğinin özgün ifadeyle uyarlanmış sorusudur."
       ]
     ],
     "note": "Seri ve paralel devrede akım yolu, gerilim ve eşdeğer direncin farkını açıkla. Bu sorular ders içi pekiştirme içindir; kitap sonu sorularının yerine geçmez.",
-    "assessmentLabel": "Özgün pekiştirme soruları"
+    "assessmentLabel": "Kitap etkinliklerinin uyarlanmış soruları + özgün pekiştirme"
   },
   {
     "key": "five",
@@ -799,26 +868,37 @@ window.EDU_BATCH=[
     "bridge": "Devrenin çalıştığını gözledik. Ölçülebilir değerler, çalışmanın nasıl ve ne kadar olduğunu anlamamıza yardım eder.",
     "sections": [
       [
-        "U, I, R",
-        "Gerilim U volt (V), akım I amper (A), direnç R ohm (Ω) ile ifade edilir. İdeal omik yükte I=U/R. Akım elektrik yükünün akış hızıdır; geleneksel yön pozitif yük yönüdür."
+        "Kitap kapsamı · U, I, R",
+        "Gerilim U ve volt (V), akım I ve amper (A), direnç R ve ohm (Ω) ile gösterilir. Akım, devredeki elektrik yükü hareketiyle ilişkilidir; burada geleneksel akım yönünü kullanacağız."
       ],
       [
-        "Güç ve enerji",
-        "DC omik yükte P=UI; birim watt. Sabit güç için E=P×t; t saatse Wh elde edilir. 1 kWh=1000 Wh. Örneğin 12 V ve 24 Ω yükte 0,5 A ve 6 W; 2 saatte 12 Wh."
+        "Özgün pekiştirme · Ohm bağıntısı",
+        "İdeal omik yükte I=U/R bağıntısı akım, gerilim ve direnç arasındaki ilişkiyi gösterir. Örneğin 12 V kaynak ve 24 Ω dirençte I=12/24=0,5 A olur. Bu hesap, kitapta bu sayfada verilen büyüklük tanımlarına eklenmiştir."
       ],
       [
-        "AC ve DC",
-        "DC akımın yönü değişmez; büyüklüğü değişebilir. AC periyodik yön değiştirir. Sinüzoidal AC için f=1/T; 50 Hz için T=20 ms. AC güçte etkin değer ve faz ilişkisi önemlidir."
+        "Kitap kapsamı · Güç ve enerji",
+        "Güç birim zamanda yapılan işi anlatır; P ile, watt (W) birimiyle gösterilir. Elektrik enerjisi, elektrik akımının yaptığı işle ilişkilidir; E ile ve watt-saat (Wh) birimiyle ifade edilir."
       ],
       [
-        "Neden ölçeriz?",
+        "Özgün pekiştirme · Güç ve enerji hesabı",
+        "DC omik yükte P=UI bağıntısını kullanabiliriz. Sabit güçte E=P×t; süre saat cinsindeyse enerji Wh çıkar. 1 kWh=1000 Wh. Örneğin 12 V ve 24 Ω yükte akım 0,5 A, güç 6 W; 2 saatte enerji 12 Wh olur. Bu bağıntı ve sayılar, kitapta bu sayfada verilen tanımlara ek örnektir."
+      ],
+      [
+        "Kitap kapsamı + özgün açıklama · AC ve DC",
+        "Kitap, doğru ve alternatif akımı yön ve değerin zamanla değişmesi açısından tanıtır. Daha genel olarak doğru akımın yönü değişmez; büyüklüğü zamanla değişebilir. Alternatif akımın yönü ve değeri değişir. Sinüzoidal AC için f=1/T; 50 Hz için T=20 ms. AC güçte etkin değer ve faz ilişkisi önemlidir."
+      ],
+      [
+        "Kitap kapsamı · Neden ölçeriz?",
         "Arıza, enerji tüketimi, yük uygunluğu ve güvenlik kontrolü için ölçüm gerekir. Gerilimsizliği doğrulamak özel güvenli çalışma prosedürüdür; tek bir rastgele ölçüm yeterli değildir."
       ]
     ],
     "cues": [
-      "Gerilim iki nokta arasındaki potansiyel farktır; akım bir daldan geçen yük akışıdır.",
-      "Güç enerji aktarım hızını, enerji ise belirli sürede aktarılan miktarı anlatır.",
-      "DC her zaman sabit büyüklük demek değildir. AC için periyot ve frekans ilişkisini incele."
+      "Gerilim, akım ve direnç sembollerini ve birimlerini eşleştir.",
+      "İdeal omik yükte Ohm bağıntısını kullanarak akımı hesapla.",
+      "Güç ve elektrik enerjisi farklı büyüklüklerdir; birimlerini ayırt et.",
+      "Güç ile süreyi kullanarak enerji tüketimini hesapla.",
+      "DC ile AC davranışını ve sinüzoidal AC’de frekans-periyot ilişkisini karşılaştır.",
+      "Ölçümün arıza bulma, çalışma koşulu ve enerji tüketimi takibindeki rolünü düşün."
     ],
     "questions": [
       [
@@ -878,19 +958,19 @@ window.EDU_BATCH=[
     "bridge": "Büyüklükleri tanıdığımıza göre hangi aracı neden seçeceğimizi öğrenebiliriz.",
     "sections": [
       [
-        "4.2.2.1 Fonksiyonuna göre",
-        "Tek fonksiyonlu araç bir büyüklüğü ölçer: voltmetre gerilim, ampermetre akım. Multimetre uygun mod ve girişlerle birden çok büyüklüğü ölçebilir. Enerji analizörü uygun bağlantı ve özellikleriyle güç, enerji ve başka değerleri izleyebilir."
+        "Kitap kapsamı · 4.2.2.1 Fonksiyonuna göre",
+        "Tek fonksiyonlu araç bir elektriksel büyüklüğü ölçer; örneğin voltmetre gerilimi ölçer. Multimetre uygun mod ve girişlerle gerilim, akım ve bazı eleman değerlerini inceleyebilir. Enerji analizörü, modeline ve bağlantısına bağlı olarak gerilim, akım, güç, güç katsayısı ve frekans gibi değerleri birlikte izleyebilir."
       ],
       [
-        "4.2.2.2 Gösterim biçimi",
+        "Kitap kapsamı · 4.2.2.2 Gösterim biçimi",
         "Analog göstergede ibre ve skala okunur; paralaksı azaltmak için uygun görüş doğrultusu gerekir. Dijital ekranda rakamlar okunur; basamak sayısı tek başına doğruluk değildir."
       ],
       [
-        "Kayıt ve analiz",
+        "Kitap kapsamı · Kayıt ve analiz",
         "Anlık gösterge değeri şimdi gösterir; kaydedici zamana bağlı örnekleri saklar; analizör birden fazla büyüklükten ilişkiler çıkarabilir. Ölçüm bandı ve örnekleme özellikleri amaca göre seçilir."
       ],
       [
-        "Doğru bağlantı",
+        "Özgün güvenlik pekiştirmesi · Doğru bağlantı",
         "Gerilim ölçümü iki nokta arasına, akım ölçümü uygun seri yola veya uygun pens yöntemine yapılır. Direnç ölçümü enerjisiz ve uygun biçimde ayrılmış devrede yapılır. Bu bölüm yalnız güvenli ideal düşük gerilim simülasyonudur."
       ]
     ],
@@ -952,23 +1032,23 @@ window.EDU_BATCH=[
       91,
       91
     ],
-    "goal": "Ölçme alanı, sınır, çözünürlük ve doğruluğu ayırt etmek.",
+    "goal": "Kitaptaki ölçme alanı, ölçme sınırı ve doğruluk derecesini; özgün pekiştirmedeki çözünürlük kavramını ayırt etmek.",
     "bridge": "Araç tipini seçtik; şimdi ekrandaki değere ne kadar güvenebileceğimizi anlamamız gerekiyor.",
     "sections": [
       [
-        "Ölçme alanı ve sınırı",
+        "Kitap kapsamı · Ölçme alanı ve sınırı",
         "0–20 V örnek ölçüm alanı, alt ve üst sınır arasındaki aralıktır. Üst sınır 20 V olur. Bu örnek bir gerçek cihazın güvenli giriş sınırı veya CAT sınıfı değildir."
       ],
       [
-        "Çözünürlük",
+        "Özgün pekiştirme · Çözünürlük",
         "En küçük gösterim adımıdır. 0,01 V gösterim adımı olan cihazın gerçek hatası 0,01 V olmak zorunda değildir."
       ],
       [
-        "Doğruluk örneği",
+        "Kitap kapsamı + özgün örnek · Doğruluk derecesi",
         "Analog sınıf 1,5 örneğinde tam skalanın %1,5'i: 20 V skalada ±0,3 V (belirtilen referans koşullarında). Dijital cihazlarda ±(%okuma + basamak sayısı) gibi farklı ifadeler olabilir. Simülasyonda ±(%1 okuma + 2 × 0,01 V) örneği kullanılır."
       ],
       [
-        "Seçim ve güvenlik",
+        "Kitap kapsamı + özgün güvenlik açıklaması · Seçim",
         "Ölçülen büyüklük, AC/DC modu, aralık, cihaz giriş koruması ve kullanım kategorisi ayrı ayrı uygun olmalıdır. Simülasyondaki aralık gerçek şebekede güvenli ölçüm izni değildir."
       ]
     ],
