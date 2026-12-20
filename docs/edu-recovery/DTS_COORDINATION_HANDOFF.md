@@ -843,3 +843,8 @@ Açık kabul: Windows/Edge’de henüz çalıştırılmadı; kullanıcı görsel
 ## 2026-12-20 — Ortak yerleşim tema değişkeni düzeltmesi
 
 `common-workspace-v1.css` güncellendi: uygulama yüzeyi ve kartlar artık sabit renk yerine mevcut `--bg`, `--ink`, `--theme-surface`, `--line` ve `--theme-primary` değerlerini kullanır. Kaynak commit `3f314372142af882c0922ab559c68835ffd61617`; yeni stil blob `7c40c7bf36a31cfc713ac49f05d818056e0e99f6`. Böylece adaptör kullanıcı tema seçimini sabitlemez. Kaynak readback yapıldı; Windows/Edge tema ve yerleşim kabulü NOT_RUN.
+
+
+## 2026-12-20 — Ortak alt ses ve gezinme şeridi
+
+Önceki yapısal bağdaştırıcı iki sütun düzenini değiştirmediği için kullanıcı ekranında yeterince görünür fark üretmedi; bu düzeltme gereklidir. app/lesson-shell/lesson.html içinde ortak sabit alt şerit eklendi: Dinle/Durdur, mevcut ilerleme ve Önceki/Sonraki. Düğmeler iframe içindeki özgün motor düğmelerini çağırır; bölüm ilerlemesi #eduStepStatus veya mevcut progress öğesinden izlenir. Ders değişiminde sayaç dinleyicisi temizlenir; 4.1.1 onaylı pilotun kendi alt çubuğuna dokunulmaz. common-workspace-v1.css aynı kontrollerin iç sayfadaki kopyalarını gizleyerek ortak alt şeridi kullanır. Kod commit’leri: 412b7302f7b199163258d43175f830ba3839ce0b, 9471f5c2e1e8ba9e45bea5795b09f53ace168d13, ce977631b5b907ebf88eb5454c648333ca35312e. Main’den dosya readback PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN; aşama tamamlanmadı.
