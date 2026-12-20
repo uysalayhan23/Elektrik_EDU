@@ -831,3 +831,10 @@ The new user recording confirms title and routing changes alone left Uyg. 4.1 in
 ## Offline CSS cache-busting follow-up (2026-12-20)
 
 A second video showed the prior common-body override had not appeared. Added `app/lesson-shell/embedded-ui-v2.css` and changed the shared shell fallback plus seven lesson documents to the new asset URL, with direct objective/source/comparison selectors. This removes reuse of the old stylesheet URL as a potential offline cache path; whether caching caused the stale view is not yet established. Windows/Edge readback and user acceptance remain open; no claim of completion.
+
+
+## 2026-12-20 — Ortak çalışma alanı yapısal bağdaştırıcısı
+
+Kaynak commit: `e1254b6c7974023faebdc868ae5fb2607cf21c57`; kaynak blob `app/lesson-shell/lesson.html` = `2c7b7ff6d724d013db2035947f1a78a72204511f`; yeni ortak stil `app/lesson-shell/common-workspace-v1.css` = `e68bd7fc6fbe51ed41b3dd955c3fc12031ecc2da`. Uyg. 4.1 kaydı `batch:five → ../batch/lesson.html?lesson=five` olarak doğrulandı. Ortak kabuk artık uyumlu eski runtime’larda #lab ile öğretmen bölümünü DOM düğümlerini yeniden oluşturmadan tek `.edu-common-workspace` yapısına alıyor; ortak 3D deney/anlatım başlıkları ve merkezi responsive stil uygulanıyor. Mevcut düğüm kimlikleri, event listener’lar ve motor sahipliği korunur. Bu, eski gövdeyi yalnız iframe içinde bırakma yaklaşımının ötesinde yapısal sunum değişikliğidir. Kaynak dosyaları GitHub’dan main üzerinden yeniden okundu.
+
+Açık kabul: Windows/Edge’de henüz çalıştırılmadı; kullanıcı görsel kabulü alınmadı. 4.1.1 onaylı pilot kendi altın görünümünde korunuyor. Bu kaynak değişikliği §0.14/§0.15 kapsamında tüm derslerin aynı göründüğünün kanıtı değildir ve aşama tamamlandı sayılmaz. DTS deposuna alım/yazım yapılmadı.
