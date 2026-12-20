@@ -1,3 +1,9 @@
+# 2026-12-20 — Kök ekrandaki pilot bağlantıları kaldırıldı
+
+Kullanıcının “değişmedi, eski pilot açılıyor” geri bildirimi üzerine gerçek giriş noktaları yeniden izlendi. Önceki düzeltmeler Ders ve sayfa indeksini hedeflemişti; kök `index.html` içindeki 4.3/4.4/frekans bağlantıları ve 4.7 R125 test düğmesi eski pilotları doğrudan açıyordu. `index.html` ölçüm kısayolları ortak `app/lesson-shell/lesson.html` rotalarına alındı. `app/dashboard.js` içindeki 4.7 arşiv kısayolu da ortak kabuğa çevrildi ve ünite listesine sonradan eklenen R125 ayrıntılı laboratuvar düğmesi kaldırıldı. Öğrenme indeksi V20 bağlantıları da ortak kabukta; iç runtime yolları registry’de mevcut ders motorlarını koruyor.
+
+Uzak `main` readback: kök ölçüm linkleri ve dashboard 4.7 rotası ortak kabukta; eski doğrudan pilot linkleri kaldırılmış durumda. Windows/Edge kullanıcı ekranı kabulü hâlâ NOT_RUN; eski yerel kopya/ZIP bu commitleri içermeyebilir. Kullanıcı güncel main kaynağını açtıktan sonra hâlâ eski rota görürse gerçek açık URL incelenmeli. Aşama kabul edildi sayılmaz.
+
 # 2026-12-20 — 4.1.1 ders açılış hatası ve ortak rota düzeltmesi
 
 Kullanıcı 4.1.1 dışındaki derslerin ortak arayüzde açılmadığını bildirdi. Önceki rota düzeltmesi eksikti: alias kayıtları ortak `lesson.html` dosyasını yeniden açarak iç içe/özyinelemeli kabuk oluşturuyordu; 4.1.2/4.7 ilk eşleşmeleri de eski pilotlara gidiyordu. 4.1.1’in onaylı görünümü korundu; diğer 89 alias gerçek batch/measurement/installation/bell vb. ders runtime’larına yönlendirildi, dış arayüz ortak shell’de kalıyor.
