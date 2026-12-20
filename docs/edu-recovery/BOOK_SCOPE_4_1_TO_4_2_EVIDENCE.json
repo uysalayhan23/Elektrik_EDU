@@ -48,9 +48,17 @@
       "printedPages": [91, 91],
       "bookTopics": ["measurement range", "measurement limit", "accuracy class and selection"],
       "originalPracticeSeparated": ["display resolution", "detailed digital accuracy example", "safety-category clarification"]
+    },
+    {
+      "order": "4.3",
+      "printedPages": [92, 95],
+      "bookTopics": ["voltmeter function and symbol", "parallel connection on AC and DC", "kV/V/mV units", "three solved conversions", "three Sıra Sizde conversions", "AC/DC voltmeter practical with S1/S2 and an open load switch"],
+      "originalPracticeSeparated": ["350 mV conversion", "open-switch voltage explanation", "low-voltage-only virtual replacement for the book's AC mains setup"],
+      "adaptedBookQuestionsAdded": 6,
+      "cgiSchematicExperimentRecordingAndAudioRuntimeChanged": false
     }
   ],
-  "changedFiles": ["app/batch/content.js", "NEXT_TASK.md"],
+  "changedFiles": ["app/batch/content.js", "app/measurement/content.js", "NEXT_TASK.md"],
   "preserved": ["CGI runtime and models", "schematic runtime", "experiment and measurement runtime", "recording/storage runtime", "existing audio assets and voice runtime"],
   "checks": {
     "javascriptSyntax": "PASS",

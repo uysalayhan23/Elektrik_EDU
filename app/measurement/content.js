@@ -12,24 +12,32 @@ window.EDU_MEASURE=[
       92,
       95
     ],
-    "goal": "Voltmetre iki düğüm arasındaki potansiyel farkı ölçer. Paralel bağlanır; ideal giriş direnci sonsuzdur, gerçek cihazın giriş direnci sonludur.",
+    "goal": "Voltmetrenin görevini ve paralel bağlantısını açıkla; gerilim birimlerini dönüştür ve AC/DC deneyinde yük açıkken göstergeyi yorumla.",
     "bridge": "Önceki dersin ölçme alanı ve doğruluk kavramlarını gerçek devre davranışıyla ilişkilendirelim.",
     "sections": [
       [
-        "Temel prensip",
-        "Voltmetre iki düğüm arasındaki potansiyel farkı ölçer. Paralel bağlanır; ideal giriş direnci sonsuzdur, gerçek cihazın giriş direnci sonludur."
+        "Kitap kapsamı · Voltmetrenin görevi ve bağlantısı",
+        "Voltmetre, iki nokta arasındaki gerilim farkını ölçer. Şemada daire içindeki V ile gösterilir; DC ve AC devrelerinde ölçülecek iki nokta arasına paralel bağlanır. Gerçek cihazın ölçüm kademesi ve girişleri üretici yönergesine göre seçilir."
       ],
       [
-        "Bağlantı ve davranış",
-        "Kitap şemasında S1 ölçme düğümünü, S2 yükü kontrol eder. S1 kapalı ve S2 açıkken ideal voltmetre kaynak gerilimini gösterirken yük akımı sıfırdır. İki anahtar açıkken tamamen yalıtılmış ölçüm düğümü tanımsız olabilir."
+        "Kitap kapsamı · Gerilim birimleri",
+        "Kilo (k) bin katı, mili (m) binde biri anlamına gelir: 1 kV = 1000 V, 1 V = 1000 mV. Birimi dönüştürürken aynı gerilimi başka bir ölçekle yazarız."
       ],
       [
-        "Hesap ve yorum",
-        "DC polaritesi ve AC etkin değer farklı ölçümlerdir. 1 kV=1000 V; 1 V=1000 mV. 350 mV=0,35 V."
+        "Kitap kapsamı · Dönüşüm örneği",
+        "Örnek olarak 5 kV = 5000 V; 2500 mV = 2,5 V; 0,75 V = 750 mV. Önce kademenin çarpanını belirle, sonra sayıyı uygun yönde 1000 ile çarp veya böl."
       ],
       [
-        "Sanal deney ve güvenlik",
-        "Kitabın 230 V AC uygulamasının yerine yalnız 6–18 V sanal sinüzoidal kaynak kullanıyoruz. Açık anahtar gerilimsizlik kanıtı değildir. Gerçek cihaz ve giriş güvenlik sınırları ayrıca doğrulanır."
+        "Kitap kapsamı · AC/DC uygulamasında yük anahtarı",
+        "Kitap deneyinde S1 ve S2 kapalıyken DC ve AC yükleri çalışır; voltmetre değerleri gözlenir. S2 açılınca yük akımı kesilir ve lamba söner. S1 ölçüm yolunu bağlı tuttuğu için voltmetre, bağlantı düzenine göre kaynak gerilimini göstermeye devam edebilir."
+      ],
+      [
+        "Özgün pekiştirme · Okumayı yorumla",
+        "DC ölçümünde uçların yönü gösterge işaretini etkileyebilir; AC ölçümünde ekranda çoğunlukla etkin değer okunur. Açık yük anahtarı, voltmetrenin uçlarında gerilim bulunmadığını tek başına kanıtlamaz. İki nokta arasındaki değeri ve gerçek cihazın özelliklerini ayrıca değerlendir."
+      ],
+      [
+        "Sanal model sınırı · Uygulama koşulları",
+        "Kitaptaki 12 V DC ve 230 V AC deney düzeneği burada düşük gerilimli sanal kaynakla sadeleştirilmiştir. Simülasyon, gerçek şebeke bağlantısı veya ölçüm izni değildir; üretici kılavuzu ve öğretmen gözetimi gerekir."
       ]
     ],
     "cues": [
@@ -39,7 +47,7 @@ window.EDU_MEASURE=[
     ],
     "questions": [
       [
-        "Voltmetre bağlantısı?",
+        "Kitap kapsamı uyarlaması · Voltmetre bağlantısı?",
         [
           "Paralel",
           "Seri"
@@ -48,7 +56,7 @@ window.EDU_MEASURE=[
         "İki düğümün farkını okur."
       ],
       [
-        "S1 kapalı S2 açıkken ölçüm?",
+        "Kitap uygulaması uyarlaması · S1 kapalı ve S2 açıkken ne olabilir?",
         [
           "Daima sıfır",
           "Kaynak gerilimi"
@@ -57,7 +65,7 @@ window.EDU_MEASURE=[
         "Ölçüm düğümü yük anahtarından önce."
       ],
       [
-        "350 mV kaç V?",
+        "Özgün pekiştirme · 350 mV kaç V?",
         [
           "0,35",
           "350"
@@ -66,16 +74,53 @@ window.EDU_MEASURE=[
         "1000'e böl."
       ],
       [
-        "Açık anahtar gerilimsizlik kanıtı mı?",
+        "Özgün pekiştirme · Açık anahtar gerilimsizlik kanıtı mı?",
         [
           "Evet",
           "Hayır"
         ],
         1,
         "Gerilim ayrıca doğrulanır."
+      ],
+      [
+        "Kitap örneği uyarlaması · 5 kV kaç V eder?",
+        ["5000 V", "500 V", "0,005 V"],
+        0,
+        "1 kV = 1000 V olduğundan 5 × 1000 = 5000 V."
+      ],
+      [
+        "Kitap örneği uyarlaması · 2500 mV kaç V eder?",
+        ["2,5 V", "25 V", "250 V"],
+        0,
+        "1000 mV = 1 V; 2500 mV ÷ 1000 = 2,5 V."
+      ],
+      [
+        "Kitap örneği uyarlaması · 0,75 V kaç mV eder?",
+        ["750 mV", "75 mV", "7500 mV"],
+        0,
+        "1 V = 1000 mV; 0,75 × 1000 = 750 mV."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 380 V kaç kV eder?",
+        ["0,38 kV", "3,8 kV", "3800 kV"],
+        0,
+        "1 kV = 1000 V; 380 V ÷ 1000 = 0,38 kV."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 0,60 V kaç mV eder?",
+        ["600 mV", "60 mV", "6000 mV"],
+        0,
+        "0,60 V × 1000 = 600 mV."
+      ],
+      [
+        "Kitaptaki Sıra Sizde uyarlaması · 0,22 kV kaç V eder?",
+        ["220 V", "22 V", "2200 V"],
+        0,
+        "0,22 kV × 1000 = 220 V."
       ]
     ],
     "note": "S2 açıkken voltmetre ile yük akımını karşılaştır.",
+    "assessmentLabel": "Kitap örnekleri ve Sıra Sizde uyarlamaları + özgün pekiştirme",
     "kind": "measurement",
     "app": {
       "order": 2,

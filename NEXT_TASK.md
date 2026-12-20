@@ -1,3 +1,9 @@
+# 2026-12-20 — 4.3 Voltmetre kitap kapsamı ve alıştırmaları
+
+Kullanıcının sağladığı Temel Elektrik-Elektronik 9 kitabının basılı s.92–95’i doğrulandı. `app/measurement/content.js` içinde voltmetrenin görev/sembol/paralel AC-DC bağlantısı, gerilim birimleri ve kitap örnekleri, Sıra Sizde dönüşümleri, S1/S2 uygulama gözlemi açık ayrıldı. Kitaptaki üç örnek ve üç Sıra Sizde sayısal soru uyarlanmış açıklamalı sorular olarak eklendi; 350 mV gibi özgün pekiştirme ayrı etiketlendi. Kitap uygulamasındaki 230 V AC gerçek bağlantıya dönüştürülmedi; mevcut düşük gerilimli sanal model sınırı görünür anlatıldı.
+
+`app/measurement/models.js`, `runtime.js`, CGI, canlı şema, uygulama/kayıt ve ses motorları değiştirilmedi. Kaynak/kanıt kaydı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json` içinde 4.3 kapsamıyla genişletildi. JavaScript syntax, Git whitespace ve içerik veri kontrolü PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN; aşama tamamlandı değil. §0.14 kapısı açık; sonraki kitap sırası 4.4 Ampermetre, sonra 4.5 Frekansmetre.
+
 # 2026-12-20 — Kullanıcı sağladığı kitapla 4.1.1–4.2.3 kapsam karşılaştırması
 
 Kaynak kitap: **Temel Elektrik-Elektronik 9**, Elektrik Elektronik Teknolojisi, MEB, ISBN 978-975-11-9107-6. Kullanıcının sağladığı PDF, 4.1.1–4.2.3 için basılı s.84–91 aralığında okundu. Dosyanın kendisi ve sayfa görüntüleri public repoya alınmadı; repo kitap metni/görselleri yayımlamıyor. Kaynak özeti `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
