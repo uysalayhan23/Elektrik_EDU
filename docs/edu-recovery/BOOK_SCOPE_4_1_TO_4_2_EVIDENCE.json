@@ -300,8 +300,8 @@
       "edu9-tee-4-1-2",
       "shared-shell-routes"
     ],
-    "cause": "The catalog index bypassed dashboard routing and linked directly to old candidate/recovered pages; the registry also had a missing comma, recursive shell aliases and old first-match pilots. The root dashboard also exposed direct 4.3/4.4/frequency links and an R125 4.7 shortcut, bypassing the shared shell. The index sent 4.1.2 to batch:types; that registry alias still loaded the legacy batch runtime, while batch:elements already pointed to the approved common lesson presentation.",
-    "repair": "Restored registry syntax, removed duplicate IDs, retained the approved 4.1.1 route, and pointed each other shared-shell alias to its real module runtime (batch/measurement/installation/bell/etc.) to prevent recursive shell loading. Replaced root dashboard 4.3/4.4/4.5/4.7 shortcuts with lesson-shell routes and removed the remaining R125 detail shortcut. Both canonical edu9-tee-4-1-2 and module batch:types aliases now load review/r125/app/simple/unit41.html?lesson=types, using the existing 4.1.2 text, question data, CGI, schematic and voice controls in the same lesson view as 4.1.1.",
+    "cause": "The catalog index bypassed dashboard routing and linked directly to old candidate/recovered pages; the registry also had a missing comma, recursive shell aliases and old first-match pilots. The root dashboard also exposed direct 4.3/4.4/frequency links and an R125 4.7 shortcut, bypassing the shared shell. The index sent 4.1.2 to batch:types; that registry alias still loaded the legacy batch runtime, while batch:elements already pointed to the approved common lesson presentation. The latest video showed that the lesson-level 'Ders indeksi' link could navigate the index inside the same-origin iframe while the outer shell stayed on batch:five; opening rows from that nested index then nested lesson shells.",
+    "repair": "Restored registry syntax, removed duplicate IDs, retained the approved 4.1.1 route, and pointed each other shared-shell alias to its real module runtime (batch/measurement/installation/bell/etc.) to prevent recursive shell loading. Replaced root dashboard 4.3/4.4/4.5/4.7 shortcuts with lesson-shell routes and removed the remaining R125 detail shortcut. Both canonical edu9-tee-4-1-2 and module batch:types aliases now load review/r125/app/simple/unit41.html?lesson=types, using the existing 4.1.2 text, question data, CGI, schematic and voice controls in the same lesson view as 4.1.1. Updated app/edu-shared-navigation.js so lesson navigation links target the top-level browsing context, preventing an index or lesson shell from being trapped inside the current lesson iframe.",
     "sourceChecks": {
       "javascriptSyntax": "PASS",
       "registryEntryCount": 147,
@@ -318,7 +318,9 @@
       "canonical4_1_2SharedPresentation": "PASS",
       "moduleAlias4_1_2SharedPresentation": "PASS",
       "existingTypesContentAndQuizRetained": "PASS",
-      "cgiSchematicAndVoiceRuntimeRetained": "PASS"
+      "cgiSchematicAndVoiceRuntimeRetained": "PASS",
+      "lessonIndexNavigationTargetsTopLevel": "PASS",
+      "embeddedIndexCannotTrapSharedShellByLessonNav": "PASS"
     },
     "windowsEdge": "NOT_RUN"
   },
