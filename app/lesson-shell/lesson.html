@@ -17,6 +17,14 @@ body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-f
 'use strict';
 const catalog=window.EDU_LESSON_SHELL_REGISTRY;
 const select=document.getElementById('lesson'),frame=document.getElementById('runtime'),status=document.getElementById('status');
+const sharedBar=document.getElementById('edu-shared-controls'),sharedProgress=document.getElementById('sharedProgress'),sharedText=document.getElementById('sharedProgressText');
+for(const [button,action] of [['sharedPlay','play'],['sharedStop','stop'],['sharedPrev','prev'],['sharedNext','next']])document.getElementById(button).onclick=()=>frame.contentWindow?.postMessage({type:'edu:shared-control',action},'*');
+window.addEventListener('message',event=>{
+ if(event.source!==frame.contentWindow||event.data?.type!=='edu:shared-controls-state')return;
+ const d=event.data;sharedProgress.max=Number(d.max)||1;sharedProgress.value=Number(d.progress)||0;sharedText.textContent=String(d.text||'');
+ for(const action of ['prev','next'])document.getElementById(action==='prev'?'sharedPrev':'sharedNext').disabled=Boolean(d.disabled?.[action]);
+ sharedBar.hidden=false;document.body.classList.add('edu-shared-controls-active');
+});
 const shellThemes={
  original:{bar:'#16434a',link:'#e4f5f2',page:'#f3f7f7'},
  blue:{bar:'#153d70',link:'#eef5ff',page:'#f3f7fd'},
@@ -69,7 +77,7 @@ function wireSharedControls(doc){
  const controls={play:document.getElementById('sharedPlay'),stop:document.getElementById('sharedStop'),prev:document.getElementById('sharedPrev'),next:document.getElementById('sharedNext'),progress:document.getElementById('sharedProgress'),text:document.getElementById('sharedProgressText')};
  const find=ids=>ids.map(id=>doc.getElementById(id)).find(Boolean)||null;
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
- for(const key of ['play','stop','prev','next']){const target=find(ids[key]);const proxy=controls[key];if(!proxy||!target)continue;proxy.onclick=()=>target.click();proxy.disabled=Boolean(target.disabled);}
+ for(const key of ['play','stop','prev','next']){const target=find(ids[key]);const proxy=controls[key];if(!proxy||!target)continue;proxy.onclick=()=>frame.contentWindow?.postMessage({type:'edu:shared-control',action:key},'*');proxy.disabled=Boolean(target.disabled);}
  const update=()=>{
   const source=doc.querySelector('progress');
   const label=doc.getElementById('eduStepStatus')||doc.getElementById('count')||doc.getElementById('sentenceCount')||doc.getElementById('voiceState');
