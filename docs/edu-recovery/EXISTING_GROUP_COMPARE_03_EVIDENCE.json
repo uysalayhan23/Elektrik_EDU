@@ -51,14 +51,6 @@
     },
     {
       "group": "batch",
-      "key": "five",
-      "title": "Beş lambalı ağ: ortak besleme",
-      "a": 0.27777777777777785,
-      "b": 0,
-      "unit": "A"
-    },
-    {
-      "group": "batch",
       "key": "quantities",
       "title": "Gerilim ve güç",
       "a": 1.5,
