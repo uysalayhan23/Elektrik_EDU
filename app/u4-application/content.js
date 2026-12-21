@@ -2,7 +2,7 @@ window.EDU_U4_APPLICATION=[{
  key:"application1",
  id:"edu9-tee-u4-app1-rebuilt",
  title:"Uyg. 4.1 · Devre elemanları ve bağlantı türleri",
- pages:[84,88],
+ pages:[87,88],
  goal:"Devre elemanlarının görevini ve seri, paralel, karma bağlantıların temel davranışını güvenli sanal modelde karşılaştırmak.",
  bridge:"4.1.1’de devre elemanlarının görevini, 4.1.2’de bağlantı biçimlerini öğrendin. Şimdi bu bilgileri bir sanal devrede birlikte kullanacağız.",
  cues:["Kaynak enerji sağlar, iletkenler bağlantı kurar, anahtar yolu kontrol eder; yük enerjiyi dönüştürür.","Seri devrede tek ortak yol vardır. Yol açılırsa bütün seri yüklerden akım kesilir.","Paralel yükler aynı iki düğüme bağlanır. Karma devrede seri bölümle paralel kollar bir aradadır.","Bu üç eşit dirençli örnek özgün pekiştirmedir. Sayısal sonuçlar ideal direnç hesabına dayanır."],
