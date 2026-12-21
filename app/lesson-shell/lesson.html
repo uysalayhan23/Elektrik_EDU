@@ -197,7 +197,7 @@ frame.addEventListener('load',()=>{
    const extras=doc.createElement('div');extras.id='edu-shell-more-controls';
    const goal=main.querySelector(':scope > section #goal')?.closest('section');
    const assessment=main.querySelector('#quiz')?.closest('section');
-   const options=active?.id==='u4-application:application1'?[['Kazanımlar',goal]]:[['Kazanımlar',goal],['Değerlendirme',assessment]];
+   const options=active?.id==='u4-application:application1'?[]:[['Kazanımlar',goal],['Değerlendirme',assessment]];
    for(const [label,target] of options){
     if(!target)continue;
     const button=doc.createElement('button');button.type='button';button.textContent=label+' göster';
