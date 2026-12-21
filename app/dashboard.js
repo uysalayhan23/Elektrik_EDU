@@ -24,7 +24,7 @@ function destination(r){if(!valid(r))return null;const p=r.candidatePath;
 if(/^edu9-tee-(?:[4-9](?:-|$)|u[4-9]-)/.test(r.id||'')){
  const match=/^app\/([^/?]+)\/lesson\.html\?lesson=([^&]+)/.exec(p);
  if(match&&Object.prototype.hasOwnProperty.call(shellTopics,match[1])&&shellTopics[match[1]].includes(decodeURIComponent(match[2]))){
-  return 'app/lesson-shell/lesson.html?lessonId='+encodeURIComponent(match[1]+':'+decodeURIComponent(match[2]));
+  return 'app/lesson-shell/lesson.html?lessonId='+encodeURIComponent(match[1]+':'+decodeURIComponent(match[2]))+(match[1]==='batch'&&decodeURIComponent(match[2])==='five'?'&shellBuild=20261221-u41-gold-layout2':'');
  }
 }
 if(['edu9-tee-4-7','edu9-tee-4-1','edu9-tee-4-1-1','edu9-tee-4-1-2'].includes(r.id))return 'app/lesson-shell/lesson.html?lessonId='+encodeURIComponent(r.id);if(!unit4Entry(r))return p;const shared=/^edu9-tee-u4-app[2-6]$/.test(r.id);const isEnergy=p==='app/measurement/lesson.html?lesson=energy';return (isEnergy?'review/r125/app/measurement/lesson.html?lesson=energy&narration=rich-v1':p)+(shared?'&entry='+encodeURIComponent(r.id):'')}
