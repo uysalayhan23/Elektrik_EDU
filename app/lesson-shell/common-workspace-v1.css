@@ -38,7 +38,7 @@ body>main>.edu-five-lamp-workspace>#lab,
 body>main>.edu-five-lamp-workspace>.edu-common-teacher,
 body>main>.edu-five-lamp-workspace>section{grid-column:1;grid-row:auto;min-width:0}
 body>main>.edu-five-lamp-workspace>.slidehead{margin:0;padding:2px 4px}
-body>main>.edu-five-lamp-workspace>.unit41-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0}
+body>main>.edu-five-lamp-workspace>.unit41-controls{position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0}
 body>main>.edu-five-lamp-workspace>.safety-note{margin:0;padding:6px 10px;font-size:12px}
 body>main>.edu-five-lamp-workspace>.edu-common-teacher{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
 body>main>.edu-five-lamp-workspace>.edu-common-teacher>h2{display:none!important}

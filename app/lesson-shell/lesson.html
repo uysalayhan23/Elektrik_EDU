@@ -12,7 +12,7 @@ body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-f
 <header><a href="../../index.html">← Kitaplık</a><strong id="currentLessonTitle">Ortak ders ekranı</strong><label for="lesson">Ders</label><select id="lesson" aria-label="Ders seçimi"></select></header>
 <main><p id="status" role="status">Ders hazırlanıyor…</p><iframe id="runtime" title="Ders içeriği ve etkileşimli uygulama" loading="eager"></iframe></main>
 <footer id="edu-shared-controls" aria-label="Ders ses ve ilerleme kontrolleri" hidden><div class="shared-audio"><button type="button" id="sharedPlay">▶ Dinle</button><button type="button" id="sharedStop">■ Durdur</button></div><div class="shared-progress"><progress id="sharedProgress" value="0" max="1"></progress><span id="sharedProgressText" aria-live="polite"></span></div><div class="shared-nav"><button type="button" id="sharedPrev">← Önceki</button><button type="button" id="sharedNext">Sonraki →</button></div></footer>
-<script src="registry.js?v=20261221-u41-gold-layout2"></script><script>
+<script src="registry.js?v=20261221-u41-gold-layout3"></script><script>
 (function(){
 'use strict';
 const catalog=window.EDU_LESSON_SHELL_REGISTRY;
@@ -229,7 +229,7 @@ frame.addEventListener('load',()=>{
    const style=doc.createElement('link');
    style.id='edu-shell-embedded-layout';
    style.rel='stylesheet';
-   style.href=new URL('common-workspace-v1.css?v=20261221-u41-gold-layout2',location.href).href;
+   style.href=new URL('common-workspace-v1.css?v=20261221-u41-gold-layout3',location.href).href;
    doc.head.append(style);
   }
  }catch(_){status.textContent+=' · Yerleşim uyarlaması kullanılamıyor'}

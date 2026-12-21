@@ -3,7 +3,7 @@
 (()=>{
  const script=document.currentScript;
  const isGolden=location.pathname.replace(/\\/g,'/').endsWith('/review/r125/app/simple/unit41.html');
- const isFiveLamp=location.pathname.replace(/\\/g,'/').endsWith('/app/batch/lesson.html')&&new URLSearchParams(location.search).get('lesson')==='five';if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css?v=20261221-u41-gold-layout2',script.src).href;document.head.append(css);}
+ const isFiveLamp=location.pathname.replace(/\\/g,'/').endsWith('/app/batch/lesson.html')&&new URLSearchParams(location.search).get('lesson')==='five';if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css?v=20261221-u41-gold-layout3',script.src).href;document.head.append(css);}
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
@@ -28,14 +28,12 @@
    if(isFiveLamp)workspace.append(...[title,controls,safety,lab,teacher,assessment,comparison].filter(Boolean));
    else workspace.append(lab,teacher);
    if(isFiveLamp&&lessonRoot)lessonRoot.hidden=true;
-   if(isFiveLamp){
-    const stage=lab.querySelector('.unit41-cgi-stage'),source=document.getElementById('caption');
-    if(stage&&source&&!stage.querySelector('#edu-stage-caption')){
-     const subtitle=document.createElement('div');subtitle.id='edu-stage-caption';subtitle.className='edu-stage-caption';subtitle.setAttribute('role','status');subtitle.setAttribute('aria-live','polite');
-     stage.append(subtitle);
-     const syncCaption=()=>{subtitle.textContent=source.textContent.trim();subtitle.hidden=!subtitle.textContent};
-     syncCaption();new MutationObserver(syncCaption).observe(source,{subtree:true,childList:true,characterData:true});
-    }
+  }
+  if(isFiveLamp){
+   const stage=lab?.querySelector('.unit41-cgi-stage'),source=document.getElementById('caption'),subtitle=stage?.querySelector('#edu-stage-caption');
+   if(stage&&source&&subtitle){
+    const syncCaption=()=>{subtitle.textContent=source.textContent.trim();subtitle.hidden=!subtitle.textContent};
+    syncCaption();new MutationObserver(syncCaption).observe(source,{subtree:true,childList:true,characterData:true});
    }
   }
   return true;
