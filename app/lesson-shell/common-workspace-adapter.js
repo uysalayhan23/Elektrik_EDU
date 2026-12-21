@@ -3,7 +3,7 @@
 (()=>{
  const script=document.currentScript;
  const isGolden=location.pathname.replace(/\\/g,'/').endsWith('/review/r125/app/simple/unit41.html');
- const isLegacyFiveLamp=location.pathname.replace(/\\/g,'/').endsWith('/app/batch/lesson.html')&&new URLSearchParams(location.search).get('lesson')==='five';if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css?v=20261221-u41-gold-layout6',script.src).href;document.head.append(css);}
+ const isLegacyFiveLamp=location.pathname.replace(/\\/g,'/').endsWith('/app/batch/lesson.html')&&new URLSearchParams(location.search).get('lesson')==='five';if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css?v=20261221-shared-shell',script.src).href;document.head.append(css);}
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
