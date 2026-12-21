@@ -24,3 +24,5 @@ body>main{width:min(1700px,100%);height:calc(100dvh - 42px);margin:auto;padding:
 .u41-assessment #quiz article{padding:8px 0;border-bottom:1px solid var(--u41-line)}.u41-assessment #quiz h3{margin:4px 0;font-size:15px}.u41-assessment #quiz article button{margin:3px}.u41-assessment #quiz article button[aria-pressed=true]{outline:2px solid var(--u41-bar)}.u41-assessment textarea{display:block;width:100%;min-height:75px}
 @media(max-width:850px){html,body{overflow:auto}body>main{height:auto;min-height:calc(100dvh - 42px);overflow:visible}#lesson.edu-five-lamp-workspace{height:auto;min-height:calc(100dvh - 58px);grid-template-rows:auto auto auto minmax(420px,1fr) auto}.unit41-controls{align-items:flex-start;flex-direction:column}.edu-camera-dock{margin-left:0}#lab.u41-workspace{grid-template-columns:1fr;grid-template-rows:minmax(300px,55vh) auto}.unit41-live-schematic{max-height:44vh}.u41-assessment-launch{position:sticky;bottom:0;z-index:2}}
 @media(max-width:520px){.u41-heading{display:block}.u41-heading h2{font-size:17px}.unit41-controls .controls{gap:4px}.unit41-live-schematic #observations{max-height:30%}}
+
+#edu-shell-voice-toolbar{display:none!important}
