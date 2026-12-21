@@ -1,20 +1,25 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uyg. 4.1 · Devre bağlantıları</title>
-<link id="edu-shell-embedded-layout" rel="stylesheet" href="style.css"><link rel="stylesheet" href="../lesson-shell/common-workspace-v1.css"><link rel="stylesheet" href="../guided-audio/style.css">
-</head><body><main>
-<section id="lab">
-<header><h2>Canlı 3B devre</h2><div class="modes" role="group" aria-label="Bağlantı biçimi"><button data-mode="series">Seri</button><button data-mode="parallel">Paralel</button><button data-mode="mixed">Karma</button></div></header>
-<div class="scene"><canvas id="scene" aria-label="Üç boyutlu sanal elektrik devresi"></canvas><p id="renderStatus" aria-live="polite">3B sahne hazırlanıyor…</p></div>
-<p id="caption" class="caption"></p>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uyg. 4.1 · Beş lambalı devre deneyi</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="../lesson-shell/common-workspace-v1.css"><link rel="stylesheet" href="../guided-audio/style.css">
+</head><body><main class="edu-five-lamp-workspace">
+<header class="slidehead"><div><p class="eyebrow">ELEKTRİKSEL ÖLÇME UYGULAMALARI · s. 87–88</p><h1>Uyg. 4.1 · Beş lambalı devre deneyi</h1></div><span id="progress">Anlatım 1 / 5</span></header>
+<section class="unit41-controls" aria-label="Deney kontrolleri">
+<div class="modes" role="group" aria-label="Bağlantı türü"><button type="button" data-mode="series" aria-pressed="true">Seri</button><button type="button" data-mode="parallel" aria-pressed="false">Paralel</button><button type="button" data-mode="mixed" aria-pressed="false">Karma</button></div>
+<label class="master-switch"><input type="checkbox" id="switch"> Devreyi kapat</label>
+<button type="button" id="record">Gözlemi kaydet</button><span id="recordStatus" aria-live="polite"></span>
 </section>
-<section id="sections" class="teacher">
-<h2>Konu anlatımı</h2>
-<div class="schematic"><h3>Bağlantı şeması</h3><div id="diagram"></div><dl><div><dt>Kaynak</dt><dd>12 V DC (sanal)</dd></div><div><dt>Toplam direnç</dt><dd id="req"></dd></div><div><dt>Kaynak akımı</dt><dd id="current"></dd></div></dl><div id="loadValues" class="load-values"></div></div>
-<div class="controls"><label><input type="checkbox" id="switch"> Anahtar kapalı</label><button id="record">Gözlemi kaydet</button><span id="recordStatus" aria-live="polite"></span></div><div class="recordings" id="recordings"></div>
-<p id="cue"></p><span id="stepCount" hidden></span>
-<section class="quiz" id="quiz"><h2>Alıştırma ve değerlendirme</h2><div id="questions"></div><p id="score"></p></section>
+<p class="safety-note">Sanal deney · 12 V DC · her yük ideal 24 Ω · fiziksel ölçüm değildir.</p>
+<section id="lab" class="unit41-cgi-stage">
+<canvas id="scene" aria-label="Beş yüklü devrenin üç boyutlu modeli"></canvas>
+<div id="fallback" hidden aria-live="polite"></div>
+<div id="caption" class="stage-caption" aria-live="polite"></div>
+<div class="stage-readout"><span>Toplam direnç <strong id="req">—</strong></span><span>Kaynak akımı <strong id="current">—</strong></span><span id="loadValues"></span></div>
+<p id="renderStatus" class="render-status" aria-live="polite">3B sahne hazırlanıyor…</p>
 </section>
-</main>
+<details class="unit41-schematic"><summary>Devre şemasını ve kayıtlı gözlemleri aç</summary><div id="diagram"></div><div id="recordings" class="recordings"></div></details>
+<section id="sections" class="edu-common-teacher" hidden><h2>Konu anlatımı</h2><div id="cue"></div><span id="stepCount"></span></section>
+<dialog id="quiz" class="edu-assessment-dialog"><header class="edu-assessment-head"><h2>Alıştırma ve değerlendirme</h2><button type="button" id="closeQuiz">Kapat</button></header><section><p id="quizIntro">Anlatımın sonundaki kısa değerlendirme.</p><div id="questions"></div><p id="score" aria-live="polite"></p></section></dialog>
 <div hidden><button id="play"></button><button id="stop"></button><button id="prev"></button><button id="next"></button><input id="volume" type="range" min="0" max="1" step=".1" value=".8"><input id="voiceEnabled" type="checkbox" checked><p id="voiceStatus"></p><button id="speak"></button><button id="repeat"></button><button id="pause"></button><button id="resume"></button><input id="rate" type="range" min=".7" max="1.3" step=".1" value="1"><ol id="transcript"></ol></div>
-<script src="../cgi/renderer.js"></script><script src="../r28/pbr.js"></script><script src="content.js"></script><script src="model.js"></script><script src="../guided-audio/registry.js"></script><script>window.EDU_AUDIO_CONTEXT=window.EDU_GUIDED_REGISTRY.contextForPage("u4-application","application1");</script><script src="../voice/voice-profiles.js"></script><script src="../r4/first-local-audio.js"></script><script src="../r4/first-recorded-voice.js"></script><script src="../guided-audio/adapter.js"></script><script src="runtime.js"></script><script src="../lesson-shell/embedded-resize.js"></script>
+</main>
+<script src="../cgi/renderer.js"></script><script src="../r28/pbr.js"></script><script src="content.js"></script><script src="model.js"></script><script src="../guided-audio/registry.js"></script><script>window.EDU_AUDIO_CONTEXT=window.EDU_GUIDED_REGISTRY.contextForPage("u4-application","application1");</script><script src="../voice/voice-profiles.js"></script><script src="../r4/first-local-audio.js"></script><script src="../r4/first-recorded-voice.js"></script><script src="../guided-audio/adapter.js"></script><script src="runtime.js"></script>
 </body></html>
