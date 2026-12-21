@@ -1,21 +1,18 @@
 window.EDU_U4_APPLICATION=[{
- key:"application1",
- id:"edu9-tee-u4-app1-rebuilt",
- title:"Uyg. 4.1 · Devre elemanları ve bağlantı türleri",
- pages:[87,88],
- goal:"Devre elemanlarının görevini ve seri, paralel, karma bağlantıların temel davranışını güvenli sanal modelde karşılaştırmak.",
- bridge:"",
- cues:[],
+ key:"application1",id:"edu9-tee-u4-app1-rebuilt",
+ title:"Uyg. 4.1 · Beş lambalı devre elemanları ve bağlantı türleri deneyi",pages:[87,88],
+ goal:"4.1.1 ve 4.1.2’deki devre elemanı ve bağlantı türü bilgilerini beş yük üzerinde gözlemleyip karşılaştırmak.",
  sections:[
-  ["Kitap kapsamı · 4.1.1 devre elemanları","4.1.1’de devre elemanlarının görevini öğrendin. Elektrik devresinde kaynak enerji sağlar; iletkenler elemanları bağlar; anahtar yolu açar veya kapatır; yük elektrik enerjisini başka biçimlere dönüştürür. Koruma elemanı, aşırı akımda devreyi ayırmaya yardım eder."],
-  ["Kitap kapsamı · seri bağlantı","Seri bağlantıda elemanlar aynı akım yolunu paylaşır. Bir eleman veya bağlantı açılırsa bu ortak yol kesilir."],
-  ["Kitap kapsamı · paralel ve karma bağlantı","Paralel kollarda her yük kaynağın aynı iki düğümüne bağlanır; bir koldaki açıklık diğer kolları zorunlu olarak kesmez. Karma devre, seri ve paralel bölümleri birlikte içerir."],
-  ["Özgün pekiştirme · üç durumun karşılaştırması","Aynı üç 24 Ω ideal yükü sırayla seri, paralel ve karma bağlayıp gerilim ile akımın nasıl dağıldığını karşılaştır. Bu sanal örnek kitapta aynen verilmiş bir deney değildir."],
-  ["Güvenlik ve model sınırı","Sanal devreyi gerçek şebekeye veya fiziksel düzeneğe bağlama. Gerçek devre bağlantısı enerji kesikken ve öğretmen gözetiminde yapılır. Ekrandaki yükler ideal direnç modelidir; gerçek lamba sürücüsü ve ölçüm cihazı davranışı taklit edilmez."]
+  {label:"Kitap kapsamı · 4.1.1 Devre elemanları",text:"Kaynak devreye elektrik enerjisi sağlar. İletkenler devre elemanlarını birbirine bağlar. Anahtar devreyi açıp kapatır. Yük elektrik enerjisini başka biçimlere dönüştürür. Koruma elemanı devreyi aşırı akıma karşı korumaya yardım eder."},
+  {label:"Kitap kapsamı · 4.1.2 Devre çeşitleri",text:"Devre elemanlarının bağlanma biçimi devrenin davranışını değiştirir. Seri devrede elemanlar aynı akım yolundadır. Paralel devrede yükler ayrı kollarda bağlanır. Karma devrede seri ve paralel bağlantı birlikte bulunur."},
+  {label:"Özgün pekiştirme · Beş yükü incele",text:"Şimdi aynı beş ideal yükü seri, paralel ve karma bağlantı biçimlerinde gözlemle. Kaynak 12 V, her yük 24 Ω kabul edilmiştir. Bu değerler ve deney sırası kitapta aynen verilmez; öğrenmeyi pekiştirmek için burada oluşturulmuştur."},
+  {label:"Özgün pekiştirme · Sonuçları karşılaştır",text:"Anahtarı kapatıp her bağlantı biçiminde akımı ve yük gerilimlerini karşılaştır. Anahtarı açtığında akımın sıfıra indiğini gözle. Gözlem kaydet düğmesi seçili bağlantıyı ve hesaplanan değerleri saklar."},
+  {label:"Güvenlik ve model sınırı",text:"Bu, ideal elemanlarla çalışan sanal deneydir; gerçek lamba, ölçü aleti veya atölye düzeneği değildir. Gerçek devreyi yalnızca öğretmen gözetiminde ve enerji kesikken kur."}
  ],
  questions:[
-  {q:"Aynı akım yolundaki seri yüklerden biri ayrılırsa ne olur?",a:["Yol kesilir ve akım durur","Diğerleri paralel kola dönüşür"],ok:0,why:"Seri bağlantıda akımın geçtiği ortak yol açılmış olur."},
-  {q:"Paralel yüklerin uçları hangi noktalara bağlanır?",a:["Kaynağın aynı iki düğümüne","Birbirinden bağımsız, rastgele noktalara"],ok:0,why:"Her paralel kol aynı iki düğüm arasındadır."},
-  {q:"Karma bağlantı neyi bir araya getirir?",a:["Seri ve paralel bölümleri","Yalnız açık devreleri"],ok:0,why:"Karma devrede seri yol ve paralel kollar birlikte yer alır."}
+  {q:"Kaynak devrede hangi görevi üstlenir?",a:["Elektrik enerjisi sağlar","Devre yolunu açar"],ok:0,why:"Kaynak devreye enerji sağlar; anahtar ise yolu açıp kapatır."},
+  {q:"Seri devrede yükler nasıl bağlanır?",a:["Aynı akım yolu üzerinde","Ayrı kollarda aynı iki noktaya"],ok:0,why:"Seri elemanlar ortak tek akım yolunu paylaşır."},
+  {q:"Paralel kollardaki yükler hangi düğümler arasındadır?",a:["Aynı iki düğüm arasında","Farklı, bağlantısız düğümler arasında"],ok:0,why:"Paralel kollar kaynağın aynı iki düğümüne bağlanır."},
+  {q:"Karma devre ne içerir?",a:["Seri ve paralel bölümleri birlikte","Yalnızca açık anahtarları"],ok:0,why:"Karma bağlantıda seri ve paralel kısımlar birlikte bulunur."}
  ]
 }];
