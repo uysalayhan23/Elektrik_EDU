@@ -27,7 +27,7 @@ const applicationSvg=()=>{
  const bulb=(x,y,n,r=20)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+(live?'#ffe18b':'#fff1d8')+'" stroke="#9c7653" stroke-width="3"/><path d="M'+(x-r*.55)+' '+(y-r*.55)+' L'+(x+r*.55)+' '+(y+r*.55)+' M'+(x+r*.55)+' '+(y-r*.55)+' L'+(x-r*.55)+' '+(y+r*.55)+'" stroke="#9e6244" stroke-width="3"/><text x="'+(x-r*.55)+'" y="'+(y+r+17)+'" class="small">L'+n+'</text>';
  let load='',paths='';
  if(mode==='series'){const xs=[470,530,590,650,710];let last=430;xs.forEach((x,i)=>{paths+=wire('M'+last+' 190 H'+(x-20),'#d63a32',7);load+=bulb(x,190,i+1);last=x+20});paths+=wire('M730 190 H770 V350 H430','#25292d',8)}
- else{paths=wire('M430 190 H770','#d63a32',7)+wire('M430 350 H770','#25292d',8)+wire('M770 190 V350','#25292d',8);
+ else{paths=wire('M430 190 H770','#d63a32',7)+wire('M430 350 H770','#25292d',8);
  if(mode==='parallel'){[470,530,590,650,710].forEach((x,i)=>{paths+=wire('M'+x+' 190 V234','#d63a32',5)+wire('M'+x+' 276 V350','#25292d',5);load+=bulb(x,255,i+1,19)})}
  else{const branch=(x,ys,start)=>{let top=190,out='';ys.forEach((y,i)=>{out+=wire('M'+x+' '+top+' V'+(y-19),i===0?'#d63a32':'#9caaaa',5)+bulb(x,y,start+i,18);top=y+19});out+=wire('M'+x+' '+top+' V350','#25292d',5);return out};load=branch(535,[230,305],1)+branch(700,[215,260,305],3)}
  }
@@ -43,7 +43,7 @@ const applicationCgi=()=>{
  const bulb=(x,y,n,r=28)=>'<g filter="url(#shadow)">'+(on?'<circle cx="'+x+'" cy="'+y+'" r="'+(r+15)+'" fill="#ffd16b" opacity=".2"/>':'')+'<rect x="'+(x-r*.62)+'" y="'+(y-r-20)+'" width="'+(r*1.24)+'" height="15" rx="4" fill="url(#chrome)" stroke="#dce8e8" stroke-width="2"/><circle cx="'+x+'" cy="'+(y-r-12)+'" r="4" fill="#c79048"/><circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+(on?'url(#light)':'url(#bulbOff)')+'" stroke="#f0f6f5" stroke-width="4"/><ellipse cx="'+(x-r*.35)+'" cy="'+(y-r*.4)+'" rx="'+(r*.42)+'" ry="'+(r*.24)+'" fill="url(#glass)"/><path d="M'+(x-r*.28)+' '+(y+r*.2)+' L'+x+' '+(y-r*.24)+' L'+(x+r*.28)+' '+(y+r*.2)+'" fill="none" stroke="'+(on?'#fff9c6':'#746d64')+'" stroke-width="3" stroke-linecap="round"/><rect x="'+(x-r*.6)+'" y="'+(y+r-6)+'" width="'+(r*1.2)+'" height="13" rx="4" fill="url(#chrome)" stroke="#e4eeee" stroke-width="2"/><text x="'+x+'" y="'+(y+r+28)+'" text-anchor="middle" class="lampLabel">L'+n+'</text></g>';
  let load='',paths='';
  if(mode==='series'){const xs=[470,530,590,650,710];let last=430;xs.forEach((x,i)=>{paths+=wire('M'+last+' 180 H'+(x-25),'#d63a32',8);load+=bulb(x,180,i+1,27);last=x+25});paths+=wire('M735 180 H780 V385 H430','#25292d',9)}
- else{paths=wire('M430 180 H780','#d63a32',9)+wire('M430 385 H780','#25292d',9)+wire('M780 180 V385','#25292d',9);
+ else{paths=wire('M430 180 H780','#d63a32',9)+wire('M430 385 H780','#25292d',9);
  if(mode==='parallel'){[470,530,590,650,710].forEach((x,i)=>{paths+=wire('M'+x+' 180 V220','#d63a32',7)+wire('M'+x+' 280 V385','#25292d',7);load+=bulb(x,250,i+1,25)})}
  else{const branch=(x,ys,start)=>{let y=180,out='';ys.forEach((y0,i)=>{out+=wire('M'+x+' '+y+' V'+(y0-23),i===0?'#d63a32':'#b2c3c4',7)+bulb(x,y0,start+i,22);y=y0+23});out+=wire('M'+x+' '+y+' V385','#25292d',7);return out};load=branch(535,[235,320],1)+branch(700,[220,275,330],3)}
  }
