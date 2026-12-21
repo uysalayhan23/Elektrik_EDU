@@ -10,7 +10,7 @@
   const main=document.body?.querySelector(':scope > main');if(!main)return false;
   const lessonRoot=main.querySelector(':scope > #lesson');
   const lab=main.querySelector(':scope > #lab')||lessonRoot?.querySelector(':scope > #lab');
-  const teacher=Array.from(main.children).find(n=>n!==lab&&n.querySelector?.('#sections')&&n.querySelector?.('#cue'))||lessonRoot?.querySelector(':scope > .teacher-flow');
+  const teacher=lessonRoot?.querySelector(':scope > .teacher-flow')||Array.from(main.children).find(n=>n!==lab&&n.querySelector?.('#sections')&&n.querySelector?.('#cue'));
   if(lab&&teacher&&!main.querySelector(':scope > .edu-common-workspace')){
    const workspace=document.createElement('div');workspace.className='edu-common-workspace';workspace.setAttribute('aria-label','Ortak ders çalışma alanı');
    lab.classList.add('edu-common-scene');teacher.classList.add('edu-common-teacher');
