@@ -13,10 +13,6 @@
   const directLab=main.querySelector(':scope > #lab');
   const lab=directLab||lessonRoot?.querySelector(':scope > #lab');
   const teacher=lessonRoot?.querySelector(':scope > .teacher-flow')||Array.from(main.children).find(n=>n!==lab&&n.querySelector?.('#sections')&&n.querySelector?.('#cue'));
-  if(isLegacyFiveLamp&&lessonRoot){
-   lessonRoot.classList.add('edu-common-workspace','edu-five-lamp-workspace');
-   lessonRoot.hidden=false;
-  }
   if(lab&&teacher){
    lab.classList.add('edu-common-scene');teacher.classList.add('edu-common-teacher');
    const lh=lab.querySelector(':scope > h2'),th=teacher.querySelector(':scope > h2');if(lh)lh.textContent='Canlı 3D deney';if(th)th.textContent='Konu anlatımı';
@@ -26,19 +22,7 @@
    const host=lab.parentElement===main?lab:lessonRoot||lab;
    main.insertBefore(workspace,host);workspace.append(lab,teacher);
   }
-  if(isLegacyFiveLamp){
-   const stage=lab?.querySelector('.unit41-cgi-stage'),source=document.getElementById('caption'),subtitle=stage?.querySelector('#edu-stage-caption');
-   if(stage&&source&&subtitle){
-    const syncCaption=()=>{subtitle.textContent=source.textContent.trim();subtitle.hidden=!subtitle.textContent};
-    syncCaption();new MutationObserver(syncCaption).observe(source,{subtree:true,childList:true,characterData:true});
-   }
-   const status=document.getElementById('eduStepStatus'),assessment=document.getElementById('edu-assessment-dialog'),close=document.getElementById('edu-assessment-close');
-   if(close&&assessment)close.addEventListener('click',()=>assessment.close?.());
-   if(status&&assessment){
-    const revealAssessment=()=>{const step=/^\s*(\d+)\s*\/\s*(\d+)/.exec(status.textContent||'');if(step&&Number(step[1])>=Number(step[2])&&!assessment.open){try{assessment.showModal()}catch(_){assessment.setAttribute('open','')}}};
-    revealAssessment();new MutationObserver(revealAssessment).observe(status,{subtree:true,childList:true,characterData:true});
-   }
-  }
+
   return true;
  }
 
