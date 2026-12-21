@@ -54,7 +54,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {
     "id": "u4-application:application1",
     "title": "Uyg. 4.1 · Beş lambalı devre elemanları ve bağlantı türleri deneyi",
-    "path": "../u4-application/lesson.html"
+    "path": "../../review/r125/app/simple/unit41.html?lesson=application1"
   },
   {
     "id": "measurement:volt",
