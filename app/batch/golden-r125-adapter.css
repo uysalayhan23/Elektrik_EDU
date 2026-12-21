@@ -33,3 +33,7 @@ body:has(#lesson) .teacher-flow #sections article[aria-current=step]{border-left
  body:has(#lesson) #lab.visual{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(260px,1fr) auto!important;max-height:none}
  body:has(#lesson) #lab canvas.unit41-cgi{min-height:240px!important}
 }
+
+/* The legacy shared nav is injected after page markup; R125 owns lesson chrome here. */
+body:has(#lesson) #edu-integrated-navigation{display:none!important}
+body:has(#lesson) #edu-integrated-navigation *{display:none!important}
