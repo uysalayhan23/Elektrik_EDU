@@ -1,6 +1,6 @@
 'use strict';
 (function(g){
-const $=id=>document.getElementById(id),old=g.scene,oldReset=g.resetMeasurement,F=g.EDUFive;
+const $=id=>document.getElementById(id),old=g.scene,oldReset=g.resetMeasurement;
 let active='',key='',s;
 const fresh=k=>({on:k!=='open',broken:/broken|series-fault|parallel-fault|bookmixed-fault/.test(k),trip:k==='fault',sw:[0,0,0,0,0],records:[],meter:2,area:1.5,join:true,cover:false,swap:false,motion:false});
 const ink='#213e49',red='#b72d2f',black='#283744',blue='#2469ad',brown='#96552f',copper='#bf8047',green='#278749';
