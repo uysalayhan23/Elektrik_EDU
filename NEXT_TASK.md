@@ -1,16 +1,12 @@
 # 2026-12-20 — Görünür ortak alt kontrol şeridi: Windows/Edge kabulü bekliyor
 
-Uyg. 4.1 legacy motoru ortak shell içinde eski gövde görünümü bırakıyordu; önceki iki-sütun CSS düzeni bunu görünür biçimde değiştirmedi. Ortak sabit alt şerit artık özgün motorun Dinle/Durdur/Önceki/Sonraki düğmelerini çağırıyor ve motorun ilerleme değerini gösteriyor. Kaynaklar: app/lesson-shell/lesson.html ve app/lesson-shell/common-workspace-v1.css; kod commits 412b7302f7b199163258d43175f830ba3839ce0b, 9471f5c2e1e8ba9e45bea5795b09f53ace168d13, ce977631b5b907ebf88eb5454c648333ca35312e. Kaynak readback yapıldı. Windows/Edge ve görsel kabul NOT_RUN; kabul iddiası yok.
 
-Devam: Uyg. 4.1’i Windows/Edge’de aç; alt kontrollerin ve ortak iki-panel alanının görünür/çalışır olduğunu kontrol et, sonra 4.1.2 ve 4.2 rotalarına geç. Eski CGI, şema, deney, ses ve kayıt motorlarının çalışmasını doğrula. Herhangi bir eski görünüm kalırsa ekran görüntüsündeki exact route ve DOM sahipliğini saptayıp kaynakta düzelt. §0.14–§0.15 ve tüm LOCKED şartlar geçerli; kullanıcı kabulü olmadan aşama tamamlandı deme.
 
 ---
 
 # 2026-12-20 — Ortak ders gövdesi için yapısal sunum bağıdaştırıcısı
 
-Uyg. 4.1 videosunda ortak kabuk başlığı görünse de eski batch ders gövdesi kalmıştı. Kaynak nedeni, kabuğun eski runtime’ı iframe içinde sunması ve önceki düzeltmelerin CSS/başlık seviyesinde kalmasıydı. `app/lesson-shell/lesson.html` artık uyumlu runtime’ın mevcut `#lab` ve anlatım DOM düğümlerini/listener’larını koruyarak `edu-common-workspace` yapısında ortak yerleşime alıyor; ortak başlıklar ve `common-workspace-v1.css` uygulanıyor. Kaynak commit: `e1254b6c7974023faebdc868ae5fb2607cf21c57`; dokümantasyon commit: `669d22c9f68487635d17e9639ee5b2c14a575503`. Dosyalar main’den readback edildi.
 
-Windows/Edge ve kullanıcı görsel kabulü NOT_RUN; ortak UI aşaması tamamlanmadı. 4.1.1 altın pilotu korunmuştur. Sonraki adım: Uyg. 4.1’i Windows/Edge’de açıp ortak 3D deney/anlatım yerleşimini gözle doğrula; sonra 4.1.2, 4.2.1–4.2.3 ve diğer kitap sırası rotalarında DOM eşleşmesini/aynı sunumu doğrula. Motor, CGI, şema, ses, deney, soru ve kayıt sahipliği korunur. Yalnız gerçek kabul sonrası kapsamı genişlet; ana uygulamaya bağlı olmayan inceleme adayını teslim sayma. §0.14–§0.15, §23, `docs/VISUAL_STANDARD_V1.0.md` V1.0 eksiksiz okuma, Q1–Q4, LOCKED, kullanıcı yetki kuralları ve DTS salt okunur koordinasyon sınırı geçerlidir.
 
 # 2026-12-20 — Eski ders motorlarındaki iframe içi bağlantılar için ortak koruma
 
@@ -20,7 +16,6 @@ Bu değişiklik yalnız gezinme katmanını düzeltir; kullanıcıya görsel de�
 
 # 2026-12-20 — Ders içinden indeksin iframe’de kalması düzeltildi
 
-Kullanıcı yeni videoda `app/lesson-shell/lesson.html?lessonId=batch:five` açıkken iç çerçevede kitap indeksini gösterdi. Kaynak incelemesinde `app/edu-shared-navigation.js` içindeki “Ders indeksi” ve “Kitaplık” bağlantılarının iframe içinde gezinmeye izin verdiği görüldü. Kullanıcı indeks satırlarını buradan açınca ortak kabuk ders iframe’inin içine ikinci kez yüklenebiliyordu; dış kabuk `batch:five` olarak kalıyordu. Bunu yerel GitHub Desktop eşitleme hatası diye varsaymak yanlıştı.
 
 `makeLink` ve `app/learning-index/index.js` satır bağlantıları artık `target='_top'` kullanıyor; ders içi gezinme ile satırdan ders açma en üst pencereye çıkar, iframe içinde ikinci kabuk oluşturmaz. Uzak main readback: `app/edu-shared-navigation.js` blob `b6a75c4d73dc0200cc5687ac716b124f290a4c77`, top-level hedef doğrulandı. Önceki commit `bc58f59` 4.1.2’yi ortak 4.1.1 sunumuna bağlar. Bu iki davranış için Windows/Edge kullanıcı kabulü henüz yok. Kullanıcının son video/yerel kopya doğrulaması bekleniyor; kabul olmadan tamamlandı sayılmaz.
 
@@ -91,9 +86,7 @@ Kitap sırasındaki mevcut 4.2.1–4.2.3 kapsamı kitapla karşılaştırıldı;
 
 Kontrol: JavaScript sözdizimi ve Git boşluk denetimi PASS; 4.1.1 5 bölüm/10 soru, 4.1.2 6 bölüm/9 soru, 4.2.1 6 bölüm/4 soru, 4.2.2 4 bölüm/4 …187 tokens truncated…ğrulanmış indeks sırasıyla ileriye doğru bütün uygun konuları dönüştür. 1–3. ünitelerde mevcut içerik, ses, görsel, uygulama ve kazanımları değiştirme; bunları ileriye dönük üretim tamamlandıktan sonra ele al. Bu yeni öncelik, eski geçmiş-dönüşüm sırasıyla çeliştiği yerde üstün kullanıcı kararıdır; gerçek kabul ve yayın kapılarını gevşetmez.
 Onaylanan görsel konsept: tek sade sabit ekran; üst konu indeksi ve bölüm seçimi; yan yana konuya özgü fotogerçekçi deney görünümü ve canlı doğru devre şeması; ayrı hesap/gözlem şeridi; aktif cümle, ses, sabit alt ilerleme ve alıştırmalar. Formüller görseli örtmez veya onun yerine geçmez. Kırmızı DC besleme, siyah dönüş (onaylı sahne renkleri, gerçek düğüm topolojisi esas); aynı fiziksel anahtar ailesi, görünür 1/0 işaretleri ve gerçek konum; sigorta gerçekten seri; şemada açık/kapalı standart kontak sembolü. L1/L2/... ile U_L1/U_L2/... eşleşir, akım okları ve kol/toplam akım değerleri canlı modele bağlı; enerjisiz yol akım taşıyor gösterilmez. Lamba ışığı, gerilim, akım, anahtar, sigorta, arıza, metin ve ses aynı elektriksel durumu yansıtır. Onaylı fotoğraf/CGI varlıkları ve UI gereksiz yeniden üretimden korunur. Kitap içi ve sonundaki ilgili tüm sorular anlatım sonunda, açıklamalı değerlendirme ve yanlışları tekrar çözme ile sunulur.
-Dört kalite direği, özgün ses/ALTIN REFERANS, önceki kazanımlar, bağımsız çevrimdışı kurulum gerektirmeyen çalışma, tüm kaynak/kalite/kabul/yayın ve yetki sınırları korunur. Hızlandırılmış gerçek üretim; yalnız zorunlu doğrulama, gereksiz kozmetik iterasyon yok. Kullanıcının konsept beğenisi görsel yön onayıdır, her teknik durumun veya fiziksel 3D, ses ve native kabulün geçtiği iddiası değildir. Beş lambalı taslakta şema, kaynak sayfası 87–88, anahtar durumları, lamba ve akım yolları gerçek topolojiyle karşılaştırılıp doğrulanmadan ürüne alınmaz. V9 bağımsız inceleme paketi ve son görsel taslağın ana uygulamaya gerçek alımı açık; bütünleşik R125/R126 kalite kapıları korunur.
 
-Sonraki gerçek iş: V9 kazanımlarını ve onaylı beş lambalı görseli kaynak iziyle kurtar; kitabın s.87–88 gerçek bağlantı şemasını ve altı anahtar durumunu doğrula, canlı model ve anlatımı eşleştir, mevcut sade uygulamaya kayıpsız al, gerekli kabul ve kalıcı teslim. Ardından 4.2 ve kitabın sonraki konuları. 1–3 en sona. Önceki görev kayıtları aşağıda aynen korunmuştur.
 
 # R125 sade ders — kitap alıştırmaları ve sonraki adım
 
@@ -136,7 +129,6 @@ Eski ana 4.7 adresi erken rich-v1 yönlendirmesi; review doğrudan açıldığı
 Warning: truncated output (original token count: 1106)
 Total output lines: 20
 
-{"status":"UNIT4_CATALOG_ROUTE_CORRECTION_SOURCE_VERIFIED_NATIVE_OPEN","video":"51s: hover page 89 at ~40s then click page 87–88 at ~41s, URL lesson=five; no wrong href confirmed in video; confusing list ordinals and shared application URLs confirmed in source","checks":77,"pass":77,"scope":"20 catalog rows (13 topics, 6 applications, 1 assessment) cross-checked against actual lesson content; generated URL and label identity checks; JavaScript syntax; no native browser run","changes":["actual printed chapter/application identifiers instead of generic row ordinals, page labels on buttons","five shared application routes retain chosen identity, exact printed page and application title; shared laboratory remains explicitly shared","both energy entries route to existing owner review","explicit invalid measurement route rejected, no fallback to voltmeter"],"protected":"no chapter3, first three, Enpe, audio, model or CGI changes; final release remains blocked","actions":0}
 
 # R125 CGI V3 — gerçek yazılım renderı ve ana menü teslimi
 
@@ -375,7 +367,6 @@ V20 install-lessons.js c73b79037a3036c2f3e27ef74598e1c06bb52c69 birebir alındı
 
 
 ## V27 — V20 anlatım kaynaklarının eksiksiz kurtarması
-Kalan 19 dersin 3 özgün JS dosyası (lessons.js, production-lessons.js, wire-lessons.js) V20 Git blob kimlikleriyle birebir alındı. Toplam 75/75 ders, 203 bölüm ve 220 soru kaynakları ana uygulama adayında erişilebilir. Kitap sıralaması V20 indeksinden alınır; 4.1/4.2/5.1 için yeni teknik sahneler, beş lambalı özgün hesap modeli ve kablo deneyleri bağlandı. Özgün 131 görselin tamamının fiziksel aktarımı, doğal ses (V20 arşivinde kayıt yok), 41 kitabın indeksi, gerçek CGI ve Windows kabulü açık. Cihaz sesi doğal kayıt değildir. LOCKED ve Altın Referans korunur; eski adaylar silinmedi. 75/75 kaynak aktarımı nihai görsel veya yayın kabulü anlamına gelmez.
 
 
 ## V27 — Ek dört kaynak sayfa indeksi
@@ -404,28 +395,20 @@ EDU kaynak teslimi 1 `821a198409cb12dda4bf7c924ccbda7159ad559b` (tree `4fea4d849
 
 # 2026-12-20 — Ortak ders kabuğunda yerel iframe ve indeks kimliği düzeltmesi
 
-Kullanıcı videosunda Uyg. 4.1 ortak kabuğa ulaşıyor; ancak kabukta teknik “batch · five” adı kalıyor ve ders alanında iç kaydırma oluşuyor. Kök teknik neden, üst sayfanın iframe boyunu yalnız same-origin DOM ölçümüyle almasıdır; Windows/Edge `file://` açılışında bu ölçüm erişilemeyebilir. `app/lesson-shell/embedded-resize.js` şimdi ders belgesinin yüksekliğini ResizeObserver/MutationObserver ile `postMessage` üzerinden bildiriyor; `app/lesson-shell/lesson.html` yalnız kendi iframe’inden gelen sınırlandırılmış yükseklik mesajını uygular ve etkin dersin kitap başlığını ortak üst çubukta gösterir.
 
-Uyg. 4.1 “Beş lambalı karışık devre deneyi” olarak adlandırıldı. Öğrenme indeksi 4. ünite konu satırlarında kitap katalog kimliğini shell registry’ye taşır; modül:anahtar teknik etiketleri görünmez. batch, measurement, installation, bell, lighting, light-lab ve transition ders belgeleri gömülü ortak CSS ve yükseklik raporlayıcısını doğrudan yükler. CGI, şema, deney, ses ve kayıt motorları değişmedi.
 
-Uzak main’de ayrı [skip ci] commit’leri ve readback mevcut. Kaynak/JS protokol kontrolleri geçerli olmalı; Windows/Edge yerel açılışı ve kullanıcının görsel kabulü henüz NOT_RUN. Bu kayıt, tüm ders gövdelerinin 4.1.1 ile piksel düzeyinde aynı olduğunu veya aşamanın kabul edildiğini söylemez. Sıradaki adım Windows/Edge’de videodaki Uyg. 4.1’i yeniden açıp iç kaydırma, doğru kitap başlığı, CGI/deney/ses/kayıt ve ortak görünümü doğrulamak; kalan eski gövde farkını gerçek kabul ölçüsüne göre düzeltmektir.
 
 
 ## Video readback update — 2026-12-20
 
-The follow-up recording confirms the prior title/resize patch did not remove the legacy presentation: Uyg. 4.1 still showed the objective card, separate “Sanal uygulama / Öğretmenle öğren” cards, and an inner scrollbar. `app/lesson-shell/embedded-ui.css` now puts the live model and teacher panel in the shared two-column workspace, keeps the assessment below them, and hides duplicated objective/source/comparison cards at desktop and mobile widths. The CSS is statically linked in the lesson page, so this layout does not depend on parent access to a `file://` iframe. Windows/Edge readback after this newest CSS commit is NOT_RUN; do not mark accepted. The child-to-parent height report remains in place and its effect must still be checked in Windows/Edge.
 
 ## Offline style cache correction — 2026-12-20
 
 The user’s next recording still shows the repeated objective/source blocks and scrollable legacy lesson body. A new stylesheet path `app/lesson-shell/embedded-ui-v2.css` was added so an offline browser cannot keep resolving the previous shared CSS URL. The common shell fallback and the batch, measurement, installation, bell, lighting, light-lab, and transition lesson pages now request v2. It includes direct selectors for the objective/source/comparison cards and a shared model/teacher/assessment layout. This is a source-level cache-busting correction, not proof the local browser has loaded it. Remote readback and CSS/source checks are required; Windows/Edge acceptance remains NOT_RUN.
 
-## 2026-12-20 — Uyg. 4.1 common workspace source correction
 
-`app/lesson-shell/batch-template.js` now emits the experiment and teacher narration directly inside the common `.edu-common-workspace` structure (`.edu-common-scene` / `.edu-common-teacher`). Commit: `3f1796864ce549e1ff6300495465b2037b69fde5`. GitHub main readback confirmed the structure and preserved runtime IDs. This is source-level correction only. Windows/Edge visual acceptance, five-lamp CGI/schematic synchronization, audio, and recording remain NOT_RUN. Next task: use Windows/Edge, open Uyg. 4.1 via the book index, inspect the loaded lesson itself, confirm common layout and exercise controls, then obtain user acceptance. Preserve the engine and all locked standards; no completion claim before that acceptance.
 
-## 2026-12-20 — Uyg. 4.1 actual gold UI integration
 
-The previous generic common wrapper was insufficient; the user still saw the old batch UI. Uyg. 4.1 is now structured with the actual R125 gold `simple.css` + `unit41.css` and a batch-specific sizing adapter. Batch CGI, measurement, saved observations, narration, sound and step controls retain their engine bindings. Commits: `3b30f487bc6ab0c1d66a8a5845d5ad10764b49e1`, `a1dc58f12749d0710abc5ed349d2eb800b6cc3c3`, `675f03a8f501d4d2ae367c685dfc2f0378bbafc1`, `66055457e0184e70d5178657ccdb5ff2c791383a`, `edf59596d85ec6c2698b985fa14f6d5ae14e9199`, `e870f90597df93fe8391eef2b9f7d73dcbe3cd1e`, `787177fbf5d92a64d7d71c355dbdbbb36812e518`. Main readback confirmed source and links. Windows/Edge visual comparison and user acceptance are still NOT_RUN. Next: open via index in Windows/Edge, ensure this exact main version loads, compare layout directly with 4.1.1, inspect CGI, controls, audio and records, then get user acceptance. Do not mark complete before acceptance.
 
 Cache-path correction: commit `fb25600279c96a21cd65d7970d7fdbea2ad42f7f` added a unique version query to the batch template, runtime and adapter script URLs. Verify GitHub main readback and then Windows/Edge opening through the index. User acceptance still required.
 
@@ -433,45 +416,35 @@ Cache-path correction: commit `fb25600279c96a21cd65d7970d7fdbea2ad42f7f` added a
 
 2026-12-21 root-cause correction: batch lesson entry no longer loads `app/edu-shared-navigation.js`, which injected duplicate navigation/theme controls and generic grid rules over the R125 gold layout. Shared outer shell remains. Commit `99281ffa2752e651dc4fea7d64c314d3a236aedd`. Verify latest main ZIP with `başlat.bat` on Windows/Edge; user has no GitHub Desktop on this machine. Keep the task open until visual acceptance.
 
-2026-12-21 cache-chain correction after video review: at 00:08–00:09 the book index routes into the shared shell, but the inner iframe still renders the old batch body at the unversioned URL. Prior cache bust affected only child assets, not document/parent/registry URL. Versioned learning-index script, shell URL, registry script, and `batch:five` iframe route with `lessonBuild=20261221-r125b`. Commits `af1ceefa6ada28dc356daaabd5c3ef90ee55a438`, `68bb5d32a974d01b51a1c0dd6fb577c24227bf11`, `9ce77808a05958b98cad7d1dac1700cf0a1d3ca5`, `2f3255c45f2fc2e80ed2eb4d83b3ae19f1823cca`. The supplied video predates this change. Verify main readback; then latest main ZIP in Windows/Edge. Keep user acceptance open.
 
 2026-12-21 verification: main source/readback and static JS syntax/route checks PASS. Browser visual validation NOT_RUN because Chromium executable is missing at `/opt/codex/browsers/chromium`; Playwright cannot start. Windows/Edge acceptance OPEN. Do not claim final UI acceptance. Latest cache route token is `lessonBuild=20261221-r125b`.
 
 
-## 2026-12-21 — Uyg. 4.1 ALTIN UI yerleşimi (kabul açık)
 Kaynak main: 4a6002e8d6a49b6f7953a521476cd489935d3b31; önceki UI commit: b1afffa9ca413581701bcc056249a178bd789b32. Adapter/template/route kaynakları GitHub’dan okundu; JS sözdizimi, CSS dengesi, DOM sıra kaynak kontrolü ve sürümlü indeks rotası PASS. Browser/Windows/Edge gerçek render ve işlev kabulü NOT_RUN/OPEN; bu aşama tamamlandı sayılmaz.
-DEVAM PROMPTU: Elektrik_EDU main 4a6002e8d6a49b6f7953a521476cd489935d3b31. Yalnız Uyg. 4.1 beş lambalı dersin ALTIN UI kabulünü tamamla: çalışan Chromium veya Windows/Edge’de latest main ZIP + BASLAT.bat ile sahne altyazısını, üst deney kontrollerini, anlatım sonrası değerlendirmeyi, ses/CGI/ölçüm/kayıt ve ileri-geri etkileşimini gerçek ekran üzerinden doğrula; kusur varsa kaynağında düzelt, expected-HEAD force:false [skip ci] ile main’e teslim et ve uzak readback yap. Q1–Q4, PROJECT_MANIFESTO.md §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 dosyasını eksiksiz oku/uygula; NOT_RUN ölçütü PASS yazma. DTS V3 ANA koordinasyonu ve DTS main docs/dts-integration/PROTOCOL.md salt-okunur sınırı koru. Gerçek Windows/Edge kabulü olmadan 4/4 veya tamamlandı deme. Kısa sonuç ve prompt ver.
 
 
-## 2026-12-21 — Uyg. 4.1 kaynak yerleşimi düzeltme 2
-Son kaynak main: 4e7de942c1ccf1d3051c6072d3cb0e475aeab71c. Şablonda ortak kök ve sıralama sabit; adapter beş lambalı içerikleri taşımıyor. Kontrol alanı sticky; altyazı doğrudan CGI figürünün içinde; değerlendirme anlatımın arkasında. GitHub readback ve statik sıra/sürüm kontrolleri PASS. Önceki kullanıcı gözleminde diğer kontrollerin ve değerlendirmenin görünmediği bildirildi; bu kez kaynakta taşıma yaklaşımı kaldırıldı.
 Q2 gerçek render ve Q4 etkileşim, Windows/Edge ZIP kabulü açık; 4/4 denemez. Uygun tarayıcı eksik olduğu için yerel görsel kabul yapılamadı.
-DEVAM PROMPTU: Elektrik_EDU main 4e7de942c1ccf1d3051c6072d3cb0e475aeab71c. Uyg. 4.1’in en yeni ZIP + BASLAT.bat sürümünü Windows/Edge’de doğrula: sticky üst kontroller, 3D içi altyazı, anlatım sonrası değerlendirme, kayıtlı ses, CGI/ölçüm senkronu, kayıt ve ileri/geri adımlar. Görünen konum hatası varsa gerçek ekran/rotayı eşleştir ve kaynağında düzelt; main expected-HEAD force:false [skip ci] + readback. PROJECT_MANIFESTO.md §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 tam dosyasını oku/uygula; Q1–Q4 ve çalıştırılmayan kapılar. DTS V3 ANA / docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Windows/Edge kabulü olmadan tamamlandı veya 4/4 deme.
 
 
-## 2026-12-21 — Uyg. 4.1 alıştırma alanı
 Main source commit: 816ebe2c2cf692b9fd7dca0e06d9241c472949ba. Assessment desktop grid’de narration’ın hemen altında sağ sütunda ve son rehberli adımda otomatik açılır; dar ekranda tek sütunda anlatımdan sonra. Source/readback/static PASS; görsel browser + Windows/Edge acceptance OPEN, 4/4 değil.
-DEVAM PROMPTU: Elektrik_EDU main 816ebe2c2cf692b9fd7dca0e06d9241c472949ba. En güncel ZIP + BASLAT.bat ile Windows/Edge’de Uyg. 4.1’i aç ve alıştırma/değerlendirmenin anlatımın sağında, bitiş adımında açıldığını; kontrollerin üstte sticky, altyazının 3D içinde olduğunu, ses/CGI/ölçüm/kayıt ve adım ilerlemesini doğrula. Gerçek ekran farklıysa build/route’u yakala ve kaynakta düzelt; expected-HEAD force:false [skip ci], GitHub readback. PROJECT_MANIFESTO.md §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 tam içeriğini oku/uygula; Q1–Q4, NOT_RUN≠PASS. DTS V3 ANA, DTS main docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Kabul olmadan 4/4 deme.
 
 
-## 2026-12-21 — Uyg. 4.1 görünür boş alan/tema düzeltmesi
 Kaynak commit: d01b7d37faa3dca62f055f1801018d86363cf670; tüm kaynak readback PASS. Ekran görüntüsü layout5’in boş sağ anlatım sütununu ve renk uyuşmazlığını gösterdi. Layout6: öğretmen panelini gizle, assessment’ı son adımda modal aç, kabuk tema mesajlarını child lesson’a eşle. Q2/Q4 gerçek ekran kabulü OPEN.
 DEVAM PROMPTU: Elektrik_EDU main d01b7d37faa3dca62f055f1801018d86363cf670. En yeni main ZIP + BASLAT.bat ile Windows/Edge Uyg.4.1’i aç; boş sağ panel olmadığını, seçili shell theme ile başlık/kontrol/ölçüm paneli renklerinin eşleştiğini, değerlendirme modalının son anlatım adımında açılıp kapanabildiğini doğrula. Ses, CGI, ölçüm, kayıt ve anlatım adımları korunmuş mu kontrol et. Gerçek ekran farklıysa rota/cache/build’i tespit edip kaynakta düzelt; expected-HEAD force:false [skip ci] ve readback. PROJECT_MANIFESTO.md §23 ile docs/VISUAL_STANDARD_V1.0.md V1.0’ı eksiksiz oku/uygula, Q1–Q4, NOT_RUN≠PASS. DTS V3 ANA ve docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Windows/Edge kabulü olmadan 4/4 deme.
 
 
-## 2026-12-21 — Uyg. 4.1 dedicated ALTIN UI
-Uyg. 4.1 source commit: e0264b7f2fa002aedde5b02672c16eb124ea50b2. Root cause fixed: batch:five previously rendered through the generic `batch-template.js`; the route now selects `five-lamp-gold-template.js` and its dedicated CSS/controller. Other batch lessons retain the generic template. Existing CGI, schematic/measure, voice, record and content/model engines remain source-identical.
 Static checks: main route and files readback; JavaScript syntax; shared template-rendered IDs; no teacher rail; assessment in a dialog and revealed at narration end. No visual browser/native Windows/Edge acceptance. Q1/Q2/Q4 NOT_RUN; Q3 source scope preserved, actual student-flow acceptance OPEN. Do not mark complete or 4/4.
 Devam prompt: Elektrik_EDU main e0264b7f2fa002aedde5b02672c16eb124ea50b2. ZIP + BASLAT.bat ile Windows/Edge’de Uyg.4.1’i aç. Yeni özel ALTIN UI, seçili kabuk tema renkleri, 3D içi altyazı, devre/ölçüm/CGI, anlatım adımları, ses/kayıt ve son adımda açılan değerlendirme modalını gerçek ekranda doğrula. Diğer derslerin açılışını da bozulmadığını kontrol et. Hata varsa kök rotada düzelt, [skip ci] ve GitHub main readback. PROJECT_MANIFESTO §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 tam okuma; Q1–Q4, NOT_RUN≠PASS. DTS V3 ANA koordinatör; DTS main docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Windows/Edge kabul olmadan 4/4/tamamlandı deme.
 
 
-## 2026-12-21 — Uyg. 4.1 viewport kararlılığı
 32 saniyelik kullanıcı videosunda iframe’in saniye saniye küçüldüğü görüldü. Hata: parent shell iç başlığı gizliyor, child CSS yine de 42px düşüyordu; parent ResizeObserver yüksekliği tekrar ölçüp küçülme döngüsünü sürdürüyordu. CSS source fix commit: cc83cf905518d7a878f8057b85322c01a590a057; desktop/mobile çalışma alanı iframe viewport’unu tam kullanıyor. Readback tamam, ancak düzeltme sonrası Windows/Edge canlı kabulü yok.
 Devam promptu: Elektrik_EDU main’deki Uyg.4.1 özel ALTIN UI ve iframe yüksekliği düzeltmesini ZIP + BASLAT.bat ile Windows/Edge’de dene. 10 saniye boyunca iframe yüksekliğinin sabit kaldığını; başlık, kontroller, 3D, ölçüm ve alt ortak ses/ilerleme çubuğunun görünür kaldığını doğrula. Tema, altyazı, ses/kayıt ve modal değerlendirmeyi de dene. Hata varsa kaynağında düzelt, [skip ci], main readback. PROJECT_MANIFESTO §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 eksiksiz oku; Q1–Q4, NOT_RUN≠PASS. DTS V3 ANA; DTS main docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Kabul olmadan tamamlandı/4/4 deme.
 
 
-## 2026-12-21 — Uyg. 4.1 sabit iframe
-Kullanıcı CSS viewport değişikliğinden sonra iframe’in aşağı doğru büyüdüğünü bildirdi. İki bağlı büyütme kaynağı düzeltildi: shell’in content-based ResizeObserver’ı batch:five için kapalı ve önceki inline pixel height temizleniyor (d291fd05); child `embedded-resize.js` bu ders için parent’a yükseklik mesajı yollamıyor (2b7db343). Diğer dersler otomatik resize kullanmayı sürdürür. Readback ve syntax check; Windows/Edge gerçek post-fix görüntü kabulü OPEN.
 Devam promptu: ZIP + BASLAT.bat ile Windows/Edge’de Uyg.4.1’i 10 saniye açık tut; iframe ve içerik yüksekliği büyümeden sabit kalıyor mu doğrula. Önceki/sonraki ders ve viewport boyutunu da değiştir; 4.1 sabit kalırken diğer dersler bozulmamalı. Tema, 3D/ölçüm, altyazı, ses/kayıt, son adım değerlendirmesini kontrol et. Sorun varsa gerçek kökten düzelt ve main readback. PROJECT_MANIFESTO §23 + docs/VISUAL_STANDARD_V1.0.md V1.0 tam; Q1–Q4, NOT_RUN≠PASS. DTS V3 ANA, DTS main docs/dts-integration/PROTOCOL.md salt-okunur; DTS’ye yazma. Kabul olmadan tamamlandı/4/4 deme.
 
 Static follow-up completed: parent shell inline JS passes `node --check`; both fixed viewport conditions and the Uyg.4.1-only embedded resize-message guard were read back from GitHub main. Still no post-fix native Windows/Edge visual acceptance.
+
+## 2026-12-21 — Uyg. 4.1 temiz yeniden kurulum
+Eski uygulama kaynakları, rotaları, model ve arayüz yardımcıları kaldırılıyor. Yeni ders `app/u4-application/` altında 4.1.1–4.1.2 kitap kapsamı ve açıkça işaretlenmiş özgün pekiştirmeyle kuruldu. Main statik kontrol/readback sürüyor; Windows/Edge kabulü açık.
+Devam promptu: Elektrik_EDU main’de yeni Uyg. 4.1 rotasını ZIP + BASLAT.bat ile Windows/Edge’de aç; indeks satırından doğru ortak kabuğa geldiğini, 3B sahne/şema/altyazı/ölçümlerin senkron olduğunu, anlatım sonrası soruların çalıştığını, yerel kayıt ve ortak sesin çalıştığını doğrula. Hata varsa gerçek kaynakta düzelt, main readback yap; native kabul olmadan tamamlandı deme.
