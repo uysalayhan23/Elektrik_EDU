@@ -1,8 +1,8 @@
 'use strict';
 (function(){
-const labels={five:'Beş lambalı devre · s.87–88',volt:'Voltmetre · s.92–95',amp:'Ampermetre · s.96–100',freq:'Frekansmetre · s.101–103',power:'Wattmetre / kosinüsfimetre · s.104–108',energy:'Enerji sayacı · s.109–112',review:'4. ünite devre değerlendirmesi · s.113',bell:'Zil / kapı otomatiği · s.144–155',install:'Aydınlatma / priz · s.170–188',meter:'Sayaçlı tesisat · s.189–193'};
+const labels={volt:'Voltmetre · s.92–95',amp:'Ampermetre · s.96–100',freq:'Frekansmetre · s.101–103',power:'Wattmetre / kosinüsfimetre · s.104–108',energy:'Enerji sayacı · s.109–112',review:'4. ünite devre değerlendirmesi · s.113',bell:'Zil / kapı otomatiği · s.144–155',install:'Aydınlatma / priz · s.170–188',meter:'Sayaçlı tesisat · s.189–193'};
 const sel=document.getElementById('model'),ctrl=document.getElementById('controls'),out=document.getElementById('output');
-let type=new URLSearchParams(location.search).get('model');if(!Object.hasOwn(labels,type))type='five';let s;
+let type=new URLSearchParams(location.search).get('model');if(!Object.hasOwn(labels,type))type='volt';let s;
 function init(){s={sw:Array(10).fill(false),mode:'basic',a:true,b:true,f:50,U:230,I:3,pf:.8,power:true,bell:'apt4',buttons:{},install:'two-way',inst:EDUInstall.initial(),energy:EDUEnergy.fresh(),meter:EDUMeterInstall.initial()}}
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
 function button(label,fn,pressed){const b=el('button',label);if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));b.onclick=()=>{fn();render()};ctrl.append(b)}
@@ -13,7 +13,7 @@ function line(label,value){const d=el('div',label+': '+value,'tile');out.append(
 function lamp(name,on,extra=''){const d=el('div',undefined,'tile'),l=el('span',undefined,'lamp'+(on?' on':''));d.append(l,document.createTextNode(name+' · '+(on?'Etkin':'Kapalı')+(extra?' · '+extra:'')));out.append(d)}
 function f(v,n=3){return v===null||v===undefined?'—':Number.isFinite(v)?v.toFixed(n):'∞'}
 function render(){ctrl.replaceChildren();out.replaceChildren();button('Deneyi sıfırla',init);let r;
-if(type==='five'){for(let i=0;i<5;i++)button('S'+(i+1)+(s.sw[i]?' kapalı':' açık'),()=>s.sw[i]=!s.sw[i],s.sw[i]);r=EDUFive.solve(s.sw.slice(0,5));line('Toplam akım',f(r.total)+' A');line('Eşdeğer direnç',f(r.req)+' Ω');r.lamps.forEach(x=>lamp(x.id,x.lit,f(Math.abs(x.volts))+' V · '+f(x.watts)+' W'))}
+
 if(type==='volt'||type==='amp'){choice('Ölçüm türü',[['basic','Temel 12 V'],['dc','DC 12 V'],['ac','AC 230 V']],s.mode,v=>s.mode=v);toggle('a','S1');toggle('b','S2');if(type==='volt'){r=EDUVolt.solve(s.mode,s.a,s.b);line('Voltmetre',f(r.meter)+' V');line('Yük gerilimi',f(r.load)+' V');lamp('Lamba',r.lit)}else{toggle('power','Besleme');r=EDUAmp.solve(s.mode,s.power,s.a,s.b);line('Ampermetre',f(r.I)+' A');lamp('L1',r.on1,f(r.I1)+' A');lamp('L2',r.on2,f(r.I2)+' A')}}
 if(type==='freq'){toggle('a','Ölçüm S1');toggle('b','Yük S2');num('Frekans (Hz)',s.f,20,400,1,v=>s.f=v);r=EDUFreq.solve(s.a,s.b,s.f);line('Frekansmetre',f(r.reading,1)+' Hz');line('Periyot',f(r.T*1000)+' ms');lamp('Yük',r.lit)}
 if(type==='power'){toggle('power','Besleme');num('U (V)',s.U,0,250,1,v=>s.U=v);num('I (A)',s.I,0,10,.1,v=>s.I=v);num('cos φ',s.pf,0,1,.05,v=>s.pf=v);r=EDUNet.solvePower(s.power,s.U,s.I,s.pf);line('Aktif güç',f(r.P)+' W');line('Görünür güç',f(r.S)+' VA');line('Reaktif güç büyüklüğü',f(r.Q)+' var');line('Güç katsayısı',f(r.pf))}
