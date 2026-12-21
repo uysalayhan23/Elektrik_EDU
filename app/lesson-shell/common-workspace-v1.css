@@ -29,33 +29,31 @@ body>main>.edu-common-workspace #measure,body>main>.edu-common-workspace #observ
 @media(max-width:900px){body>main>.edu-common-workspace{grid-template-columns:minmax(0,1fr)}body>main>.edu-common-workspace>#lab,body>main>.edu-common-workspace>.edu-common-teacher{grid-column:1;grid-row:auto}body>main>.edu-common-workspace #scene{max-height:none;min-height:240px}#edu-shell-voice-toolbar{position:static}}
 @media(prefers-reduced-motion:reduce){body>main>.edu-common-workspace *{scroll-behavior:auto!important}}
 
-/* Unit 4.1 application: live captions in the CGI panel; practice follows narration. */
-body>main>.edu-five-lamp-workspace{
- grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);
- grid-template-rows:auto auto auto minmax(320px,1fr) auto;
- grid-template-areas:"title title" "controls controls" "safety safety" "lab teacher" "lab assessment";
- gap:12px
-}
-body>main>.edu-five-lamp-workspace>.slidehead{grid-area:title;min-width:0;margin:0;padding:2px 4px}
-body>main>.edu-five-lamp-workspace>.unit41-controls{grid-area:controls;position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0}
-body>main>.edu-five-lamp-workspace>.safety-note{grid-area:safety;min-width:0;margin:0;padding:6px 10px;font-size:12px}
-body>main>.edu-five-lamp-workspace>#lab{grid-area:lab;min-width:0;min-height:0}
-body>main>.edu-five-lamp-workspace>.edu-common-teacher{grid-area:teacher;min-width:0;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
-body>main>.edu-five-lamp-workspace>.edu-common-teacher>h2{display:none!important}
-body>main>.edu-five-lamp-workspace>.edu-assessment-after-narration{grid-area:assessment;min-width:0;align-self:start;margin:0;padding:0;border:1px solid var(--line,#d4e3e4);border-radius:10px;background:var(--theme-surface,#fff)}
-body>main>.edu-five-lamp-workspace>.edu-assessment-after-narration>summary{padding:10px 12px;font-weight:700;color:var(--theme-primary,#16434a);cursor:pointer}
-body>main>.edu-five-lamp-workspace>.edu-assessment-after-narration[open]>section{margin:0;border:0;padding:12px;background:transparent}
-body>main>.edu-five-lamp-workspace .edu-narration-reference{margin:0;border:1px solid var(--line,#d4e3e4);border-radius:9px;background:var(--theme-surface,#fff)}
-body>main>.edu-five-lamp-workspace .edu-narration-reference>summary{padding:8px 12px;font-weight:650;color:var(--theme-primary,#16434a);cursor:pointer}
-body>main>.edu-five-lamp-workspace .edu-narration-reference[open]{padding-bottom:8px}
-body>main>.edu-five-lamp-workspace .edu-narration-reference[open]>:not(summary){margin-left:12px;margin-right:12px}
+/* Unit 4.1: captions stay in CGI; no empty narration rail; assessment opens at the lesson end. */
+body>main>.edu-five-lamp-workspace{grid-template-columns:minmax(0,1fr);gap:12px}
+body>main>.edu-five-lamp-workspace>.slidehead,
+body>main>.edu-five-lamp-workspace>.unit41-controls,
+body>main>.edu-five-lamp-workspace>.safety-note,
+body>main>.edu-five-lamp-workspace>#lab{grid-column:1;grid-row:auto;min-width:0}
+body>main>.edu-five-lamp-workspace>.edu-common-teacher{display:none!important}
+body>main>.edu-five-lamp-workspace>.slidehead{margin:0;padding:2px 4px}
+body>main>.edu-five-lamp-workspace>.unit41-controls{position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0}
+body>main>.edu-five-lamp-workspace>.safety-note{margin:0;padding:6px 10px;font-size:12px}
 body>main>.edu-five-lamp-workspace>.unit41-controls #controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 body>main>.edu-five-lamp-workspace>.unit41-controls #safety{display:flex;flex-wrap:wrap;gap:8px}
 body>main>.edu-five-lamp-workspace .unit41-cgi-stage{position:relative!important}
 body>main>.edu-five-lamp-workspace #edu-stage-caption{position:absolute;z-index:5;left:clamp(8px,1.4vw,18px);right:clamp(8px,1.4vw,18px);bottom:clamp(34px,4vw,52px);max-height:32%;overflow:auto;padding:10px 14px;border-radius:9px;background:rgba(15,35,40,.88);color:#fff;font-size:clamp(15px,1.35vw,21px);line-height:1.4;box-shadow:0 3px 12px rgba(0,0,0,.25);pointer-events:none}
 body>main>.edu-five-lamp-workspace #edu-stage-caption[hidden]{display:none!important}
-@media(max-width:1000px){
- body>main>.edu-five-lamp-workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"title" "controls" "safety" "lab" "teacher" "assessment"}
- body>main>.edu-five-lamp-workspace>.unit41-controls{align-items:flex-start}
- body>main>.edu-five-lamp-workspace #edu-stage-caption{font-size:15px;padding:8px 10px}
-}
+.edu-assessment-dialog{position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(900px,calc(100vw - 28px));max-height:calc(100dvh - 36px);margin:0;padding:0;overflow:auto;border:1px solid var(--line,#d6e2e4);border-radius:14px;background:var(--theme-surface,#fff);color:var(--ink,#19343e);box-shadow:0 18px 60px rgba(15,35,40,.3)}
+.edu-assessment-dialog::backdrop{background:rgba(18,35,45,.58)}
+.edu-assessment-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:var(--theme-bar,#126c63);color:var(--theme-link,#fff)}
+.edu-assessment-head h2{margin:0;font-size:20px}
+.edu-assessment-head button{min-height:36px;padding:5px 11px;border:1px solid rgba(255,255,255,.65);border-radius:8px;background:transparent;color:inherit}
+.edu-assessment-dialog>section{margin:0;padding:16px;border:0;border-radius:0;background:var(--theme-surface,#fff)}
+body[data-edu-theme]{background:var(--bg,#f3f7f7)!important;color:var(--ink,#19343e)!important}
+body[data-edu-theme] .unit41-controls{background:var(--soft,#e5f5ef)!important;border-color:var(--theme-primary,#126c63)!important}
+body[data-edu-theme] .unit41-schematic-title{background:var(--theme-bar,#126c63)!important;color:var(--theme-link,#fff)!important}
+body[data-edu-theme] .unit41-live-schematic{background:var(--theme-panel,#19343e)!important;border-color:var(--theme-primary,#126c63)!important}
+body[data-edu-theme] .unit41-live-schematic th,body[data-edu-theme] .unit41-live-schematic td{border-color:color-mix(in srgb,var(--theme-link,#fff),transparent 72%)!important}
+body[data-edu-theme] button[aria-pressed=true]{background:var(--theme-primary,#126c63)!important;color:#fff!important}
+@media(max-width:850px){body>main>.edu-five-lamp-workspace{grid-template-columns:minmax(0,1fr)}body>main>.edu-five-lamp-workspace>.unit41-controls{align-items:flex-start}body>main>.edu-five-lamp-workspace #edu-stage-caption{font-size:15px;padding:8px 10px}}
