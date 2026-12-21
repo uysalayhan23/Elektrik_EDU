@@ -1,7 +1,6 @@
 'use strict';
 window.EDU_BATCH_MODEL=(function(C){
- const R=14.4,V=12,scale=.025;
- const lamps=[['L1','A','B'],['L2','D','E'],['L3','B','C'],['L4','E','F'],['L5','C','N']],switches=[['P','A'],['A','D'],['B','E'],['C','F'],['A','C']];
+ const scale=.025;
  function network(sw,enabled=true,openLamp=null){
   if(openLamp!==null&&(!Array.isArray(sw)||sw.length!==5||Array.from(sw).some(v=>typeof v!=='boolean')||typeof enabled!=='boolean'||!lamps.some(([id])=>id===openLamp)))throw Error('Geçersiz açık arıza senaryosu');
   const names=['P','N','A','B','C','D','E','F'],parent=Object.fromEntries(names.map(x=>[x,x]));
@@ -53,12 +52,11 @@ window.EDU_BATCH_MODEL=(function(C){
   }
   // 3D teaching bench: nodes and physical wire routing use the same edge table as solver.
   box(0,-.17,0,7.4,.32,4.8,mats.floor);const y=.18;
-  const five=s.key==='five',res=five?network(s.sw,s.enabled):simple(s);
+  const res=simple(s);
   function wire(a,b,color=mats.black){tube([[a[0],y,a[1]],[b[0],y,b[1]]],.045,color)}
   function lamp(a,b,l){const x=(a[0]+b[0])/2,z=(a[1]+b[1])/2;wire(a,[x,z]);wire([x,z],b);cyl(x,.32,z,.23,.30,mats.dark);const power=Math.min(1,(l?.p||0)/10),c=[.33+.62*power,.35+.40*power,.37-.14*power,0,.33];ell(x,.61,z,.23,.28,.23,c)}
   function sw(a,b,closed){const x=(a[0]+b[0])/2,z=(a[1]+b[1])/2,horiz=Math.abs(a[0]-b[0])>=Math.abs(a[1]-b[1]),dx=horiz?.19:0,dz=horiz?0:.19;wire(a,[x-dx,z-dz]);wire([x+dx,z+dz],b);cyl(x-dx,.30,z-dz,.075,.26,mats.steel);cyl(x+dx,.30,z+dz,.075,.26,mats.steel);tube([[x-dx,.44,z-dz],[x+dx,closed?.44:.77,z+dz]],.045,mats.steel)}
-  if(five){const nodes={P:[-3,-1.65],A:[-.8,-1.65],B:[-.8,0],C:[-.8,1.65],D:[2.6,-1.65],E:[2.6,0],F:[2.6,1.65],N:[-3,1.65]};box(-3,.34,0,.64,.60,1.2,mats.blue);wire(nodes.P,[-3,-.60],mats.red);wire([-3,.60],nodes.N,mats.black);const tap=[-1.90,-1.65],end=[-1.90,1.65];sw(nodes.P,nodes.A,s.sw[0]);wire(tap,nodes.A);wire(end,nodes.C);sw(tap,end,s.sw[4]);sw(nodes.A,nodes.D,s.sw[1]);sw(nodes.B,nodes.E,s.sw[2]);sw(nodes.C,nodes.F,s.sw[3]);lamps.forEach(([id,a,b],i)=>lamp(nodes[a],nodes[b],res.loads[i]));}
-  else{box(-2.7,.35,0,.68,.65,1.30,mats.blue);const p=[-2.7,-1.35],n=[-2.7,1.35],a=[-.5,-1.35],b=[2.1,-1.35],d=[2.1,1.35],e=[-.5,1.35];wire(p,[-2.7,-.65],mats.red);wire([-2.7,.65],n);sw(p,a,s.enabled&&s.mode!=='open'&&s.mode!=='short');wire(a,b);if(s.mode==='series'){const mid=[2.1,0];lamp(b,mid,res.loads[0]);lamp(mid,d,res.loads[1])}else{lamp(b,d,res.loads[0]);if(s.mode==='parallel')lamp(a,e,res.loads[1])}wire(d,e);wire(e,n);}
+  {box(-2.7,.35,0,.68,.65,1.30,mats.blue);const p=[-2.7,-1.35],n=[-2.7,1.35],a=[-.5,-1.35],b=[2.1,-1.35],d=[2.1,1.35],e=[-.5,1.35];wire(p,[-2.7,-.65],mats.red);wire([-2.7,.65],n);sw(p,a,s.enabled&&s.mode!=='open'&&s.mode!=='short');wire(a,b);if(s.mode==='series'){const mid=[2.1,0];lamp(b,mid,res.loads[0]);lamp(mid,d,res.loads[1])}else{lamp(b,d,res.loads[0]);if(s.mode==='parallel')lamp(a,e,res.loads[1])}wire(d,e);wire(e,n);
   if(['meters','terms','quantities'].includes(s.key)){box(.1,.42,0,1.12,.75,.84,mats.dark);box(.1,.81,0,.80,.035,.50,mats.green);cyl(.1,.85,.29,.12,.055,mats.steel)}
   return out;
  }
