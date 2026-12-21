@@ -7,7 +7,7 @@ const u4Source=(window.EDU_U4_APPLICATION||[]).find(x=>x.key==='application1');
 const application=u4Source&&{...u4Source,order:'Uyg. 4.1',questions:u4Source.questions.map(q=>[q.q,q.a,q.ok,q.why]),assessmentLabel:'Özgün pekiştirme'};
 const lesson=key==='intro'?intro:key==='application1'?application:D.find(x=>x.key===key&&['elements','types'].includes(x.key))||base;
 if(!lesson){$('caption').textContent='Ders içeriği bulunamadı.';return;}
-const chapters=lesson.sections.map(([title,text],i)=>({title,page:lesson.pages[0]+(lesson.key==='types'&&i>=2?1:0),sentences:text.split(/(?<=[.!?])\s+/).filter(Boolean)}));
+const chapters=lesson.sections.map(([title,text],i)=>({title,page:lesson.pages[0]+((lesson.key==='types'&&i>=2)||(lesson.key==='application1'&&i>=3)?1:0),sentences:text.split(/(?<=[.!?])\s+/).filter(Boolean)}));
 const sentences=chapters.flatMap((p,i)=>p.sentences.map((text,j)=>({text,part:i,within:j})));
 let index=0,quizIndex=0,correctCount=0,wrong=[],reviewQueue=[],reviewOnly=false,answered=false,voice=null,playing=false,voiceEpoch=0,voltage=12,resistance=6,closed=false,mode='series',minutes=0,energyWh=0,scale=1;
 $('title').textContent=lesson.title;document.querySelector('header h1').textContent=lesson.order+' · '+lesson.title;document.querySelector('header .pages').textContent='s. '+lesson.pages.join('–');document.title=lesson.order+' '+lesson.title+' · Elektrik EDU';
