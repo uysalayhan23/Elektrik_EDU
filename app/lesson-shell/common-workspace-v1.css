@@ -28,3 +28,28 @@ body>main>.edu-common-workspace>section{min-width:0}
 body>main>.edu-common-workspace #measure,body>main>.edu-common-workspace #observations{overflow-wrap:anywhere}
 @media(max-width:900px){body>main>.edu-common-workspace{grid-template-columns:minmax(0,1fr)}body>main>.edu-common-workspace>#lab,body>main>.edu-common-workspace>.edu-common-teacher{grid-column:1;grid-row:auto}body>main>.edu-common-workspace #scene{max-height:none;min-height:240px}#edu-shell-voice-toolbar{position:static}}
 @media(prefers-reduced-motion:reduce){body>main>.edu-common-workspace *{scroll-behavior:auto!important}}
+
+/* Unit 4.1 application: gold layout with live captions in the CGI scene. */
+body>main>.edu-five-lamp-workspace{grid-template-columns:minmax(0,1fr);gap:12px}
+body>main>.edu-five-lamp-workspace>.slidehead,
+body>main>.edu-five-lamp-workspace>.unit41-controls,
+body>main>.edu-five-lamp-workspace>.safety-note,
+body>main>.edu-five-lamp-workspace>#lab,
+body>main>.edu-five-lamp-workspace>.edu-common-teacher,
+body>main>.edu-five-lamp-workspace>section{grid-column:1;grid-row:auto;min-width:0}
+body>main>.edu-five-lamp-workspace>.slidehead{margin:0;padding:2px 4px}
+body>main>.edu-five-lamp-workspace>.unit41-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0}
+body>main>.edu-five-lamp-workspace>.safety-note{margin:0;padding:6px 10px;font-size:12px}
+body>main>.edu-five-lamp-workspace>.edu-common-teacher{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+body>main>.edu-five-lamp-workspace>.edu-common-teacher>h2{display:none!important}
+body>main>.edu-five-lamp-workspace .edu-narration-reference{margin:0;border:1px solid var(--line,#d4e3e4);border-radius:9px;background:var(--theme-surface,#fff)}
+body>main>.edu-five-lamp-workspace .edu-narration-reference>summary{padding:8px 12px;font-weight:650;color:var(--theme-primary,#16434a);cursor:pointer}
+body>main>.edu-five-lamp-workspace .edu-narration-reference[open]{padding-bottom:8px}
+body>main>.edu-five-lamp-workspace .edu-narration-reference[open]>:not(summary){margin-left:12px;margin-right:12px}
+body>main>.edu-five-lamp-workspace>.unit41-controls #controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body>main>.edu-five-lamp-workspace>.unit41-controls #safety{display:flex;flex-wrap:wrap;gap:8px}
+body>main>.edu-five-lamp-workspace .unit41-cgi-stage{position:relative!important}
+body>main>.edu-five-lamp-workspace #edu-stage-caption{position:absolute;z-index:5;left:clamp(8px,1.4vw,18px);right:clamp(8px,1.4vw,18px);bottom:clamp(34px,4vw,52px);max-height:32%;overflow:auto;padding:10px 14px;border-radius:9px;background:rgba(15,35,40,.88);color:#fff;font-size:clamp(15px,1.35vw,21px);line-height:1.4;box-shadow:0 3px 12px rgba(0,0,0,.25);pointer-events:none}
+body>main>.edu-five-lamp-workspace #edu-stage-caption[hidden]{display:none!important}
+body>main>.edu-five-lamp-workspace>section{width:100%;margin:0}
+@media(max-width:850px){body>main>.edu-five-lamp-workspace{grid-template-columns:minmax(0,1fr)}body>main>.edu-five-lamp-workspace>.unit41-controls{align-items:flex-start}body>main>.edu-five-lamp-workspace #edu-stage-caption{font-size:15px;padding:8px 10px}}
