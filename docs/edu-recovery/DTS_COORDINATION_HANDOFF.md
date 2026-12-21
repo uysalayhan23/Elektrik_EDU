@@ -922,3 +922,8 @@ DTS V3 ANA ve DTS main `docs/dts-integration/PROTOCOL.md` salt-okunur; DTS’ye 
 ## 2026-12-21 — Uyg. 4.1 iframe küçülme döngüsü
 Kullanıcının 32 saniyelik videosu incelendi. Uyg.4.1 ilk görünümde normal yükseklikte; sonraki karelerde iframe/çalışma alanı düzenli biçimde küçülüyor. Kök neden ölçüm döngüsü: parent shell iframe başlığını `display:none` yapıyor; yeni child sayfa `body>main` için `100dvh - 42px` ölçüyordu. Parent ResizeObserver child scrollHeight’i iframe yüksekliği yapınca yeni viewport 42px küçülüyor ve aynı hesap her turda tekrarlanıyordu.
 Düzeltme source commit: cc83cf905518d7a878f8057b85322c01a590a057. `app/batch/five-lamp-gold.css` desktop/mobile main yüksekliği artık `100dvh`; 42px çıkarma kaldırıldı. GitHub blob readback PASS. Video kanıtı fix öncesi; fix sonrası gerçek tarayıcı videosu yok. Windows/Edge post-fix kabul ve kararlı yükseklik gözlemi OPEN; bu nedenle Q2/Q4 NOT_RUN ve tamamlandı değil.
+
+
+## 2026-12-21 — Uyg. 4.1 iframe büyüme döngüsü için ek düzeltme
+Kullanıcı CSS düzeltmesinden sonra içeriğin aşağı doğru büyümeye devam ettiğini bildirdi. Otomatik boyutlandırmanın ikinci yolu bulundu: `embedded-resize.js` child yüksekliğini mesajla parent shell’e gönderiyordu. Bu nedenle yalnız parent ResizeObserver’ını kapatmak yeterli değildi.
+Source commitler: d291fd05e9744d2a4a57d0894245f3d51578e60d (batch:five için parent ResizeObserver/scrollHeight uyarlaması kapalı, eski inline px yüksekliği temizlenir); 2b7db3437890c1f62db2522e15061f3643edeef8 (embedded-resize child mesajı yalnız lesson=five için erken döner). Diğer derslerin resize köprüsü korunur. Main readback ve JS syntax statik kontrolü bekleniyor. Gerçek Windows/Edge post-fix kabulü OPEN; Q2/Q4 NOT_RUN, tamamlandı/4/4 değil.
