@@ -52,9 +52,9 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
     "path": "../batch/lesson.html?lesson=review"
   },
   {
-    "id": "batch:five",
-    "title": "Uyg. 4.1 · Beş lambalı karışık devre deneyi",
-    "path": "../batch/lesson.html?lesson=five&lessonBuild=20261221-u41-altin-rebuild1"
+    "id": "u4-application:application1",
+    "title": "Uyg. 4.1 · Devre elemanları ve bağlantı türleri",
+    "path": "../u4-application/lesson.html"
   },
   {
     "id": "measurement:volt",
