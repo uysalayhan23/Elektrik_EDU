@@ -113,7 +113,7 @@ V20 install-lessons.js c73b79037a3036c2f3e27ef74598e1c06bb52c69 birebir alındı
 
 
 ## V27 — V20 anlatım kaynaklarının eksiksiz kurtarması
-Kalan 19 dersin 3 özgün JS dosyası (lessons.js, production-lessons.js, wire-lessons.js) V20 Git blob kimlikleriyle birebir alındı. Toplam 75/75 ders, 203 bölüm ve 220 soru kaynakları ana uygulama adayında erişilebilir. Kitap sıralaması V20 indeksinden alınır; 4.1/4.2/5.1 için yeni teknik sahneler, beş lambalı özgün hesap modeli ve kablo deneyleri bağlandı. Özgün 131 görselin tamamının fiziksel aktarımı, doğal ses (V20 arşivinde kayıt yok), 41 kitabın indeksi, gerçek CGI ve Windows kabulü açık. Cihaz sesi doğal kayıt değildir. LOCKED ve Altın Referans korunur; eski adaylar silinmedi. 75/75 kaynak aktarımı nihai görsel veya yayın kabulü anlamına gelmez.
+Kalan 19 dersin 3 özgün JS dosyası (lessons.js, production-lessons.js, wire-lessons.js) V20 Git blob kimlikleriyle birebir alındı. Toplam 75/75 ders, 203 bölüm ve 220 soru kaynakları ana uygulama adayında erişilebilir. Kitap sıralaması V20 indeksinden alınır; Uyg. 4.1 yeni bağımsız kaynakla 4.1.1–4.1.2 kazanımlarından oluşturuluyor. Özgün 131 görselin tamamının fiziksel aktarımı, doğal ses (V20 arşivinde kayıt yok), 41 kitabın indeksi, gerçek CGI ve Windows kabulü açık. Cihaz sesi doğal kayıt değildir. LOCKED ve Altın Referans korunur; eski adaylar silinmedi. 75/75 kaynak aktarımı nihai görsel veya yayın kabulü anlamına gelmez.
 
 
 ## V27 — Ek dört kaynak sayfa indeksi
