@@ -54,7 +54,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {
     "id": "batch:five",
     "title": "Uyg. 4.1 · Beş lambalı karışık devre deneyi",
-    "path": "../batch/lesson.html?lesson=five&lessonBuild=20261221-u41-gold-layout4"
+    "path": "../batch/lesson.html?lesson=five&lessonBuild=20261221-u41-gold-layout5"
   },
   {
     "id": "measurement:volt",
