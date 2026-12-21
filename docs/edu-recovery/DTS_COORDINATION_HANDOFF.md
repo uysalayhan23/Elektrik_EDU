@@ -903,3 +903,7 @@ Final readback after both resize-path changes: `app/lesson-shell/lesson.html` an
 
 ## 2026-12-21 — Uyg. 4.1 eski uygulama temizliği
 Uyg. 4.1’in eski beş yük ve beş anahtar sayfası, özel CSS/şablon/controller, eski hesap modeli, yönlendirme ve ders içi kayıtları aktif kaynak ağacından çıkarılıyor. Yeni uygulama `app/u4-application/` altında ayrı kaynakla kuruldu; 4.1.1–4.1.2 kapsamı ve özgün pekiştirme ayrımı içerikte işaretli. Windows/Edge kabulü henüz yapılmadı.
+
+## 2026-12-21 — Uyg. 4.1 sıfırdan kurulum / readback
+Yeni kaynak ağacı main readback: eb7f72b0a954caf74e2821d81edb9202c0e12b1d. Eski görünümün aktif rota, kayıt, şablon, CSS, hesap modeli ve arşiv kopyaları kaldırıldı. Yeni app/u4-application/ kaynakları 4.1.1/4.1.2 içeriğiyle yeniden kuruldu. İndeks, katalog, dashboard ve ortak kabuk rotası yeni sayfaya bağlı. 22 JS kaynağı statik sözdizimi/readback kontrolünden geçti; seri/paralel/karma ideal hesaplar kontrol edildi. Windows/Edge ekran kabulü yapılmadı; görsel Q1–Q4 tamamlandı denemez.
+Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat ile aç. Uyg. 4.1 indeks satırından ortak kabuğa ulaştığını; sabit iki sütun, 3B sahne/şema/akım-gerilim/altyazı eşzamanını, ortak ses ve alt ilerleme çubuğunu, gözlem kaydını ve anlatım sonundaki değerlendirmeyi kontrol et. Eski arayüz veya büyüme/küçülme varsa video ile kaynak rotasını eşleştirip düzelt. Kabul olmadan tamamlandı/4/4 yazma.
