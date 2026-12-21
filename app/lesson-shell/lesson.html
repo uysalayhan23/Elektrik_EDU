@@ -197,7 +197,7 @@ frame.addEventListener('load',()=>{
    const extras=doc.createElement('div');extras.id='edu-shell-more-controls';
    const goal=main.querySelector(':scope > section #goal')?.closest('section');
    const assessment=main.querySelector('#quiz')?.closest('section');
-   const options=active?.id==='batch:five'?[['Kazanımlar',goal]]:[['Kazanımlar',goal],['Değerlendirme',assessment]];
+   const options=active?.id==='u4-application:application1'?[['Kazanımlar',goal]]:[['Kazanımlar',goal],['Değerlendirme',assessment]];
    for(const [label,target] of options){
     if(!target)continue;
     const button=doc.createElement('button');button.type='button';button.textContent=label+' göster';
@@ -218,9 +218,9 @@ frame.addEventListener('load',()=>{
    const height=Math.ceil(Math.max(doc.documentElement.scrollHeight,doc.body?.scrollHeight||0));
    if(height>0&&Math.abs(frame.offsetHeight-height)>3)frame.style.height=height+'px';
   };
-  // Uyg. 4.1 uses a fixed shell viewport. Content-based iframe resizing would
+  // The rebuilt Uyg. 4.1 uses a fixed shell viewport. Content-based iframe resizing would
   // create a viewport/scrollHeight feedback loop.
-  if(active?.id==='batch:five'){
+  if(active?.id==='u4-application:application1'){
    frame.style.height='';
   }else{
    if(typeof ResizeObserver!=='undefined'){
