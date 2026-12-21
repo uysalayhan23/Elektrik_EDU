@@ -29,7 +29,7 @@ function definitions(group,key){
  switch(d.key){
  case 'elements':c=make('Kapalı ve açık akım yolu','Anahtar açılınca ideal tek yük akımı sıfır olur. Bu durum gerçek gerilimsizlik kanıtı değildir.','A',s,{...s,mode:'open'},x=>M.simple(x).i,['Kapalı','Açık']);break;
  case 'types':c=make('Seri ve paralel devre','İki eşit yük paralel bağlandığında toplam eşdeğer direnç seri bağlantıdan küçüktür.','A',{...s,mode:'series'},{...s,mode:'parallel'},x=>M.simple(x).i,['Seri','Paralel']);break;
- case 'five':c=make('Beş lambalı ağ: ortak besleme','Ortak kaynak anahtarı açıldığında bu ideal ağın kaynak akımı sıfır olur.','A',s,{...s,sw:[false,false,false,false,false]},x=>M.network(x.sw,x.enabled).source,['S1 kapalı','S1 açık']);break;
+
  case 'quantities':c=make('Gerilim ve güç','Aynı ideal dirençte gerilim iki katına çıkarsa güç dört katına çıkar.','W',{...s,voltage:6},s,x=>M.simple(x).p,['6 V','12 V']);break;
  case 'meters':c=make('Akım ve direnç','Gerilim sabitken direnç arttığında ampermetre ile karşılaştırılacak ideal akım azalır.','A',s,{...s,resistance:48},x=>M.simple(x).i,['24 Ω','48 Ω']);break;
  case 'terms':c=make('Ölçülen büyüklük ve çözünürlük','İki ideal devre değerini karşılaştır. Cihaz çözünürlüğü ve hata sınırı ayrıca değerlendirilir.','V',s,{...s,voltage:18},x=>M.simple(x).u,['12 V','18 V']);break;
