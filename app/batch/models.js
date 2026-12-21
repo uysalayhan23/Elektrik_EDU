@@ -1,20 +1,5 @@
 'use strict';
 window.EDU_BATCH_MODEL=(function(C){
- const R=14.4,V=12,scale=.025;
- const lamps=[['L1','A','B'],['L2','D','E'],['L3','B','C'],['L4','E','F'],['L5','C','N']],switches=[['P','A'],['A','D'],['B','E'],['C','F'],['A','C']];
- function network(sw,enabled=true){
-  const names=['P','N','A','B','C','D','E','F'],parent=Object.fromEntries(names.map(x=>[x,x]));
-  const root=x=>parent[x]===x?x:(parent[x]=root(parent[x]));
-  switches.forEach(([a,b],i)=>{if(sw[i])parent[root(a)]=root(b)});
-  const p=root('P'),n=root('N'),edges=lamps.map(([id,a,b])=>[id,root(a),root(b)]),adj={};for(const x of names)adj[root(x)]=new Set();
-  for(const [,a,b] of edges){adj[a].add(b);adj[b].add(a)}
-  const reach=new Set([p,n]),queue=[p,n];while(queue.length){for(const x of adj[queue.shift()])if(!reach.has(x)){reach.add(x);queue.push(x)}}
-  if(p===n)throw Error('invalid source short in model');
-  const unknown=[...reach].filter(x=>x!==p&&x!==n),idx=new Map(unknown.map((x,i)=>[x,i])),m=unknown.map(()=>Array(unknown.length+1).fill(0)),volts={[p]:enabled?V:0,[n]:0};
-  for(const [,a,b] of edges){if(a===b)continue;for(const [x,y] of [[a,b],[b,a]]){if(!idx.has(x))continue;const row=m[idx.get(x)];row[idx.get(x)]+=1/R;if(idx.has(y))row[idx.get(y)]-=1/R;else row[unknown.length]+=(volts[y]||0)/R}}
-  for(let i=0;i<m.length;i++){let k=i;for(let j=i+1;j<m.length;j++)if(Math.abs(m[j][i])>Math.abs(m[k][i]))k=j;[m[k],m[i]]=[m[i],m[k]];const d=m[i][i];if(Math.abs(d)<1e-12)throw Error('singular network');for(let j=i;j<=m.length;j++)m[i][j]/=d;for(let k=0;k<m.length;k++)if(k!==i){const f=m[k][i];for(let j=i;j<=m.length;j++)m[k][j]-=f*m[i][j]}}
-  unknown.forEach((x,i)=>volts[x]=m[i][m.length]);let source=0;const loads=edges.map(([id,a,b])=>{const u=(volts[a]||0)-(volts[b]||0),i=u/R;if(a===p)source+=i;if(b===p)source-=i;return {id,u,i,p:u*i}});return {loads,source,nodes:Object.fromEntries(names.map(x=>[x,reach.has(root(x))?volts[root(x)]??0:null]))}
- }
  function simple(s){const u=Number(s.voltage),r=Number(s.resistance),on=s.enabled&&s.mode!=='open';if(s.mode==='short')return {warning:'Kısa devre arızası: ideal kaynak ve sıfır direnç için sonlu akım hesaplanamaz. Sayısal model enerjiyi engeller.',u:0,i:0,p:0,loads:[]};const req=s.mode==='series'?2*r:s.mode==='parallel'?r/2:r,i=on?u/req:0,ul=on?(s.mode==='series'?u/2:u):0,il=ul/r;const loads=Array.from({length:['series','parallel'].includes(s.mode)?2:1},(_,k)=>({id:'L'+(k+1),u:ul,i:il,p:ul*il}));return {u:on?u:0,i,p:on?u*i:0,loads}}
  const mats={steel:[.72,.75,.79,1,.33],wood:[.55,.34,.19,0,.76],dark:[.17,.21,.24,0,.65],mark:[.89,.42,.09,0,.6],blue:[.1,.28,.50,0,.43],red:[.65,.12,.10,0,.45],black:[.12,.14,.16,0,.58],green:[.15,.5,.3,0,.62],floor:[.76,.79,.81,0,.8]};
  function projectHoles(key,stage){if(stage!==2)return [];return key==='hook'?[[-48,-18]]:key==='clamp'?[[-30,30],[-20,20]]:key==='stand'?[[-75,-45]]:[]}
@@ -51,14 +36,13 @@ window.EDU_BATCH_MODEL=(function(C){
   }
   // 3D teaching bench: nodes and physical wire routing use the same edge table as solver.
   box(0,-.17,0,7.4,.32,4.8,mats.floor);const y=.18;
-  const five=s.key==='five',res=five?network(s.sw,s.enabled):simple(s);
+  const res=simple(s);
   function wire(a,b,color=mats.black){tube([[a[0],y,a[1]],[b[0],y,b[1]]],.045,color)}
   function lamp(a,b,l){const x=(a[0]+b[0])/2,z=(a[1]+b[1])/2;wire(a,[x,z]);wire([x,z],b);cyl(x,.32,z,.23,.30,mats.dark);const power=Math.min(1,(l?.p||0)/10),c=[.33+.62*power,.35+.40*power,.37-.14*power,0,.33];ell(x,.61,z,.23,.28,.23,c)}
   function sw(a,b,closed){const x=(a[0]+b[0])/2,z=(a[1]+b[1])/2,horiz=Math.abs(a[0]-b[0])>=Math.abs(a[1]-b[1]),dx=horiz?.19:0,dz=horiz?0:.19;wire(a,[x-dx,z-dz]);wire([x+dx,z+dz],b);cyl(x-dx,.30,z-dz,.075,.26,mats.steel);cyl(x+dx,.30,z+dz,.075,.26,mats.steel);tube([[x-dx,.44,z-dz],[x+dx,closed?.44:.77,z+dz]],.045,mats.steel)}
-  if(five){const nodes={P:[-3,-1.65],A:[-.8,-1.65],B:[-.8,0],C:[-.8,1.65],D:[2.6,-1.65],E:[2.6,0],F:[2.6,1.65],N:[-3,1.65]};box(-3,.34,0,.64,.60,1.2,mats.blue);wire(nodes.P,[-3,-.60],mats.red);wire([-3,.60],nodes.N,mats.black);const tap=[-1.90,-1.65],end=[-1.90,1.65];sw(nodes.P,nodes.A,s.sw[0]);wire(tap,nodes.A);wire(end,nodes.C);sw(tap,end,s.sw[4]);sw(nodes.A,nodes.D,s.sw[1]);sw(nodes.B,nodes.E,s.sw[2]);sw(nodes.C,nodes.F,s.sw[3]);lamps.forEach(([id,a,b],i)=>lamp(nodes[a],nodes[b],res.loads[i]));}
   else{box(-2.7,.35,0,.68,.65,1.30,mats.blue);const p=[-2.7,-1.35],n=[-2.7,1.35],a=[-.5,-1.35],b=[2.1,-1.35],d=[2.1,1.35],e=[-.5,1.35];wire(p,[-2.7,-.65],mats.red);wire([-2.7,.65],n);sw(p,a,s.enabled&&s.mode!=='open'&&s.mode!=='short');wire(a,b);if(s.mode==='series'){const mid=[2.1,0];lamp(b,mid,res.loads[0]);lamp(mid,d,res.loads[1])}else{lamp(b,d,res.loads[0]);if(s.mode==='parallel')lamp(a,e,res.loads[1])}wire(d,e);wire(e,n);}
   if(['meters','terms','quantities'].includes(s.key)){box(.1,.42,0,1.12,.75,.84,mats.dark);box(.1,.81,0,.80,.035,.50,mats.green);cyl(.1,.85,.29,.12,.055,mats.steel)}
   return out;
  }
- return {network,simple,geometry,projectHoles};
+ return {simple,geometry,projectHoles};
 })(window.EDU_CGI);
