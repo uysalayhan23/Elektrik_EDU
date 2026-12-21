@@ -53,7 +53,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   },
   {
     "id": "u4-application:application1",
-    "title": "Uyg. 4.1 · Devre elemanları ve bağlantı türleri",
+    "title": "Uyg. 4.1 · Beş lambalı devre elemanları ve bağlantı türleri deneyi",
     "path": "../u4-application/lesson.html"
   },
   {
