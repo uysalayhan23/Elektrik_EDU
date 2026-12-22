@@ -928,3 +928,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 - Kaynak tabanı parent `9739664af2ab338bf022fc690428fd47f4d4cb23`, tree `f83a7cd1f4d061fe5ca51037f38064bfb70bcf62`. Teslim commit’i bu kaydı ekleyen main commit’idir.
 - `app/measurement/content.js` içinde kitap ve sanal anahtar isimleri ayrıldı; ana akımın iki kola bağlı değişimi açıklandı. Önceki altı soru ve seçenek sırası korundu; iki soru sona eklendi. Kaynak giriş `app/measurement/lesson.html?lesson=amp`, kitap kapsamı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
 - JavaScript söz dizimi, soru yapısı, diğer derslerin değişmediği ve 16 AC/DC/anahtar durumunda ölçüm/güç/şema kontak uyumu PASS. Hatalı bağlantı enerji engeli PASS. Windows/Edge, görsel ve kullanıcı kabulü NOT_RUN. UI, CGI, şema, deney, ses ve kayıt motoru değişmedi. ANA alımı doğrulanmadı; yeni Actions yok.
+
+## 2026-12-22 — 4.4.1 Akım birim dönüşümleri
+- Kaynak tabanı parent `dc5f6a0d2d9dec09cc49d86c9d898eac1160f6ec`, tree `e7bbe096082474ba5cf94709ecf67da5bb76ba24`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `app/measurement/content.js`: dört kitap örneği, özgün iki adımlı dönüşüm/ters kontrol, canlı gösterge aktarımı ve iki ek soru. Önceki soru indeksleri ve diğer dersler değişmedi. Giriş `app/measurement/lesson.html?lesson=units`, kapsam referansı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
+- 34 dönüşüm/ters dönüşüm, 8 sanal ölçüm aktarımı, 7 geçersiz sayı/birim kontrolü PASS; JS sözdizimi ve önceki soru/diğer ders eşitliği PASS. Motor ve kayıt şemalarında değişiklik yok. Windows/Edge ve kullanıcı kabulü NOT_RUN. ANA alımı doğrulanmadı, yeni Actions yok.

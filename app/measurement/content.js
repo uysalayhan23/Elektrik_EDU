@@ -269,16 +269,20 @@ window.EDU_MEASURE=[
       96,
       96
     ],
-    "goal": "1 kA=1000 A, 1 A=1000 mA, 1 mA=1000 µA. Fiziksel değer aynı kalırken sayı değişir.",
-    "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
+    "goal": "kA, A, mA ve µA arasında doğru yönde dönüşüm yapmak; sanal ampermetre okumasının farklı birimlerde aynı akımı anlattığını göstermek.",
+    "bridge": "Önceki derste ampermetreyle akımı ölçtün. Şimdi aynı akımı farklı birimlerle ifade ederek cihazın gösterdiği sayıyı doğru yorumlayalım.",
     "sections": [
       [
         "Kitap kapsamı · Akım birimleri",
-        "1 kA=1000 A, 1 A=1000 mA, 1 mA=1000 µA ve 1 µA=0,000001 A. Fiziksel akım aynı kalırken seçilen birime göre sayı değişir."
+        "Akımın temel birimi amperdir (A). Büyük akımlarda kiloamper (kA), küçük akımlarda miliamper (mA) ve mikroamper (µA) kullanılır. 1 kA = 1000 A, 1 A = 1000 mA, 1 mA = 1000 µA ve 1 µA = 0,000001 A. Birim değişirken fiziksel akım aynı kalır."
       ],
       [
-        "Kitap örneği + özgün açıklama · Dönüşüm",
-        "Kitaptaki örnekten: 320 µA = 0,32 mA. Amper cinsinden 0,000320 A eder; µA’dan mA’ya geçerken 1000’e böleriz."
+        "Kitap örnekleri · Dönüşümler",
+        "Kitap kapsamındaki örneklerin sonuçları: 3,5 kA = 3500 A; 750 mA = 0,75 A; 2,4 A = 2400 mA; 320 µA = 0,32 mA."
+      ],
+      [
+        "Özgün pekiştirme · Dönüşüm yönünü belirle",
+        "Birimleri büyükten küçüğe kA, A, mA, µA olarak sırala. Her bir adımda küçük birime geçerken sayıyı 1000 ile çarp, büyük birime geçerken 1000’e böl. Örneğin 320 µA, iki adımda 320 ÷ 1000 ÷ 1000 = 0,000320 A olur. Sonucu ters dönüşümle kontrol edebilirsin."
       ],
       [
         "Özgün pekiştirme · Eşdeğer gösterim",
@@ -286,7 +290,7 @@ window.EDU_MEASURE=[
       ],
       [
         "Özgün pekiştirme · Birim ve kademe seçimi",
-        "Sanal devrede hesaplanan akımı dönüştürücüye aktar. Cihaz kademesi seçiminde birim dışında giriş, sınır ve kullanım koşulları da önemlidir."
+        "Sanal tezgâhta 12 V ve bir adet 24 Ω yük seçildiğinde, devre enerjili ve yük yolu kapalıysa ana akım 0,5 A olur. Ölçümü “Gösterge değerini aktar” ile dönüştürücüye al. Hedef birim olarak mA seçersen 500 mA, µA seçersen 500 000 µA okursun. İkinci aynı yükü devreye alınca ana akım 1 A olur. Bu örnek ideal düşük gerilimli sanal modeldir. Gerçek cihazın uygun ölçüm aralığı ve giriş sınırları ayrıca değerlendirilir."
       ]
     ],
     "cues": [
@@ -342,9 +346,21 @@ window.EDU_MEASURE=[
         ["0,32 mA", "3,2 mA", "320 mA"],
         0,
         "1 mA = 1000 µA; 320 ÷ 1000 = 0,32 mA."
+      ],
+      [
+        "Özgün pekiştirme · 0,5 A kaç µA eder?",
+        ["500 µA", "500 000 µA", "0,0005 µA"],
+        1,
+        "A’dan mA’ya ve oradan µA’ya iki adım vardır: 0,5 × 1000 × 1000 = 500 000 µA."
+      ],
+      [
+        "Özgün pekiştirme · 0,002 A ile 2 mA karşılaştırıldığında hangisi doğrudur?",
+        ["0,002 A daha büyüktür", "2 mA daha büyüktür", "İki değer eşittir"],
+        2,
+        "0,002 A × 1000 = 2 mA. Birim seçimi akımın büyüklüğünü değiştirmez."
       ]
     ],
-    "note": "Bir akım değerini üç farklı birimle yaz.",
+    "note": "Bir ve iki paralel yükün ampermetre okumalarını dönüştürücüye aktar; A, mA ve µA değerlerini karşılaştır. Sonucu ters dönüşümle doğrula.",
     "assessmentLabel": "Kitap örneklerinin uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": null
