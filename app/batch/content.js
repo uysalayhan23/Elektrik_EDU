@@ -981,72 +981,97 @@ window.EDU_BATCH=[
       91,
       91
     ],
-    "goal": "Kitaptaki ölçme alanı, ölçme sınırı ve doğruluk derecesini; özgün pekiştirmedeki çözünürlük kavramını ayırt etmek.",
+    "goal": "Ölçme alanını ve sınırını okumak, doğruluk sınıfının etkisini açıklamak ve uygun aralığı seçmek.",
     "bridge": "Araç tipini seçtik; şimdi ekrandaki değere ne kadar güvenebileceğimizi anlamamız gerekiyor.",
     "sections": [
       [
         "Kitap kapsamı · Ölçme alanı ve sınırı",
-        "0–20 V örnek ölçüm alanı, alt ve üst sınır arasındaki aralıktır. Üst sınır 20 V olur. Bu örnek bir gerçek cihazın güvenli giriş sınırı veya CAT sınıfı değildir."
+        "Ölçme alanı cihazın ölçebildiği alt ve üst değerler arasındaki aralıktır. Örneğin 0–20 V kademesinde alt sınır 0 V, üst sınır 20 V olur. Ölçmeyi düşündüğün değer aralığın dışındaysa uygun başka bir kademe seç."
       ],
       [
-        "Özgün pekiştirme · Çözünürlük",
-        "En küçük gösterim adımıdır. 0,01 V gösterim adımı olan cihazın gerçek hatası 0,01 V olmak zorunda değildir."
+        "Kitap kapsamı · Doğruluk derecesi",
+        "Doğruluk, gösterilen değerin gerçek değere ne kadar yakın olduğunu anlatır. Analog cihazda doğruluk sınıfı çoğunlukla tam skalanın yüzdesi olarak verilir. Sınıf 1,5 ve 20 V tam skala için belirtilen koşullardaki hata sınırı ±0,3 V olur."
       ],
       [
-        "Kitap kapsamı + özgün örnek · Doğruluk derecesi",
-        "Analog sınıf 1,5 örneğinde tam skalanın %1,5'i: 20 V skalada ±0,3 V (belirtilen referans koşullarında). Dijital cihazlarda ±(%okuma + basamak sayısı) gibi farklı ifadeler olabilir. Simülasyonda ±(%1 okuma + 2 × 0,01 V) örneği kullanılır."
+        "Özgün pekiştirme · Kademe seçiminin etkisi",
+        "Aynı sınıftaki 20 V ve 200 V tam skala kademelerinde hata sınırları sırasıyla ±0,3 V ve ±3 V olur. 12 V bekleniyorsa 20 V kademesi değeri kapsar ve daha küçük mutlak hata sınırı sunar. 24 V bekleniyorsa 20 V kademesi uygun değildir."
+      ],
+      [
+        "Özgün pekiştirme · Çözünürlük ve dijital doğruluk",
+        "Çözünürlük ekrandaki en küçük gösterim adımıdır. 0,01 V adım, hatanın kesinlikle 0,01 V olduğu anlamına gelmez. Örnek dijital cihazın sınırı ±(%1 okuma + 2 basamak) ise 10,00 V okumada ve 0,01 V adımda hata sınırı ±0,12 V olur."
       ],
       [
         "Kitap kapsamı + özgün güvenlik açıklaması · Seçim",
-        "Ölçülen büyüklük, AC/DC modu, aralık, cihaz giriş koruması ve kullanım kategorisi ayrı ayrı uygun olmalıdır. Simülasyondaki aralık gerçek şebekede güvenli ölçüm izni değildir."
+        "Önce büyüklüğü ve AC/DC türünü belirle. Sonra beklenen değeri kapsayan aralığı seç. Cihazın giriş sınırı ve kullanım kategorisi ayrıca uygun olmalıdır. Bir kademenin üst sınırı gerçek şebekede güvenli ölçüm izni vermez."
       ]
     ],
     "cues": [
-      "Ölçüm alanı bir aralık, sınır bu aralığın ucudur.",
-      "Çözünürlük ekranda görebildiğin küçük adımdır; doğruluk ise gerçek değere yakınlığı anlatır.",
-      "Örnek bir cihazın doğruluk hesabını yapabilirsin. Gerçek cihazda mutlaka kendi üretici verisi geçerlidir."
+      "Ölçme alanı iki sınır arasındadır. Beklenen değer bu aralığa sığmalıdır.",
+      "Analog sınıf örneğinde yüzdeyi tam skala üzerinden hesapla.",
+      "Daha fazla basamak tek başına daha doğru ölçüm demek değildir.",
+      "Aralık seçimiyle cihazın güvenlik uygunluğunu ayrı kontrol et."
     ],
     "questions": [
       [
-        "20 V tam skala sınıf 1,5 örneği?",
+        "0–20 V kademesinin üst ölçme sınırı nedir?",
         [
-          "±0,3 V",
+          "20 V",
+          "0 V",
+          "40 V"
+        ],
+        0,
+        "Aralık 0 V ile 20 V arasındadır."
+      ],
+      [
+        "Sınıf 1,5 ve 20 V tam skala için hata sınırı nedir?",
+        [
           "±1,5 V",
+          "±0,3 V",
           "±20 V"
         ],
-        0,
-        "20×0,015=0,3 V."
+        1,
+        "20 × 0,015 = 0,3 V."
       ],
       [
-        "0,01 V gösterim adımı?",
+        "Özgün örnek: sınıf 1,5 ve 200 V tam skalada hata sınırı nedir?",
         [
-          "Çözünürlük",
-          "Kesin doğruluk",
-          "Güç"
+          "±3 V",
+          "±0,3 V",
+          "±200 V"
         ],
         0,
-        "En küçük görüntülenen adımı ifade eder."
+        "200 × 0,015 = 3 V."
       ],
       [
-        "20 V ölçme sınırı gerçek şebeke uygunluğunu kanıtlar mı?",
+        "0,01 V gösterim adımı neyi anlatır?",
+        [
+          "Kesin hata sınırını",
+          "Çözünürlüğü",
+          "Giriş güvenlik sınıfını"
+        ],
+        1,
+        "Bu değer ekrandaki en küçük adımdır."
+      ],
+      [
+        "Özgün örnek: 10,00 V okuma, ±(%1 okuma + 2 × 0,01 V) için hata sınırı nedir?",
+        [
+          "±0,02 V",
+          "±0,10 V",
+          "±0,12 V"
+        ],
+        2,
+        "0,10 V + 0,02 V = 0,12 V."
+      ],
+      [
+        "20 V ölçme sınırı gerçek şebekeye uygunluğu kanıtlar mı?",
         [
           "Hayır",
           "Evet"
         ],
         0,
-        "Giriş sınırları ve güvenlik kategorisi ayrıca belirlenir."
-      ],
-      [
-        "10 V örnek ±(%1+2×0,01 V)?",
-        [
-          "±0,12 V",
-          "±0,01 V",
-          "±2 V"
-        ],
-        0,
-        "0,10+0,02=0,12 V."
+        "Giriş sınırı ve kullanım kategorisi ayrıca doğrulanır."
       ]
     ],
-    "note": "Çözünürlük ve doğruluk farkını iki örnek ölçü aletiyle açıkla."
+    "note": "12 V ve 24 V beklenen iki sanal ölçüm için uygun aralığı seç; çözünürlük ile doğruluk sınırını karşılaştır."
   }
 ];

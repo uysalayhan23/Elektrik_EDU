@@ -913,3 +913,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 - `review/r125/app/simple/unit41.js`: CGI voltmetre uçları ayrı düğümlere bağlandı. Akım vurguları iletkenlerle sınırlandı. Ortak kol modeli hesap, CGI, şema, altyazı ve ses durumunu besler.
 - Üç bağlantının açık/kapalı durumlarında hesap ve güç toplamı kontrol edildi. 12 SVG XML ayrıştırması ve JS sözdizimi PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN. Q1–Q4 ve yayın kabulü açık.
 - DTS V3 ANA protokolü salt okunur, ANA alımı doğrulanmadı. Yeni Actions yok. Sıradaki iş 4.2.3.
+
+## 2026-12-22 — 4.2.3 ölçme alanı ve doğruluk
+- Kaynak tabanı parent `dcc07028e2786f50aef3cb5ef430c535797b69f4`, tree `68f09d8bd91fd628c98eb9818d8884fe130ccc57`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `app/batch/content.js` içinde ölçme alanı, sınır ve doğruluk sınıfı açıklamaları geliştirildi. Tam skala karşılaştırması ve dijital basamak hesabı özgün pekiştirme olarak işaretlendi. Altı açıklamalı soru var.
+- Sözdizimi, soru anahtarları ve örnek hesaplar PASS. Windows/Edge ve kullanıcı kabulü NOT_RUN. CGI, şema, deney, kayıt ve ses motorları değişmedi. DTS V3 ANA alımı doğrulanmadı. Yeni Actions yok.
