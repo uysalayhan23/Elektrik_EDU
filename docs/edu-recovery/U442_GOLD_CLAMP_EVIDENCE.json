@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "3be7dc60cdc2faae685664977ba727163146943f",
+  "baseTree": "6612d1a7ae112675e7941808435baf1e681a500a",
+  "baseParent": "f299c9ec6e58458727e05afa6549f973d8765d54",
+  "scope": "4.4.2 clamp ammeter only; common gold measurement workspace and real virtual conductor sensing topology",
+  "bookEvidence": {
+    "path": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "printedPages": [
+      97,
+      97
+    ],
+    "priorVerifiedScope": [
+      "non-invasive clamp versus series ammeter",
+      "one conductor within jaws"
+    ],
+    "originalPractice": "6–18 V ideal resistor loop, opposed feed and return cancel in the same aperture, ideal Hall AC/DC versus AC-only current transformer and invalid DC reading distinct from zero; educational geometry not manufacturer CAD",
+    "directBookRereadThisRun": false
+  },
+  "priorUyg41": {
+    "liveBlob": "af935f7a054c1abfb404601a0a62a004c3884fb1",
+    "evidence": "docs/edu-recovery/U4_APPLICATION_VOLTMETER_FOLLOWUP_EVIDENCE.json",
+    "unchanged": true
+  },
+  "topology": "one source N→P, main S1 P→A, load switch S2 A→B, feed B→F→T→L, R1 L→M, return M→R→Q→N. The actual elevated F→T and R→Q edges cross the aperture plane; no conductive meter branch. The single position includes feed only, both includes feed and return; signed current sum is computed from actual crossing coordinates. Moving the jaws or sensor does not change the load circuit.",
+  "preservation": "same record key Elektrik_EDU:edu9-tee-4-4-2:measure:v1 and snapshot/answer indices; existing content, 7 questions, guided audio and sound asset bytes unchanged; shared template, caption, assessment, existing renderer, measurement and recording engines retained. No external assets.",
+  "checks": {
+    "modelGraphMeasurementApertureClearanceKCLSnapshot": {
+      "status": "PASS",
+      "count": 1152
+    },
+    "meshData": {
+      "status": "PASS",
+      "count": 6,
+      "distinctBuffers": true
+    },
+    "softwarePBR": {
+      "status": "PASS",
+      "count": 6,
+      "renderer": "EGL/GLES2 Mesa llvmpipe LLVM 19.1.7, 1200x720, iso distance 8.6"
+    },
+    "svgPreviews": {
+      "status": "PASS",
+      "count": 6,
+      "tool": "Inkscape; original generated SVG previews checked alongside rendered meshes"
+    },
+    "runtimeDOMStub": {
+      "status": "PASS",
+      "count": 9,
+      "scope": "clamp sensor and jaw live controls, incompatible DC, valid zero, copy, old records, observation capture/reset, guided progress and final assessment; 8 other lesson/entry checks; actual DOM/audio/renderer emulated"
+    },
+    "sharedShellDispatchAndRoutes": "PASS (units and clamp stubs/source)",
+    "otherLessonEquivalence": {
+      "status": "PASS",
+      "states": 224,
+      "meshes": 14
+    },
+    "priorU43": {
+      "status": "PASS",
+      "count": 288
+    },
+    "priorU44": {
+      "status": "PASS",
+      "count": 576
+    },
+    "priorU441": {
+      "status": "PASS",
+      "count": 2304
+    },
+    "inlineSyntax": "PASS",
+    "previews": {
+      "clamp_hall_dc_single": {
+        "vertices": 74004,
+        "cgi_png_sha256": "2f94f673b650dcdd87ad0365d30f3adb5aa5506fbcedd6712fb1bf1cda2b9b12",
+        "diagram_png_sha256": "d37655aa374de19eaab8023ff624d2a6a3a63628f6b0ce8a89e8308d3a2c2127"
+      },
+      "clamp_hall_dc_both": {
+        "vertices": 72060,
+        "cgi_png_sha256": "48413ebe57a849d8893bf68c76f907c95c4d9dc473eac48e72ecd351c1152c02",
+        "diagram_png_sha256": "eae02a9c99ed6f31e739ae6c5c9a6f8543f2af4d1f03fec4caabe6ba6b9bb948"
+      },
+      "clamp_ct_ac_single": {
+        "vertices": 74004,
+        "cgi_png_sha256": "b49ecce728d2d11476b52312e0283dfee91dbdc946fe650b88ad71aafbc3265d",
+        "diagram_png_sha256": "103e0ca573fb81505f2f4d64e9af7345ea05b699cc90413ec4e74d26b9dc51b6"
+      },
+      "clamp_ct_ac_both": {
+        "vertices": 72060,
+        "cgi_png_sha256": "49a9c72937e28fb9007790c69d5145c757ba12c10cad771c64c5f2d1457583b0",
+        "diagram_png_sha256": "bc6530ad8974d8f1aa2bb88221e88f6a2775a02b01bc36afbd479b84d383cef5"
+      },
+      "clamp_ct_dc_invalid": {
+        "vertices": 71052,
+        "cgi_png_sha256": "7cf7c448427b5cb3f04f222d8e562f584457a1aed9506a404f9c2d33e5f3a392",
+        "diagram_png_sha256": "7e775895a689fcf8a67ac95982f0de87e0d65e0ae1b16f377022a35fcacae9a9"
+      },
+      "clamp_open": {
+        "vertices": 72060,
+        "cgi_png_sha256": "bfec90314dab1dd6bcf12086a90b012a00b33bf278b10789bf99016132e9c22c",
+        "diagram_png_sha256": "00afd0c3d53946ed271ff796eeb48ec61f2a2da4cb453313ebb3fc30aac8bd07"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u442-model-check.cjs /tmp/u442-render; python docs/edu-recovery/tests/u42-render-egl.py /tmp/u442-render clamp_hall_dc_single clamp_hall_dc_both clamp_ct_ac_single clamp_ct_ac_both clamp_ct_dc_invalid clamp_open; node docs/edu-recovery/tests/u43-runtime-check.cjs"
+  },
+  "gates": {
+    "Q1": "PARTIAL electrical topology and source checks; GUI acceptance open",
+    "Q2": "PARTIAL sample software rendering, representative instrument; physical GPU / visual quality acceptance NOT_RUN",
+    "Q3": "PARTIAL prior verified book scope; direct book reread and real student acceptance NOT_RUN",
+    "Q4": "PARTIAL runtime stubs; Chromium launcher lacks /usr/lib/chromium/chromium; Windows/Edge, real Tolga, native layout and user acceptance NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND (404)",
+    "DTS_ANA": "NOT_RUN"
+  }
+}

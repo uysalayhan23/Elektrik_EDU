@@ -4,18 +4,18 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  function initial(key){return {key,voltage:12,resistance:24,source:['freq','cos','clamp'].includes(key)?'AC':'DC',frequency:50,xRatio:0,main:true,load1:true,load2:false,connection:'correct',clamp:'single',sensor:'hall',enabled:false,energy:0,minutes:0,...(key==='units'?{displayUnit:'A'}:{})}}
  function gate(s){if(s.connection!=='correct')return 'Hatalı ölçüm bağlantısı; sanal enerji engellendi.';if(['freq','cos'].includes(s.key)&&s.source!=='AC')return 'Bu deneyde sinüzoidal AC gerekir.';return ''}
  function calc(s){
- const amp=['amp','units'].includes(s.key)?ampTopology(s):null,topology=s.key==='volt'?voltTopology(s):null,live=amp?amp.live:topology?topology.live:s.enabled&&s.main&&!gate(s),U=live?s.voltage:0,ac=s.source==='AC',dual=['amp','units'].includes(s.key),count=amp?amp.loadClosed.filter(Boolean).length:Number(topology?topology.loadClosed:s.load1)+(dual?Number(s.load2):0),X=ac&&['watt','cos'].includes(s.key)?s.resistance*s.xRatio:0,Z=Math.hypot(s.resistance,X);
+ const clamp=s.key==='clamp'?clampTopology(s):null,amp=['amp','units'].includes(s.key)?ampTopology(s):null,topology=s.key==='volt'?voltTopology(s):null,live=clamp?clamp.live:amp?amp.live:topology?topology.live:s.enabled&&s.main&&!gate(s),U=live?s.voltage:0,ac=s.source==='AC',dual=['amp','units'].includes(s.key),count=amp?amp.loadClosed.filter(Boolean).length:Number(topology?topology.loadClosed:s.load1)+(dual?Number(s.load2):0),X=ac&&['watt','cos'].includes(s.key)?s.resistance*s.xRatio:0,Z=Math.hypot(s.resistance,X);
  const base=B.simple({voltage:U,resistance:Z,enabled:live&&count>0,mode:count===2?'parallel':'single'});
- const I=amp?amp.total:count?base.i:0,phi=Math.atan2(X,s.resistance),S=U*I,P=I*I*s.resistance/(count||1),Q=I*I*X/(count||1),pf=S>1e-12?P/S:null,branch=I/(count||1);
+ const I=clamp?clamp.current:amp?amp.total:count?base.i:0,phi=Math.atan2(X,s.resistance),S=U*I,P=I*I*s.resistance/(count||1),Q=I*I*X/(count||1),pf=S>1e-12?P/S:null,branch=I/(count||1);
  let reading=null,unit='',status='';
  if(s.key==='volt'){reading=!topology.meterConnected?null:live?U:s.enabled&&!topology.mainClosed&&!topology.loadClosed?null:0;unit='V';if(reading===null)status=topology.meterConnected?'Yalıtılmış düğüm: ideal gerilim tanımsız.':'Hatalı seçim: voltmetre ayrıldı, sanal enerji engellendi.'}
  if(dual){reading=amp&&!amp.meterConnected?null:I;unit='A';if(amp&&!amp.meterConnected)status='Hatalı seçim: ampermetre devreden ayrıldı, ana hat açık ve sanal enerji engellendi.'}
- if(s.key==='clamp'){reading=s.sensor==='ct'&&!ac?null:s.clamp==='both'?0:branch;unit='A';if(reading===null)status='AC akım trafolu pens DC için uygun değil.'}
+ if(clamp){reading=clamp.reading;unit='A';if(!clamp.compatible)status='AC akım trafolu pens DC için uygun değil; ölçüm geçersiz.'}
  if(s.key==='freq'){reading=live&&ac?s.frequency:null;unit='Hz';if(reading===null)status='Geçerli AC sinyali yok.'}
  if(s.key==='watt'){reading=P;unit='W'}
  if(s.key==='cos'){reading=pf;if(pf===null)status='S=0: güç katsayısı tanımsız.'}
  if(s.key==='energy'){reading=100+s.energy;unit='kWh'}
- return {U,I,P,Q,S,pf,phi,branch,reading,unit,status,live,ac,period:live&&ac?1/s.frequency:null,...(amp?{branchCurrents:amp.currents}: {})}
+ return {U,I,P,Q,S,pf,phi,branch,reading,unit,status,live,ac,period:live&&ac?1/s.frequency:null,...(amp?{branchCurrents:amp.currents}: {}),...(clamp?{clampNet:clamp.net,clampCount:clamp.crossings.length,compatible:clamp.compatible}: {})}
  }
  function step(s,min){if(s.key!=='energy'||![1,10].includes(min)||!s.enabled||gate(s))return s;return {...s,minutes:s.minutes+min,energy:s.energy+calc(s).P*min/60000}}
  const groups=[['V','mV','kV'],['A','mA','µA','kA'],['Hz','kHz','MHz','GHz'],['W','mW','kW','MW'],['Wh','kWh','MWh','GWh']],factors={V:1,mV:.001,kV:1000,A:1,mA:.001,'µA':.000001,kA:1000,Hz:1,kHz:1e3,MHz:1e6,GHz:1e9,W:1,mW:.001,kW:1e3,MW:1e6,Wh:1,kWh:1e3,MWh:1e6,GWh:1e9};
@@ -93,7 +93,45 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  label(360,358,(r.ac?'AC etkin akım':'DC geleneksel akım')+' · U = '+fmt(r.U)+' V · P = '+fmt(r.P)+' W',13,'#b9cfe4');}
  return out.join('');
  }
- function diagram(s){if(s.key==='volt')return voltTopology(s).edges;if(['amp','units'].includes(s.key))return ampTopology(s).edges;const n={P:[-3,-1.65],N:[-3,1.65],A:[-1.3,-1.65],T:[0,-1.65],R:[0,1.65],B:[2.65,-1.65],C:[2.65,1.65],D:[1.2,-1.65],E:[1.2,1.65],D1:[1.2,-.7],B1:[2.65,-.7]},e=[];
+ // 4.4.2: one closed electrical loop and a non-contact measurement aperture.
+ // Wires carry signed current relative to the jaw plane x=0; the sensor is NOT an electrical branch.
+ function clampTopology(s){
+ const nodes={P:[-3.65,-1.8],A:[-2.3,-1.8],B:[-.95,-1.8],F:[-.95,-.55],T:[1.15,-.55],L:[2.75,-1.8],M:[2.75,1.8],R:[1.15,.55],Q:[-.95,.55],N:[-3.65,1.8]};
+ const heights={F:1.13,T:1.13,R:1.13,Q:1.13},pos=id=>[nodes[id][0],heights[id]??.13,nodes[id][1]],edges=[];
+ const live=Boolean(s.enabled&&s.main&&!gate(s)),current=live&&s.load1?s.voltage/s.resistance:0;
+ const add=(type,from,to,label='',closed=true,rail='feed')=>edges.push({type,from,to,a:nodes[from],b:nodes[to],points:[pos(from),pos(to)],label,closed,current,rail});
+ add('source','N','P',s.source);add('switch','P','A','S1',Boolean(s.main));add('switch','A','B','S2',Boolean(s.load1));add('wire','B','F');add('wire','F','T');add('wire','T','L');add('load','L','M','R1');add('wire','M','R','',true,'return');add('wire','R','Q','',true,'return');add('wire','Q','N','',true,'return');
+ const aperture={x:0,y:1.13,z:s.clamp==='both'?0:-.55,innerRadius:.65,centerRadius:.82,tubeRadius:.17,wireRadius:.048};
+ const crossings=[];
+ for(const e of edges.filter(e=>e.type==='wire')){const [a,b]=e.points;if((a[0]<aperture.x&&b[0]>aperture.x)||(b[0]<aperture.x&&a[0]>aperture.x)){const f=(aperture.x-a[0])/(b[0]-a[0]),y=a[1]+f*(b[1]-a[1]),z=a[2]+f*(b[2]-a[2]),distance=Math.hypot(y-aperture.y,z-aperture.z);if(distance+aperture.wireRadius<aperture.innerRadius)crossings.push({from:e.from,to:e.to,rail:e.rail,y,z,distance,signed:Math.sign(b[0]-a[0])*e.current});}}
+ const net=crossings.reduce((n,e)=>n+e.signed,0),compatible=s.sensor==='hall'||s.source==='AC';
+ return {nodes,heights,edges,aperture,crossings,live,current,net,compatible,reading:compatible?Math.abs(net):null};
+ }
+ function clampSchematic(s){
+ const t=clampTopology(s),r=calc(s),out=[],xy={P:[78,105],A:[185,105],B:[290,105],F:[304,105],T:[443,105],L:[610,105],M:[610,235],R:[443,235],Q:[304,235],N:[78,235]};
+ const text=(x,y,v,size=15,color='#e5eff8')=>out.push('<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="'+size+'" text-anchor="middle">'+v+'</text>');
+ const line=(a,b,col='#b8cadb',w=3)=>out.push('<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+col+'" stroke-width="'+w+'" stroke-linecap="round"/>');
+ const circ=(x,y,n,fill='#18344f',stroke='#d1e4f5')=>out.push('<circle cx="'+x+'" cy="'+y+'" r="'+n+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2"/>'),fmt=v=>v===null?'—':Number(v.toFixed(3)).toLocaleString('tr-TR');
+ out.push('<rect x="12" y="12" width="696" height="366" rx="12" fill="#15324a" stroke="#46627b"/>');
+ text(360,41,'Pens ampermetre · '+(s.sensor==='hall'?'İdeal Hall (AC/DC)':'Akım trafolu (AC)'),18);
+ for(const e of t.edges){const a=xy[e.from],b=xy[e.to],x=(a[0]+b[0])/2,y=(a[1]+b[1])/2,dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy),u=[dx/len,dy/len],color=e.current>0?(e.rail==='return'?'#9dc9ff':'#f58e82'):'#a5b8c9';
+ out.push('<g data-from="'+e.from+'" data-to="'+e.to+'" data-type="'+e.type+'" data-current="'+e.current+'">');
+ if(e.type==='wire'){line(a,b,color);if(e.current>0&&!r.ac&&(['F','R'].includes(e.from))){const tip=[x+u[0]*8,y];line([x-u[0]*6,y-5],tip,color,2);line(tip,[x-u[0]*6,y+5],color,2)}}
+ else{const h=e.type==='switch'?20:28,A=[x-u[0]*h,y-u[1]*h],B=[x+u[0]*h,y+u[1]*h];line(a,A,e.type==='source'&&e.current>0?'#9dc9ff':color);line(B,b,e.type==='load'&&e.current>0?'#9dc9ff':color);
+ if(e.type==='switch'){line(A,e.closed?B:[B[0],B[1]-23],e.closed?'#f0c17c':'#b9c7d5');circ(...A,4);circ(...B,4);text(x,y+36,e.label+' · '+(e.closed?'1':'0'))}
+ else if(e.type==='source'){if(r.ac){circ(x,y,28);out.push('<path d="M '+(x-18)+' '+y+' q 9 -22 18 0 t 18 0" stroke="#e5eff8" stroke-width="2.5" fill="none"/>')}else{line([x,y-28],[x,y-7]);line([x,y+7],[x,y+28]);line([x-24,y-7],[x+24,y-7]);line([x-13,y+7],[x+13,y+7]);text(x+35,y-8,'+',16);text(x+29,y+19,'−',16)}text(x+61,y+50,fmt(s.voltage)+' V '+s.source)}
+ else{out.push('<rect x="'+(x-16)+'" y="'+(y-28)+'" width="32" height="56" rx="2" fill="#264961" stroke="#dbe5ef" stroke-width="2"/>');text(x,y+5,'R1',14);text(x+61,y+5,s.resistance+' Ω',15)}}
+ out.push('</g>')}
+ const both=t.crossings.length===2,cx=374,cy=both?170:105,ry=both?87:40;
+ out.push('<ellipse data-sense-count="'+t.crossings.length+'" cx="'+cx+'" cy="'+cy+'" rx="44" ry="'+ry+'" stroke="#f3c76f" stroke-width="3" stroke-dasharray="7 5" fill="none"/>');
+ text(374,both?170:168,both?'2 iletken':'1 iletken',15,'#f3c76f');
+ text(505,90,'+I',14,'#f58e82');text(505,258,'−I',14,'#9dc9ff');
+ text(360,291,'Yük akımı: '+fmt(t.current)+' A  ·  Çene içi: '+(both?' +'+fmt(t.current)+' − '+fmt(t.current):' +'+fmt(t.current))+' = '+fmt(t.net)+' A',16);
+ text(360,324,'Pens okuması: '+(t.compatible?fmt(t.reading)+' A':'Geçersiz ölçüm (DC)'),19,t.compatible?'#e5eff8':'#ffc3bd');
+ text(360,354,(r.ac?'AC etkin değer; +/− aynı andaki zıt yönleri belirtir.':'DC geleneksel akım · Kesik çizgi elektriksel bağlantı değildir.'),13,'#b9cfe4');
+ return out.join('');
+ }
+ function diagram(s){if(s.key==='clamp')return clampTopology(s).edges;if(s.key==='volt')return voltTopology(s).edges;if(['amp','units'].includes(s.key))return ampTopology(s).edges;const n={P:[-3,-1.65],N:[-3,1.65],A:[-1.3,-1.65],T:[0,-1.65],R:[0,1.65],B:[2.65,-1.65],C:[2.65,1.65],D:[1.2,-1.65],E:[1.2,1.65],D1:[1.2,-.7],B1:[2.65,-.7]},e=[];
  const add=(type,a,b,label='',closed=true)=>e.push({type,a:n[a],b:n[b],label,closed});const dual=['amp','units'].includes(s.key),two=['watt','cos','energy'].includes(s.key);
  add('source','P','N',s.source);add('switch','P','A','S1',s.main);add(dual||two?'meter':'wire','A','T',dual?'A':two?'I':'');add('wire','N','R');
  if(['volt','freq'].includes(s.key)||two)add('meter','T','R',s.key==='volt'?'V':s.key==='freq'?'Hz':'U');
@@ -111,6 +149,36 @@ window.EDU_MEASURE_MODEL=(function(C,B){
   for(let i=0;i<str.length;i++)for(const k of glyph[str[i]]||''){const [dx,dz,ww,dd]=seg[k];box(x+(i-(str.length-1)/2)*step+dx,y,z+dz,ww,.004,dd,ink)}
  }
  const r=calc(s),y=.13;
+ if(s.key==='clamp'){
+ const t=clampTopology(s),a=t.aperture,steel=[.78,.81,.83,1,.28],panel=[.74,.78,.78,0,.72],dark=[.07,.085,.10,0,.67],caseBlue=[.10,.20,.28,0,.38],yellow=[.88,.53,.075,0,.46],red=[.75,.095,.07,0,.47],black=[.08,.09,.11,0,.64],glass=[.67,.80,.63,0,.30],ceramic=[.88,.82,.66,0,.76];
+ box(0,-.21,0,8.7,.22,6.55,steel);box(0,-.045,0,8.55,.10,6.38,panel);
+ for(const x of [-4.08,4.08])for(const z of [-2.98,2.98]){cyl(x,.02,z,.09,.06,steel);box(x,.057,z,.10,.012,.015,dark)}
+ const wire=(p,q,m)=>{if(Math.hypot(...p.map((v,i)=>v-q[i]))>.004)tube([p,q],a.wireRadius,m)};
+ const term=(p,m)=>{cyl(p[0],.12,p[2],.106,.19,dark);cyl(p[0],.225,p[2],.079,.04,m);cyl(p[0],.254,p[2],.039,.018,steel)};
+ const mark=(letter,x,z,y,k=.095,m=mat.white)=>{const paths={A:[[-1,1],[0,-1],[1,1]],C:[[.9,-1],[-.65,-1],[-1,0],[-.65,1],[.9,1]],D:[[-.85,1],[-.85,-1],[.2,-1],[1,-.2],[1,.2],[.2,1],[-.85,1]],H:[[-.8,-1],[-.8,1]],T:[[-1,-1],[1,-1]],S:[[.9,-1],[-.9,-1],[-.9,0],[.9,0],[.9,1],[-.9,1]],R:[[-.9,1],[-.9,-1],[.8,-1],[.8,0],[-.9,0],[1,1]],'1':[[0,-1],[0,1]],'2':[[-.85,-1],[.85,-1],[.85,0],[-.85,1],[.85,1]]};const draw=pts=>tube(pts.map(([u,v])=>[x+u*k,y,z+v*k]),.010,m);if(paths[letter])draw(paths[letter]);if(letter==='A')draw([[-.55,.25],[.55,.25]]);if(letter==='H'){draw([[.8,-1],[.8,1]]);draw([[-.8,0],[.8,0]])}if(letter==='T')draw([[0,-1],[0,1]])};
+ for(const e of t.edges){const [p,q]=e.points,m=e.rail==='return'?black:red;
+ if(e.type==='wire'){wire(p,q,m);continue}
+ const x=(p[0]+q[0])/2,z=(p[2]+q[2])/2,dx=q[0]-p[0],dz=q[2]-p[2],len=Math.hypot(dx,dz),u=[dx/len,dz/len],h=e.type==='switch'?.23:e.type==='source'?.96:.60,b=[x-u[0]*h,.13,z-u[1]*h],c=[x+u[0]*h,.13,z+u[1]*h];
+ wire(p,b,e.type==='source'?black:red);wire(c,q,e.type==='load'?black:red);
+ if(e.type==='switch'){box(x,.09,z,.78,.16,.53,dark);for(const v of [b,c]){term(v,steel);cyl(v[0],.31,v[2],.064,.13,steel)}tube([[b[0],.38,b[2]],[c[0],e.closed?.38:.65,c[2]]],.045,steel);box(x+.1,e.closed?.42:.54,z,.19,.1,.15,caseBlue);mark('S',x-.13,z-.42,.035,.085,dark);mark(e.label[1],x+.12,z-.42,.035,.085,dark)}
+ if(e.type==='source'){box(x,.31,z,1.08,.55,1.63,caseBlue);box(x,.60,z,.95,.035,1.47,dark);box(x,.632,z-.27,.78,.034,.53,glass);lcd(x,.653,z-.27,.70,.44,'source');mark(s.source[0],x-.14,z+.28,.65);mark('C',x+.14,z+.28,.65);term(b,black);term(c,red)}
+ if(e.type==='load'){box(x,.16,z,.88,.25,1.28,dark);box(x,.34,z,.66,.30,1.06,ceramic);for(const zz of [z-.43,z+.43])box(x,.505,zz,.64,.029,.10,steel);mark('R',x-.12,z,.511,.12,dark);mark('1',x+.13,z,.511,.12,dark);term(b,steel);term(c,steel)}
+ }
+ // Insulated supports under the real elevated feed and return path.
+ for(const id of ['F','T','R','Q']){const [x,z]=t.nodes[id];box(x,.49,z,.19,.93,.19,[.40,.44,.45,0,.75]);box(x,1.00,z,.32,.16,.30,dark)}
+ // The removable sensing instrument rests on the panel, with the aperture perpendicular to the real wires.
+ const z=a.z;
+ box(0,.22,z-1.67,.94,.40,1.60,dark);box(0,.44,z-1.67,.83,.075,1.52,yellow);box(0,.49,z-1.67,.74,.035,1.40,dark);
+ box(0,.56,z-1.64,.64,.034,.61,glass);lcd(0,.581,z-1.64,.57,.47,'clamp');
+ mark('A',0,z-2.10,.515,.12);mark(s.sensor==='hall'?'H':'C',-.14,z-1.14,.515);if(s.sensor==='ct')mark('T',.14,z-1.14,.515);
+ // Molded rubber grip and hinge housing; two closed insulated jaw halves (representative, no real internal CAD).
+ for(const x of [-.40,.40])for(let i=0;i<5;i++)box(x,.29,z-1.99+i*.13,.09,.12,.054,dark);
+ box(0,.62,z-.84,.64,.83,.48,dark);box(.37,.48,z-.94,.20,.16,.38,yellow);
+ for(const side of [0,1]){const pts=Array.from({length:65},(_,i)=>{const q=side*Math.PI+.012+i*(Math.PI-.024)/64;return [a.x,a.y+a.centerRadius*Math.sin(q),z+a.centerRadius*Math.cos(q)]});tube(pts,a.tubeRadius,dark)}
+ // Subtle contrasting jaw seam at the hinge-side edge. No conductor is created by the jaw.
+ box(0,.99,z-.79,.34,.13,.10,[.30,.33,.34,0,.70]);
+ return out;
+ }
  if(['volt','amp','units'].includes(s.key)){
  const isUnits=s.key==='units',isAmp=s.key!=='volt',top=isAmp?ampTopology(s):voltTopology(s),caseBlue=[.10,.19,.30,0,.39],ins=[.75,.78,.77,0,.82],chrome=[.77,.80,.82,1,.22],rubber=[.055,.067,.077,0,.9],red=[.75,.095,.07,0,.48],black=[.075,.09,.115,0,.65],glass=[.59,.76,.64,0,.29],ceramic=[.88,.82,.66,0,.76];
  box(0,-.19,0,isAmp?8.35:7.25,.20,isAmp?4.8:4.30,mat.metal);box(0,-.045,0,isAmp?8.22:7.12,.10,isAmp?4.67:4.17,ins);
@@ -149,9 +217,9 @@ window.EDU_MEASURE_MODEL=(function(C,B){
  if(e.type==='source'){box(x,.38,z,Math.abs(u[0])*1.15+.72,.74,Math.abs(u[1])*1.15+.72,mat.blue);box(x,.77,z,.55,.025,.33,mat.black)}
  if(e.type==='meter'){box(x,.32,z,.75,.57,.75,mat.black);box(x,.622,z,.55,.027,.37,mat.green);lcd(x,.638,z,.50,.32,e.label);for(const t of [p,q])cyl(t[0],.23,t[1],.065,.22,mat.metal)}
  if(e.type==='load'){const on=e.label==='R2'?s.load2:s.load1;box(x,.25,z,.6,.38,.67,mat.black);cyl(x,.49,z,.22,.13,mat.metal);ell(x,.72,z,.23,.27,.23,r.live&&on?mat.yellow:mat.white)}}
- if(s.key==='clamp'){const x=-1.1,z=.55;box(x,.26,z,.56,.52,.92,mat.black);for(const side of [0,1]){const pts=Array.from({length:49},(_,i)=>{const a=side*Math.PI+i*Math.PI/48;return [x+.40*Math.cos(a),.77+.40*Math.sin(a),z]});tube(pts,.092,mat.metal)}for(const [i,m] of [[0,mat.red],[1,mat.blue]]){const xx=x+(i===0?-.13:s.clamp==='both'?.13:.70);tube([[xx,.77,-.28],[xx,.77,1.52]],.058,m)}box(x,.53,z+.31,.39,.025,.31,mat.green);lcd(x,.545,z+.31,.35,.27,'clamp')}
+
  return out}
  function snapshot(s){return Object.fromEntries(['key','voltage','resistance','source','frequency','xRatio','main','load1','load2','clamp','sensor','energy','minutes'].map(k=>[k,s[k]]))}
  function validSnapshot(x,key){if(!x||x.key!==key||!keys.includes(key)||![6,12,18].includes(x.voltage)||![12,24,48].includes(x.resistance)||!['AC','DC'].includes(x.source)||![20,50,60,100,400].includes(x.frequency)||![-.75,0,.75].includes(x.xRatio)||!['single','both'].includes(x.clamp)||!['hall','ct'].includes(x.sensor)||!['main','load1','load2'].every(k=>typeof x[k]==='boolean')||!Number.isFinite(x.energy)||x.energy<0||x.energy>10000||!Number.isInteger(x.minutes)||x.minutes<0||x.minutes>10000000)throw Error('Geçersiz deney kaydı');return snapshot(x)}
- return {initial,gate,calc,step,convert,parseDecimal,groups,diagram,geometry,snapshot,validSnapshot,voltTopology,voltSchematic,ampTopology,ampSchematic,currentUnits,currentPresentation};
+ return {initial,gate,calc,step,convert,parseDecimal,groups,diagram,geometry,snapshot,validSnapshot,voltTopology,voltSchematic,ampTopology,ampSchematic,currentUnits,currentPresentation,clampTopology,clampSchematic};
 })(window.EDU_CGI,window.EDU_BATCH_MODEL);

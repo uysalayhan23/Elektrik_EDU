@@ -19,7 +19,7 @@ body.edu-gold42-shell iframe{height:calc(100dvh - 104px);min-height:360px;}body.
 'use strict';
 const catalog=window.EDU_LESSON_SHELL_REGISTRY;
 const select=document.getElementById('lesson'),frame=document.getElementById('runtime'),status=document.getElementById('status');
-const fixed42=id=>['batch:quantities','batch:meters','batch:terms','edu9-tee-4-2-1','edu9-tee-4-2-2','edu9-tee-4-2-3','measurement:volt','edu9-tee-4-3','edu9-tee-u4-app2','measurement:amp','edu9-tee-4-4','edu9-tee-u4-app3','measurement:units','edu9-tee-4-4-1'].includes(id);
+const fixed42=id=>['batch:quantities','batch:meters','batch:terms','edu9-tee-4-2-1','edu9-tee-4-2-2','edu9-tee-4-2-3','measurement:volt','edu9-tee-4-3','edu9-tee-u4-app2','measurement:amp','edu9-tee-4-4','edu9-tee-u4-app3','measurement:units','edu9-tee-4-4-1','measurement:clamp','edu9-tee-4-4-2'].includes(id);
 const sharedBar=document.getElementById('edu-shared-controls'),sharedProgress=document.getElementById('sharedProgress'),sharedText=document.getElementById('sharedProgressText');
 for(const [button,action] of [['sharedPlay','play'],['sharedStop','stop'],['sharedPrev','prev'],['sharedNext','next']])document.getElementById(button).onclick=()=>frame.contentWindow?.postMessage({type:'edu:shared-control',action},'*');
 window.addEventListener('message',event=>{

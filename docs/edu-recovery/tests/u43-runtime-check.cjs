@@ -15,7 +15,7 @@ function test(key,entry=false){
  const d=ctx.EDU_MEASURE.find(x=>x.key===key); if(!d)throw Error('bad key');
  // Simulate native select defaults; the runtime normally uses real option selection.
  const cue=nodes.get('cue');cue.value='0';
- if(key==='units')mem.set('Elektrik_EDU:'+d.id+':measure:v1',JSON.stringify({version:1,lesson:d.id,answers:{0:0},note:'Önceki ders notu',observations:[ctx.EDU_MEASURE_MODEL.snapshot(ctx.EDU_MEASURE_MODEL.initial('units'))]}));
+ if(['units','clamp'].includes(key))mem.set('Elektrik_EDU:'+d.id+':measure:v1',JSON.stringify({version:1,lesson:d.id,answers:{0:0},note:'Önceki ders notu',observations:[ctx.EDU_MEASURE_MODEL.snapshot(ctx.EDU_MEASURE_MODEL.initial(key))]}));
  run('app/measurement/runtime.js');
  assert.equal(typeof nodes.get('speak').onclick,'function');
  assert.equal(typeof nodes.get('stopVoice').onclick,'function');
@@ -69,23 +69,41 @@ function test(key,entry=false){
   ctl.find(x=>x.textContent==='Yeni sanal deney').click();assert.equal(unit.value,'A');assert(!ctx.lastState.enabled);
   while(!nodes.get('guidedNext').disabled)nodes.get('guidedNext').click();nodes.get('eduAssessmentOpen').onclick();assert(nodes.get('edu-assessment-dialog').open);nodes.get('edu-assessment-close').onclick();assert(!nodes.get('edu-assessment-dialog').open);
  }
+ if(key==='clamp'){
+  assert.equal(doc.body.dataset.eduGoldClamp,'true');assert(nodes.get('lessonHeading'));assert(nodes.get('edu-stage-caption'));
+  assert.equal(nodes.get('note').value,'Önceki ders notu');assert.equal(nodes.get('score').textContent,(d.questions[0][2]===0?'1':'0')+' / 7 doğru (ana sorular)');
+  const checks=nodes.get('safety').children.filter(x=>x.tagName==='LABEL').map(x=>x.children[0]);checks.forEach(x=>{x.checked=true;x.onchange()});
+  const ctl=nodes.get('controls').children,energy=ctl.find(x=>x.tagName==='BUTTON'),sensor=ctl.find(x=>x.textContent.startsWith('Pens algılayıcı')).children[0],jaw=ctl.find(x=>x.textContent.startsWith('Çene içi')).children[0],source=ctl.find(x=>x.textContent.startsWith('Kaynak türü')).children[0];
+  const M=ctx.EDU_MEASURE_MODEL,view=()=>M.calc(ctx.lastState),readout=()=>nodes.get('measure').children[0].textContent,choose=(el,v)=>{el.value=v;el.onchange()};
+  energy.click();assert.equal(view().I,.5);assert.equal(readout(),'Sanal gösterge: 0,5 A');assert(nodes.get('schematic').html.includes('data-sense-count="1"'));
+  choose(sensor,'ct');assert(ctx.lastState.enabled);assert.equal(view().reading,.5);
+  choose(jaw,'both');assert(ctx.lastState.enabled);assert.equal(view().I,.5);assert.equal(readout(),'Sanal gösterge: 0 A');assert(nodes.get('schematic').html.includes('data-sense-count="2"'));
+  const conv=nodes.get('conversion').children,cv=conv.find(x=>x.tagName==='INPUT'),copy=conv.find(x=>x.tagName==='BUTTON');copy.click();assert.equal(cv.value,'0');
+  choose(source,'DC');assert(!ctx.lastState.enabled);energy.click();assert.equal(view().I,.5);assert.equal(view().reading,null);assert(copy.disabled);assert.equal(readout(),'Sanal gösterge: Ölçüm yok');assert(nodes.get('schematic').html.includes('Geçersiz ölçüm (DC)'));
+  ctl.find(x=>x.textContent==='Ölçümü kaydet').click();
+  choose(sensor,'hall');choose(jaw,'single');assert(ctx.lastState.enabled);assert.equal(view().reading,.5);assert(!copy.disabled);copy.click();assert.equal(cv.value,'0.5');
+  const load=ctl.find(x=>x.textContent.startsWith('S2 ·')).children[0];load.checked=false;load.onchange();assert.equal(view().I,0);assert.equal(view().reading,0);assert(nodes.get('schematic').html.includes('S2 · 0'));
+  const saved=JSON.parse(mem.get('Elektrik_EDU:'+d.id+':measure:v1'));assert.equal(saved.observations.length,2);assert.equal(saved.note,'Önceki ders notu');assert.equal(saved.answers[0],0);assert.equal(saved.observations[1].sensor,'ct');assert.equal(saved.observations[1].clamp,'both');
+  ctl.find(x=>x.textContent==='Yeni sanal deney').click();assert.equal(sensor.value,'hall');assert.equal(jaw.value,'single');assert(!ctx.lastState.enabled);
+  while(!nodes.get('guidedNext').disabled)nodes.get('guidedNext').click();nodes.get('eduAssessmentOpen').onclick();assert(nodes.get('edu-assessment-dialog').open);nodes.get('edu-assessment-close').onclick();assert(!nodes.get('edu-assessment-dialog').open);
+ }
  return {key,draws:ctx.draws,voiceStatus:nodes.get('voiceStatus').textContent};
 }
 for(const key of ['volt','amp','units','clamp','freq','watt','cos'])console.log('runtime stub',JSON.stringify(test(key)));console.log('runtime stub application',JSON.stringify(test('volt',true)));console.log('runtime stub application',JSON.stringify(test('amp',true)));
-// Shared outer shell controls must reach 4.4.1, including evaluation at the last narration step.
-{
+// Shared outer shell controls must reach both topics, including evaluation at the last narration step.
+for(const key of ['units','clamp']){
  const calls=[],msgs=[],events={},nodes={};const node=(id,disabled=false,text='')=>nodes[id]={disabled,textContent:text,click(){calls.push(id)},style:{setProperty(){}},dataset:{}};
  for(const id of ['guidedWhole','stopVoice','guidedPrevious','guidedNext','speak','eduPrevStep','eduNextStep','eduAssessmentOpen'])node(id);
  nodes.eduAssessmentOpen.hidden=true;node('guidedCount',false,'Anlatım 3 / 22 · 1 / 2 paragraf');node('guidedSource',false,'Kayıt yok');nodes.guidedPrevious.disabled=true;
  const parent={postMessage:data=>msgs.push(data)},doc={currentScript:{src:'file:///root/app/lesson-shell/common-workspace-adapter.js'},head:{append(){}},createElement:()=>({}),getElementById:id=>nodes[id]||null,querySelector:()=>null,readyState:'complete',body:{dataset:{},querySelector:()=>({querySelector:()=>null,children:[],insertBefore(){}})},documentElement:{style:{setProperty(){}}}};
- const ctx={document:doc,location:{pathname:'/app/measurement/lesson.html',search:'?lesson=units'},URL,URLSearchParams,parent,MutationObserver:class{observe(){}},setInterval(){},localStorage:{getItem:()=>null},addEventListener:(t,f)=>(events[t]??=[]).push(f)};ctx.window=ctx;
+ const ctx={document:doc,location:{pathname:'/app/measurement/lesson.html',search:'?lesson='+key},URL,URLSearchParams,parent,MutationObserver:class{observe(){}},setInterval(){},localStorage:{getItem:()=>null},addEventListener:(t,f)=>(events[t]??=[]).push(f)};ctx.window=ctx;
  vm.runInNewContext(read('app/lesson-shell/common-workspace-adapter.js'),ctx);
  assert.equal(msgs.at(-1).progress,3);assert.equal(msgs.at(-1).max,22);
  for(const action of ['play','stop','prev','next'])for(const f of events.message)f({source:parent,data:{type:'edu:shared-control',action}});
  assert.deepEqual(calls,['guidedWhole','stopVoice','guidedNext']);
  nodes.guidedNext.disabled=true;for(const f of events.message)f({source:parent,data:{type:'edu:shared-control',action:'next'}});
  assert.equal(calls.at(-1),'eduAssessmentOpen');assert.equal(msgs.at(-1).nextLabel,'Alıştırmalara geç →');assert.equal(msgs.at(-1).disabled.next,false);assert.equal(nodes.eduAssessmentOpen.hidden,false);
- const reg={window:{}};vm.runInNewContext(read('app/lesson-shell/registry.js'),reg);const routes=reg.window.EDU_LESSON_SHELL_REGISTRY;assert.equal(routes.find(x=>x.id==='edu9-tee-4-4-1').path,'../measurement/lesson.html?lesson=units');assert.equal(routes.find(x=>x.id==='measurement:units').path,'../measurement/lesson.html?lesson=units');
- const shell=read('app/lesson-shell/lesson.html');assert(shell.includes("'measurement:units','edu9-tee-4-4-1'].includes(id)"));
- console.log('4.4.1 shared shell dispatch / progress / assessment and registry routes PASS');
+ const reg={window:{}};vm.runInNewContext(read('app/lesson-shell/registry.js'),reg);const routes=reg.window.EDU_LESSON_SHELL_REGISTRY;assert.equal(routes.find(x=>x.id==='edu9-tee-4-4-'+(key==='units'?'1':'2')).path,'../measurement/lesson.html?lesson='+key);assert.equal(routes.find(x=>x.id==='measurement:'+key).path,'../measurement/lesson.html?lesson='+key);
+ const shell=read('app/lesson-shell/lesson.html');assert(shell.includes("'measurement:units','edu9-tee-4-4-1','measurement:clamp','edu9-tee-4-4-2'].includes(id)"));
+ console.log(key+' shared shell dispatch / progress / assessment and registry routes PASS');
 }
