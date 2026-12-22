@@ -291,6 +291,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {id:"edu9-tee-4-2-2",title:"4.2.2 · Elektriksel ölçü aleti çeşitleri",path:"../batch/lesson.html?lesson=meters"},
   {id:"edu9-tee-4-2-3",title:"4.2.3 · Ölçü aletlerine ait terimler",path:"../batch/lesson.html?lesson=terms"},
   {id:"edu9-tee-4-3",title:"Voltmetreyle Gerilim Ölçümleri",path:"../measurement/lesson.html?lesson=volt"},
+  {id:"edu9-tee-u4-app2",title:"Uyg. 4.2 · Gerilim ölçme uygulaması",path:"../measurement/lesson.html?lesson=volt&entry=edu9-tee-u4-app2"},
   {id:"edu9-tee-4-4",title:"Ampermetreyle Akım Ölçümleri",path:"../measurement/lesson.html?lesson=amp"},
   {id:"edu9-tee-4-4-1",title:"Akım Birim Dönüşümleri",path:"../measurement/lesson.html?lesson=units"},
   {id:"edu9-tee-4-4-2",title:"Pens Ampermetreyle Akım Ölçümü",path:"../measurement/lesson.html?lesson=clamp"},

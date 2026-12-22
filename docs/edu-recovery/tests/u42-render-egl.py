@@ -32,11 +32,11 @@ for name,sz,off in [('pos',3,0),('col',3,12),('normal',3,24),('mr',2,36),('finis
  loc=attrib(program,name.encode());assert loc>=0;enable(loc);pointer(loc,sz,0x1406,0,60,P(off))
 uniform=fn('glGetUniformLocation',I,U,S);u1=fn('glUniform1f',None,I,F);u3=fn('glUniform3f',None,I,F,F,F)
 fn('glViewport',None,I,I,I,I)(0,0,w,h);fn('glEnable',None,U)(0x0B71);fn('glDepthFunc',None,U)(0x0203)
-for key in ['quantities','meters','terms']:
+for key in (sys.argv[2:] or ['quantities','meters','terms']):
  data=(d/(key+'.bin')).read_bytes();m=json.loads((d/(key+'.json')).read_text())
  raw=C.create_string_buffer(data);fn('glBufferData',None,U,C.c_ssize_t,P,U)(0x8892,len(data),raw,0x88E8)
  for k,v in [('axisR','right'),('axisU','up'),('axisB','back')]:u3(uniform(program,k.encode()),*m['axes'][v])
- for k,v in {'distance':m['distance'],'aspect':w/h,'target':.22,'ortho':1,'illumination':1,'pixelHeight':h}.items():u1(uniform(program,k.encode()),v)
+ for k,v in {'distance':m['distance'],'aspect':w/h,'target':m.get('target',.22),'ortho':1,'illumination':1,'pixelHeight':h}.items():u1(uniform(program,k.encode()),v)
  fn('glClearColor',None,F,F,F,F)(.87,.90,.93,1);fn('glClear',None,U)(0x4100);fn('glDrawArrays',None,U,I,I)(4,0,m['count'])
  err=fn('glGetError',U)();assert err==0,hex(err);px=C.create_string_buffer(w*h*4);fn('glReadPixels',None,I,I,I,I,U,U,P)(0,0,w,h,0x1908,0x1401,px)
  im=Image.frombytes('RGBA',(w,h),px.raw).transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB');im.save(d/(key+'.png'));print(key,m['count'],'vertices',im.getbbox())

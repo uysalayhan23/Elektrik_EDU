@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "da58cf470df104bc5e60c7a769c9b6986871fab4",
+  "baseTree": "74dbb8e4c8cdda3bd14800aafd5f4084730d37b0",
+  "scope": "4.3 and Uyg. 4.2 only; 4.1 and 4.2 previous source and records preserved",
+  "bookEvidence": {
+    "path": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "pages": [
+      92,
+      95
+    ],
+    "verifiedPreviously": [
+      "function/symbol",
+      "parallel AC/DC",
+      "kV/V/mV",
+      "three solved and three student conversions",
+      "S1/S2 open-load observation"
+    ],
+    "originalPractice": "6–18 V ideal low-voltage model; new digital meter, switch geometry and scheme are representative, not manufacturer CAD or reproduced book art",
+    "directBookRereadThisRun": false
+  },
+  "topology": "one graph, S1 supplies T, V senses T/R, S2 only load R1, invalid selection isolates VP/VN and blocks power",
+  "preservation": "content.js, voice sources, recorded observation/answer/note schema and keys, unit converter and AC waveform retained; legacy other lesson rendering branch unchanged",
+  "checks": {
+    "modelGraphSchematic": {
+      "status": "PASS",
+      "count": 288
+    },
+    "meshData": {
+      "status": "PASS",
+      "count": 4
+    },
+    "softwarePBR": {
+      "status": "PASS",
+      "renderer": "EGL/GLES2 Mesa llvmpipe LLVM 19.1.7; actual PBR shader and packed mesh, 1200x720",
+      "count": 4
+    },
+    "svgPreviews": {
+      "status": "PASS",
+      "count": 4,
+      "tool": "Inkscape; label clipping corrected after inspecting first render"
+    },
+    "runtimeDOMStub": {
+      "status": "PASS",
+      "count": 8,
+      "details": "volt and entry Uyg.4.2; 6 other non-energy modules; actual guided adapter, cue navigation, stop, action and note/observation persistence in stub; renderer and audio platform mocked"
+    },
+    "otherLessonEquivalence": {
+      "status": "PASS",
+      "states": 112,
+      "meshes": 7
+    },
+    "priorU42": {
+      "status": "PASS",
+      "topology": 270,
+      "range": 180,
+      "meshes": 30
+    },
+    "inlineSyntaxAndApplicationRoute": "PASS",
+    "previews": {
+      "dc_loaded": {
+        "vertices": 60432,
+        "cgi_png_sha256": "8aeb6481ea10fe90667cdf7717f51f5b96830cd8079228a2019016e95efd9e43",
+        "diagram_png_sha256": "79c5b98a380a0b72c2fec22e32ea5db2eda0157c34482bcd902e7b6be2feb6b5"
+      },
+      "dc_open_load": {
+        "vertices": 60432,
+        "cgi_png_sha256": "ad3893a60280d8aa1acea5e026ce4d00a1c3e88d9d60b8a5f6e9633212e96203",
+        "diagram_png_sha256": "529eac5e4b2a213cc1a5225bc495a6e69315da7903bc56c3c701b29eba2aa7c7"
+      },
+      "ac_open_load": {
+        "vertices": 59760,
+        "cgi_png_sha256": "05e5e086e76e0fd127f2d7d20d5cfaf2beb57a5ce7a4901bb207ff393db42a66",
+        "diagram_png_sha256": "513a2240a0d200f1c2858cf442040d0321cbb3d4d8eaec2528edd1f88a1acb46"
+      },
+      "wrong": {
+        "vertices": 58488,
+        "cgi_png_sha256": "58d3ff3d58ccb03e8f4e909b05ef0458668c4b45a5cfdd0fdf31a006f224329f",
+        "diagram_png_sha256": "b675722a66c0c7b319d1d25bdc1c474c232cbabc4d31ea24f4a3924b44604dda"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u43-model-check.cjs /tmp/u43-preview && python docs/edu-recovery/tests/u42-render-egl.py /tmp/u43-preview dc_loaded dc_open_load ac_open_load wrong; node docs/edu-recovery/tests/u43-runtime-check.cjs"
+  },
+  "gates": {
+    "Q1": "PARTIAL model/graph and sample renders; full GUI state acceptance open",
+    "Q2": "PARTIAL software renderer; representative design, manufacturer CAD and photorealism/user acceptance not established",
+    "Q3": "PARTIAL prior verified book scope; new direct reread not performed",
+    "Q4": "PARTIAL source and stub controls; Windows/Edge, real Tolga voice, physical GPU and user acceptance NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND",
+    "DTS_ANA": "NOT_RUN"
+  }
+}
