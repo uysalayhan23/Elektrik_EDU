@@ -37,3 +37,8 @@ body:has(#lesson) .teacher-flow #sections article[aria-current=step]{border-left
 /* The legacy shared nav is injected after page markup; R125 owns lesson chrome here. */
 body:has(#lesson) #edu-integrated-navigation{display:none!important}
 body:has(#lesson) #edu-integrated-navigation *{display:none!important}
+
+/* Preserve review's deliberate non-experiment view; live caption remains in the lesson viewport. */
+body:has(#lesson) #lab[hidden]{display:none!important}
+body:has(#lesson) #edu-stage-caption:not([hidden]){position:static!important;max-height:none!important;overflow:visible!important;margin:8px 0 0;padding:10px 12px;background:var(--soft,#e8f1ff);color:var(--ink,#18344f);border-left:4px solid var(--theme-primary,#175eae);box-shadow:none;}
+body:has(#lesson) #edu-stage-caption #caption{margin:0;font-size:clamp(16px,1.35vw,20px);line-height:1.4;}

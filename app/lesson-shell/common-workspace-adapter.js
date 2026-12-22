@@ -5,6 +5,9 @@
  const isGolden=location.pathname.replace(/\\/g,'/').endsWith('/review/r125/app/simple/unit41.html');
  const isLegacyFiveLamp=location.pathname.replace(/\\/g,'/').endsWith('/app/batch/lesson.html')&&new URLSearchParams(location.search).get('lesson')==='five';if(!isGolden){const css=document.createElement('link');css.rel='stylesheet';css.href=new URL('common-workspace-v1.css?v=20261221-shared-shell',script.src).href;document.head.append(css);}
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
+ const lessonKey=new URLSearchParams(location.search).get('lesson');
+ const unit4Guided=location.pathname.endsWith('/app/measurement/lesson.html')||location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms','review'].includes(lessonKey);
+ const guided=()=>unit4Guided&&Boolean(document.getElementById('guidedCount'));
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
   if(isGolden){const old=document.getElementById('edu-shell-voice-toolbar');if(old)old.style.setProperty('display','none','important');return true;}
@@ -23,6 +26,9 @@
    main.insertBefore(workspace,host);workspace.append(lab,teacher);
   }
 
+  // The batch teacher panel is visually collapsed; retain its settings and mount the live caption under the experiment.
+  const stage=document.getElementById('edu-stage-caption'),caption=document.getElementById('caption');
+  if(unit4Guided&&stage&&caption&&lab){lab.after(stage);stage.append(caption);stage.hidden=false;}
   return true;
  }
 
@@ -46,16 +52,18 @@
  window.addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='edu:theme-update')applyLessonTheme(e.data.name)});
  let savedTheme='original';try{savedTheme=localStorage.getItem('elektrik-edu-ui-theme-v1')||'original'}catch(_){}
  applyLessonTheme(savedTheme);
+ function target(action){if(guided()){const id={play:'guidedWhole',stop:'stopVoice',prev:'guidedPrevious',next:'guidedNext'}[action];if(id){const n=document.getElementById(id);if(n)return n;}}return find(ids[action]||[]);}
  function state(){
   const p=document.querySelector('progress');
   const label=find(['eduStepStatus','count','sentenceCount','voiceState']);
   const data={type:'edu:shared-controls-state',progress:p?Number(p.value)||0:0,max:p?Number(p.max)||1:1,text:label?.textContent?.trim()||'',disabled:{}};
-  for(const a of ['prev','next'])data.disabled[a]=Boolean(find(ids[a])?.disabled);
+  if(guided()){const count=document.getElementById('guidedCount')?.textContent||'';const m=count.match(/(\d+)\s*\/\s*(\d+)/);if(m){data.progress=Number(m[1]);data.max=Number(m[2]);data.text=count;}const voice=document.getElementById('guidedSource')?.textContent||'';if(target('play')?.disabled&&target('stop')?.disabled&&voice)data.text+=' · '+voice;}
+  for(const action of unit4Guided?['play','stop','prev','next']:['prev','next']){const n=target(action);data.disabled[action]=unit4Guided?(!n||Boolean(n.disabled)):Boolean(n?.disabled);}
   parent.postMessage(data,'*');
  }
  window.addEventListener('message',e=>{
   if(e.source!==parent||e.data?.type!=='edu:shared-control')return;
-  const target=find(ids[e.data.action]||[]);target?.click();state();
+  const control=target(e.data.action);if(control&&!control.disabled)control.click();state();
  });
  const start=()=>{if(!render())return;const old=document.getElementById('edu-shell-voice-toolbar');if(old)old.style.setProperty('display','none','important');state();};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();

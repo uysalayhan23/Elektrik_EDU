@@ -22,7 +22,7 @@ for(const [button,action] of [['sharedPlay','play'],['sharedStop','stop'],['shar
 window.addEventListener('message',event=>{
  if(event.source!==frame.contentWindow||event.data?.type!=='edu:shared-controls-state')return;
  const d=event.data;sharedProgress.max=Number(d.max)||1;sharedProgress.value=Number(d.progress)||0;sharedText.textContent=String(d.text||'');
- for(const action of ['prev','next'])document.getElementById(action==='prev'?'sharedPrev':'sharedNext').disabled=Boolean(d.disabled?.[action]);
+ for(const [action,id] of Object.entries({play:'sharedPlay',stop:'sharedStop',prev:'sharedPrev',next:'sharedNext'})){if(typeof d.disabled?.[action]==='boolean')document.getElementById(id).disabled=d.disabled[action];}
  sharedBar.hidden=false;document.body.classList.add('edu-shared-controls-active');
 });
 const shellThemes={
@@ -79,6 +79,7 @@ function wireSharedControls(doc){
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  for(const key of ['play','stop','prev','next']){const target=find(ids[key]);const proxy=controls[key];if(!proxy||!target)continue;proxy.onclick=()=>frame.contentWindow?.postMessage({type:'edu:shared-control',action:key},'*');proxy.disabled=Boolean(target.disabled);}
  const update=()=>{
+  if(doc.getElementById('guidedCount')&&(/\/app\/measurement\/lesson\.html$/.test(doc.location.pathname)||/\/app\/batch\/lesson\.html$/.test(doc.location.pathname)&&['quantities','meters','terms','review'].includes(new URLSearchParams(doc.location.search).get('lesson'))))return; // live unit 4 runtime publishes its own progress and availability
   const source=doc.querySelector('progress');
   const label=doc.getElementById('eduStepStatus')||doc.getElementById('count')||doc.getElementById('sentenceCount')||doc.getElementById('voiceState');
   if(source){controls.progress.max=Number(source.max)||1;controls.progress.value=Number(source.value)||0;}
