@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "03c0918e93375a1dca507b9de38d86a857e22600",
+  "baseTree": "e881534f2e470f715e49368c17aec3fd3e666d53",
+  "trigger": "Kullanıcı üç dersin aynı CGI ve devre şeması, yetersiz görsel kalite sorununu bildirdi.",
+  "bookEvidence": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json; verified scope s.89–91; book, cues, questions unchanged. New benches explicitly original, ideal DC, representative geometry.",
+  "topicChanges": {
+    "4.2.1": "Source, switch, threaded lamp holder, LCD A and V, U/I/P/E dynamic readout; adjustable low-voltage DC, improved close isometric camera.",
+    "4.2.2": "One series A, two separate ideal voltmeters V1 analog needle and V2 digital LCD in parallel between identical two measurement nodes. Distinct board layout; same value comparison.",
+    "4.2.3": "Ceramic resistor loads R1/R2, V1 parallel to R1 only (series midpoint when applicable), real scaled needle, selectable 10/20/200 V range and separately labelled digital 0.01/0.1 V example; overrange explicit."
+  },
+  "checks": {
+    "electrical_graph_and_svg": {
+      "status": "PASS",
+      "count": 270
+    },
+    "mesh_data": {
+      "status": "PASS",
+      "count": 30
+    },
+    "range_resolution": {
+      "status": "PASS",
+      "count": 180
+    },
+    "distinct_mesh_and_schematic_hashes": {
+      "status": "PASS",
+      "count": 3
+    },
+    "runtime_DOM_renderer_stub": {
+      "status": "PASS",
+      "count": 9,
+      "details": "Existing navigation, stop, energy, assessment, storage note; terms 10 V overrange and 200 V state, meters two V symbols."
+    },
+    "actual_software_renderer": {
+      "status": "PASS",
+      "count": 3,
+      "details": "EGL/GLES2, Mesa llvmpipe LLVM 19.1.7, actual app/r28/pbr.js vertex and fragment shader, pack and same iso camera, 1200x720; inspected rendered PNGs and corrected scale, focus, labels. No browser or Windows claim."
+    },
+    "schematic_preview": {
+      "status": "PASS",
+      "count": 3,
+      "details": "Inkscape generated PNG from actual model SVG; preview inspection, single on state."
+    },
+    "previews": {
+      "quantities": {
+        "vertices": 82872,
+        "cgi_png_sha256": "5f8f5dfbf6292413dc1b7f9a02bb1aec3cdaa7d49c317e2cdb1c310c2892d9f1",
+        "diagram_png_sha256": "e82cf8fa4b9d317a762fa6a3ca20a54e5a66a66495fe10d4efba59261bac3e7e"
+      },
+      "meters": {
+        "vertices": 101208,
+        "cgi_png_sha256": "d4282b88dc420cc3695dd2562c58c51b3a6612b47d42bde3605b1f934a4dcf79",
+        "diagram_png_sha256": "60afc967eb29665b1bf0c91f63f3f0eaf4019709a40ac31a12efa646b3d33756"
+      },
+      "terms": {
+        "vertices": 74844,
+        "cgi_png_sha256": "07c9ca15971f61a929d47295ade436526b67832e897082beba4f564be219200c",
+        "diagram_png_sha256": "47ece536210cf87bfe1c410c3356570d4366323a1ec7c98771f41fdd0adb117c"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u42-render-source.cjs /tmp/u42-preview && python docs/edu-recovery/tests/u42-render-egl.py /tmp/u42-preview",
+    "Q1": "PARTIAL: ideal electrical checks and sample render inspection, actual full browser geometry states still open.",
+    "Q2": "PARTIAL: actual software shader render, representative components not verified manufacturer CAD; photorealism/user acceptance still open.",
+    "Q3": "PARTIAL: book scope previously verified; topic-specific original models, current pages not directly reread.",
+    "Q4": "PARTIAL: model/runtime stubs and EGL outputs; Windows/Edge, real Tolga, physical GPU and user acceptance NOT_RUN.",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND"
+  }
+}

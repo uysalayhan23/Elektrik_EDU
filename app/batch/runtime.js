@@ -3,7 +3,12 @@
  const D=window.EDU_BATCH,M=window.EDU_BATCH_MODEL,P=window.EDU_R28_PBR,$=id=>document.getElementById(id),el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
  const d=D.find(x=>x.key===new URLSearchParams(location.search).get('lesson'))||D[0],state={key:d.key,kind:d.kind,stage:0,enabled:false,mode:'single',voltage:12,resistance:24,sw:[false,false,false,false,false]},fmt=n=>Number(n).toLocaleString('tr-TR',{maximumFractionDigits:3});
  const gold42=M.gold42(d.key);
- if(gold42){document.body.dataset.eduGold42='true';$('scene').setAttribute('aria-label','Elektriksel büyüklükler ve ölçü aletleri: canlı DC deney tezgâhı');}
+ if(gold42){
+  document.body.dataset.eduGold42='true';document.body.dataset.eduTopic42=d.key;
+  $('scene').setAttribute('aria-label',M.topic42[d.key].scene);
+  $('view').value='iso';$('zoom').value=d.key==='meters'?'7.4':'6.8';
+  if(d.key==='terms'){state.range=20;state.resolution=.01;}
+ }
  let renderer=null,voice=null,storage=null,raw=null,record={version:1,lesson:d.id,answers:{},note:'',observations:[]},views=[];
  const key='Elektrik_EDU:'+d.id+':batch:v1';
  function validate(x){if(!x||x.version!==1||x.lesson!==d.id||typeof x.note!=='string'||x.note.length>4000||!x.answers||typeof x.answers!=='object'||Array.isArray(x.answers)||!Array.isArray(x.observations)||x.observations.length>32)throw Error('Yedek geçersiz.');const a={};for(const [k,v] of Object.entries(x.answers)){if(!/^(0|[1-9]\d*)$/.test(k)||!d.questions[Number(k)]||!Number.isInteger(v)||v<0||v>=d.questions[Number(k)][1].length)throw Error('Geçersiz cevap.');a[k]=v}const observations=x.observations.map(o=>{if(!Array.isArray(o)||o.length!==5||!o.every(v=>typeof v==='boolean'))throw Error('Geçersiz gözlem');return o.slice()});return {version:1,lesson:d.id,answers:a,note:x.note,observations}}
@@ -33,9 +38,10 @@
  }
  if(gold42){
   const diagram=el('div');diagram.id='liveDiagram';$('measure').parentElement.insertBefore(diagram,$('measure'));
-  const h=$('measure').parentElement.querySelector('h3');h.textContent='Aynı elektriksel model · canlı devre şeması';
+  const h=$('measure').parentElement.querySelector('h3');h.textContent=M.topic42[d.key].title+' · canlı şema';
+  const sceneTitle=$('lab').querySelector('figure h3');if(sceneTitle)sceneTitle.textContent=M.topic42[d.key].scene;
   const readout=el('strong');readout.id='circuitReadout';$('controls').after(readout);
-  const note=el('p','Özgün pekiştirme · İdeal DC devre; A seri, V yük grubuna paralel. Gerçek ölçü aleti veya kitap görseli değildir.');note.className='gold42-model-note';$('lab').after(note);
+  const note=el('p','Özgün pekiştirme · '+M.topic42[d.key].caption+' Temsilî sanal cihazlar; gerçek cihaz boyutları veya kitap görseli değildir.');note.className='gold42-model-note';$('lab').after(note);
  }
  const ctl=$('controls');function select(label,values,initial,fn){const l=el('label',label+' '),s=el('select');for(const [v,t] of values){const o=el('option',t);o.value=String(v);s.append(o)}s.value=String(initial);s.onchange=()=>{fn(s.value);update()};l.append(s);ctl.append(l);return s}
  let energy=null,confirmations=[],switchInputs=[];
@@ -44,7 +50,11 @@
   const labHeading=$('labTitle')||$('lab').querySelector('h3');if(labHeading)labHeading.textContent='3D işlem basamakları';select('Görünüm',d.stages.map((t,i)=>[i,t]),0,v=>state.stage=Number(v));$('message').textContent='Basamak seçimi yalnız parçanın temsili durumunu gösterir; gerçek işlemi çalıştırmaz.';
  }else{
   ['Bağlantı ve uygun yük değerlendirildi','Yalnız ideal düşük gerilimli sanal devre'].forEach(t=>{const l=el('label'),c=el('input');c.type='checkbox';confirmations.push(c);c.onchange=()=>{if(!guard())state.enabled=false;update()};l.append(c,document.createTextNode(' '+t));$('safety').append(l)});
-  {select('Bağlantı',[['single','Tek yük'],['open','Açık devre'],['series','İki seri yük'],['parallel','İki paralel yük'],['short','Kaynak kısa devre arıza uyarısı']],state.mode,v=>{state.mode=v;state.enabled=false});select('Kaynak (V)',[[6,'6'],[12,'12'],[18,'18']],12,v=>{state.voltage=Number(v);state.enabled=false});select('Her yük (Ω)',[[12,'12'],[24,'24'],[48,'48']],24,v=>{state.resistance=Number(v);state.enabled=false});energy=el('button','Sanal enerjiyi ver / kes');energy.onclick=()=>{if(guard()&&state.mode!=='short')state.enabled=!state.enabled;update()};ctl.append(energy)}
+  {select('Bağlantı',[['single','Tek yük'],['open','Açık devre'],['series','İki seri yük'],['parallel','İki paralel yük'],['short','Kaynak kısa devre arıza uyarısı']],state.mode,v=>{state.mode=v;state.enabled=false});select('Kaynak (V)',[[6,'6'],[12,'12'],[18,'18']],12,v=>{state.voltage=Number(v);state.enabled=false});select('Her yük (Ω)',[[12,'12'],[24,'24'],[48,'48']],24,v=>{state.resistance=Number(v);state.enabled=false});if(d.key==='terms'){
+   select('Analog V kademesi',[[10,'0–10 V'],[20,'0–20 V'],[200,'0–200 V']],state.range,v=>state.range=Number(v));
+   select('Dijital örnek adımı',[[.01,'0,01 V'],[.1,'0,1 V']],state.resolution,v=>state.resolution=Number(v));
+  }
+  energy=el('button','Sanal enerjiyi ver / kes');energy.onclick=()=>{if(guard()&&state.mode!=='short')state.enabled=!state.enabled;update()};ctl.append(energy)}
  }
  function table(rows,heads){const t=el('table'),h=el('tr');heads.forEach(v=>h.append(el('th',v)));const thead=el('thead');thead.append(h);t.append(thead);const body=el('tbody');rows.forEach(row=>{const tr=el('tr');row.forEach(v=>tr.append(el('td',String(v))));body.append(tr)});t.append(body);return t}
  function draw(){if(!renderer)return;try{renderer.draw(state,{...P.presets[$('view').value],distance:Number($('zoom').value)})}catch{$('renderStatus').textContent='3D çizim açılamadı; öğretim ve sayısal çözüm kullanılabilir.'}}
@@ -54,12 +64,15 @@ if(r.warning)return 'İdeal kısa devrede R = 0 olduğundan U/R için sonlu akı
 const i=r.source??r.i,p=r.loads.reduce((n,x)=>n+x.p,0),u=s.enabled?(Number(s.voltage)):0;
 let t='Kaynak gücü = U × I = '+fmt(u)+' × '+fmt(i)+' = '+fmt(u*i)+' W; yük güçleri toplamı '+fmt(p)+' W. '+(s.mode==='open'?'Açık devrede akım sıfırdır. ':'');
 if(s.key==='quantities')t+='İki saatlik sabit güç örneği E = P × 2 = '+fmt(p*2)+' Wh.';
-if(s.key==='terms')t+='Analog örnek hata sınırı 20 × 1,5 / 100 = 0,3 V; dijital örnek okuma payı ile çözünürlük payı ayrı toplanır.';
+if(s.key==='terms'){const v=M.instrument(s,r);t+='Analog sınıf 1,5: '+fmt(v.range)+' × 1,5 / 100 = '+fmt(v.analogError)+' V; aralık dışındaysa geçerli analog okuma yok.';}
 return t+' İdeal modeldir; fiziksel ölçüm değildir.';}
 
-function update(){const p=$('measure');p.replaceChildren();if(d.kind==='project'){p.append(el('p',d.stages[state.stage]+' · '+(state.stage===3?'Son biçim temsili; delik/bağlantı detayları imalat için kullanılmaz.':'Ham ölçüler kaynakla ilişkilidir; delik konumları temsili.')))}else{if(!guard()||state.mode==='short')state.enabled=false;energy.disabled=!guard()||state.mode==='short';energy.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';$('message').textContent=!guard()?'Önce iki sanal hazırlık kontrolünü değerlendir.':state.mode==='short'?'Kaynak kısa devresi: sanal enerji engellendi.':'Sanal enerji '+(state.enabled?'açık.':'kapalı.');const res=M.simple(state);if(gold42){$('liveDiagram').innerHTML=M.schematic(state);$('circuitReadout').textContent='U = '+fmt(res.u)+' V · I = '+fmt(res.i)+' A · P = '+fmt(res.p)+' W';}if(res.warning)p.append(el('p',res.warning));else{p.append(el('p','Kaynak akımı: '+fmt(res.source??res.i)+' A · yük toplam gücü: '+fmt(res.loads.reduce((a,l)=>a+l.p,0))+' W'));p.append(table(res.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.p>1e-8?'Güç alıyor':'Güç almıyor']),['Yük','U (V)','I (A)','P (W)','İdeal durum']));if(d.key==='quantities')p.append(el('p','2 saat için enerji: '+fmt(res.p*2)+' Wh · 50 Hz örneğinde periyot 20 ms.'));if(d.key==='terms'){const u=Math.abs(gold42?res.u:res.loads[0]?.u||0);p.append(el('p','Örnek 0–20 V, sınıf 1,5: ±0,3 V · dijital ±(%1 okuma + 2 basamak): ±'+fmt(u*.01+.02)+' V (0,01 V çözünürlük).'))}if(d.key==='meters')p.append(el('p','V (yük grubu): '+fmt(res.u)+' V · A (kaynak akımı): '+fmt(res.i)+' A. İdeal sanal ölçüm.'))}p.append(el('p',explainCalculation(state,res)))}if(d.kind==='project')p.append(el('p',explainCalculation(state,null)));draw()}
+function update(){const p=$('measure');p.replaceChildren();if(d.kind==='project'){p.append(el('p',d.stages[state.stage]+' · '+(state.stage===3?'Son biçim temsili; delik/bağlantı detayları imalat için kullanılmaz.':'Ham ölçüler kaynakla ilişkilidir; delik konumları temsili.')))}else{if(!guard()||state.mode==='short')state.enabled=false;energy.disabled=!guard()||state.mode==='short';energy.textContent=state.enabled?'Sanal enerjiyi kes':'Sanal enerjiyi ver';$('message').textContent=!guard()?'Önce iki sanal hazırlık kontrolünü değerlendir.':state.mode==='short'?'Kaynak kısa devresi: sanal enerji engellendi.':'Sanal enerji '+(state.enabled?'açık.':'kapalı.');const res=M.simple(state);if(gold42){$('liveDiagram').innerHTML=M.schematic(state);$('circuitReadout').textContent='U = '+fmt(res.u)+' V · I = '+fmt(res.i)+' A · P = '+fmt(res.p)+' W';}if(res.warning)p.append(el('p',res.warning));else{p.append(el('p','Kaynak akımı: '+fmt(res.source??res.i)+' A · yük toplam gücü: '+fmt(res.loads.reduce((a,l)=>a+l.p,0))+' W'));p.append(table(res.loads.map(l=>[d.key==='terms'?l.id.replace('L','R'):l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.p>1e-8?'Güç alıyor':'Güç almıyor']),['Yük','U (V)','I (A)','P (W)','İdeal durum']));if(d.key==='quantities')p.append(el('p','2 saat için enerji: '+fmt(res.p*2)+' Wh · 50 Hz örneğinde periyot 20 ms.'));if(d.key==='terms'){const v=M.instrument(state,res);
+ p.append(el('p','R1: '+fmt(v.voltage)+' V · Analog 0–'+v.range+' V: '+(v.overRange?'ARALIK DIŞI — geçerli okuma yok':fmt(v.voltage)+' V')+' · sınıf 1,5: ±'+fmt(v.analogError)+' V.'));
+ p.append(el('p','Dijital karşılaştırma örneği (ayrı): '+v.digital.toFixed(v.step===.01?2:1).replace('.',',')+' V · adım '+fmt(v.step)+' V · ±(%1 okuma + 2 basamak) = ±'+fmt(v.digitalError)+' V.'));
+ }if(d.key==='meters'){const v=M.instrument(state,res);p.append(el('p','V1 analog: '+fmt(v.voltage)+' V · V2 dijital: '+v.digital.toFixed(2).replace('.',',')+' V. Aynı iki düğüm; ideal sanal ölçüm.'))}}p.append(el('p',explainCalculation(state,res)))}if(d.kind==='project')p.append(el('p',explainCalculation(state,null)));draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
- try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.7}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
+ try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:gold42?.22:.7}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
 attachAudio();
  if(gold42){
   const dialog=$('edu-assessment-dialog'),close=$('edu-assessment-close'),open=el('button','Alıştırmalara geç →');open.type='button';open.id='eduAssessmentOpen';open.hidden=true;
