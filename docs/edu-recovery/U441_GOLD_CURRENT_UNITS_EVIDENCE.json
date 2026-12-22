@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "f299c9ec6e58458727e05afa6549f973d8765d54",
+  "baseTree": "e6f025eeb7ef6e4a451a0f60e5789ad49358ed3d",
+  "baseParent": "a5fa45312cf91e983bceb71423ccd98ca48d68e6",
+  "scope": "4.4.1 current unit conversions only: live display and shared gold UI; clamp next",
+  "bookEvidence": {
+    "path": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "printedPages": [
+      96,
+      96
+    ],
+    "priorVerifiedScope": [
+      "kA/A/mA/µA",
+      "four current conversion examples"
+    ],
+    "existingExamples": [
+      "3.5 kA = 3500 A",
+      "750 mA = 0.75 A",
+      "2.4 A = 2400 mA",
+      "320 µA = 0.32 mA"
+    ],
+    "originalPractice": "same ideal 6–18 V circuit as prior 4.4; distinct enlarged educational current-unit LCD, unit selection is mathematical display not physical instrument range; reference equivalence, manual conversion and live value transfer; no claim of real device geometry/calibration",
+    "directBookRereadThisRun": false
+  },
+  "priorUyg41": {
+    "liveBlob": "af935f7a054c1abfb404601a0a62a004c3884fb1",
+    "knownUnintendedPathsAbsent": true,
+    "evidence": "docs/edu-recovery/U4_APPLICATION_VOLTMETER_FOLLOWUP_EVIDENCE.json",
+    "unchanged": true
+  },
+  "preservation": "same shared measurement template, actual guided audio adapter, current model source, controls, assessment and existing audio files; original 4.4.1 content/8 questions, answer indices and record key/schema unchanged; display unit temporary state outside snapshot; same 4.4 verified series ammeter and two independent parallel branches; wrong selection disconnects meter and blocks energy; physical amp/volt and other lessons unaffected",
+  "checks": {
+    "modelDisplayTopologySnapshot": {
+      "status": "PASS",
+      "count": 2304,
+      "scope": "576 circuit states × 4 display units; equal to prior amp result and topology, true unit equivalence, meter and load bypass exclusion, snapshots identical per display, invalid measurement null"
+    },
+    "conversion": {
+      "status": "PASS",
+      "forwardInverseExamples": 8,
+      "invalidDecimalSamples": 6,
+      "crossUnitRejection": true
+    },
+    "meshData": {
+      "status": "PASS",
+      "count": 7,
+      "distinctBuffers": true
+    },
+    "softwarePBR": {
+      "status": "PASS",
+      "renderer": "EGL/GLES2 Mesa llvmpipe LLVM 19.1.7; original PBR shader/packed mesh 1200x720",
+      "count": 7
+    },
+    "svgPreviews": {
+      "status": "PASS",
+      "count": 7,
+      "tool": "Inkscape, side-by-side with actual PBR previews"
+    },
+    "runtimeDOMStub": {
+      "status": "PASS",
+      "count": 9,
+      "details": "4.4.1 selection cannot de-energize/change physical state; selected unit display, live value transfer, manual converter steps kept separate, old record restored, note/answer/observation preserved and unit excluded from observation, invalid capture, reset, guided progress and final assessment; 8 other lesson/entry checks; renderer, actual audio platform and DOM emulated"
+    },
+    "sharedShellDispatchAndRoutes": "PASS (stub and source)",
+    "otherLessonEquivalence": {
+      "status": "PASS",
+      "states": 224,
+      "meshes": 14
+    },
+    "priorU43": {
+      "status": "PASS",
+      "count": 288
+    },
+    "priorU44": {
+      "status": "PASS",
+      "count": 576
+    },
+    "inlineSyntax": "PASS",
+    "previews": {
+      "units_A": {
+        "vertices": 82908,
+        "cgi_png_sha256": "dccb0cf1b7a86a533b418f9e1e6dc7053fa02315d30fcfc346eab807fcc56ad7",
+        "diagram_png_sha256": "8ef72d01dc23ce295ab2cfc7ad70ad1fc7c5732efa2ed5f9f92922b20339bb0a"
+      },
+      "units_mA": {
+        "vertices": 85296,
+        "cgi_png_sha256": "3d856ca9fe39779fb2fa1b507966800da460b646d797ab35c34d030f4b8abf60",
+        "diagram_png_sha256": "6dc4e3eb21456f54def7d4a21bd00ddac422f074bd4f16130012139642823184"
+      },
+      "units_uA": {
+        "vertices": 90936,
+        "cgi_png_sha256": "dc18de66c44a0392aa0f6595a95fb191287025554e3af77ac5c7d368b7e6274b",
+        "diagram_png_sha256": "064094285740fd5cd2433c794ca4119c81f0b37997cdae9bbc5198805906a274"
+      },
+      "units_kA": {
+        "vertices": 89028,
+        "cgi_png_sha256": "ccad0318e53f945e3a9c0ce13f74e125dcdf56460e9df2375d443ce34dc01f26",
+        "diagram_png_sha256": "3f046cfd50e5695e0c1ac13775f0259da0ab9c5ff24a13183f8435287f277ade"
+      },
+      "units_two": {
+        "vertices": 86268,
+        "cgi_png_sha256": "19273789308ee1fd60a92354dcda8d942fee4758b589dffb669bd9789b7a1278",
+        "diagram_png_sha256": "4812806a0b68c9051ba8be4bd61525008efa4df5770c4b017f704d3de6b95f8e"
+      },
+      "units_open": {
+        "vertices": 81540,
+        "cgi_png_sha256": "dcd981af88ef529cf1c94f52ed69092a3b8001bd07f512b48bdcc0975a9ed9e3",
+        "diagram_png_sha256": "27cfb848349bf030c50e7dba52e5c8dc457ccdf04e98f392f88929a7673b53dc"
+      },
+      "units_wrong": {
+        "vertices": 87024,
+        "cgi_png_sha256": "465269187f71d6d851319911ab6e5ac66d1a37c384e6f88c1797f6c79579ec15",
+        "diagram_png_sha256": "30dc50568ff4ecefa20e25d0f1fd5c6d19d2384b14c18a0e0b0227b9aec7e0c3"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u441-model-check.cjs /tmp/u441-preview && python docs/edu-recovery/tests/u42-render-egl.py /tmp/u441-preview units_A units_mA units_uA units_kA units_two units_open units_wrong; node docs/edu-recovery/tests/u43-runtime-check.cjs; node docs/edu-recovery/tests/u43-model-check.cjs; node docs/edu-recovery/tests/u44-model-check.cjs"
+  },
+  "gates": {
+    "Q1": "PARTIAL electrical topology and source tests; GUI acceptance open",
+    "Q2": "PARTIAL sample software previews, representative geometry not manufacturer-validated or final photorealism",
+    "Q3": "PARTIAL previous verified scope; direct book page reread/real student acceptance NOT_RUN",
+    "Q4": "PARTIAL runtime stubs; Chromium launch failed: /usr/lib/chromium/chromium executable not found (127); Windows/Edge, real Tolga voice, physical GPU and user acceptance NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND (404)",
+    "DTS_ANA": "NOT_RUN"
+  }
+}

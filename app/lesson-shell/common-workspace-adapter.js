@@ -7,7 +7,7 @@
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
  const lessonKey=new URLSearchParams(location.search).get('lesson');
  const unit4Guided=location.pathname.endsWith('/app/measurement/lesson.html')||location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms','review'].includes(lessonKey);
- const gold42=location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms'].includes(lessonKey)||location.pathname.endsWith('/app/measurement/lesson.html')&&['volt','amp'].includes(lessonKey);
+ const gold42=location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms'].includes(lessonKey)||location.pathname.endsWith('/app/measurement/lesson.html')&&['volt','amp','units'].includes(lessonKey);
  const guided=()=>unit4Guided&&Boolean(document.getElementById('guidedCount'));
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
