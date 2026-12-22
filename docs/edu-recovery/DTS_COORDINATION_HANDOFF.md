@@ -918,3 +918,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 - Kaynak tabanı parent `dcc07028e2786f50aef3cb5ef430c535797b69f4`, tree `68f09d8bd91fd628c98eb9818d8884fe130ccc57`. Teslim commit’i bu kaydı ekleyen main commit’idir.
 - `app/batch/content.js` içinde ölçme alanı, sınır ve doğruluk sınıfı açıklamaları geliştirildi. Tam skala karşılaştırması ve dijital basamak hesabı özgün pekiştirme olarak işaretlendi. Altı açıklamalı soru var.
 - Sözdizimi, soru anahtarları ve örnek hesaplar PASS. Windows/Edge ve kullanıcı kabulü NOT_RUN. CGI, şema, deney, kayıt ve ses motorları değişmedi. DTS V3 ANA alımı doğrulanmadı. Yeni Actions yok.
+
+## 2026-12-22 — 4.3 Voltmetre gözlem anlatımı
+- Kaynak tabanı parent `d4d867fd2a3c295753dd748094e45186d320c9a4`, tree `8a9eece7b239df96fb999996832fab0b95d52e42`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `app/measurement/content.js` içinde S1/S2 davranışı ve üç özgün kavram sorusu geliştirildi. Kitap kapsamı s.92–95 ile özgün hesap örneği ayrıldı.
+- Sözdizimi ve soru anahtarları PASS. Mevcut modelde sekiz AC/DC ve anahtar durumu kontrol edildi. CGI, şema, deney, kayıt ve ses motorları değişmedi. Windows/Edge ve kullanıcı kabulü NOT_RUN. ANA alımı doğrulanmadı. Yeni Actions yok.

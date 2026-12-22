@@ -467,3 +467,8 @@ Devam promptu: Elektrik_EDU main’de Uyg.4.1’in üç bağlantısında voltmet
 Basılı s.91 kapsamındaki ölçme alanı, sınır ve doğruluk anlatımı geliştirildi. 20 V ve 200 V tam skala karşılaştırması ile dijital basamak hesabı özgün pekiştirme olarak ayrıldı. Altı açıklamalı soru eklendi veya yeniden düzenlendi. CGI, şema, deney, ses ve kayıt motorları değişmedi.
 JavaScript sözdizimi, soru anahtarları ve 0,3 / 3 / 0,12 V hesapları PASS. Windows/Edge ve kullanıcı kabulü NOT_RUN. Kök ACCEPTANCE_PROTOCOL.md bulunamadı. Sonraki konu 4.3 için mevcut kaynak ve kabul kanıtını yeniden incele.
 Devam promptu: Kitap sırasındaki sıradaki doğrulanmamış kazanımı geliştir; mevcut kazanımları koru. §0.14, §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 eksiksiz okunur. Q1–Q4, NOT_RUN ≠ PASS. Expected HEAD, force:false ve main readback; Windows/Edge kabulü olmadan tamamlandı deme.
+
+## 2026-12-22 — 4.3 Voltmetre: S1/S2 gözlem karşılaştırması
+Basılı s.92–95 kapsamındaki paralel ölçüm ve AC/DC uygulaması daha açık anlatıldı. 12 V / 24 Ω hesabı ve yalıtılmış ölçüm düğümü özgün pekiştirme olarak ayrıldı. Üç kavram sorusu eklendi, dönüşüm sorularının seçenekleri düzenlendi.
+Mevcut ölçüm modeli sekiz AC/DC ve anahtar durumunda kontrol edildi. Sözdizimi ve soru anahtarları PASS. CGI, şema, deney, kayıt ve ses motorları değişmedi. Windows/Edge ve kullanıcı kabulü NOT_RUN. Kök ACCEPTANCE_PROTOCOL.md bulunamadı.
+Devam promptu: 4.4 ampermetre konusunu kitap s.96–100 ve mevcut kanıtlarla karşılaştır. §0.14, §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 eksiksiz okunur. Q1–Q4, NOT_RUN ≠ PASS. Expected HEAD, force:false, main readback; kullanıcı kabulü olmadan tamamlandı deme.

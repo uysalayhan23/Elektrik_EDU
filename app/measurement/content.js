@@ -29,7 +29,11 @@ window.EDU_MEASURE=[
       ],
       [
         "Kitap kapsamı · AC/DC uygulamasında yük anahtarı",
-        "Kitap deneyinde S1 ve S2 kapalıyken DC ve AC yükleri çalışır; voltmetre değerleri gözlenir. S2 açılınca yük akımı kesilir ve lamba söner. S1 ölçüm yolunu bağlı tuttuğu için voltmetre, bağlantı düzenine göre kaynak gerilimini göstermeye devam edebilir."
+        "Kitap deneyinde önce S1 ve S2 kapatılır ve voltmetrenin gösterdiği değer okunur. S2 açılınca yük akımı kesilir ve lamba söner. S1 kapalı kaldığı için voltmetrenin bağlı olduğu iki nokta arasında kaynak gerilimi sürer. Aynı gözlem DC ve AC için ayrı ayrı yapılır."
+      ],
+      [
+        "Özgün pekiştirme · İki anahtarı karşılaştır",
+        "Sanal DC kaynak 12 V ve yük 24 Ω olsun. S1 ile S2 kapalıyken ideal voltmetre 12 V, yük akımı 0,5 A gösterir. S2 açılırsa yük akımı 0 A olur, voltmetre 12 V göstermeyi sürdürür. S1 de açıldığında iki anahtarın ayırdığı ölçüm düğümü ideal modelde yalıtılmış kalır ve gerilimi tanımsız olabilir."
       ],
       [
         "Özgün pekiştirme · Okumayı yorumla",
@@ -41,11 +45,15 @@ window.EDU_MEASURE=[
       ]
     ],
     "cues": [
+      "S2 yükü ayırır. S1 bağlı kaldığında ölçüm noktaları kaynak uçlarına bağlı kalır.",
       "Voltmetre iki düğüm arasındaki potansiyel farkı ölçer. Paralel bağlanır; ideal giriş direnci sonsuzdur, gerçek cihazın giriş direnci sonludur.",
       "Kitap şemasında S1 ölçme düğümünü, S2 yükü kontrol eder. S1 kapalı ve S2 açıkken ideal voltmetre kaynak gerilimini gösterirken yük akımı sıfırdır. İki anahtar açıkken tamamen yalıtılmış ölçüm düğümü tanımsız olabilir.",
       "DC polaritesi ve AC etkin değer farklı ölçümlerdir. 1 kV=1000 V; 1 V=1000 mV. 350 mV=0,35 V."
     ],
     "questions": [
+      ["Özgün pekiştirme · S1 kapalı, S2 açık, kaynak 12 V. İdeal voltmetre ne gösterir?", ["12 V", "0 V", "24 V"], 0, "S2 yalnız yük yolunu keser. Voltmetre kaynak düğümleri arasında kalır."],
+      ["Özgün pekiştirme · Aynı durumda yük akımı kaçtır?", ["0,5 A", "0 A", "12 A"], 1, "Yük yolu açık olduğu için ideal yük akımı sıfırdır."],
+      ["Özgün pekiştirme · DC voltmetre uçları ters bağlanırsa işaret nasıl değişir?", ["Değişmez", "Tersine döner"], 1, "Aynı iki düğümün potansiyel farkı ters yönde okunur."],
       [
         "Kitap kapsamı uyarlaması · Voltmetre bağlantısı?",
         [
@@ -84,14 +92,14 @@ window.EDU_MEASURE=[
       ],
       [
         "Kitap örneği uyarlaması · 5 kV kaç V eder?",
-        ["5000 V", "500 V", "0,005 V"],
-        0,
+        ["500 V", "5000 V", "0,005 V"],
+        1,
         "1 kV = 1000 V olduğundan 5 × 1000 = 5000 V."
       ],
       [
         "Kitap örneği uyarlaması · 2500 mV kaç V eder?",
-        ["2,5 V", "25 V", "250 V"],
-        0,
+        ["25 V", "250 V", "2,5 V"],
+        2,
         "1000 mV = 1 V; 2500 mV ÷ 1000 = 2,5 V."
       ],
       [
