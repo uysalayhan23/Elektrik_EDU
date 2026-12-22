@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-22",
+  "status": "SOURCE_REPAIR_CHECKED_WINDOWS_EDGE_OPEN",
+  "base": "1d13d55f42cb1d892a3c521d06a6ec5f0c70cafe",
+  "baseTree": "cc856a853847ba8983d8bd2b7b737a0b9e523457",
+  "entry": "app/lesson-shell/lesson.html?lessonId=u4-application:application1",
+  "file": "review/r125/app/simple/unit41.js",
+  "beforeBlob": "205ba7222d91292240e4c20b8bce4a1893eaa9a6",
+  "afterBlob": "af935f7a054c1abfb404601a0a62a004c3884fb1",
+  "defect": {
+    "reproduced": "Both former and corrected voltmeter branches were rendered simultaneously; in series mode the former meter measured across points belonging to the return side, while its display showed load voltage.",
+    "removedLegacyPrimaryPaths": [
+      "M780 180 H815 V225",
+      "M815 295 V385 H780"
+    ],
+    "retainedMeasurementNodes": [
+      "load-in",
+      "return"
+    ],
+    "schematicFlow": "Removed former highlighted path over ammeter; flow now stops at meter boundary."
+  },
+  "model": {
+    "sourceV": 12,
+    "loadOhms": 24,
+    "branches": {
+      "series": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "parallel": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "mixed": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    "closedExpected": {
+      "series": {
+        "R": 120,
+        "I": 0.1,
+        "V": 12,
+        "P": 1.2
+      },
+      "parallel": {
+        "R": 4.8,
+        "I": 2.5,
+        "V": 12,
+        "P": 30
+      },
+      "mixed": {
+        "R": 28.8,
+        "I": 0.4166666666666667,
+        "V": 12,
+        "P": 5
+      }
+    },
+    "openExpected": {
+      "I": 0,
+      "V": 0,
+      "P": 0
+    }
+  },
+  "checks": {
+    "syntax": "PASS",
+    "modelRenderNarrationPredictionEnergyAndSwitch": {
+      "pass": 6,
+      "scope": "Executed exact active source functions with stub document nodes for three connection types × two switch states; previous duplicate wires reproduced."
+    },
+    "xmlAndConductorGraph": {
+      "pass": 12,
+      "scope": "Parsed actual generated SVG/CGI XML. Primary conductor path segments were joined at endpoints/intersections; no direct load-in/return bridge or lamp terminal bypass, intended branch and inter-lamp continuity and both distinct meter taps checked."
+    },
+    "unchangedReference": {
+      "pass": 12,
+      "scope": "4.1.1 and 4.1.2 before/after model, SVG/CGI strings, narration, readout and aria labels identical across three modes × two switch states."
+    },
+    "nativeWindowsEdge": "NOT_RUN",
+    "physicalRender": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "userVisualAcceptance": "NOT_RUN",
+    "Q1": "SOURCE_TOPOLOGY_ONLY",
+    "Q2": "NOT_RUN",
+    "Q3": "EXISTING_SCOPE_RETAINED",
+    "Q4": "SOURCE_MOCK_ONLY"
+  },
+  "bookScope": "Existing evidence BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json, s.87–88; no book page re-read this run, no book/voice text changes.",
+  "preserved": "Source change limited to Uyg.4.1 drawing/model consumers in shared lesson runtime; no content, questions, audio assets, storage, theme, registry or batch/measurement changes.",
+  "open": "4.2-group missing actual electrical schematic and 4.3–4.7 ALTIN UI integration; real Windows/Edge and user acceptance required. Root ACCEPTANCE_PROTOCOL.md could not be read (missing).",
+  "actions": 0
+}
