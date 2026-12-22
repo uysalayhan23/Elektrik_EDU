@@ -379,34 +379,38 @@ window.EDU_MEASURE=[
       97,
       97
     ],
-    "goal": "Seri ampermetre ile devreyi açmadan ölçen pens ampermetreyi karşılaştır; pensin içine tek iletken alma kuralını açıkla.",
-    "bridge": "Bir önceki ölçüm yönteminden yola çıkarak bu büyüklüğü ortak sanal tezgâhta inceleyelim.",
+    "goal": "Seri ampermetre ile pens ampermetreyi karşılaştır, tek ve çift iletkeni çevreleyen pensin okumasını yorumla ve AC/DC sensör uyumunu ayırt et.",
+    "bridge": "Önceki derste akımı ampermetreyle ölçtün ve birimleri dönüştürdün. Şimdi iletkenin çevresindeki manyetik alanın aynı akımı nasıl ölçmemize yardım ettiğini inceleyelim.",
     "sections": [
       [
         "Kitap kapsamı · Pens ampermetrenin görevi",
-        "Pens akımın oluşturduğu manyetik alanı algılar. Akım trafolu pens AC ölçer; uygun Hall etkili cihaz DC de ölçebilir. Her pens AC/DC uyumlu değildir."
+        "Pens ampermetre, üzerinden akım geçen iletkenin çevresindeki manyetik alanı algılayarak akım değerini gösterir. Ölçmek için iletkenin elektriksel devre yolunu kesmesi gerekmez."
       ],
       [
         "Kitap kapsamı · Tek iletken",
-        "Tek gidiş iletkenini çevreleyen ideal pens +I akımını algılar."
+        "Normal yük akımını ölçerken pensin çenesi uygun tek iletkeni çevreler. Tek gidiş iletkenini çevreleyen ideal pens, bu iletkenden geçen akımı algılar."
       ],
       [
         "Kitap kapsamı · İki yöntemin farkı",
-        "Normal ampermetreyi ölçülecek kola seri bağlamak için devre yolu açılır. Pens ampermetre, uygun tek iletkeni çenesinden geçirerek devreyi kesmeden ölçüm yapar. Faz ve nötr birlikte çeneye alınırsa zıt alanlar birbirini götürebilir."
+        "Normal ampermetre akım yoluna seri bağlanır. Pens ampermetre ise tek iletkeni çevreleyerek akımı algılar. İki cihaz da aynı kolun akımını ölçebilir, fakat bağlantı yöntemleri farklıdır."
       ],
       [
         "Kitap kapsamı · Gidiş ve dönüş iletkeni uyarısı",
-        "Eşit zıt yönlü gidiş ve dönüş aynı çenede ise işaretli toplam sıfırdır. Kaçak akım ölçümü ayrı hassas cihaz ve yöntem gerektirir."
+        "Normal yük akımını ölçmek için gidiş ve dönüş iletkenlerini birlikte pensin içine alma. İki iletkenden eşit büyüklükte ve zıt yönde akım geçiyorsa oluşturdukları manyetik etkiler birbirini götürür."
       ],
       [
         "Özgün pekiştirme · Sensör türü ve güvenlik",
-        "Tek ve çift iletken durumunu, Hall ve AC trafolu sensörü karşılaştır. Uyumsuz DC ölçümü geçersizdir; sıfır gösterge gerilimsizlik kanıtı değildir."
+        "Akım trafolu pens değişen manyetik akıyı algılar. Bu nedenle sürekli DC akımı ölçemez. Uygun Hall etkili bir cihaz sabit manyetik alanı da algılayabilir. Sanal tezgâhtaki AC/DC ideal Hall ve yalnız AC akım trafolu seçenekleri bu farkı gösterir. Gerçek cihazın AC/DC uygunluğu üretici bilgisine bağlıdır. Sıfır gösterge gerilimsizlik kanıtı değildir. Kaçak akım ölçümü ayrı uygun cihaz ve yöntem gerektirir."
+      ],
+      [
+        "Özgün pekiştirme · Sanal pensle ölçümleri karşılaştır",
+        "12 V sanal kaynak ve 24 Ω yükte, sanal enerji verilmiş ve S1 ile S2 kontakları kapalıyken akım 0,5 A olur. DC ve ideal Hall sensörüyle tek gidiş iletkeni 0,5 A, gidiş ve dönüş birlikte 0 A gösterir. Sinüzoidal AC kaynağın etkin gerilimi 12 V iken ideal AC akım trafolu sensör de tek iletkende 0,5 A etkin değerini gösterir. Aynı sensörü DC kaynağa seçtiğinde ölçüm geçersiz olur. Pensin okuması 0 A iken devrede hâlâ 0,5 A akım geçebilir. Sahnedeki pens ve iki iletken ayrı bir algılama incelemesidir. Çene içi seçimi devrenin yük bağlantısını değiştirmez. Bu karşılaştırma yalnız düşük gerilimli sanal tezgâh içindir."
       ]
     ],
     "cues": [
-      "Pens akımın oluşturduğu manyetik alanı algılar. Akım trafolu pens AC ölçer; uygun Hall etkili cihaz DC de ölçebilir. Her pens AC/DC uyumlu değildir.",
-      "Tek gidiş iletkenini çevreleyen ideal pens +I akımını algılar.",
-      "Eşit zıt yönlü gidiş ve dönüş aynı çenede ise işaretli toplam sıfırdır. Kaçak akım ölçümü ayrı hassas cihaz ve yöntem gerektirir."
+      "Pens akımı, iletken çevresindeki manyetik alan aracılığıyla algılar. Akım trafolu sensör AC için uygundur. Uygun Hall sensörü DC de ölçebilir.",
+      "Tek gidiş iletkenini çevreleyen ideal pens o iletkenin akımını gösterir. AC için etkin değer kullanılır.",
+      "Eşit zıt yönlü gidiş ve dönüş aynı çenede ise net ideal ölçüm sıfırdır. Bu, yük akımının sıfır olduğu veya gerilim bulunmadığı anlamına gelmez."
     ],
     "questions": [
       [
@@ -450,9 +454,21 @@ window.EDU_MEASURE=[
         ["Akım ölçmek için devreyi açmadan tek iletkeni çeneye alabilir", "Ampermetreden farklı olarak hiçbir iletken çevrelemez", "Her tür akımı her koşulda ölçer"],
         0,
         "Pens iletken çevresindeki manyetik alanı algılar; normal ampermetre gibi devreye seri sokulması gerekmez. Uygun ölçüm için tek iletken alınır."
+      ],
+      [
+        "Özgün pekiştirme · Sanal devrede 0,5 A yük akımı varken Hall pensi gidiş ve dönüşü birlikte çevreliyor. Ne okunur?",
+        ["1 A", "0 A", "0,5 A"],
+        1,
+        "Eşit ve zıt yönlü akımların manyetik etkileri birbirini götürür. Yük akımı 0,5 A olarak kalabilir."
+      ],
+      [
+        "Özgün pekiştirme · Yalnız AC akım trafolu pens DC kaynağa seçilirse gösterge nasıl yorumlanır?",
+        ["Kesin olarak akım yoktur", "Akım DC olduğu için iki katına çıkar", "Ölçüm geçersizdir"],
+        2,
+        "Akım trafolu sensör sürekli DC akımını ölçemez. Uyumsuz ölçümün geçersiz olması, sıfır akım anlamına gelmez."
       ]
     ],
-    "note": "Tek ve çift iletken ölçümü farkını açıkla.",
+    "note": "Sanal tezgâhta AC/DC ideal Hall ve yalnız AC akım trafolu seçeneklerini, tek gidiş ve gidiş+dönüş konumlarında karşılaştır. Kaynak akımı ile pens okumasını ayrı kaydet. Sıfır okumanın ve geçersiz ölçümün farkını açıkla.",
     "assessmentLabel": "Kitap karşılaştırma ve uyarısının uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": null

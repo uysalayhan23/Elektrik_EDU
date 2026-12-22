@@ -933,3 +933,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 - Kaynak tabanı parent `dc5f6a0d2d9dec09cc49d86c9d898eac1160f6ec`, tree `e7bbe096082474ba5cf94709ecf67da5bb76ba24`. Teslim commit’i bu kaydı ekleyen main commit’idir.
 - `app/measurement/content.js`: dört kitap örneği, özgün iki adımlı dönüşüm/ters kontrol, canlı gösterge aktarımı ve iki ek soru. Önceki soru indeksleri ve diğer dersler değişmedi. Giriş `app/measurement/lesson.html?lesson=units`, kapsam referansı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
 - 34 dönüşüm/ters dönüşüm, 8 sanal ölçüm aktarımı, 7 geçersiz sayı/birim kontrolü PASS; JS sözdizimi ve önceki soru/diğer ders eşitliği PASS. Motor ve kayıt şemalarında değişiklik yok. Windows/Edge ve kullanıcı kabulü NOT_RUN. ANA alımı doğrulanmadı, yeni Actions yok.
+
+## 2026-12-22 — 4.4.2 Pens ampermetre ölçüm yorumlama
+- Kaynak tabanı parent `17c87f790631a4f7a8ba5c2d8facc898771b4a77`, tree `7f9a5750dbd050198999d235c4b3900b268af0b8`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `app/measurement/content.js`: kitap kapsamındaki tek iletken/seri ampermetre karşılaştırması ve özgün sensör/okuma karşılaştırması geliştirildi. İki soru sona eklendi; önceki soru indeksleri ve diğer dersler korundu. Giriş `app/measurement/lesson.html?lesson=clamp`; kapsam referansı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
+- 64 model durumu ve 64 snapshot/validSnapshot eşitliği PASS; JS sözdizimi, soru anahtarları ve önceki veri eşitliği PASS. UI, CGI, şema, deney, ses ve kayıt motorları değişmedi. Windows/Edge ve kullanıcı kabulü NOT_RUN. ANA alımı doğrulanmadı, yeni Actions yok.
