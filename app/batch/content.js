@@ -807,7 +807,11 @@ window.EDU_BATCH=[
       ],
       [
         "Kitap kapsamı + özgün açıklama · AC ve DC",
-        "Kitap, doğru ve alternatif akımı yön ve değerin zamanla değişmesi açısından tanıtır. Daha genel olarak doğru akımın yönü değişmez; büyüklüğü zamanla değişebilir. Alternatif akımın yönü ve değeri değişir. Sinüzoidal AC için f=1/T; 50 Hz için T=20 ms. AC güçte etkin değer ve faz ilişkisi önemlidir."
+        "Kitap, doğru ve alternatif akımı yön ve değerin zamanla değişmesi açısından tanıtır. Daha genel olarak doğru akımın yönü değişmez; büyüklüğü zamanla değişebilir. Alternatif akımın yönü ve değeri değişir. Frekans, periyodik bir değişimin bir saniyede kaç çevrim yaptığını gösterir; birimi hertz (Hz) olur."
+      ],
+      [
+        "Özgün pekiştirme · Frekans ve periyot",
+        "Bir çevrimin süresi T ile gösterilir. Sinüzoidal AC için f=1/T olur. Örneğin 50 Hz, saniyede 50 çevrim demektir. T=1/50 s=0,02 s=20 ms. Bu hesap, kitap tanımını pekiştiren özgün örnektir. AC güç hesabında etkin değer ve faz ilişkisi de önemlidir."
       ],
       [
         "Kitap kapsamı · Neden ölçeriz?",
