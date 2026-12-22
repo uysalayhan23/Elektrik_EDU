@@ -297,6 +297,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {id:"edu9-tee-4-4-1",title:"Akım Birim Dönüşümleri",path:"../measurement/lesson.html?lesson=units"},
   {id:"edu9-tee-4-4-2",title:"Pens Ampermetreyle Akım Ölçümü",path:"../measurement/lesson.html?lesson=clamp"},
   {id:"edu9-tee-4-5",title:"Frekansmetreyle Frekans Ölçümü",path:"../measurement/lesson.html?lesson=freq"},
+  {id:"edu9-tee-u4-app4",title:"Uyg. 4.4 · Frekans ölçme uygulaması",path:"../measurement/lesson.html?lesson=freq&entry=edu9-tee-u4-app4"},
   {id:"edu9-tee-4-6-1",title:"Wattmetreyle Güç Ölçme",path:"../measurement/lesson.html?lesson=watt"},
   {id:"edu9-tee-4-6-2",title:"Kosinüsfimetreyle Güç Katsayısı Ölçme",path:"../measurement/lesson.html?lesson=cos"},
   {id:"edu9-tee-5-1-1",title:"İletken ve Kabloların Özellikleri",path:"../installation/lesson.html?lesson=structure"},

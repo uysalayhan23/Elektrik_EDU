@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "6d0a583830a9f08bf11bc9b28136bfdcef8d3ebc",
+  "baseTree": "6e825e2b6ab4b1f43c86a2655be5e84bc9b9bb77",
+  "baseParent": "3be7dc60cdc2faae685664977ba727163146943f",
+  "scope": "4.5 and Uyg.4.4 only: common gold measurement workspace, independent frequency-meter/lamp model and fixed-time waveform",
+  "bookEvidence": {
+    "path": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "printedPages": [
+      101,
+      103
+    ],
+    "priorVerifiedScope": [
+      "AC cycle, period T, frequency f",
+      "constant DC has no recurring AC frequency",
+      "parallel frequency meter",
+      "GHz/MHz/kHz/Hz and four worked conversions",
+      "S1 upstream of meter nodes, S2 switches lamp; ideal source frequency independent of load"
+    ],
+    "sourceCorrections": [
+      "20 MHz = 20,000,000 Hz",
+      "0.025 GHz = 25,000 kHz"
+    ],
+    "originalPractice": "6–18 V virtual source and ideal fixed-resistance lamp, AC selectable 20/50/60/100/400 Hz, DC comparison with invalid frequency reading, normalized 100 ms fixed time graph and period marker; device geometry representative; no real mains or physical calibration",
+    "directBookRereadThisRun": false
+  },
+  "priorUyg41": {
+    "liveBlob": "af935f7a054c1abfb404601a0a62a004c3884fb1",
+    "evidence": "docs/edu-recovery/U4_APPLICATION_VOLTMETER_FOLLOWUP_EVIDENCE.json",
+    "unchanged": true
+  },
+  "topology": "P/N source, S1 P–A, A–T feed, S2 T–B, L1 B–C, C–R–N return. Ideal non-conducting Hz meter T–R, wrong selection isolated FP–FN and energy blocked. Meter and lamp drawn from same graph. S1 open eliminates measurable signal, S2 open only removes lamp load; AC frequency remains. DC is allowed as a low-voltage comparison, not a valid AC frequency reading. Period 1/f, null if no valid AC; exact 100 ms normalized waveform sampled at 480 intervals. No fixed AC current arrows.",
+  "preservation": "Canonical id edu9-tee-4-5 and application alias edu9-tee-u4-app4 share record Elektrik_EDU:edu9-tee-4-5:measure:v1. The original six questions, answer indices, content, audio, snapshot fields, note, observation and comparison engines unchanged; canonical application URL preserves entry title/pages; manual unit conversion and live copy use same model. Frequency setpoint may change while virtual AC is on (no wiring change); source/connection changes still cut power; DC frequency selector disabled.",
+  "checks": {
+    "modelGraphMeasurementPeriodWaveSnapshot": {
+      "status": "PASS",
+      "count": 1440
+    },
+    "bookConversions": {
+      "status": "PASS",
+      "forwardInversePairs": 4
+    },
+    "meshData": {
+      "status": "PASS",
+      "count": 7,
+      "distinctBuffers": true
+    },
+    "softwarePBR": {
+      "status": "PASS",
+      "count": 7,
+      "renderer": "EGL/GLES2 Mesa llvmpipe LLVM 19.1.7 1200x720 iso distance 8.2"
+    },
+    "svgPreviews": {
+      "status": "PASS",
+      "count": 7,
+      "tool": "Inkscape; inspected actual previews alongside rendered meshes"
+    },
+    "runtimeDOMStub": {
+      "status": "PASS",
+      "count": 10,
+      "scope": "4.5 and Uyg.4.4 live frequency, load-open, main-open, DC source, wrong connection, valid/invalid copy, conversion direction, old record retention, observation capture/reset, guided progress and final assessment; 8 other lessons/entries; renderer, audio platform and real DOM emulated"
+    },
+    "sharedShellDispatchAndRoutes": "PASS (units/clamp/freq stubs and source, canonical application registry/index)",
+    "otherLessonEquivalence": {
+      "status": "PASS",
+      "states": 224,
+      "packedMeshes": 14
+    },
+    "priorU43": {
+      "status": "PASS",
+      "count": 288
+    },
+    "priorU44": {
+      "status": "PASS",
+      "count": 576
+    },
+    "priorU441": {
+      "status": "PASS",
+      "count": 2304
+    },
+    "priorU442": {
+      "status": "PASS",
+      "count": 1152
+    },
+    "inlineSyntax": "PASS",
+    "previews": {
+      "freq_50": {
+        "vertices": 70872,
+        "cgi_png_sha256": "4ca0453e34755e8501e7fbf551399cc55de964e4051b7f46d2077da089bc5fa7",
+        "diagram_png_sha256": "ba5e97879f2ff74e0dba4c646c6b2a335eaf6223409574f4e4ab4ae603a61c70"
+      },
+      "freq_100": {
+        "vertices": 71844,
+        "cgi_png_sha256": "9f61609af952c74e1edcb34f2aba0ac3cb9026f84228f76186988acf716f98fa",
+        "diagram_png_sha256": "0644d99b9c2a724f3512a78ae456ba9a92c3b9b2454f4f7ca061b24609cf1d36"
+      },
+      "freq_400": {
+        "vertices": 72492,
+        "cgi_png_sha256": "5859561603f28a841035830224569813501dbbed04c6bc9b0d03cb0abc277e94",
+        "diagram_png_sha256": "d53c3f36532747aa043439b3c57bba37f96fabc54760f468301156459f7868f5"
+      },
+      "freq_load_open": {
+        "vertices": 70872,
+        "cgi_png_sha256": "bbef1a826b37c87b0706ba8ecaf39eb6b86f6c9450590c5b7ac54a8649de8912",
+        "diagram_png_sha256": "0104f77f9bb4bebbe7a5dc3b6b4e8ef6e445565b8b2dd74dfd01d252a295a27d"
+      },
+      "freq_main_open": {
+        "vertices": 67956,
+        "cgi_png_sha256": "6167d9e81cb356f0894ba8642019a4d6cc7a11d94fc42258e6d3637fbe24fa4b",
+        "diagram_png_sha256": "c4f0db0aa94af5613995e4abee9dd3c6028599574d24857cbc66483b065c562c"
+      },
+      "freq_dc": {
+        "vertices": 68628,
+        "cgi_png_sha256": "1602d8fedc496d155a40d53f649211e91f221b8daa0161cb658d131a51a40745",
+        "diagram_png_sha256": "96ba2eeff6384600726db04e4452f7e012e8f1e88fd700a0f9aa14f3355b0889"
+      },
+      "freq_wrong": {
+        "vertices": 74544,
+        "cgi_png_sha256": "c4065b10f62283cbc89b5400bd028d0f97696a49c59be803c920ef5f283a5066",
+        "diagram_png_sha256": "e53506dd901527ccd9300e8cabf03da3d09ec4db2059357be9a554d75a986fa8"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u45-model-check.cjs /tmp/u45-render; python docs/edu-recovery/tests/u42-render-egl.py /tmp/u45-render freq_50 freq_100 freq_400 freq_load_open freq_main_open freq_dc freq_wrong; node docs/edu-recovery/tests/u43-runtime-check.cjs"
+  },
+  "gates": {
+    "Q1": "PARTIAL topology, physics and source tests; native acceptance open",
+    "Q2": "PARTIAL seven sample software previews, representative lamp color, geometry not manufacturer-validated. GPU/visual quality acceptance NOT_RUN",
+    "Q3": "PARTIAL prior verified book scope; direct book reread and student acceptance NOT_RUN",
+    "Q4": "PARTIAL runtime and bridge stubs; Chromium launcher lacks /usr/lib/chromium/chromium, real Windows/Edge, Tolga voice and user acceptance NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND (404)",
+    "DTS_ANA": "NOT_RUN"
+  }
+}
