@@ -42,3 +42,43 @@ body:has(#lesson) #edu-integrated-navigation *{display:none!important}
 body:has(#lesson) #lab[hidden]{display:none!important}
 body:has(#lesson) #edu-stage-caption:not([hidden]){position:static!important;max-height:none!important;overflow:visible!important;margin:8px 0 0;padding:10px 12px;background:var(--soft,#e8f1ff);color:var(--ink,#18344f);border-left:4px solid var(--theme-primary,#175eae);box-shadow:none;}
 body:has(#lesson) #edu-stage-caption #caption{margin:0;font-size:clamp(16px,1.35vw,20px);line-height:1.4;}
+
+/* 4.2 gold workspace: actual CGI + schematic, caption and compact readout.
+   Scope to the live electrical lesson group; the existing batch records remain mounted. */
+body[data-edu-gold42] > main {padding:5px 12px!important;}
+body[data-edu-gold42] > main > section {display:none!important;}
+body[data-edu-gold42] #lesson.edu-common-workspace {
+ display:flex!important;flex-direction:column;gap:6px!important;background:var(--theme-surface,#fff);
+ border:1px solid var(--line,#d6e2e4);min-height:0;max-width:1540px;margin:auto;
+}
+body[data-edu-gold42] #lesson > .unit41-controls {position:relative!important;top:auto!important;z-index:2;gap:5px;padding:6px 9px!important}
+body[data-edu-gold42] #lesson > .safety-note{padding:2px 8px!important;font-size:11px}
+body[data-edu-gold42] #lesson > #lab.visual {
+ display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+ grid-template-rows:minmax(0,1fr)!important;align-items:stretch!important;gap:12px!important;
+ padding:8px!important;min-height:280px!important;height:clamp(280px,49dvh,510px);max-height:none!important;
+ overflow:hidden!important;background:var(--bg,#f3f7fd)!important;
+}
+body[data-edu-gold42] #lab .unit41-cgi-stage,body[data-edu-gold42] #lab .unit41-live-schematic{height:100%;min-height:0;overflow:auto}
+body[data-edu-gold42] #lab canvas.unit41-cgi{flex:1 1 0!important;height:0!important;min-height:0!important;max-height:100%!important;aspect-ratio:auto}
+body[data-edu-gold42] #lab .unit41-live-schematic #liveDiagram{flex:1 1 0;min-height:155px;display:flex;align-items:center}
+body[data-edu-gold42] #liveDiagram svg{display:block;width:100%;height:100%;max-height:100%;object-fit:contain}
+body[data-edu-gold42] #lab #measure{flex:none;font-size:12px;line-height:1.35;padding:4px 8px!important;max-height:105px;overflow:auto}
+body[data-edu-gold42] #measure p{margin:2px 0}
+body[data-edu-gold42] #measure table{font-size:12px}
+body[data-edu-gold42] #measure td,body[data-edu-gold42] #measure th{padding:2px 4px!important}
+body[data-edu-gold42] #lab #message,body[data-edu-gold42] #lab #renderStatus{font-size:12px;margin:3px 8px}
+body[data-edu-gold42] #lab #renderStatus{color:var(--ink,#18344f)}
+body[data-edu-gold42] #edu-stage-caption{flex:none;margin:0!important;border-radius:8px;}
+body[data-edu-gold42] #gold42CaptionCount{display:block;font-size:11px}
+body[data-edu-gold42] .gold42-model-note{font-size:12px;margin:0 8px;color:var(--ink,#18344f)}
+body[data-edu-gold42] #circuitReadout{font-size:13px}
+body[data-edu-gold42] .gold42-audio-settings{position:relative;font-size:13px;}
+body[data-edu-gold42] .gold42-audio-settings[open]{flex:1 1 100%;max-height:42dvh;overflow:auto;padding:6px;background:var(--theme-surface,#fff)}
+body[data-edu-gold42] #eduAssessmentOpen{align-self:flex-end;background:var(--theme-primary,#175eae);color:#fff}
+body[data-edu-gold42] #eduAssessmentOpen[hidden]{display:none!important}
+body[data-edu-gold42] #edu-assessment-dialog h2{color:inherit!important}
+@media(max-width:850px){
+ body[data-edu-gold42] #lesson > #lab.visual{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:300px minmax(300px,auto)!important;height:auto;overflow:visible!important}
+ body[data-edu-gold42] #lab .unit41-live-schematic{max-height:420px;}
+}

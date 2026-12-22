@@ -1,6 +1,59 @@
 'use strict';
 window.EDU_BATCH_MODEL=(function(C){
- function simple(s){const u=Number(s.voltage),r=Number(s.resistance),on=s.enabled&&s.mode!=='open';if(s.mode==='short')return {warning:'Kısa devre arızası: ideal kaynak ve sıfır direnç için sonlu akım hesaplanamaz. Sayısal model enerjiyi engeller.',u:0,i:0,p:0,loads:[]};const req=s.mode==='series'?2*r:s.mode==='parallel'?r/2:r,i=on?u/req:0,ul=on?(s.mode==='series'?u/2:u):0,il=ul/r;const loads=Array.from({length:['series','parallel'].includes(s.mode)?2:1},(_,k)=>({id:'L'+(k+1),u:ul,i:il,p:ul*il}));return {u:on?u:0,i,p:on?u*i:0,loads}}
+ // Unit 4.2: one terminal/edge graph for solver, 3D bench and standard-symbol diagram.
+ const gold42=key=>['quantities','meters','terms'].includes(key);
+ function topology(s){
+  const nodes={P:[-2.8,-1.35],S:[-1.35,-1.35],A:[-.35,-1.35],R:[-.35,1.35],N:[-2.8,1.35],B:[1.7,-1.35],D:[1.7,1.35],M:[1.7,0],VP:[3,-1.35],VN:[3,1.35]};
+  const edges=[],add=(id,kind,a,b)=>edges.push({id,kind,a,b});
+  const fault=s.mode==='short',closed=Boolean(s.enabled)&&s.mode!=='open'&&!fault;
+  add('DC','source','N','P');add('S1','switch','P','S');add('A1','ammeter','S','A');
+  add('W1','positive','A','B');add('W2','return','D','R');add('W3','return','R','N');
+  const branches=fault?[]:s.mode==='series'?[['L1','L2']]:s.mode==='parallel'?[['L1'],['L2']]:[['L1']];
+  if(fault)add('FAULT','fault','B','D');
+  else if(s.mode==='series'){add('L1','lamp','B','M');add('L2','lamp','M','D')}
+  else{add('L1','lamp','B','D');if(s.mode==='parallel')add('L2','lamp','A','R')}
+  add('W4','positive','B','VP');add('V1','voltmeter','VP','VN');add('W5','return','VN','D');
+  return {nodes,edges,branches,closed,fault};
+ }
+ function solve42(s,t=topology(s)){
+  if(t.fault)return {warning:'Kısa devre arızası: ideal kaynak ve sıfır direnç için sonlu akım hesaplanamaz. Sayısal model enerjiyi engeller.',u:0,i:0,p:0,loads:[]};
+  const r=Number(s.resistance),u=t.closed?Number(s.voltage):0,i=t.branches.reduce((sum,b)=>sum+u/(r*b.length),0);
+  const loads=t.branches.flatMap(b=>b.map(id=>({id,u:u/b.length,i:u/(r*b.length),p:u*u/(r*b.length*b.length)})));
+  return {u,i,p:u*i,loads};
+ }
+ // Split the conductor at each component's actual two terminals. Never draw a
+ // continuous cable behind a lamp, contact, ammeter or voltmeter.
+ function terminals(a,b,gap){const dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),x=(a[0]+b[0])/2,z=(a[1]+b[1])/2;return {x,z,l:[x-dx/len*gap,z-dz/len*gap],r:[x+dx/len*gap,z+dz/len*gap]}}
+ const gaps={source:.65,switch:.20,lamp:.26,ammeter:.24,voltmeter:.25};
+ function schematic(s){
+  const t=topology(s),m=solve42(s,t),fmt=v=>Number(v).toLocaleString('tr-TR',{maximumFractionDigits:3});
+  const map=p=>[Math.round(320+p[0]*88),Math.round(166+p[1]*82)],point=p=>map(p).join(' '),line=(a,b,c='#e1eaf2',w=3)=>'<path d="M '+point(a)+' L '+point(b)+'" stroke="'+c+'" stroke-width="'+w+'" fill="none" stroke-linecap="round"/>';
+  const label=(x,y,txt,size=15)=>'<text x="'+x+'" y="'+y+'" fill="#eef5ff" font-size="'+size+'" text-anchor="middle">'+txt+'</text>';
+  let html='<svg viewBox="0 0 640 342" role="img" aria-label="Canlı DC devre şeması, kaynak, anahtar, seri ampermetre, yükler ve paralel voltmetre" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="5" width="630" height="332" rx="12" fill="#15303e" stroke="#627f91"/>';
+  for(const e of t.edges){
+   const a=t.nodes[e.a],b=t.nodes[e.b],g=gaps[e.kind];
+   html+='<g data-edge="'+e.id+'" data-kind="'+e.kind+'" data-from="'+e.a+'" data-to="'+e.b+'">';
+   if(!g){html+=line(a,b,e.kind==='positive'?'#ed6761':e.kind==='fault'?'#f8a55a':'#e1eaf2');if(e.kind==='fault'){const [x,y]=map([(a[0]+b[0])/2,(a[1]+b[1])/2]);html+=label(x-50,y,'Arıza',14)}html+='</g>';continue}
+   const q=terminals(a,b,g),[x,y]=map([q.x,q.z]),[lx,ly]=map(q.l),[rx,ry]=map(q.r);
+   html+=line(a,q.l)+line(q.r,b);
+   if(e.kind==='source'){
+    html+='<path d="M '+lx+' '+ly+' V '+(y+9)+' M '+(x-12)+' '+(y+9)+' H '+(x+12)+' M '+(x-21)+' '+(y-9)+' H '+(x+21)+' M '+rx+' '+ry+' V '+(y-9)+'" stroke="#eef5ff" stroke-width="3" fill="none"/>'+label(x+39,y-21,'+',18)+label(x+39,y+23,'−',18)+label(x+48,y+3,fmt(s.voltage)+' V',12);
+   }else if(e.kind==='switch'){
+    html+='<circle cx="'+lx+'" cy="'+ly+'" r="4" fill="#f3d39a"/><circle cx="'+rx+'" cy="'+ry+'" r="4" fill="#f3d39a"/><path d="M '+lx+' '+ly+' L '+rx+' '+(t.closed?ry:ry-22)+'" stroke="#f3d39a" stroke-width="4" fill="none"/>'+label(x,y-29,'S1 · '+(t.closed?'1':'0'),13);
+   }else{
+    const l=m.loads.find(v=>v.id===e.id),radius=e.kind==='lamp'?21:20,lit=Boolean(l?.p);
+    html+='<circle cx="'+x+'" cy="'+y+'" r="'+radius+'" fill="'+(lit?'#ffd27b':'#15303e')+'" stroke="'+(lit?'#ffeac0':'#e1eaf2')+'" stroke-width="2.5"/>';
+    if(e.kind==='lamp'){html+='<path d="M '+(x-13)+' '+(y-13)+' L '+(x+13)+' '+(y+13)+' M '+(x+13)+' '+(y-13)+' L '+(x-13)+' '+(y+13)+'" stroke="'+(lit?'#754b21':'#eef5ff')+'" stroke-width="2.5"/>'+label(x-47,y-8,e.id,13)+label(x-47,y+10,fmt(l?.u||0)+' V',13)}
+    else{html+=label(x,y+6,e.kind==='ammeter'?'A':'V',19)+label(e.kind==='ammeter'?x:x-40,e.kind==='ammeter'?y-28:y+34,fmt(e.kind==='ammeter'?m.i:m.u)+(e.kind==='ammeter'?' A':' V'),13)}
+   }
+   html+='</g>';
+  }
+  for(const n of ['A','B','D','R']){const [x,y]=map(t.nodes[n]);html+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="#eef5ff"/>'}
+  if(m.i>0){html+='<path d="M 382 44 h 45 l -8 -5 m 8 5 l -8 5" stroke="#f6ce82" stroke-width="2" fill="none"/>'+label(405,31,fmt(m.i)+' A',12)}
+  html+=label(320,316,t.fault?'Arıza senaryosu · enerji engelli': 'İdeal DC model · '+(t.closed?'S1 kapalı':'S1 açık')+' · P = '+fmt(m.p)+' W',15)+'</svg>';
+  return html;
+ }
+ function simple(s){if(gold42(s.key))return solve42(s);const u=Number(s.voltage),r=Number(s.resistance),on=s.enabled&&s.mode!=='open';if(s.mode==='short')return {warning:'Kısa devre arızası: ideal kaynak ve sıfır direnç için sonlu akım hesaplanamaz. Sayısal model enerjiyi engeller.',u:0,i:0,p:0,loads:[]};const req=s.mode==='series'?2*r:s.mode==='parallel'?r/2:r,i=on?u/req:0,ul=on?(s.mode==='series'?u/2:u):0,il=ul/r;const loads=Array.from({length:['series','parallel'].includes(s.mode)?2:1},(_,k)=>({id:'L'+(k+1),u:ul,i:il,p:ul*il}));return {u:on?u:0,i,p:on?u*i:0,loads}}
  const mats={steel:[.72,.75,.79,1,.33],wood:[.55,.34,.19,0,.76],dark:[.17,.21,.24,0,.65],mark:[.89,.42,.09,0,.6],blue:[.1,.28,.50,0,.43],red:[.65,.12,.10,0,.45],black:[.12,.14,.16,0,.58],green:[.15,.5,.3,0,.62],floor:[.76,.79,.81,0,.8]};
  function projectHoles(key,stage){if(stage!==2)return [];return key==='hook'?[[-48,-18]]:key==='clamp'?[[-30,30],[-20,20]]:key==='stand'?[[-75,-45]]:[]}
  function geometry(s){
@@ -34,6 +87,25 @@ window.EDU_BATCH_MODEL=(function(C){
    if(s.key==='stand'){if(stage<3){plate(0,.25,-.25,250,120,20,[],mats.wood);plate(-1.6,.55,-.25,100,100,1,[],mats.steel);plate(.45,.60,1.40,180,20,3,projectHoles(s.key,stage)[0]||[],mats.steel);if(stage===1)for(const x of [-1.425,-.675])cyl(x,.65,1.4,.035,.01,mats.mark)}else{plate(0,.25,0,250,120,20,[],mats.wood);plate(-1.65,.52,0,100,100,1,[],mats.steel);strip([[-2.15,.56,0],[-.95,.56,0],[-1.85,2.35,0]],20,3,mats.steel);for(const x of [-2.65,-.65])for(const z of [-1,1])cyl(x,.56,z,.07,.055,mats.steel);for(const x of [-2.05,-1.05])cyl(x,.61,0,.07,.055,mats.steel);tube([[-2.35,2.25,0],[-1.65,2.02,0],[-.8,1.75,0]],.085,mats.steel);tube([[-.8,1.75,0],[1.65,.94,0]],.19,mats.blue);ell(1.65,.94,0,.20,.18,.18,mats.black);tube([[1.65,.94,0],[2.25,.75,0],[2.70,.45,.35]],.065,mats.black)}}
    return out;
   }
+  if(gold42(s.key)){
+   const t=topology(s),m=solve42(s,t),y=.18,wire=(a,b,mat=mats.black)=>tube([[a[0],y,a[1]],[b[0],y,b[1]]],.035,mat);
+   box(0,-.17,0,7.4,.32,4.8,mats.floor);
+   for(const e of t.edges){
+    const a=t.nodes[e.a],b=t.nodes[e.b],g=gaps[e.kind];
+    if(!g){wire(a,b,e.kind==='positive'?mats.red:e.kind==='fault'?mats.mark:mats.black);continue}
+    const q=terminals(a,b,g),{x,z,l,r}=q;
+    wire(a,l,e.kind==='source'?mats.black:e.kind==='voltmeter'?mats.red:e.kind==='lamp'?mats.black:mats.red);
+    wire(r,b,e.kind==='source'?mats.red:e.kind==='voltmeter'?mats.black:e.kind==='lamp'?mats.black:mats.red);
+    // Component terminals are separate; only the component spans the gap.
+    for(const p of [l,r])cyl(p[0],.20,p[1],.055,.09,mats.steel);
+    if(e.kind==='source'){box(x,.36,z,.82,.68,1.30,mats.blue);box(x,.715,z,.56,.03,.7,mats.dark);for(const p of [l,r])cyl(p[0],.32,p[1],.065,.28,mats.steel)}
+    else if(e.kind==='switch'){box(x,.11,z,.68,.19,.44,mats.dark);for(const p of [l,r])cyl(p[0],.27,p[1],.07,.20,mats.steel);tube([[l[0],.39,l[1]],[r[0],t.closed?.39:.69,r[1]]],.045,mats.steel)}
+    else if(e.kind==='lamp'){const load=m.loads.find(v=>v.id===e.id),power=Math.min(1,(load?.p||0)/10);
+     cyl(x,.24,z,.24,.19,mats.dark);cyl(x,.39,z,.14,.16,mats.steel);ell(x,.62,z,.23,.27,.23,[.34+.62*power,.36+.42*power,.39-.17*power,0,.28]);for(const p of [l,r])tube([[p[0],.18,p[1]],[p[0],.32,p[1]]],.026,mats.steel)
+    }else{box(x,.33,z,e.kind==='ammeter'?.48:.48,.48,.48,mats.dark);box(x,.585,z,.37,.025,.31,mats.green);for(const p of [l,r])tube([[p[0],.18,p[1]],[p[0],.37,p[1]]],.028,mats.steel)}
+   }
+   return out;
+  }
   // 3D teaching bench: nodes and physical wire routing use the same edge table as solver.
   box(0,-.17,0,7.4,.32,4.8,mats.floor);const y=.18;
   const res=simple(s);
@@ -44,5 +116,5 @@ window.EDU_BATCH_MODEL=(function(C){
   if(['meters','terms','quantities'].includes(s.key)){box(.1,.42,0,1.12,.75,.84,mats.dark);box(.1,.81,0,.80,.035,.50,mats.green);cyl(.1,.85,.29,.12,.055,mats.steel)}
   return out;
  }
- return {simple,geometry,projectHoles};
+ return {simple,geometry,projectHoles,topology,schematic,gold42};
 })(window.EDU_CGI);

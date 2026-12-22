@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "1ce8313ffcc8476090d8bf0ccee626a32534aad4",
+  "baseTree": "e7085e374aacefeb8e648c69c015f9602a7e6eae",
+  "trigger": "Kullanıcı 4.2.1 ve 4.2.2 anlatım ekranlarında ALTIN UI eksikliği bildirdi; aynı motoru kullanan 4.2.3 de kapsandı.",
+  "bookEvidence": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json; pages 89, 90, 91; existing text/cues/questions unchanged. New circuit is explicitly labelled original reinforcement, ideal DC.",
+  "changes": ["Shared topology graph for circuit calculation, actual CGI geometry and SVG schematic; distinct A/V terminal pairs and open/fault interlock", "Subject titles, live dual panels, compact model readout, section headings, caption under scene", "Existing audio adapter begins at current paragraph; shared next control opens assessment only at end; existing comparison, records, notes, backup retained", "Fixed iframe viewport for three lesson routes; no content-height feedback or duplicate parent legacy menus"],
+  "checks": {
+    "model_graph_diagram_cases": {"status":"PASS","count":270,"method":"Node; 3 lessons × 5 circuit types × 2 energy states × 3 voltages × 3 resistances; numerical readings, load power, switch, graph continuity, source/lamp bypass, SVG edge IDs"},
+    "actual_mesh_arrays": {"status":"PASS","count":30,"method":"Native EDU_CGI geometric primitives generate finite vertices, normals and material data; not GPU rendering"},
+    "svg_xml": {"status":"PASS","count":30,"method":"Python XML parse and component lead separation check; not screenshot"},
+    "runtime": {"status":"PASS","count":9,"method":"Lightweight Node DOM and renderer stubs; three target lessons also energize, update readout, open/close assessment and save note using original schema"},
+    "shared_ctrl": {"status":"PASS","count":2,"method":"Node message/DOM stubs for batch and measurement; final next transition additionally checked for quantities"},
+    "syntax": "PASS",
+    "actual_browser": "NOT_RUN: Chromium launcher failed to start in executor; no Windows/Edge.",
+    "actual_Tolga_or_recorded_audio": "NOT_RUN: no installed device voice or real playback checked",
+    "book_pages_direct_reread": "NOT_RUN: existing verified scope record used",
+    "Q1": "PARTIAL: ideal model source checks pass; screenshot terminal inspection open",
+    "Q2": "NOT_RUN: browser/GPU photorealistic acceptance open",
+    "Q3": "PARTIAL: existing verified scope and original separation retained; user acceptance open",
+    "Q4": "PARTIAL: source/DOM stub checks pass; live browser/audio acceptance open",
+    "windows_edge_user_acceptance": "NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND"
+  },
+  "reproduce_model": "node docs/edu-recovery/tests/u42-model-check.cjs"
+}

@@ -8,6 +8,8 @@
 #edu-shared-controls[hidden]{display:none!important}#edu-shared-controls .shared-audio,#edu-shared-controls .shared-nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}#edu-shared-controls .shared-progress{display:grid;grid-template-columns:minmax(100px,1fr) auto;align-items:center;gap:8px;min-width:0}#edu-shared-controls progress{width:100%;height:10px;accent-color:#176b62}#edu-shared-controls button{min-height:38px;padding:6px 12px;border:1px solid #a9c1c7;border-radius:8px;background:#fff;color:#19343e;font:600 14px/1.2 system-ui,Segoe UI,sans-serif;cursor:pointer}#edu-shared-controls button:disabled{opacity:.45;cursor:default}body.edu-shared-controls-active{padding-bottom:62px}
 @media(max-width:700px){#edu-shared-controls{grid-template-columns:1fr auto;gap:6px;padding:7px 9px}#edu-shared-controls .shared-progress{grid-column:1/-1;grid-row:1}#edu-shared-controls .shared-audio{grid-column:1}#edu-shared-controls .shared-nav{grid-column:2}#edu-shared-controls button{min-height:36px;padding:5px 8px;font-size:13px}}
 body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-focus header{padding:5px 12px;gap:8px;min-height:38px}body.edu-golden-focus header strong{font-size:13px}body.edu-golden-focus header label{font-size:12px}body.edu-golden-focus header select{font-size:12px;max-width:390px;padding:3px 6px}body.edu-golden-focus main{max-width:1600px;padding:2px 5px}body.edu-golden-focus #status{display:none}body.edu-golden-focus iframe{border:0;border-radius:0;min-height:calc(100dvh - 48px);height:calc(100dvh - 48px)}
+body.edu-gold42-shell iframe{height:calc(100dvh - 104px);min-height:360px;}body.edu-gold42-shell #edu-shared-controls{background:var(--edu-shell-bar,#153d70);color:var(--edu-shell-link,#fff)}body.edu-gold42-shell #edu-shared-controls progress{accent-color:#86b6f4}body.edu-gold42-shell #sharedPlay,body.edu-gold42-shell #sharedNext{background:#175eae;color:white}
+@media(max-width:700px){body.edu-gold42-shell iframe{height:calc(100dvh - 160px);min-height:330px}}
 </style></head><body>
 <header><a href="../../index.html">← Kitaplık</a><strong id="currentLessonTitle">Ortak ders ekranı</strong><label for="lesson">Ders</label><select id="lesson" aria-label="Ders seçimi"></select></header>
 <main><p id="status" role="status">Ders hazırlanıyor…</p><iframe id="runtime" title="Ders içeriği ve etkileşimli uygulama" loading="eager"></iframe></main>
@@ -17,12 +19,14 @@ body.edu-golden-focus{background:var(--edu-shell-page,#f3f7fd)}body.edu-golden-f
 'use strict';
 const catalog=window.EDU_LESSON_SHELL_REGISTRY;
 const select=document.getElementById('lesson'),frame=document.getElementById('runtime'),status=document.getElementById('status');
+const fixed42=id=>['batch:quantities','batch:meters','batch:terms','edu9-tee-4-2-1','edu9-tee-4-2-2','edu9-tee-4-2-3'].includes(id);
 const sharedBar=document.getElementById('edu-shared-controls'),sharedProgress=document.getElementById('sharedProgress'),sharedText=document.getElementById('sharedProgressText');
 for(const [button,action] of [['sharedPlay','play'],['sharedStop','stop'],['sharedPrev','prev'],['sharedNext','next']])document.getElementById(button).onclick=()=>frame.contentWindow?.postMessage({type:'edu:shared-control',action},'*');
 window.addEventListener('message',event=>{
  if(event.source!==frame.contentWindow||event.data?.type!=='edu:shared-controls-state')return;
  const d=event.data;sharedProgress.max=Number(d.max)||1;sharedProgress.value=Number(d.progress)||0;sharedText.textContent=String(d.text||'');
  for(const [action,id] of Object.entries({play:'sharedPlay',stop:'sharedStop',prev:'sharedPrev',next:'sharedNext'})){if(typeof d.disabled?.[action]==='boolean')document.getElementById(id).disabled=d.disabled[action];}
+ document.getElementById('sharedNext').textContent=d.nextLabel==='Alıştırmalara geç →'?d.nextLabel:'Sonraki →';
  sharedBar.hidden=false;document.body.classList.add('edu-shared-controls-active');
 });
 const shellThemes={
@@ -51,12 +55,13 @@ window.addEventListener('message',e=>{
  if(typeof e.data.name==='string' && Object.hasOwn(shellThemes,e.data.name))applyShellTheme(e.data.name);
 });
 window.addEventListener('storage',e=>{if(e.key==='elektrik-edu-ui-theme-v1')syncShellTheme()});
-window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='edu:lesson-resize')return;const height=Number(e.data.height);if(Number.isFinite(height)&&height>=300&&height<=100000)frame.style.height=Math.ceil(height)+'px'});
+window.addEventListener('message',e=>{if(e.source!==frame.contentWindow||e.data?.type!=='edu:lesson-resize'||fixed42(frame.dataset.lessonId))return;const height=Number(e.data.height);if(Number.isFinite(height)&&height>=300&&height<=100000)frame.style.height=Math.ceil(height)+'px'});
 
 for(const lesson of catalog){const o=document.createElement('option');o.value=lesson.id;o.textContent=lesson.title;select.append(o)}
 function open(id,updateHistory){
  const lesson=catalog.find(x=>x.id===id);
  if(!lesson){status.textContent='Ders bulunamadı. Kitaplıktan bir ders seçin.';frame.removeAttribute('src');return}
+ document.body.classList.toggle('edu-gold42-shell',fixed42(id));
  select.value=id;document.getElementById('currentLessonTitle').textContent=lesson.title;status.textContent=lesson.title+' · Konuya özel uygulama yükleniyor';
  document.title=lesson.title+' · Elektrik EDU';
  // Keep the runtime intact when the user selects the already loaded lesson:
@@ -64,6 +69,7 @@ function open(id,updateHistory){
  if(frame.dataset.lessonId!==id){
   syncShellTheme();
   frame.dataset.lessonId=id;
+  frame.style.height='';document.getElementById('sharedNext').textContent='Sonraki →';
   frame.src=lesson.path;
  }
  if(updateHistory){
@@ -157,6 +163,11 @@ frame.addEventListener('load',()=>{
    if(duplicateHeader)duplicateHeader.style.setProperty('display','none','important');
    frame.dataset.presentation='approved-pilot-preserved';
    return;
+  }
+  if(fixed42(active?.id)){
+   // The native batch runtime owns its gold layout, assessment and audio.
+   // Do not grow the frame from its own viewport height or add duplicate menus.
+   frame.style.height='';frame.dataset.presentation='gold42-native';return;
   }
   wireSharedControls(doc);
   // Remove only duplicate legacy navigation from the visible layout.

@@ -7,6 +7,7 @@
  const find=ids=>ids.map(id=>document.getElementById(id)).find(Boolean)||null;
  const lessonKey=new URLSearchParams(location.search).get('lesson');
  const unit4Guided=location.pathname.endsWith('/app/measurement/lesson.html')||location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms','review'].includes(lessonKey);
+ const gold42=location.pathname.endsWith('/app/batch/lesson.html')&&['quantities','meters','terms'].includes(lessonKey);
  const guided=()=>unit4Guided&&Boolean(document.getElementById('guidedCount'));
  const ids={play:['mainVoice','play','speak'],stop:['stop','stopVoice'],prev:['eduPrevStep','prev','previous','backStep'],next:['eduNextStep','next','advance']};
  function render(){
@@ -28,7 +29,7 @@
 
   // The batch teacher panel is visually collapsed; retain its settings and mount the live caption under the experiment.
   const stage=document.getElementById('edu-stage-caption'),caption=document.getElementById('caption');
-  if(unit4Guided&&stage&&caption&&lab){lab.after(stage);stage.append(caption);stage.hidden=false;}
+  if(unit4Guided&&stage&&caption&&lab){lab.after(stage);stage.append(caption);stage.hidden=false;if(gold42){const count=document.createElement('small');count.id='gold42CaptionCount';stage.prepend(count);}}
   return true;
  }
 
@@ -44,7 +45,7 @@
   const palette=palettes[name]||palettes.original,root=document.documentElement;
   document.body.dataset.eduTheme=name in palettes?name:'original';document.body.dataset.uiTheme=document.body.dataset.eduTheme;
   for(const [key,value] of Object.entries({
-   '--theme-primary':palette.accent,'--theme-bar':palette.accent,'--theme-link':'#ffffff',
+   '--theme-primary':palette.accent,'--theme-bar':gold42&&name==='blue'?'#153d70':palette.accent,'--theme-link':'#ffffff',
    '--theme-surface':'#ffffff','--theme-panel':palette.ink,'--line':'#d6e2e4',
    '--bg':palette.page,'--ink':palette.ink,'--soft':palette.soft,'--green':palette.accent
   }))root.style.setProperty(key,value);
@@ -52,12 +53,13 @@
  window.addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='edu:theme-update')applyLessonTheme(e.data.name)});
  let savedTheme='original';try{savedTheme=localStorage.getItem('elektrik-edu-ui-theme-v1')||'original'}catch(_){}
  applyLessonTheme(savedTheme);
- function target(action){if(guided()){const id={play:'guidedWhole',stop:'stopVoice',prev:'guidedPrevious',next:'guidedNext'}[action];if(id){const n=document.getElementById(id);if(n)return n;}}return find(ids[action]||[]);}
+ function target(action){if(gold42&&action==='next'&&document.getElementById('guidedNext')?.disabled){const open=document.getElementById('eduAssessmentOpen');if(open)return open;}if(guided()){const id={play:'guidedWhole',stop:'stopVoice',prev:'guidedPrevious',next:'guidedNext'}[action];if(id){const n=document.getElementById(id);if(n)return n;}}return find(ids[action]||[]);}
  function state(){
   const p=document.querySelector('progress');
   const label=find(['eduStepStatus','count','sentenceCount','voiceState']);
   const data={type:'edu:shared-controls-state',progress:p?Number(p.value)||0:0,max:p?Number(p.max)||1:1,text:label?.textContent?.trim()||'',disabled:{}};
   if(guided()){const count=document.getElementById('guidedCount')?.textContent||'';const m=count.match(/(\d+)\s*\/\s*(\d+)/);if(m){data.progress=Number(m[1]);data.max=Number(m[2]);data.text=count;}const voice=document.getElementById('guidedSource')?.textContent||'';if(target('play')?.disabled&&target('stop')?.disabled&&voice)data.text+=' · '+voice;}
+  if(gold42){const next=document.getElementById('guidedNext'),open=document.getElementById('eduAssessmentOpen'),count=document.getElementById('gold42CaptionCount');if(open&&next){const end=next.disabled;if(open.hidden===end)open.hidden=!end;data.nextLabel=end?'Alıştırmalara geç →':'Sonraki →';}if(count&&count.textContent!==data.text)count.textContent=data.text;}
   for(const action of unit4Guided?['play','stop','prev','next']:['prev','next']){const n=target(action);data.disabled[action]=unit4Guided?(!n||Boolean(n.disabled)):Boolean(n?.disabled);}
   parent.postMessage(data,'*');
  }

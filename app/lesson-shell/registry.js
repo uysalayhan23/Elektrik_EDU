@@ -18,17 +18,17 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   },
   {
     "id": "batch:quantities",
-    "title": "batch · quantities",
+    "title": "4.2.1 · Elektriksel büyüklükler",
     "path": "../batch/lesson.html?lesson=quantities"
   },
   {
     "id": "batch:meters",
-    "title": "batch · meters",
+    "title": "4.2.2 · Elektriksel ölçü aleti çeşitleri",
     "path": "../batch/lesson.html?lesson=meters"
   },
   {
     "id": "batch:terms",
-    "title": "batch · terms",
+    "title": "4.2.3 · Ölçü aletlerine ait terimler",
     "path": "../batch/lesson.html?lesson=terms"
   },
   {
@@ -287,9 +287,9 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
     "path": "../power-supply/lesson.html?lesson=ic"
   },
   // Grade 9 Unit 4 onward follows the same approved course shell.
-  {id:"edu9-tee-4-2-1",title:"Elektriksel büyüklükler",path:"../batch/lesson.html?lesson=quantities"},
-  {id:"edu9-tee-4-2-2",title:"Elektriksel ölçü aleti çeşitleri",path:"../batch/lesson.html?lesson=meters"},
-  {id:"edu9-tee-4-2-3",title:"Ölçü aletlerine ait terimler",path:"../batch/lesson.html?lesson=terms"},
+  {id:"edu9-tee-4-2-1",title:"4.2.1 · Elektriksel büyüklükler",path:"../batch/lesson.html?lesson=quantities"},
+  {id:"edu9-tee-4-2-2",title:"4.2.2 · Elektriksel ölçü aleti çeşitleri",path:"../batch/lesson.html?lesson=meters"},
+  {id:"edu9-tee-4-2-3",title:"4.2.3 · Ölçü aletlerine ait terimler",path:"../batch/lesson.html?lesson=terms"},
   {id:"edu9-tee-4-3",title:"Voltmetreyle Gerilim Ölçümleri",path:"../measurement/lesson.html?lesson=volt"},
   {id:"edu9-tee-4-4",title:"Ampermetreyle Akım Ölçümleri",path:"../measurement/lesson.html?lesson=amp"},
   {id:"edu9-tee-4-4-1",title:"Akım Birim Dönüşümleri",path:"../measurement/lesson.html?lesson=units"},
