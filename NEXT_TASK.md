@@ -452,3 +452,8 @@ Devam promptu: Elektrik_EDU main’de yeni Uyg. 4.1 rotasını ZIP + BASLAT.bat 
 ## 2026-12-21 — Uyg. 4.1 sıfırdan kurulum / readback
 Yeni kaynak ağacı main readback: 9c07ce33f6e72f9713ac530d48b4e0a0d3ef5989. Eski görünümün aktif rota, kayıt, şablon, CSS, hesap modeli ve arşiv kopyaları kaldırıldı. Yeni app/u4-application/ kaynakları 4.1.1/4.1.2 içeriğiyle yeniden kuruldu. İndeks, katalog, dashboard ve ortak kabuk rotası yeni sayfaya bağlı. 23 dosya main’den geri okundu; 20 JS kaynağının sözdizimi ve 3 CGI topoloji çağrısı statik olarak kontrol edildi; seri/paralel/karma ideal hesaplar kontrol edildi. Windows/Edge ekran kabulü yapılmadı; görsel Q1–Q4 tamamlandı denemez.
 Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat ile aç. Uyg. 4.1 indeks satırından ortak kabuğa ulaştığını; sabit iki sütun, 3B sahne/şema/akım-gerilim/altyazı eşzamanını, ortak ses ve alt ilerleme çubuğunu, gözlem kaydını ve anlatım sonundaki değerlendirmeyi kontrol et. Eski arayüz veya büyüme/küçülme varsa video ile kaynak rotasını eşleştirip düzelt. Kabul olmadan tamamlandı/4/4 yazma.
+
+
+## 2026-12-22 — 4.2.2 Ölçü aleti görevlerini ayırt etme
+Kitap kapsamı (basılı s.90) tek/çok fonksiyonlu araçlar, gösterge/kayıt/analiz ve analog/dijital gösterim olarak korundu. `app/batch/content.js` içinde cihazların birden fazla görevi olabileceği açıklandı. Lamba gerilimi senaryosu özgün pekiştirme olarak ayrıldı ve iki açıklamalı soru eklendi. Diğer dersler ve CGI, şema, deney, kayıt, ses motorları değişmedi.
+Kaynak sözdizimi ve soru anahtarları kontrol edildi. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN, aşama açık. Sonraki sıra 4.2.3 ölçme alanı, sınırı ve doğruluk kapsamının geliştirilmesi.

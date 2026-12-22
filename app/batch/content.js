@@ -885,7 +885,7 @@ window.EDU_BATCH=[
     "sections": [
       [
         "Kitap kapsamı · 4.2.2.1 Fonksiyonuna göre",
-        "Tek fonksiyonlu araç bir elektriksel büyüklüğü ölçer; örneğin voltmetre gerilimi ölçer. Multimetre uygun mod ve girişlerle gerilim, akım ve bazı eleman değerlerini inceleyebilir. Enerji analizörü, modeline ve bağlantısına bağlı olarak gerilim, akım, güç, güç katsayısı ve frekans gibi değerleri birlikte izleyebilir."
+        "Tek fonksiyonlu araç bir büyüklüğe odaklanır. Voltmetre gerilimi, ampermetre akımı ölçer. Çok fonksiyonlu multimetre, uygun mod ve girişlerle gerilim, akım ve direnç ölçebilir. Aynı cihazın her modunda aynı bağlantı kullanılmaz."
       ],
       [
         "Kitap kapsamı · 4.2.2.2 Gösterim biçimi",
@@ -893,7 +893,11 @@ window.EDU_BATCH=[
       ],
       [
         "Kitap kapsamı · Kayıt ve analiz",
-        "Anlık gösterge değeri şimdi gösterir; kaydedici zamana bağlı örnekleri saklar; analizör birden fazla büyüklükten ilişkiler çıkarabilir. Ölçüm bandı ve örnekleme özellikleri amaca göre seçilir."
+        "Gösterge o anki değeri gösterir. Kaydedici, örnekleri zaman bilgisiyle saklar. Analizör, ölçümler arasındaki ilişkileri inceler. Örneğin enerji analizörü uygun model ve bağlantıyla gerilim, akım, güç ve frekansı birlikte izleyebilir. Bir cihaz birden fazla görevi yapabilir."
+      ],
+      [
+        "Özgün pekiştirme · Cihazı göreve göre seç",
+        "Bir lambanın gerilimini şimdi okumak için voltmetre yeterlidir. Gerilimin bir dakika içindeki değişimini incelemek için zaman damgalı kayıt gerekir. Güç ile akımın birlikte nasıl değiştiğini araştırırken uygun bir analizör seçilir. Cihazın kayıt özelliği olup olmadığını ayrıca kontrol et."
       ],
       [
         "Özgün güvenlik pekiştirmesi · Doğru bağlantı",
@@ -944,9 +948,28 @@ window.EDU_BATCH=[
         ],
         0,
         "Ölçer kendi test sinyalini uygular."
+      ],
+      [
+        "Gerilimin bir dakika içindeki değişimini daha sonra incelemek için hangi özellik gerekir?",
+        [
+          "Yalnız anlık gösterim",
+          "Zaman damgalı kayıt",
+          "Daha büyük ekran"
+        ],
+        1,
+        "Zaman damgalı örnekler değişimin ne zaman gerçekleştiğini gösterir."
+      ],
+      [
+        "Bir cihaz hem değer gösteriyor hem kaydediyor. Bu mümkün mü?",
+        [
+          "Evet",
+          "Hayır"
+        ],
+        0,
+        "Gösterim ve kayıt görevleri aynı cihazda bulunabilir."
       ]
     ],
-    "note": "Analog ve dijital araçların hangi eğitim veya izleme görevlerinde yararlı olduğunu karşılaştır."
+    "note": "Bir voltmetre, kayıt özelliği olan multimetre ve enerji analizörünü görevlerine göre karşılaştır. Örneğin hangi görev için zaman bilgisine ihtiyaç duyduğunu açıkla."
   },
   {
     "key": "terms",
