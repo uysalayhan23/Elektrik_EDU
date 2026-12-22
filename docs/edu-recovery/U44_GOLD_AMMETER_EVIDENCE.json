@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-22",
+  "baseHead": "a5fa45312cf91e983bceb71423ccd98ca48d68e6",
+  "baseTree": "df138185a6af93e938e4f71c60005cd2e2e3c5a7",
+  "scope": "4.4 Ampermetre and Uyg.4.3 only; 4.4.1 and 4.4.2 still pending gold workspace parities",
+  "bookEvidence": {
+    "path": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "pages": [
+      96,
+      100
+    ],
+    "verifiedPreviously": [
+      "series ammeter on common line",
+      "AC/DC current measurement",
+      "two individually switched parallel loads",
+      "sum of branch currents"
+    ],
+    "originalPractice": "6–18 V ideal resistive two-branch model; extra S1 supply switch and S2/S3 branch switches clearly separated from book S1/S2; not the 230 V / LED hardware or manufacturer CAD",
+    "directBookRereadThisRun": false
+  },
+  "topology": "one graph P/N source, P→A S1, A→T series A, T→D S2, D→R R1, T→B conductor, B→E S3, E→C R2, C→R→N return; wrong selection isolates A instrument AM/BM and opens main path, blocks power. KCL and bypass checks",
+  "preservation": "content, existing voice assets, observation, answer and note keys/schema, 4.1/4.2 and previous voltmeter model preserved; same shared gold measurement template, guided audio and existing record engine",
+  "checks": {
+    "modelGraphSchematic": {
+      "status": "PASS",
+      "count": 576
+    },
+    "meshData": {
+      "status": "PASS",
+      "count": 5
+    },
+    "softwarePBR": {
+      "status": "PASS",
+      "renderer": "EGL/GLES2 Mesa llvmpipe; real PBR shader and packed mesh",
+      "count": 5
+    },
+    "svgPreviews": {
+      "status": "PASS",
+      "count": 5,
+      "tool": "Inkscape, inspected alongside CGI previews"
+    },
+    "runtimeDOMStub": {
+      "status": "PASS",
+      "count": 9,
+      "details": "Volt and amp lessons + application routes and 5 other module stubs; actual guided adapter, renderer and voice platform mocked; observation/note persistence exercised"
+    },
+    "otherLessonEquivalence": {
+      "status": "PASS",
+      "states": 224,
+      "meshes": 14
+    },
+    "priorU43": {
+      "status": "PASS",
+      "count": 288
+    },
+    "inlineSyntaxAndApplicationRoute": "PASS",
+    "previews": {
+      "amp_dc_both": {
+        "vertices": 85824,
+        "cgi_png_sha256": "ed47ac0b8bafa385eea4ff1f7f231f14474c82187b7ffba16d7d7f65f44a0951",
+        "diagram_png_sha256": "ab010b5af54d229f719b22b941f678a04b6f70643769139ea677997c1e1374fe"
+      },
+      "amp_dc_single": {
+        "vertices": 86796,
+        "cgi_png_sha256": "0074421be944e0e93112233d3508a96f2856081ee7b2fed8fe700375de172755",
+        "diagram_png_sha256": "7daeda62a30922e54ce2f4f57566b69fff1f931d0c4641b8c1bc7a3831ec6be4"
+      },
+      "amp_ac_single": {
+        "vertices": 85932,
+        "cgi_png_sha256": "c38d2192360e3f33cec436e95071c8958821a6204dc8008c87931eb2bdb7de29",
+        "diagram_png_sha256": "2aed60cdb384d8ca49762bbbdd61ad1de63da42317c96b46e6f533f08f7643f3"
+      },
+      "amp_open": {
+        "vertices": 87120,
+        "cgi_png_sha256": "02acd2c99cd94c15f9ae7de0122e059e6cffbe1a0ce7fb6163629540166995e3",
+        "diagram_png_sha256": "6be6d7d4bc3c362998f8110fb65791a69e0dc7bf0aee846c118e1ae8c618fbdd"
+      },
+      "amp_wrong": {
+        "vertices": 86256,
+        "cgi_png_sha256": "b7fe0606072bd8ae35adb4143a7610c2714fb535f78a2114ca4c086125b96deb",
+        "diagram_png_sha256": "e3a6d9f1b99afc68eb8e6de5b53ce9af7422805ed46bfb046086374b9f0f7ba4"
+      }
+    },
+    "reproduce": "node docs/edu-recovery/tests/u44-model-check.cjs /tmp/u44-preview && python docs/edu-recovery/tests/u42-render-egl.py /tmp/u44-preview amp_dc_both amp_dc_single amp_ac_single amp_open amp_wrong; node docs/edu-recovery/tests/u43-model-check.cjs; node docs/edu-recovery/tests/u43-runtime-check.cjs"
+  },
+  "gates": {
+    "Q1": "PARTIAL model/graph and sample renders; full GUI state acceptance open",
+    "Q2": "PARTIAL representative software rendered mesh, final photorealism/manufacturer CAD/physical GPU/user acceptance not established",
+    "Q3": "PARTIAL prior verified book scope; direct book reread not performed",
+    "Q4": "PARTIAL source and stub controls; Windows/Edge, real Tolga voice, physical GPU and user acceptance NOT_RUN",
+    "root_ACCEPTANCE_PROTOCOL_md": "NOT_FOUND",
+    "DTS_ANA": "NOT_RUN"
+  }
+}

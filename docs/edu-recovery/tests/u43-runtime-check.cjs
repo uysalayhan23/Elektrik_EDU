@@ -7,7 +7,7 @@ function test(key,entry=false){
  const doc={body:mk('body'),head:mk('head'),documentElement:mk('html'),currentScript:{src:'file:///edu/app/lesson-shell/common-workspace-adapter.js'},readyState:'complete',write:parse,createElement:mk,createElementNS:(_,tag)=>mk(tag),createTextNode:t=>({textContent:t}),getElementById:id=>nodes.get(id)||null,querySelectorAll:()=>[],querySelector:s=>s==='.edu-narration-reference'?reference:null,addEventListener(){}};
  doc.body.querySelector=()=>null;
  const parent={postMessage:m=>messages.push(m)};
- const ctx={document:doc,location:{search:'?lesson='+key+(entry?'&entry=edu9-tee-u4-app2':''),pathname:'/edu/app/measurement/lesson.html'},URLSearchParams,URL,console,localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)},parent,addEventListener:(t,f)=>(events[t]??=[]).push(f),setInterval(){},queueMicrotask:f=>f(),MutationObserver:class{observe(){}},speechSynthesis:{addEventListener(){},getVoices(){return []}},EDU_FIRST_VOICE:{tolga:()=>null},EDU_CGI:{},EDU_R28_PBR:{presets:{},create:()=>({draw(){ctx.draws++}})},draws:0};
+ const ctx={document:doc,location:{search:'?lesson='+key+(entry?'&entry=edu9-tee-u4-app'+(key==='amp'?'3':'2'):''),pathname:'/edu/app/measurement/lesson.html'},URLSearchParams,URL,console,localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)},parent,addEventListener:(t,f)=>(events[t]??=[]).push(f),setInterval(){},queueMicrotask:f=>f(),MutationObserver:class{observe(){}},speechSynthesis:{addEventListener(){},getVoices(){return []}},EDU_FIRST_VOICE:{tolga:()=>null},EDU_CGI:{},EDU_R28_PBR:{presets:{},create:()=>({draw(){ctx.draws++}})},draws:0};
  ctx.window=ctx;vm.createContext(ctx);const run=(p,src)=>vm.runInContext(src??read(p),ctx,{filename:p});
  for(const p of ['app/lesson-shell/components.js','app/lesson-shell/measurement-template.js','app/batch/models.js','app/measurement/content.js','app/measurement/models.js','app/guided-audio/registry.js'])run(p);
  ctx.EDU_AUDIO_CONTEXT=ctx.EDU_GUIDED_REGISTRY.contextForPage('measurement',key);
@@ -37,6 +37,18 @@ function test(key,entry=false){
   nodes.get('note').value='Korunan öğrenci notu';nodes.get('note').oninput();assert.equal(JSON.parse(mem.get('Elektrik_EDU:'+d.id+':measure:v1')).note,'Korunan öğrenci notu');
   if(entry)assert(nodes.get('title').textContent.includes('Uygulama 4.2'));
  }
+ if(key==='amp'){
+  assert.equal(doc.body.dataset.eduGoldAmp,'true');assert(nodes.get('schematic').html.includes('data-type="meter"'));
+  const checks=nodes.get('safety').children.filter(x=>x.tagName==='LABEL').map(x=>x.children[0]);checks.forEach(x=>{x.checked=true;x.onchange()});
+  const energy=nodes.get('controls').children.find(x=>x.tagName==='BUTTON');energy.click();assert(nodes.get('schematic').html.includes('0,5 + 0 = 0,5 A'));
+  const load2=nodes.get('controls').children.find(x=>x.textContent.startsWith('S3 ·')).children[0];load2.checked=true;load2.onchange();assert(nodes.get('schematic').html.includes('0,5 + 0,5 = 1 A'));
+  nodes.get('controls').children.find(x=>x.textContent==='Ölçümü kaydet').click();assert.equal(JSON.parse(mem.get('Elektrik_EDU:'+d.id+':measure:v1')).observations.length,1);
+  const load1=nodes.get('controls').children.find(x=>x.textContent.startsWith('S2 ·')).children[0];load1.checked=false;load1.onchange();assert(nodes.get('schematic').html.includes('0 + 0,5 = 0,5 A'));
+  const connection=nodes.get('controls').children.find(x=>x.textContent.startsWith('Ölçüm bağlantısı')).children[0];connection.value='wrong';connection.onchange();assert(energy.disabled);assert(nodes.get('schematic').html.includes('Devreden ayrıldı'));
+  while(!nodes.get('guidedNext').disabled)nodes.get('guidedNext').click();nodes.get('eduAssessmentOpen').onclick();assert(nodes.get('edu-assessment-dialog').open);nodes.get('edu-assessment-close').onclick();assert(!nodes.get('edu-assessment-dialog').open);
+  nodes.get('note').value='Akım gözlem notu';nodes.get('note').oninput();assert.equal(JSON.parse(mem.get('Elektrik_EDU:'+d.id+':measure:v1')).note,'Akım gözlem notu');
+  if(entry)assert(nodes.get('title').textContent.includes('Uygulama 4.3'));
+ }
  return {key,draws:ctx.draws,voiceStatus:nodes.get('voiceStatus').textContent};
 }
-for(const key of ['volt','amp','units','clamp','freq','watt','cos'])console.log('runtime stub',JSON.stringify(test(key)));console.log('runtime stub application',JSON.stringify(test('volt',true)));
+for(const key of ['volt','amp','units','clamp','freq','watt','cos'])console.log('runtime stub',JSON.stringify(test(key)));console.log('runtime stub application',JSON.stringify(test('volt',true)));console.log('runtime stub application',JSON.stringify(test('amp',true)));
