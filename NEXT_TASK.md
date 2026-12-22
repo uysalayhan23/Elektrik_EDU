@@ -457,3 +457,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 ## 2026-12-22 — 4.2.2 Ölçü aleti görevlerini ayırt etme
 Kitap kapsamı (basılı s.90) tek/çok fonksiyonlu araçlar, gösterge/kayıt/analiz ve analog/dijital gösterim olarak korundu. `app/batch/content.js` içinde cihazların birden fazla görevi olabileceği açıklandı. Lamba gerilimi senaryosu özgün pekiştirme olarak ayrıldı ve iki açıklamalı soru eklendi. Diğer dersler ve CGI, şema, deney, kayıt, ses motorları değişmedi.
 Kaynak sözdizimi ve soru anahtarları kontrol edildi. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN, aşama açık. Sonraki sıra 4.2.3 ölçme alanı, sınırı ve doğruluk kapsamının geliştirilmesi.
+
+## 2026-12-22 — Uyg. 4.1 voltmetre ve akım yolları
+CGI voltmetresi yük grubunun giriş ve dönüş düğümlerine ayrı iletkenlerle bağlandı. Akım vurgusu yalnız iletken parçalarını izler; yüklerin ve voltmetrenin üzerinden çizilmez. Seri/paralel/karma kol tanımları eşdeğer direnç, akım, lamba gücü, altyazı ve ses için ortak kullanılır. Anahtar veya bağlantı değişince eski ses durdurulur ve güncel durum gösterilir.
+Altı bağlantı/anahtar durumu için hesap ve güç toplamı kontrol edildi; üretilen 12 SVG XML olarak ayrıştırıldı. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN. Kök ACCEPTANCE_PROTOCOL.md bulunamadı; mevcut kabul kanıtları ve manifesto kapıları korunuyor.
+Devam promptu: Elektrik_EDU main’de Uyg.4.1’in üç bağlantısında voltmetre uçlarını ve akım vurgularını Windows/Edge’de doğrula. Sonra 4.2.3 ölçme alanı, sınırı ve doğruluk anlatımını kitap kapsamıyla geliştir. §0.14, §23 ve docs/VISUAL_STANDARD_V1.0.md V1.0 tam okunur; Q1–Q4, NOT_RUN ≠ PASS. DTS V3 ANA protokolü salt okunur. Expected HEAD, force:false ve main readback; kabul olmadan tamamlandı deme.

@@ -907,3 +907,9 @@ Uyg. 4.1’in eski beş yük ve beş anahtar sayfası, özel CSS/şablon/control
 ## 2026-12-21 — Uyg. 4.1 sıfırdan kurulum / readback
 Yeni kaynak ağacı main readback: 9c07ce33f6e72f9713ac530d48b4e0a0d3ef5989. Eski görünümün aktif rota, kayıt, şablon, CSS, hesap modeli ve arşiv kopyaları kaldırıldı. Yeni app/u4-application/ kaynakları 4.1.1/4.1.2 içeriğiyle yeniden kuruldu. İndeks, katalog, dashboard ve ortak kabuk rotası yeni sayfaya bağlı. 23 dosya main’den geri okundu; 20 JS kaynağının sözdizimi ve 3 CGI topoloji çağrısı statik olarak kontrol edildi; seri/paralel/karma ideal hesaplar kontrol edildi. Windows/Edge ekran kabulü yapılmadı; görsel Q1–Q4 tamamlandı denemez.
 Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat ile aç. Uyg. 4.1 indeks satırından ortak kabuğa ulaştığını; sabit iki sütun, 3B sahne/şema/akım-gerilim/altyazı eşzamanını, ortak ses ve alt ilerleme çubuğunu, gözlem kaydını ve anlatım sonundaki değerlendirmeyi kontrol et. Eski arayüz veya büyüme/küçülme varsa video ile kaynak rotasını eşleştirip düzelt. Kabul olmadan tamamlandı/4/4 yazma.
+
+## 2026-12-22 — Uyg. 4.1 voltmetre ve iletken yolları
+- Kaynak tabanı: parent `bd41847efc60466b9cdb208090590a7966ef48de`, tree `3a70d4c5f305fffc4fcfee2e4b05370875ff19e9`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `review/r125/app/simple/unit41.js`: CGI voltmetre uçları ayrı düğümlere bağlandı. Akım vurguları iletkenlerle sınırlandı. Ortak kol modeli hesap, CGI, şema, altyazı ve ses durumunu besler.
+- Üç bağlantının açık/kapalı durumlarında hesap ve güç toplamı kontrol edildi. 12 SVG XML ayrıştırması ve JS sözdizimi PASS. Windows/Edge ve kullanıcı görsel kabulü NOT_RUN. Q1–Q4 ve yayın kabulü açık.
+- DTS V3 ANA protokolü salt okunur, ANA alımı doğrulanmadı. Yeni Actions yok. Sıradaki iş 4.2.3.
