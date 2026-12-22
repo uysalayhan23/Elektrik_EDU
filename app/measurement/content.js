@@ -161,20 +161,24 @@ window.EDU_MEASURE=[
       ],
       [
         "Kitap kapsamı · Akımın temel davranışları",
-        "Geleneksel akım yönü dış devrede pozitiften negatife kabul edilir; metallerde elektron hareketi ters yöndedir. Akım için kapalı devre yolu gerekir. Değeri gerilim ve dirence bağlıdır; paralel kollara bölünür. Akım iletkende ısı, çevresinde manyetik alan oluşturabilir; uygun elemanlarda ışık ve kimyasal etkiler de görülebilir."
+        "DC devresinde geleneksel akım yönü dış devrede pozitiften negatife kabul edilir; metallerde elektron hareketi ters yöndedir. AC devresinde akım yönü periyodik olarak değişir. Akım için kapalı devre yolu gerekir. Değeri gerilim ve dirence bağlıdır; paralel kollara bölünür. Akım iletkende ısı, çevresinde manyetik alan oluşturabilir; uygun elemanlarda ışık ve kimyasal etkiler de görülebilir."
       ],
       [
         "Kitap kapsamı · İki paralel yüklü uygulama",
-        "Kitaptaki DC ve AC deneylerinde S1 ilk lamba dalını, S2 ikinci dalı kontrol eder; ampermetre ana hatta seri bağlıdır. İkinci paralel dal devreye alındığında ana hatta ölçülen akım artar. Her dalın akımı kendi yüküne bağlıdır."
+        "Kitaptaki DC ve AC deneylerinde S1 ilk lamba dalını, S2 ikinci dalı kontrol eder. Ampermetre, dallanma öncesindeki ana hatta seri bağlıdır. Önce bir dalı, sonra iki dalı birlikte gözlemle. Ana akım, çalışan kolların akımları toplamıdır. Eşit iki yükte ikinci dal devreye girince toplam akım iki katına çıkar."
       ],
       [
         "Özgün pekiştirme ve model sınırı",
         "12 V ideal kaynak ve 24 Ω direnç modelinde tek dal 0,5 A, iki eşit paralel dal toplam 1 A çeker. Bu hesap kitaptaki 10 W LED’lerin gerçek sürücü davranışı değildir; yalnızca dal eklenince toplam akımın neden arttığını gösterir. Kitabın 230 V AC devresi burada gerçek gerilimle modellenmez; sanal AC deneyi düşük gerilim sınırında kalır."
+      ],
+      [
+        "Özgün pekiştirme · Kitap ve sanal tezgâh anahtarları",
+        "Sanal tezgâhta S1 ana beslemeyi kontrol eder. Kitaptaki iki yük anahtarı sanal tezgâhta S2 ve S3 olarak gösterilir. Sanal enerji verilmiş, S1 kontağı kapalı (1) ve kaynak 12 V iken her 24 Ω ideal dal 0,5 A çeker. S2 ve S3 ikisi açıkken ana akım 0 A olur. Yalnız biri kapalıyken 0,5 A, ikisi de kapalıyken 1 A okunur. Bir dal açıldığında diğer kapalı dalın akımı 0,5 A olarak kalır."
       ]
     ],
     "cues": [
       "Ampermetre akım yoluna seri bağlanır. İdeal iç direnci sıfırdır. Gerçek akım girişini kaynağa doğrudan paralel bağlamak tehlikeli kısa devre oluşturabilir; sanal deney bunu engeller.",
-      "Geleneksel akım yönü dış devrede pozitiften negatife kabul edilir. Metalde elektron hareketi ters yönlüdür. Akım ısıl ve manyetik etkiler oluşturur.",
+      "DC dış devresinde geleneksel akım yönü pozitiften negatife kabul edilir. Metalde elektron hareketi ters yönlüdür. AC'de akım yönü değişir. Akım ısıl ve manyetik etkiler oluşturur.",
       "12 V ideal kaynakta 24 Ω yük 0,5 A çeker. İkinci eşit paralel yük eklenirse ana akım 1 A olur. Her dalın gerilimi aynı kalır."
     ],
     "questions": [
@@ -225,9 +229,21 @@ window.EDU_MEASURE=[
         ["1 A", "0,5 A", "24 A"],
         0,
         "Her dal 12/24 = 0,5 A çeker; ana hat toplamı 0,5 + 0,5 = 1 A olur. Bu, kitap uygulamasının ideal dirençli sanal uyarlamasıdır."
+      ],
+      [
+        "Özgün pekiştirme · 12 V/24 Ω sanal tezgâhta S1 ve S3 kapalı, S2 açık. Ana ampermetre ne okur?",
+        ["0 A", "1 A", "0,5 A"],
+        2,
+        "Yalnız ikinci dal çalışır. Ana akım 12/24 = 0,5 A olur."
+      ],
+      [
+        "Özgün pekiştirme · İki eşit paralel dal çalışırken bir dal açılırsa diğer dalın akımı nasıl değişir?",
+        ["İki katına çıkar", "Aynı kalır", "Sıfır olur"],
+        1,
+        "İdeal kaynak gerilimi sabittir. Diğer dalın direnci değişmediği için akımı aynı kalır. Ana akım ise azalır."
       ]
     ],
-    "note": "Bir ve iki paralel yükün ana akımını karşılaştır.",
+    "note": "Sanal enerji verilmiş ve S1 kontağı kapalı (1) iken S2/S3 için dört açık-kapalı durumunu tahmin et. Ölçümleri gözlem kaydına al ve toplam akımı karşılaştır.",
     "assessmentLabel": "Kitap uygulamasının uyarlanmış soruları + özgün pekiştirme",
     "kind": "measurement",
     "app": {

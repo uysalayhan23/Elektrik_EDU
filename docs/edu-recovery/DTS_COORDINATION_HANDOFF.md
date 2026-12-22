@@ -923,3 +923,8 @@ Devam promptu: Elektrik_EDU main’in son ZIP’ini Windows/Edge’de BASLAT.bat
 - Kaynak tabanı parent `d4d867fd2a3c295753dd748094e45186d320c9a4`, tree `8a9eece7b239df96fb999996832fab0b95d52e42`. Teslim commit’i bu kaydı ekleyen main commit’idir.
 - `app/measurement/content.js` içinde S1/S2 davranışı ve üç özgün kavram sorusu geliştirildi. Kitap kapsamı s.92–95 ile özgün hesap örneği ayrıldı.
 - Sözdizimi ve soru anahtarları PASS. Mevcut modelde sekiz AC/DC ve anahtar durumu kontrol edildi. CGI, şema, deney, kayıt ve ses motorları değişmedi. Windows/Edge ve kullanıcı kabulü NOT_RUN. ANA alımı doğrulanmadı. Yeni Actions yok.
+
+## 2026-12-22 — 4.4 Ampermetre: iki kol ve anahtar eşlemesi
+- Kaynak tabanı parent `9739664af2ab338bf022fc690428fd47f4d4cb23`, tree `f83a7cd1f4d061fe5ca51037f38064bfb70bcf62`. Teslim commit’i bu kaydı ekleyen main commit’idir.
+- `app/measurement/content.js` içinde kitap ve sanal anahtar isimleri ayrıldı; ana akımın iki kola bağlı değişimi açıklandı. Önceki altı soru ve seçenek sırası korundu; iki soru sona eklendi. Kaynak giriş `app/measurement/lesson.html?lesson=amp`, kitap kapsamı `docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json`.
+- JavaScript söz dizimi, soru yapısı, diğer derslerin değişmediği ve 16 AC/DC/anahtar durumunda ölçüm/güç/şema kontak uyumu PASS. Hatalı bağlantı enerji engeli PASS. Windows/Edge, görsel ve kullanıcı kabulü NOT_RUN. UI, CGI, şema, deney, ses ve kayıt motoru değişmedi. ANA alımı doğrulanmadı; yeni Actions yok.
