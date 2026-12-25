@@ -6,6 +6,7 @@ window.EDU_LESSON_SHELL_REGISTRY=Object.freeze([
   {id:'edu9-tee-4-1-1',title:'4.1.1 · Elektrik devre elemanları',path:'../../review/r125/app/simple/unit41.html?lesson=elements'},
   {id:'edu9-tee-4-1-2',title:'4.1.2 · Elektrik devre çeşitleri',path:'../../review/r125/app/simple/unit41.html?lesson=types'},
   {id:'edu9-tee-4-7',title:'4.7 · Enerji ölçümleri',path:'../measurement/lesson.html?lesson=energy'},
+  {id:'edu9-tee-u4-app6',title:'Uyg. 4.6 · Elektrik sayacıyla enerji ölçme uygulaması',path:'../measurement/lesson.html?lesson=energy&entry=edu9-tee-u4-app6'},
   {
     "id": "batch:elements",
     "title": "4.1.1 · Elektrik devre elemanları (onaylı altın UI)",
