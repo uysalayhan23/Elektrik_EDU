@@ -7,7 +7,7 @@ function test(key,entry=false){
  const doc={body:mk('body'),head:mk('head'),documentElement:mk('html'),currentScript:{src:'file:///edu/app/lesson-shell/common-workspace-adapter.js'},readyState:'complete',write:parse,createElement:mk,createElementNS:(_,tag)=>mk(tag),createTextNode:t=>({textContent:t}),getElementById:id=>nodes.get(id)||null,querySelectorAll:()=>[],querySelector:s=>s==='.edu-narration-reference'?reference:null,addEventListener(){}};
  doc.body.querySelector=()=>null;
  const parent={postMessage:m=>messages.push(m)};
- const ctx={document:doc,location:{search:'?lesson='+key+(entry?'&entry=edu9-tee-u4-app'+(key==='freq'?'4':key==='amp'?'3':'2'):''),pathname:'/edu/app/measurement/lesson.html'},URLSearchParams,URL,console,localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)},parent,addEventListener:(t,f)=>(events[t]??=[]).push(f),setInterval(){},queueMicrotask:f=>f(),MutationObserver:class{observe(){}},speechSynthesis:{addEventListener(){},getVoices(){return []}},EDU_FIRST_VOICE:{tolga:()=>null},EDU_CGI:{},EDU_R28_PBR:{presets:{},create:()=>({draw(s){ctx.draws++;ctx.lastState={...s}}})},draws:0};
+ const ctx={document:doc,location:{search:'?lesson='+key+(entry==='overview'?'&entry=edu9-tee-4-6':entry?'&entry=edu9-tee-u4-app'+(key==='cos'?'5':key==='freq'?'4':key==='amp'?'3':'2'):''),pathname:'/edu/app/measurement/lesson.html'},URLSearchParams,URL,console,localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v)},parent,addEventListener:(t,f)=>(events[t]??=[]).push(f),setInterval(){},queueMicrotask:f=>f(),MutationObserver:class{observe(){}},speechSynthesis:{addEventListener(){},getVoices(){return []}},EDU_FIRST_VOICE:{tolga:()=>null},EDU_CGI:{},EDU_R28_PBR:{presets:{},create:()=>({draw(s){ctx.draws++;ctx.lastState={...s}}})},draws:0};
  ctx.window=ctx;vm.createContext(ctx);const run=(p,src)=>vm.runInContext(src??read(p),ctx,{filename:p});
  for(const p of ['app/lesson-shell/components.js','app/lesson-shell/measurement-template.js','app/batch/models.js','app/measurement/content.js','app/measurement/models.js','app/guided-audio/registry.js'])run(p);
  ctx.EDU_AUDIO_CONTEXT=ctx.EDU_GUIDED_REGISTRY.contextForPage('measurement',key);
@@ -15,7 +15,7 @@ function test(key,entry=false){
  const d=ctx.EDU_MEASURE.find(x=>x.key===key); if(!d)throw Error('bad key');
  // Simulate native select defaults; the runtime normally uses real option selection.
  const cue=nodes.get('cue');cue.value='0';
- if(['units','clamp','freq'].includes(key))mem.set('Elektrik_EDU:'+d.id+':measure:v1',JSON.stringify({version:1,lesson:d.id,answers:{0:0},note:'Önceki ders notu',observations:[ctx.EDU_MEASURE_MODEL.snapshot(ctx.EDU_MEASURE_MODEL.initial(key))]}));
+ if(['units','clamp','freq','watt','cos'].includes(key))mem.set('Elektrik_EDU:'+d.id+':measure:v1',JSON.stringify({version:1,lesson:d.id,answers:{0:0},note:'Önceki ders notu',observations:[ctx.EDU_MEASURE_MODEL.snapshot(ctx.EDU_MEASURE_MODEL.initial(key))]}));
  run('app/measurement/runtime.js');
  assert.equal(typeof nodes.get('speak').onclick,'function');
  assert.equal(typeof nodes.get('stopVoice').onclick,'function');
@@ -108,11 +108,41 @@ function test(key,entry=false){
   while(!nodes.get('guidedNext').disabled)nodes.get('guidedNext').click();nodes.get('eduAssessmentOpen').onclick();assert(nodes.get('edu-assessment-dialog').open);nodes.get('edu-assessment-close').onclick();assert(!nodes.get('edu-assessment-dialog').open);
   if(entry)assert(nodes.get('title').textContent.includes('Uygulama 4.4'));
  }
+ if(['watt','cos'].includes(key)){
+  assert.equal(doc.body.dataset.eduGoldMeasure,'true');
+  assert(nodes.get('edu-stage-caption'));
+  assert.equal(nodes.get('note').value,'Önceki ders notu');
+  const checks=nodes.get('safety').children.filter(x=>x.tagName==='LABEL').map(x=>x.children[0]);
+  checks.forEach(x=>{x.checked=true;x.onchange()});
+  const controls=nodes.get('controls').children;
+  const control=(label)=>controls.find(x=>x.textContent.startsWith(label)).children[0];
+  const source=control('Kaynak türü'), load=control('S2 ·'), connection=control('Ölçüm bağlantısı');
+  const energize=controls.find(x=>x.textContent==='Sanal enerjiyi ver');
+  if(key==='watt'){source.value='AC';source.onchange()}
+  energize.click();
+  const result=()=>ctx.EDU_MEASURE_MODEL.calc(ctx.lastState);
+  assert.equal(result().P,6);
+  assert.equal(result().pf,1);
+  assert(nodes.get('schematic').html.includes('data-from="T" data-to="R" data-type="meterU" data-current="0"'));
+  load.checked=false;load.onchange();
+  assert.equal(result().U,12);
+  assert.equal(result().I,0);
+  assert.equal(result().pf,null);
+  connection.value='wrong';connection.onchange();
+  assert(energize.disabled);
+  assert.equal(result().reading,null);
+  assert(nodes.get('schematic').html.includes('data-from="UP" data-to="UN"'));
+  while(!nodes.get('guidedNext').disabled)nodes.get('guidedNext').click();
+  nodes.get('eduAssessmentOpen').onclick();
+  assert(nodes.get('edu-assessment-dialog').open);
+  if(entry==='overview')assert(nodes.get('title').textContent.startsWith('4.6 ·'));
+  else if(entry)assert(nodes.get('title').textContent.includes('Uygulama 4.5'));
+ }
  return {key,draws:ctx.draws,voiceStatus:nodes.get('voiceStatus').textContent};
 }
-for(const key of ['volt','amp','units','clamp','freq','watt','cos'])console.log('runtime stub',JSON.stringify(test(key)));console.log('runtime stub application',JSON.stringify(test('volt',true)));console.log('runtime stub application',JSON.stringify(test('amp',true)));console.log('runtime stub application',JSON.stringify(test('freq',true)));
+for(const key of ['volt','amp','units','clamp','freq','watt','cos'])console.log('runtime stub',JSON.stringify(test(key)));console.log('runtime stub application',JSON.stringify(test('volt',true)));console.log('runtime stub application',JSON.stringify(test('amp',true)));console.log('runtime stub application',JSON.stringify(test('freq',true)));console.log('runtime stub application',JSON.stringify(test('cos',true)));console.log('runtime stub overview',JSON.stringify(test('watt','overview')));
 // Shared outer shell controls must reach both topics, including evaluation at the last narration step.
-for(const key of ['units','clamp','freq']){
+for(const key of ['units','clamp','freq','watt','cos']){
  const calls=[],msgs=[],events={},nodes={};const node=(id,disabled=false,text='')=>nodes[id]={disabled,textContent:text,click(){calls.push(id)},style:{setProperty(){}},dataset:{}};
  for(const id of ['guidedWhole','stopVoice','guidedPrevious','guidedNext','speak','eduPrevStep','eduNextStep','eduAssessmentOpen'])node(id);
  nodes.eduAssessmentOpen.hidden=true;node('guidedCount',false,'Anlatım 3 / 22 · 1 / 2 paragraf');node('guidedSource',false,'Kayıt yok');nodes.guidedPrevious.disabled=true;
@@ -124,7 +154,11 @@ for(const key of ['units','clamp','freq']){
  assert.deepEqual(calls,['guidedWhole','stopVoice','guidedNext']);
  nodes.guidedNext.disabled=true;for(const f of events.message)f({source:parent,data:{type:'edu:shared-control',action:'next'}});
  assert.equal(calls.at(-1),'eduAssessmentOpen');assert.equal(msgs.at(-1).nextLabel,'Alıştırmalara geç →');assert.equal(msgs.at(-1).disabled.next,false);assert.equal(nodes.eduAssessmentOpen.hidden,false);
- const reg={window:{}};vm.runInNewContext(read('app/lesson-shell/registry.js'),reg);const routes=reg.window.EDU_LESSON_SHELL_REGISTRY;assert.equal(routes.find(x=>x.id===(key==='freq'?'edu9-tee-4-5':'edu9-tee-4-4-'+(key==='units'?'1':'2'))).path,'../measurement/lesson.html?lesson='+key);assert.equal(routes.find(x=>x.id==='measurement:'+key).path,'../measurement/lesson.html?lesson='+key);
- const shell=read('app/lesson-shell/lesson.html');assert(shell.includes("'measurement:freq','edu9-tee-4-5','edu9-tee-u4-app4'].includes(id)"));assert.equal(routes.find(x=>x.id==='edu9-tee-u4-app4').path,'../measurement/lesson.html?lesson=freq&entry=edu9-tee-u4-app4');assert(read('app/learning-index/index.js').includes("'edu9-tee-u4-app2','edu9-tee-u4-app3','edu9-tee-u4-app4'].includes(r.catalogId)"));
+ const reg={window:{}};vm.runInNewContext(read('app/lesson-shell/registry.js'),reg);const routes=reg.window.EDU_LESSON_SHELL_REGISTRY;assert.equal(routes.find(x=>x.id===(key==='watt'?'edu9-tee-4-6-1':key==='cos'?'edu9-tee-4-6-2':key==='freq'?'edu9-tee-4-5':'edu9-tee-4-4-'+(key==='units'?'1':'2'))).path,'../measurement/lesson.html?lesson='+key);assert.equal(routes.find(x=>x.id==='measurement:'+key).path,'../measurement/lesson.html?lesson='+key);
+ const index=require(path.join(root,'app/learning-index/index.js'));
+ assert(index.sharedShellPath({catalogId:'edu9-tee-u4-app5'}).includes('lessonId=edu9-tee-u4-app5'));
+ assert.equal(routes.find(x=>x.id==='edu9-tee-u4-app5').path,'../measurement/lesson.html?lesson=cos&entry=edu9-tee-u4-app5');
+ assert.equal(routes.find(x=>x.id==='edu9-tee-4-6').path,'../measurement/lesson.html?lesson=watt&entry=edu9-tee-4-6');
+ const shell=read('app/lesson-shell/lesson.html');assert(shell.includes("'measurement:freq','edu9-tee-4-5','edu9-tee-u4-app4','measurement:watt','measurement:cos'"));assert.equal(routes.find(x=>x.id==='edu9-tee-u4-app4').path,'../measurement/lesson.html?lesson=freq&entry=edu9-tee-u4-app4');assert(read('app/learning-index/index.js').includes("'edu9-tee-u4-app2','edu9-tee-u4-app3','edu9-tee-u4-app4','edu9-tee-u4-app5'].includes(r.catalogId)"));
  console.log(key+' shared shell dispatch / progress / assessment and registry routes PASS');
 }

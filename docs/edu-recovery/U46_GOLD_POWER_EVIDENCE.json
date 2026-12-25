@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-26",
+  "baseHead": "f70ca0f4cb51bd2f3949a7a5944c18174be667e5",
+  "baseTree": "f47c2e5d4688cbf1d82206f1514f841998e3908a",
+  "baseParent": "6d0a583830a9f08bf11bc9b28136bfdcef8d3ebc",
+  "entries": ["edu9-tee-4-6", "edu9-tee-4-6-1", "edu9-tee-4-6-2", "edu9-tee-u4-app5"],
+  "book": {
+    "scopeEvidence": "docs/edu-recovery/BOOK_SCOPE_4_1_TO_4_2_EVIDENCE.json",
+    "printedPages": [104, 108],
+    "topics": "DC/AC active power, power factor, series current and parallel voltage channels, power-unit examples and comparison in the motor application",
+    "directBookRereadThisRun": false,
+    "originalPractice": "Ideal sinusoidal low-voltage R+jX model, identical-model P/Q/S/PF comparisons and representative modules for the two measurement channels. No manufacturer CAD or independent instrument calibration."
+  },
+  "topology": "P–S1–A–I–T–S2–B–R+jX–C–R–N. T and R are distinct voltage-sense nodes with zero ideal sensing current. An open S2 retains sensed U, eliminates the load current and leaves PF undefined. The incorrect selection isolates both channels and blocks software energization.",
+  "preserved": "The Uyg.4.1 source blob af935f7a054c1abfb404601a0a62a004c3884fb1, existing lesson IDs for stored data, speech assets, lesson text, question order and observation schema are unchanged. Overview and application reuse existing watt/cos records respectively.",
+  "checks": {
+    "modelGraphSchematicMeasurementsAndSnapshots": 1728,
+    "finiteMeshesAndSoftwarePbrRenders": 5,
+    "svgRasterPreviews": 2,
+    "runtimeDomStubs": 12,
+    "shellControlsAndRoutes": 5,
+    "existingVoltAmpUnitsClampFrequencyModelStates": 5760,
+    "renderer": "Mesa llvmpipe via EGL/GLES2",
+    "samplePngSha256": {
+      "wattAcScene": "8e9a2af66aeade582d92f1a3eb55cfaccc71f74a0af5b568fd564ec086b3660f",
+      "wattAcDiagram": "f6fa92701d6bbd69fff65388b47c07c3c498aae0143b44d003c1ded810dc64f2",
+      "cosDisconnectedDiagram": "2141f3c7f759a35a7172ec18b5b1542f06f69f52731d5a4836ccfda61d7ca626"
+    },
+    "reproduce": [
+      "node docs/edu-recovery/tests/u46-model-check.cjs <existing-render-directory>",
+      "python docs/edu-recovery/tests/u42-render-egl.py <existing-render-directory> watt_dc watt_ac cos_capacitive cos_load_open cos_disconnected",
+      "node docs/edu-recovery/tests/u43-runtime-check.cjs"
+    ]
+  },
+  "open": {
+    "windowsEdge": "NOT_RUN",
+    "physicalGpu": "NOT_RUN",
+    "actualAudio": "NOT_RUN",
+    "userAcceptance": "NOT_RUN",
+    "qualityGates": "Q1–Q4 review remains open",
+    "acceptanceProtocol": "ACCEPTANCE_PROTOCOL.md and docs/ACCEPTANCE_PROTOCOL.md returned GitHub 404 at base HEAD"
+  }
+}
