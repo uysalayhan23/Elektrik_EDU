@@ -130,6 +130,23 @@
     :spec.n+' damar ve damar başına '+spec.strands+' metal tel gösteriliyor.';
   return ['Kitap kapsamı · '+book[type], 'Özgün kesit modeli · '+model+' Ölçüler ve yapı bu örneğe aittir.'];
  }
+ function explainPreparation(s,r){
+  const states={
+   raw:'Yalıtım iletkenin ucunu örtüyor.',
+   stripped:'Uçta yalıtım kaldırılmış. Metal kesiti korunuyor.',
+   damaged:'Uçta kopmuş teller gösteriliyor. Model, hesabın tüm uzunluğunda metal kesitinin yüzde 20 azaldığını varsayıyor.',
+   sleeve:'Uçta ek yalıtım kılıfı gösteriliyor. Metal kesiti korunuyor.'
+  };
+  const lines=[
+   'Kitap kapsamı · Kablo soyucu yalıtımı kaldırır, uygun krimp pensesi yüksük veya pabucu sıkar.',
+   'Özgün sanal hazırlama · '+states[s.stage]
+  ];
+  if(s.stage==='damaged'){
+   const intact=M.calc({...s,stage:'stripped'});
+   lines.push('Aynı uzunlukta sağlam kesit '+fmt(intact.remaining)+' mm² ve direnç '+fmt(intact.r)+' Ω. Azaltılmış kesit '+fmt(r.remaining)+' mm² ve direnç '+fmt(r.r)+' Ω. Bu varsayımda direnç yüzde 25 artar. Gerçek kablonun ucundaki yerel hasarın direnci bu örnekten çıkarılamaz.');
+  }
+  return lines;
+ }
  function explainCalculation(s,r){
 if(s.key==='review'){const total=r.loads.reduce((n,x)=>n+x.p,0),u=s.enabled?12:0;return 'Güç kontrolü: U × I = '+fmt(u)+' × '+fmt(r.source)+' = '+fmt(u*r.source)+' W. Yedi ideal yükün güç toplamı '+fmt(total)+' W; fark '+fmt(u*r.source-total)+' W. Bu karşılaştırma yalnız tahmin açıldıktan sonra gösterilir.'}
 if(s.key==='joints')return 'Temas kaybı = I² × R temas = '+fmt(s.current)+'² × '+fmt(s.contact)+' = '+fmt(r.contactLoss)+' W. Aynı akımda temas direnci büyürse kayıp aynı oranda artar; sıcaklık hesabı değildir.';
@@ -143,7 +160,8 @@ function update(){p.replaceChildren();if(d.key==='review'){if(!window.reviewSafe
  }else{const r=M.calc(state);p.append(el('p',explainCalculation(state,r)));
   if(d.key==='structure')p.append(el('p',explainStrandSection(state,r)));
   if(d.key==='types')p.append(...explainCableSelection(state.type).map(text=>el('p',text)));
-  if(d.key==='joints')p.append(el('p','I²R temas kaybı: '+fmt(r.contactLoss)+' W. Temas direnci varsayılan girdidir; gerçek sıcaklık veya güvenli tork hesabı değildir.'));else{p.append(table([[fmt(r.area),fmt(r.d),fmt(r.r),fmt(r.drop),fmt(r.loss)]],['Nominal mm²','Eşdeğer katı tel çapı mm','İdeal Ω','Düşüm V','Kayıp W']));p.append(el('p','Bakır 20 °C, tek iletken, R=ρL/A. Gerçek kablo akım kapasitesi hesaplanmaz. '+(d.key==='tools'&&state.stage==='damaged'?'Hasar için tüm hesap uzunluğunda yaklaşık %20 alan azalması varsayılmıştır; görsel yerel tel kopmasını temsil eder.':'Damar başına nominal alan.')));if(d.key==='types'&&['COAX','DATA'].includes(state.type))p.append(el('p','Sinyal kablosunun empedansı ve iletim kalitesi bu DC metal direnciyle belirlenmez.'))}}
+  if(d.key==='tools')p.append(...explainPreparation(state,r).map(text=>el('p',text)));
+  if(d.key==='joints')p.append(el('p','I²R temas kaybı: '+fmt(r.contactLoss)+' W. Temas direnci varsayılan girdidir; gerçek sıcaklık veya güvenli tork hesabı değildir.'));else{p.append(table([[fmt(r.area),fmt(r.d),fmt(r.r),fmt(r.drop),fmt(r.loss)]],['Nominal mm²','Eşdeğer katı tel çapı mm','İdeal Ω','Düşüm V','Kayıp W']));p.append(el('p','Bakır 20 °C, tek iletken, R=ρL/A. Gerçek kablo akım kapasitesi hesaplanmaz. '+(d.key==='tools'&&state.stage==='damaged'?'Tabloda nominal alan gösterilir; direnç hesabında azaltılmış alan kullanılır.':'Damar başına nominal alan.')));if(d.key==='types'&&['COAX','DATA'].includes(state.type))p.append(el('p','Sinyal kablosunun empedansı ve iletim kalitesi bu DC metal direnciyle belirlenmez.'))}}
  draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;revealed=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.65}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();

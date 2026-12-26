@@ -55,3 +55,25 @@ for (const key of ['structure', 'tools', 'joints']) {
   assert(!renderMeasurements(M.initial(key)).some(node => node.text?.startsWith('Özgün kesit modeli')));
 }
 console.log('11 cable selections, separate book/model labels and scoped output PASS');
+const preparation = { raw: 'örtüyor', stripped: 'kaldırılmış', damaged: 'kopmuş teller', sleeve: 'ek yalıtım kılıfı' };
+for (const area of [.5, 1.5, 6]) {
+  const intact = { ...M.initial('tools'), area, stage: 'stripped' };
+  for (const [stage, clue] of Object.entries(preparation)) {
+    const state = { ...intact, stage };
+    const nodes = renderMeasurements(state);
+    assert(nodes.some(node => node.text?.startsWith('Kitap kapsamı · ')));
+    assert(nodes.some(node => node.text?.startsWith('Özgün sanal hazırlama · ') && node.text.includes(clue)));
+    if (stage === 'damaged') {
+      const r = M.calc(state);
+      assert(Math.abs(r.r / M.calc(intact).r - 1.25) < 1e-12);
+      assert(nodes.some(node => node.text?.includes('Azaltılmış kesit '+fmt(r.remaining)+' mm²') && node.text.includes('yüzde 25')));
+    } else {
+      assert.equal(M.calc(state).r, M.calc(intact).r);
+      assert(!nodes.some(node => node.text?.includes('yüzde 25')));
+    }
+  }
+}
+for (const key of ['structure', 'types', 'joints']) {
+  assert(!renderMeasurements(M.initial(key)).some(node => node.text?.startsWith('Özgün sanal hazırlama')));
+}
+console.log('12 preparation readouts, intact/damaged resistance and scoped output PASS');
