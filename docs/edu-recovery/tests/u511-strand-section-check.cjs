@@ -77,3 +77,19 @@ for (const key of ['structure', 'types', 'joints']) {
   assert(!renderMeasurements(M.initial(key)).some(node => node.text?.startsWith('Özgün sanal hazırlama')));
 }
 console.log('12 preparation readouts, intact/damaged resistance and scoped output PASS');
+
+for (const [joint, clue] of Object.entries({straight:'Çift düz ek', T:'Düğümlü T', terminal:'makaron yalıtır'})) {
+  for (const current of [.1, 2, 5]) for (const contact of [.001, .1, .5]) {
+    const state = {...M.initial('joints'), joint, current, contact};
+    const nodes = renderMeasurements(state);
+    assert(nodes.some(n => n.text?.startsWith('Kitap kapsamı · ') && n.text.includes(clue)));
+    assert(nodes.some(n => n.text?.startsWith('Özgün temas modeli · ')));
+    assert(nodes.some(n => n.text?.includes(Number(current*contact).toLocaleString('tr-TR',{maximumFractionDigits:6})+' V')));
+    assert(Math.abs(M.calc(state).contactLoss-current*current*contact)<1e-12);
+    assert(Math.abs(M.calc({...state,contact:contact*2}).contactLoss-2*M.calc(state).contactLoss)<1e-12);
+  }
+}
+for (const key of ['structure','types','tools']) {
+  assert(!renderMeasurements(M.initial(key)).some(n=>n.text?.startsWith('Özgün temas modeli · ')));
+}
+console.log('27 joint states, contact voltage/loss and scope isolation PASS');

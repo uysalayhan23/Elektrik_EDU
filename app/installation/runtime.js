@@ -147,6 +147,16 @@
   }
   return lines;
  }
+ function explainJoint(s,r){
+  const book={
+   straight:'Düz ek aynı doğrultudaki iletkenleri birleştirir. Çift düz eki de ayrı bir ek düzeni olarak gösterir.',
+   T:'T ek ana iletkenden bir dal alır. Düğümlü T ve çift T, dal bağlantısının farklı ek düzenleridir.',
+   terminal:'Klemens iletkeni sıkıştırarak bağlar. Uygun yüksük veya pabuç uç hazırlığını destekler. Konnektör ayrılabilir bağlantı sağlar; makaron yalıtır.'
+  };
+  return ['Kitap kapsamı · '+book[s.joint],
+   'Özgün temas modeli · '+(s.joint==='terminal'?'Vidalı terminal':'Sanal ek')+' için tek eşdeğer temas direnci varsayılır. Çizim bağlantı fikrini gösterir; gerçek ek veya sıkma talimatı değildir.',
+   'Aynı '+fmt(s.current)+' A akımda temas üzerindeki gerilim düşümü '+Number(s.current*s.contact).toLocaleString('tr-TR',{maximumFractionDigits:6})+' V olur. Direnç iki katına çıkarsa akım sabitken kayıp da iki katına çıkar.'];
+ }
  function explainCalculation(s,r){
 if(s.key==='review'){const total=r.loads.reduce((n,x)=>n+x.p,0),u=s.enabled?12:0;return 'Güç kontrolü: U × I = '+fmt(u)+' × '+fmt(r.source)+' = '+fmt(u*r.source)+' W. Yedi ideal yükün güç toplamı '+fmt(total)+' W; fark '+fmt(u*r.source-total)+' W. Bu karşılaştırma yalnız tahmin açıldıktan sonra gösterilir.'}
 if(s.key==='joints')return 'Temas kaybı = I² × R temas = '+fmt(s.current)+'² × '+fmt(s.contact)+' = '+fmt(r.contactLoss)+' W. Aynı akımda temas direnci büyürse kayıp aynı oranda artar; sıcaklık hesabı değildir.';
@@ -161,7 +171,7 @@ function update(){p.replaceChildren();if(d.key==='review'){if(!window.reviewSafe
   if(d.key==='structure')p.append(el('p',explainStrandSection(state,r)));
   if(d.key==='types')p.append(...explainCableSelection(state.type).map(text=>el('p',text)));
   if(d.key==='tools')p.append(...explainPreparation(state,r).map(text=>el('p',text)));
-  if(d.key==='joints')p.append(el('p','I²R temas kaybı: '+fmt(r.contactLoss)+' W. Temas direnci varsayılan girdidir; gerçek sıcaklık veya güvenli tork hesabı değildir.'));else{p.append(table([[fmt(r.area),fmt(r.d),fmt(r.r),fmt(r.drop),fmt(r.loss)]],['Nominal mm²','Eşdeğer katı tel çapı mm','İdeal Ω','Düşüm V','Kayıp W']));p.append(el('p','Bakır 20 °C, tek iletken, R=ρL/A. Gerçek kablo akım kapasitesi hesaplanmaz. '+(d.key==='tools'&&state.stage==='damaged'?'Tabloda nominal alan gösterilir; direnç hesabında azaltılmış alan kullanılır.':'Damar başına nominal alan.')));if(d.key==='types'&&['COAX','DATA'].includes(state.type))p.append(el('p','Sinyal kablosunun empedansı ve iletim kalitesi bu DC metal direnciyle belirlenmez.'))}}
+  if(d.key==='joints')p.append(...explainJoint(state,r).map(text=>el('p',text)));else{p.append(table([[fmt(r.area),fmt(r.d),fmt(r.r),fmt(r.drop),fmt(r.loss)]],['Nominal mm²','Eşdeğer katı tel çapı mm','İdeal Ω','Düşüm V','Kayıp W']));p.append(el('p','Bakır 20 °C, tek iletken, R=ρL/A. Gerçek kablo akım kapasitesi hesaplanmaz. '+(d.key==='tools'&&state.stage==='damaged'?'Tabloda nominal alan gösterilir; direnç hesabında azaltılmış alan kullanılır.':'Damar başına nominal alan.')));if(d.key==='types'&&['COAX','DATA'].includes(state.type))p.append(el('p','Sinyal kablosunun empedansı ve iletim kalitesi bu DC metal direnciyle belirlenmez.'))}}
  draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;revealed=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.65}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
