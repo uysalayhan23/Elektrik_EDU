@@ -63,15 +63,26 @@
    'Özgün sanal deney · '+diagnosis
   ];
  }
+ function explainTransformer(state, result){
+  const secondaryVoltage=state.voltage;
+  const primaryReference=230;
+  const exampleRating=12;
+  const turnsRatio=primaryReference/secondaryVoltage;
+  const ratedCurrent=exampleRating/secondaryVoltage;
+  return [
+   'Kitap kapsamı · Zil trafosu alternatif gerilimle çalışır ve zil devresi için daha düşük alternatif gerilim sağlar.',
+   'Özgün model · '+primaryReference+' V primer referansı ve '+secondaryVoltage+' V sekonder için N₁/N₂ = U₁/U₂ ≈ '+fmt(turnsRatio)+':1. Aynı primer geriliminde daha az sekonder sarımı daha düşük gerilim verir.',
+   '12 VA örneğinde anma akımı S/U₂ = '+exampleRating+' / '+secondaryVoltage+' ≈ '+fmt(ratedCurrent)+' A. Bu değer örnek trafonun kapasitesini gösterir. 24 Ω ideal alıcının o anda çektiği akım '+fmt(result.current)+' A. Primer gerilimi yalnız hesapta kullanılır.'
+  ];
+ }
  function explainCalculation(s,r){
 const n=r.loads.filter(x=>x.on).length,watts=r.loads.reduce((a,x)=>a+x.p,0);
 let t='Modelde etkin alıcı '+n+' / '+r.loads.length+'. '+(r.live?'Besleme yolu etkin.':'Besleme veya dönüş yolu kesik.')+' Her etkin ideal alıcı için I = '+fmt(s.voltage)+' / 24 = '+fmt(s.voltage/24)+' A; toplam '+fmt(r.current)+' A, toplam güç '+fmt(watts)+' W.';
-if(s.key==='trafo')t+=' İdeal sarım oranı 230 / '+s.voltage+' = '+fmt(230/s.voltage)+'; örnek 12 VA için I = 12 / '+s.voltage+' = '+fmt(12/s.voltage)+' A. Bu bir model oranıdır, fiziksel trafo bağlantısı değildir.';
 if(s.key==='fuse')t+=' Koruma yolu '+(s.protect?'kapalı varsayılıyor.':'açık varsayılıyor.')+' Gerçek sigorta eğrisi ve seçim hesabı yok.';
 if(s.key==='intercom')t+=' Görüşme durumu '+(r.talk?'etkin':'etkin değil')+'; gerçek ses veya erişim protokolü yok.';
 return t+' Yalnız sanal işlev ve güç hesabı.';}
 
-function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(el('p','230 V referans / '+state.voltage+' V = '+fmt(230/state.voltage)+' ideal sarım oranı. 12 VA örneği: '+fmt(12/state.voltage)+' A. Sargı görünümü temsilî.'));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
+function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(...explainTransformer(state,r).map(line=>el('p',line)));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);window.addEventListener('blur',()=>{release();update()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.power=false;power.checked=false;release();stopVoice();update()}});window.addEventListener('pagehide',e=>{state.power=false;release();stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted){power.checked=false;update()}});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.55}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
 window.EDU_GUIDED_AUDIO.attach({show(i){$('cue').value=String(i);$('cue').onchange()},current:()=>Number($('cue').value)||0,cancel:stopVoice,voiceIds:{"repeat":"speak","pause":"pauseVoice","resume":"resumeVoice","stop":"stopVoice"}});$('voiceEnabled').onchange=stopVoice;for(const id of ['rate','volume'])$(id).onchange=stopVoice;
