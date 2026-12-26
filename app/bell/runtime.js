@@ -44,8 +44,17 @@
  function schematic(r){const p=$('schematic');p.replaceChildren();const line=(x1,y1,x2,y2,col='#29485a',dash='')=>p.append(svg('line',{x1,y1,x2,y2,stroke:col,'stroke-width':3,'stroke-dasharray':dash})),txt=(x,y,t)=>p.append(svg('text',{x,y,fill:'#142a35','font-size':17,'text-anchor':'middle'},t)),rect=(x,y,w,h,t)=>{p.append(svg('rect',{x,y,width:w,height:h,rx:4,fill:'#f6f9fb',stroke:'#29485a','stroke-width':2}));txt(x+w/2,y+h/2+6,t)};
  const n=r.loads.length,ys=r.loads.map((_,i)=>70+i*(290/Math.max(n-1,1)));txt(400,25,'Sanal '+state.voltage+' V');
  if(state.viewMode==='route'){rect(25,175,130,60,'Kaynak');line(155,205,250,205,'#29485a','10 5');rect(250,175,100,60,'Buat');line(350,205,440,205,'#29485a','10 5');line(440,ys[0],440,Math.max(205,ys.at(-1)),'#29485a','10 5');for(let i=0;i<n;i++){line(440,ys[i],620,ys[i],'#29485a','10 5');rect(620,ys[i]-22,135,44,r.loads[i].id)}$('diagramNote').textContent='Kapalı güzergâh ilkesi; ayrıntılı boru iletken sayısı ve IEC çizim kabulü yok.';return}
- line(70,ys[0],70,ys.at(-1),'#29485a');line(730,ys[0],730,ys.at(-1),'#29485a');txt(70,ys[0]-25,'U1');txt(730,ys[0]-25,'U2');for(let i=0;i<n;i++){const y=ys[i],l=r.loads[i],col=l.on?'#28734d':'#29485a';line(70,y,145,y,col);line(145,y,145,y+28*(l.buttons.length-1),col);line(410,y,410,y+28*(l.buttons.length-1),col);l.buttons.forEach((b,j)=>{const Y=y+28*j;line(145,Y,225,Y,col);line(265,Y,410,Y,col);line(225,Y,265,state.buttons[b]?Y:Y-14,col);txt(245,Y-17,'B'+(b+1))});line(410,y,515,y,col);rect(515,y-21,105,42,l.id);line(620,y,730,y,col);txt(675,y-10,fmt(l.i)+' A')}
- $('diagramNote').textContent='İdeal alıcı dalları; aynı buton kimliği ortak kontağı temsil eder. Koruma ve arıza sayısal modelde etkindir. Üretici terminal şeması değildir.'}
+ line(70,ys[0],70,ys.at(-1),'#29485a');line(730,ys[0],730,ys.at(-1),'#29485a');txt(70,ys[0]-25,'U1');txt(730,ys[0]-25,'U2');for(let i=0;i<n;i++){const y=ys[i],l=r.loads[i],col=l.on?'#28734d':'#29485a';if(state.key==='fuse'){
+   line(70,y,98,y,col);
+   line(122,y,145,y,col);
+   p.append(svg('rect',{x:98,y:y-6,width:24,height:12,fill:'none',stroke:col,'stroke-width':2}));
+   if(state.protect)line(98,y,122,y,col);
+   else{line(98,y,106,y,col);line(114,y,122,y,col)}
+   txt(110,y+24,state.protect?'F1 · Kapalı':'F1 · Açık');
+  }else line(70,y,145,y,col);line(145,y,145,y+28*(l.buttons.length-1),col);line(410,y,410,y+28*(l.buttons.length-1),col);l.buttons.forEach((b,j)=>{const Y=y+28*j;line(145,Y,225,Y,col);line(265,Y,410,Y,col);line(225,Y,265,state.buttons[b]?Y:Y-14,col);txt(245,Y-17,'B'+(b+1))});line(410,y,515,y,col);rect(515,y-21,105,42,l.id);line(620,y,730,y,col);txt(675,y-10,fmt(l.i)+' A')}
+ $('diagramNote').textContent=state.key==='fuse'
+ ?'F1, buton ve alıcı ile aynı seri yol üzerinde. Açık F1, buton basılı olsa bile akımı keser. Arıza seçimi sayısal modeli etkiler.'
+ :'İdeal alıcı dalları; aynı buton kimliği ortak kontağı temsil eder. Koruma ve arıza sayısal modelde etkindir. Üretici terminal şeması değildir.'}
  function draw(){if(!renderer)return;try{renderer.draw(state,{...P.presets[$('view').value],distance:Number($('zoom').value)})}catch{$('renderStatus').textContent='3D çizim açılamadı; hesap ve anlatım kullanılabilir.'}}
  function explainWeakCircuit(state, result){
   const load=result.loads[0];
@@ -78,11 +87,13 @@
  function explainCalculation(s,r){
 const n=r.loads.filter(x=>x.on).length,watts=r.loads.reduce((a,x)=>a+x.p,0);
 let t='Modelde etkin alıcı '+n+' / '+r.loads.length+'. '+(r.live?'Besleme yolu etkin.':'Besleme veya dönüş yolu kesik.')+' Her etkin ideal alıcı için I = '+fmt(s.voltage)+' / 24 = '+fmt(s.voltage/24)+' A; toplam '+fmt(r.current)+' A, toplam güç '+fmt(watts)+' W.';
-if(s.key==='fuse')t+=' Koruma yolu '+(s.protect?'kapalı varsayılıyor.':'açık varsayılıyor.')+' Gerçek sigorta eğrisi ve seçim hesabı yok.';
 if(s.key==='intercom')t+=' Görüşme durumu '+(r.talk?'etkin':'etkin değil')+'; gerçek ses veya erişim protokolü yok.';
 return t+' Yalnız sanal işlev ve güç hesabı.';}
 
-function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(...explainTransformer(state,r).map(line=>el('p',line)));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
+function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(...explainTransformer(state,r).map(line=>el('p',line)));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='fuse')p.append(
+ el('p','Kitap kapsamı · Sigorta koruduğu devreye seri bağlanır ve aşırı akım koşulunda akım yolunu keser.'),
+ el('p','Özgün sanal deney · F1 '+(state.protect?'kapalı':'açık')+'. Alıcı akımı '+fmt(r.current)+' A. F1 durumu elle seçilir. Açma süresi hesaplanmaz.')
+ );if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);window.addEventListener('blur',()=>{release();update()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.power=false;power.checked=false;release();stopVoice();update()}});window.addEventListener('pagehide',e=>{state.power=false;release();stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted){power.checked=false;update()}});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.55}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
 window.EDU_GUIDED_AUDIO.attach({show(i){$('cue').value=String(i);$('cue').onchange()},current:()=>Number($('cue').value)||0,cancel:stopVoice,voiceIds:{"repeat":"speak","pause":"pauseVoice","resume":"resumeVoice","stop":"stopVoice"}});$('voiceEnabled').onchange=stopVoice;for(const id of ['rate','volume'])$(id).onchange=stopVoice;
