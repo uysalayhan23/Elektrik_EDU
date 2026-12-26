@@ -72,6 +72,19 @@
    'Özgün sanal deney · '+diagnosis
   ];
  }
+ function explainBellButtons(state, result){
+  const load=result.loads[0];
+  const contacts=load.buttons.map(index=>'B'+(index+1)+' '+(state.buttons[index]?'kapalı':'açık'));
+  const anyClosed=load.buttons.some(index=>state.buttons[index]);
+  const cause=load.on
+   ?'Kapalı kontak, ortak alıcıya akım yolu sağlıyor. İki buton da basılıyken alıcı akımı iki katına çıkmaz.'
+   :anyClosed?'Kontak kapalı. Besleme, koruma veya hat durumu akımı engelliyor.'
+   :'Her iki kontak açık. Buton bırakıldığında kontak yayla açılır.';
+  return [
+   'Kitap kapsamı · Normalde açık zil butonu basılınca kontağı kapatır, bırakılınca açar.',
+   'Özgün sanal deney · '+contacts.join(', ')+'. '+cause+' Ortak alıcı akımı '+fmt(load.i)+' A.'
+  ];
+ }
  function explainTransformer(state, result){
   const secondaryVoltage=state.voltage;
   const primaryReference=230;
@@ -93,7 +106,7 @@ return t+' Yalnız sanal işlev ve güç hesabı.';}
 function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(...explainTransformer(state,r).map(line=>el('p',line)));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='fuse')p.append(
  el('p','Kitap kapsamı · Sigorta koruduğu devreye seri bağlanır ve aşırı akım koşulunda akım yolunu keser.'),
  el('p','Özgün sanal deney · F1 '+(state.protect?'kapalı':'açık')+'. Alıcı akımı '+fmt(r.current)+' A. F1 durumu elle seçilir. Açma süresi hesaplanmaz.')
- );if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
+ );if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));if(d.key==='button')p.append(...explainBellButtons(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);window.addEventListener('blur',()=>{release();update()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.power=false;power.checked=false;release();stopVoice();update()}});window.addEventListener('pagehide',e=>{state.power=false;release();stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted){power.checked=false;update()}});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.55}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
 window.EDU_GUIDED_AUDIO.attach({show(i){$('cue').value=String(i);$('cue').onchange()},current:()=>Number($('cue').value)||0,cancel:stopVoice,voiceIds:{"repeat":"speak","pause":"pauseVoice","resume":"resumeVoice","stop":"stopVoice"}});$('voiceEnabled').onchange=stopVoice;for(const id of ['rate','volume'])$(id).onchange=stopVoice;
