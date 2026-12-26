@@ -47,6 +47,22 @@
  line(70,ys[0],70,ys.at(-1),'#29485a');line(730,ys[0],730,ys.at(-1),'#29485a');txt(70,ys[0]-25,'U1');txt(730,ys[0]-25,'U2');for(let i=0;i<n;i++){const y=ys[i],l=r.loads[i],col=l.on?'#28734d':'#29485a';line(70,y,145,y,col);line(145,y,145,y+28*(l.buttons.length-1),col);line(410,y,410,y+28*(l.buttons.length-1),col);l.buttons.forEach((b,j)=>{const Y=y+28*j;line(145,Y,225,Y,col);line(265,Y,410,Y,col);line(225,Y,265,state.buttons[b]?Y:Y-14,col);txt(245,Y-17,'B'+(b+1))});line(410,y,515,y,col);rect(515,y-21,105,42,l.id);line(620,y,730,y,col);txt(675,y-10,fmt(l.i)+' A')}
  $('diagramNote').textContent='İdeal alıcı dalları; aynı buton kimliği ortak kontağı temsil eder. Koruma ve arıza sayısal modelde etkindir. Üretici terminal şeması değildir.'}
  function draw(){if(!renderer)return;try{renderer.draw(state,{...P.presets[$('view').value],distance:Number($('zoom').value)})}catch{$('renderStatus').textContent='3D çizim açılamadı; hesap ve anlatım kullanılabilir.'}}
+ function explainWeakCircuit(state, result){
+  const load=result.loads[0];
+  const reasons=[];
+  if(!state.power)reasons.push('Sanal besleme kapalı');
+  if(!state.protect)reasons.push('Koruma kontağı açık');
+  const faults={supply:'Besleme hattı kesik',return:'Dönüş hattı kesik',branch:'Alıcı kolu kesik'};
+  if(faults[state.fault])reasons.push(faults[state.fault]);
+  if(!load.buttons.some(index=>state.buttons[index]))reasons.push('Buton bırakılmış');
+  const diagnosis=load.on
+   ?'Buton basılı ve akım yolu kapalı. Alıcı uçlarında '+fmt(load.u)+' V var ve alıcıdan '+fmt(load.i)+' A geçiyor.'
+   :reasons.join('. ')+'. Alıcı uçlarında '+fmt(load.u)+' V ve alıcı akımı '+fmt(load.i)+' A.';
+  return [
+   'Kitap kapsamı · Zayıf akım tesisatında zil çağrı, diyafon ise haberleşme örneğidir.',
+   'Özgün sanal deney · '+diagnosis
+  ];
+ }
  function explainCalculation(s,r){
 const n=r.loads.filter(x=>x.on).length,watts=r.loads.reduce((a,x)=>a+x.p,0);
 let t='Modelde etkin alıcı '+n+' / '+r.loads.length+'. '+(r.live?'Besleme yolu etkin.':'Besleme veya dönüş yolu kesik.')+' Her etkin ideal alıcı için I = '+fmt(s.voltage)+' / 24 = '+fmt(s.voltage/24)+' A; toplam '+fmt(r.current)+' A, toplam güç '+fmt(watts)+' W.';
@@ -55,7 +71,7 @@ if(s.key==='fuse')t+=' Koruma yolu '+(s.protect?'kapalı varsayılıyor.':'açı
 if(s.key==='intercom')t+=' Görüşme durumu '+(r.talk?'etkin':'etkin değil')+'; gerçek ses veya erişim protokolü yok.';
 return t+' Yalnız sanal işlev ve güç hesabı.';}
 
-function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(el('p','230 V referans / '+state.voltage+' V = '+fmt(230/state.voltage)+' ideal sarım oranı. 12 VA örneği: '+fmt(12/state.voltage)+' A. Sargı görünümü temsilî.'));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
+function update(){if(!safe.checked){state.power=false;power.checked=false}power.disabled=!safe.checked;const r=M.result(state),p=$('measure');p.replaceChildren(el('h3','Toplam ideal akım: '+fmt(r.current)+' A'),table(r.loads.map(l=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),l.on?'Etkin':'Kapalı']),['Alıcı','V','A','W','Durum']));if(d.key==='trafo')p.append(el('p','230 V referans / '+state.voltage+' V = '+fmt(230/state.voltage)+' ideal sarım oranı. 12 VA örneği: '+fmt(12/state.voltage)+' A. Sargı görünümü temsilî.'));if(d.key==='intercom')p.append(el('p',r.talk?'Sanal görüşme isteği etkin.':'Sanal görüşme yok. Gerçek ses/protokol yok.'));if(d.key==='weak')p.append(...explainWeakCircuit(state,r).map(line=>el('p',line)));p.append(el('p',explainCalculation(state,r)));$('message').textContent='Butonu basılı tut ve bırak. 24 Ω ideal alıcı; gerçek zil sürücüsü, sigorta eğrisi veya kapı erişimi değildir.';capture.disabled=!safe.checked||!state.power||record.observations.length>=32;schematic(r);draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);window.addEventListener('blur',()=>{release();update()});document.addEventListener('visibilitychange',()=>{if(document.hidden){state.power=false;power.checked=false;release();stopVoice();update()}});window.addEventListener('pagehide',e=>{state.power=false;release();stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted){power.checked=false;update()}});
  try{renderer=P.create($('scene'),t=>$('renderStatus').textContent=t,M.geometry,()=>({target:.55}));}catch{$('renderStatus').textContent='3D erişilemiyor; sayısal çalışma kullanılabilir.'}showObservations();update();
 window.EDU_GUIDED_AUDIO.attach({show(i){$('cue').value=String(i);$('cue').onchange()},current:()=>Number($('cue').value)||0,cancel:stopVoice,voiceIds:{"repeat":"speak","pause":"pauseVoice","resume":"resumeVoice","stop":"stopVoice"}});$('voiceEnabled').onchange=stopVoice;for(const id of ['rate','volume'])$(id).onchange=stopVoice;
