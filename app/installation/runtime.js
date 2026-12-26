@@ -108,6 +108,28 @@
    :count+' eş telde tel başına metal alanı '+fmt(r.area)+' ÷ '+count+' ≈ '+fmt(strandArea)+' mm², tel çapı yaklaşık '+fmt(strandDiameter)+' mm. Yuvarlamadan önce bütün tellerin alanı toplam '+fmt(r.area)+' mm² eder.';
   return 'Özgün pekiştirme · '+section+' Aynı metal kesitinde tel sayısı değişse de ideal DC direnç hesabı değişmez. İzolasyon ve tel aralarındaki boşluklar metal alanına dahil değildir.';
  }
+ function explainCableSelection(type){
+  const spec=M.specs[type];
+  const book={
+   NYA:'NYA, sabit tesisat konusundaki tek damarlı örnektir.',
+   NYAF:'NYAF, ince çok telli yapısıyla esnek tek damar örneğidir.',
+   NYFAZ:'NYFAZ kordon tipi bir örnektir.',
+   NYM:'NYM, dış kılıflı sabit tesisat kablosu örneğidir.',
+   TTR:'NYMHY/TTR, esnek çok damarlı kablo örneğidir.',
+   ZIL:'Zil teli, zayıf akım ve zil devresi konusuna örnektir.',
+   DT8:'DT8, diyafon ve iletişim bağlantılarına örnektir.',
+   DT12:'DT12, diyafon ve iletişim bağlantılarına örnektir.',
+   TELEFON:'Telefon kablosu, ses ve sinyal iletimi konusuna örnektir.',
+   COAX:'Koaksiyelde dielektrik, merkez iletken ile çevresindeki ekranı elektriksel olarak ayırır.',
+   DATA:'Ağ kablosunda iletkenler bükümlü çiftler hâlindedir. CAT5e ve CAT6 sınıfı görünüşten belirlenemez.'
+  };
+  const model=spec.coax
+   ?'Merkez iletken, dielektrik, ekran ve dış kılıf katmanlarına bak.'
+   :spec.pair
+    ?spec.n/2+' bükümlü çifti izle. Her çiftte iki yalıtılmış iletken var.'
+    :spec.n+' damar ve damar başına '+spec.strands+' metal tel gösteriliyor.';
+  return ['Kitap kapsamı · '+book[type], 'Özgün kesit modeli · '+model+' Ölçüler ve yapı bu örneğe aittir.'];
+ }
  function explainCalculation(s,r){
 if(s.key==='review'){const total=r.loads.reduce((n,x)=>n+x.p,0),u=s.enabled?12:0;return 'Güç kontrolü: U × I = '+fmt(u)+' × '+fmt(r.source)+' = '+fmt(u*r.source)+' W. Yedi ideal yükün güç toplamı '+fmt(total)+' W; fark '+fmt(u*r.source-total)+' W. Bu karşılaştırma yalnız tahmin açıldıktan sonra gösterilir.'}
 if(s.key==='joints')return 'Temas kaybı = I² × R temas = '+fmt(s.current)+'² × '+fmt(s.contact)+' = '+fmt(r.contactLoss)+' W. Aynı akımda temas direnci büyürse kayıp aynı oranda artar; sıcaklık hesabı değildir.';
@@ -120,6 +142,7 @@ function update(){p.replaceChildren();if(d.key==='review'){if(!window.reviewSafe
   if(revealed){const r=M.network(state.sw,state.enabled);p.append(el('p','Kaynak akımı: '+fmt(r.source)+' A'));p.append(table(r.loads.map((l,i)=>[l.id,fmt(l.u),fmt(l.i),fmt(l.p),predict[i].checked===(l.p>1e-9)?'Tahmin doğru':'Tahmini gözden geçir']),['Yük','V','A','W','Tahmin']));p.append(el('p',explainCalculation(state,r)))}else p.append(el('p','Önce tahminini işaretle, sonra hesapla karşılaştır. 3D göstergeler hesap açıklanana kadar nötr.'))
  }else{const r=M.calc(state);p.append(el('p',explainCalculation(state,r)));
   if(d.key==='structure')p.append(el('p',explainStrandSection(state,r)));
+  if(d.key==='types')p.append(...explainCableSelection(state.type).map(text=>el('p',text)));
   if(d.key==='joints')p.append(el('p','I²R temas kaybı: '+fmt(r.contactLoss)+' W. Temas direnci varsayılan girdidir; gerçek sıcaklık veya güvenli tork hesabı değildir.'));else{p.append(table([[fmt(r.area),fmt(r.d),fmt(r.r),fmt(r.drop),fmt(r.loss)]],['Nominal mm²','Eşdeğer katı tel çapı mm','İdeal Ω','Düşüm V','Kayıp W']));p.append(el('p','Bakır 20 °C, tek iletken, R=ρL/A. Gerçek kablo akım kapasitesi hesaplanmaz. '+(d.key==='tools'&&state.stage==='damaged'?'Hasar için tüm hesap uzunluğunda yaklaşık %20 alan azalması varsayılmıştır; görsel yerel tel kopmasını temsil eder.':'Damar başına nominal alan.')));if(d.key==='types'&&['COAX','DATA'].includes(state.type))p.append(el('p','Sinyal kablosunun empedansı ve iletim kalitesi bu DC metal direnciyle belirlenmez.'))}}
  draw()}
  $('view').onchange=draw;$('zoom').oninput=draw;window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{if(document.hidden){state.enabled=false;revealed=false;stopVoice();update()}});window.addEventListener('pagehide',e=>{state.enabled=false;stopVoice();if(!e.persisted)renderer?.dispose()});window.addEventListener('pageshow',e=>{if(e.persisted)update()});
