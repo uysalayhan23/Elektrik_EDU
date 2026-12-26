@@ -35,9 +35,56 @@
   energy=el('button','Sanal enerjiyi ver');energy.onclick=()=>{if(safe.checked){state.enabled=!state.enabled;revealed=false;update()}};ctl.append(energy);
   const pred=el('fieldset');pred.append(el('legend','Hangi yükler güç alacak? Önce tahmin et.'));for(let i=0;i<7;i++){const l=el('label','L'+(i+1)+' '),c=el('input');c.type='checkbox';predict.push(c);c.onchange=()=>{revealed=false;update()};l.append(c);pred.append(l)}const reveal=el('button','Tahmini hesapla karşılaştır');reveal.onclick=()=>{revealed=true;update()};pred.append(reveal);$('safety').append(pred);
   capture=el('button','Anahtar durumunu kaydet');capture.onclick=()=>{if(!state.enabled||!revealed||record.observations.length>=32)return;record.observations.push(state.sw.slice());showObservations();save()};ctl.append(capture);
-  const extra=$('extra');extra.append(el('h2','Tanılayıcı karar ağacı'));
-  const tree=[['Açık devrede akım sıfır olabilir.',true,1,2],['Voltmetre paralel bağlanır.',true,3,4],['Pens iki zıt eşit akımda net sıfır görebilir.',true,5,6],['50 Hz periyot 20 ms’dir.',true,7,8],['Akım girişi doğrudan kaynağa bağlanır.',false,9,10],['Güç katsayısı motor verimidir.',false,11,12],['Sayaç enerji biriktirir.',true,13,14]];
-  const area=el('div'),feedback=el('p');let at=0,path=[],correct=0;function decision(){area.replaceChildren();if(at>=7){area.append(el('h3','Çıkış '+(at-6)),el('p',correct+' / '+path.length+' karar doğru. '+path.join(' · ')));const b=el('button','Yeniden dene');b.onclick=()=>{at=0;path=[];correct=0;decision()};area.append(b);return}const [t,right,yes,no]=tree[at];area.append(el('p',t));for(const v of [true,false]){const b=el('button',v?'Doğru':'Yanlış');b.onclick=()=>{const ok=v===right;if(ok)correct++;path.push((at+1)+': '+(ok?'doğru':'yanlış'));feedback.textContent=ok?'Kararın doğru.':'Bu önerme '+(right?'doğru':'yanlış')+' olmalı; ilgili ders açıklamasına dön.';at=v?yes:no;decision()};area.append(b)}}extra.append(area,feedback);decision();
+  const extra=$('extra');
+  extra.append(el('h2','Özgün pekiştirme · Tanılayıcı karar ağacı'));
+  const tree=[
+   ['Açık devrede akım sıfır olabilir.',true,'Akım için kapalı bir yol gerekir. Açık kolda akım sıfır olsa da iki nokta arasında gerilim bulunabilir.'],
+   ['Voltmetre paralel bağlanır.',true,'Voltmetre gerilimi, ölçülecek elemanın iki ayrı düğümü arasında okur.'],
+   ['Pens iki zıt eşit akımda net sıfır görebilir.',true,'Pensin içinden geçen eşit gidiş ve dönüş akımları zıt yönlüdür. İşaretli toplamları sıfır olur.'],
+   ['50 Hz periyot 20 ms’dir.',true,'Bir çevrim 1/50 saniye sürer. 0,02 s, 20 ms’ye eşittir.'],
+   ['Akım girişi doğrudan kaynağa bağlanır.',false,'Akım ölçüm girişi düşük dirençlidir. Kaynağa paralel bağlanırsa kısa devre oluşabilir. Akım kanalı ölçülecek kola seri bağlanır.'],
+   ['Güç katsayısı motor verimidir.',false,'Güç katsayısı aktif gücün görünür güce oranıdır. Motor verimi ise çıkıştaki mekanik gücün girişteki aktif güce oranıdır.'],
+   ['Sayaç enerji biriktirir.',true,'Sayaç, güç kullanıldıkça tüketilen enerjiyi endekse ekler. Sabit güçte tüketim güç ile sürenin çarpımıdır.']
+  ];
+  const area=el('div'),feedback=el('p');
+  feedback.setAttribute('role','status');
+  let at=0,path=[],correct=0;
+  function decision(moveFocus=false){
+   area.replaceChildren();
+   const heading=el('h3',at>=tree.length?'Çıkış '+(at-6):tree[at][0]);
+   heading.tabIndex=-1;
+   area.append(heading);
+   if(at>=tree.length){
+    area.append(el('p',correct+' / '+path.length+' karar doğru. '+path.join(' · ')));
+    const retry=el('button','Yeniden dene');
+    retry.type='button';
+    retry.onclick=()=>{
+     at=0;path=[];correct=0;
+     feedback.textContent='';
+     decision(true);
+    };
+    area.append(retry);
+   }else{
+    const [,right,reason]=tree[at];
+    for(const v of [true,false]){
+     const button=el('button',v?'Doğru':'Yanlış');
+     button.type='button';
+     button.onclick=()=>{
+      const ok=v===right;
+      if(ok)correct++;
+      path.push((at+1)+': '+(ok?'doğru':'yanlış'));
+      const result=ok?'Kararın doğru.':'Bu önerme '+(right?'doğru':'yanlış')+' olmalı.';
+      feedback.textContent=result+' '+reason;
+      at=2*at+(v?1:2);
+      decision(true);
+     };
+     area.append(button);
+    }
+   }
+   if(moveFocus)heading.focus();
+  }
+  extra.append(area,feedback);
+  decision();
   window.reviewSafe=safe; // local page state only; no persisted safety flags
  }else{
   $('schematic').hidden=true;$('diagramNote').textContent='Ölçekli öğretim geometrisi: metal kesit alanı nominal, dış kılıf ve üretici ayrıntıları temsili. Kamera yakınlaştırması fiziksel ölçüleri değiştirmez.';
